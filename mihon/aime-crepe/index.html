@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Aime crêpe — 焼きたて、ひとくち目から幸せ。</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Maru+Gothic:wght@500;700;900&family=Pacifico&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#ff7eb6;--pink2:#ffd3e6;--milk:#fff7ef;--cream:#ffeccf;--choco:#3a1f14;--berry:#e0245e;--mint:#b8f0dc;--lilac:#d9c8ff;--lemon:#fff27a;--ink:#2a1610}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--milk);color:var(--ink);font-family:"Zen Maru Gothic",sans-serif;font-weight:500;overflow-x:hidden;cursor:none}
+a{color:inherit;text-decoration:none}
+@media (hover:none){body{cursor:auto}.cur{display:none}}
+.cur{position:fixed;left:0;top:0;z-index:999;pointer-events:none;font-size:34px;transform:translate(-50%,-50%);transition:font-size .2s}
+.cur.big{font-size:56px}
+.noise{position:fixed;inset:0;z-index:998;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence baseFrequency='.85' numOctaves='2'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.bar{position:fixed;inset:12px 12px auto;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:10px 12px 10px 20px;background:rgba(255,247,239,.8);backdrop-filter:blur(12px);border:2px solid var(--ink);border-radius:99px}
+.logo{font-family:Pacifico,cursive;font-size:24px;color:var(--berry);line-height:1}
+.bar nav{display:flex;gap:6px}
+.bar nav a{font-weight:700;font-size:13px;padding:8px 14px;border-radius:99px}
+.bar nav a:hover{background:var(--pink2)}
+.status{display:flex;align-items:center;gap:8px;font-weight:900;font-size:13px;background:var(--ink);color:#fff;padding:9px 16px;border-radius:99px}
+.status i{width:9px;height:9px;border-radius:50%;background:#aaa}
+.status.open i{background:#39e58c;box-shadow:0 0 0 0 rgba(57,229,140,.7);animation:pulse 1.6s infinite}
+@keyframes pulse{to{box-shadow:0 0 0 10px rgba(57,229,140,0)}}
+@media(max-width:760px){.bar nav{display:none}}
+.hero{position:relative;min-height:100svh;display:grid;place-items:center;overflow:hidden;padding:120px 20px 80px;background:radial-gradient(60% 50% at 20% 20%,var(--pink2),transparent 70%),radial-gradient(50% 50% at 85% 30%,var(--lilac),transparent 70%),radial-gradient(60% 60% at 70% 95%,var(--mint),transparent 70%),var(--milk)}
+.hero h1{position:relative;z-index:2;text-align:center;font-family:"Dela Gothic One",sans-serif;font-weight:400;line-height:.95;letter-spacing:-.01em;font-size:clamp(64px,13vw,200px)}
+.hero h1 .l{display:block}
+.hero h1 .c{display:inline-block;transform:translateY(120%) rotate(8deg);opacity:0;animation:pop .8s cubic-bezier(.2,1.6,.4,1) forwards}
+@keyframes pop{to{transform:none;opacity:1}}
+.hero h1 .pk{color:var(--berry)}
+.hero .sub{position:relative;z-index:2;margin-top:28px;text-align:center;font-weight:900;font-size:clamp(16px,2vw,22px)}
+.hero .sub b{background:var(--lemon);padding:2px 8px;border-radius:6px}
+.crepe{position:absolute;z-index:1;width:min(46vw,520px);left:50%;top:52%;transform:translate(-50%,-50%);animation:spin 26s linear infinite;opacity:.9}
+@keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+.stk{position:absolute;z-index:3;font-weight:900;font-size:14px;padding:10px 16px;border:2px solid var(--ink);border-radius:99px;box-shadow:4px 4px 0 var(--ink);white-space:nowrap;animation:float 4s ease-in-out infinite}
+.stk.s1{left:6%;top:24%;background:var(--lemon);transform:rotate(-8deg)}
+.stk.s2{right:6%;top:30%;background:var(--mint);animation-delay:-1s;transform:rotate(6deg)}
+.stk.s3{left:10%;bottom:16%;background:var(--lilac);animation-delay:-2s;transform:rotate(5deg)}
+.stk.s4{right:9%;bottom:20%;background:#fff;animation-delay:-3s;transform:rotate(-5deg)}
+@keyframes float{50%{translate:0 -12px}}
+@media(max-width:760px){.crepe{top:46%;opacity:.55;width:86vw}.stk{font-size:11px;padding:7px 11px}.stk.s1{top:16%;left:4%}.stk.s2{top:20%;right:4%}.stk.s3{bottom:10%;left:4%}.stk.s4{bottom:16%;right:4%}}
+.mq{background:var(--ink);color:var(--milk);overflow:hidden;border-block:2px solid var(--ink);transform:rotate(-2deg);margin:-20px -10px 0;position:relative;z-index:5}
+.mq div{display:flex;width:max-content;animation:mq 22s linear infinite}
+.mq span{font-family:"Dela Gothic One";font-size:clamp(22px,3vw,34px);padding:14px 24px;white-space:nowrap}
+.mq span em{font-style:normal;color:var(--pink)}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:clamp(90px,12vw,150px) clamp(18px,5vw,64px)}
+.h2{font-family:"Dela Gothic One";font-weight:400;font-size:clamp(40px,7vw,96px);line-height:1;letter-spacing:-.01em}
+.h2 small{display:block;font-family:"DM Mono",monospace;font-size:13px;letter-spacing:.2em;color:var(--berry);margin-bottom:14px}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.gacha{background:var(--pink);position:relative;overflow:hidden}
+.gacha .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;max-width:1200px;margin:0 auto}
+@media(max-width:860px){.gacha .wrap{grid-template-columns:1fr}}
+.gacha .h2{font-size:clamp(40px,5.4vw,76px)}
+.gacha p.lead{font-weight:900;font-size:18px;margin-top:20px;line-height:1.8}
+.machine{background:var(--milk);border:3px solid var(--ink);border-radius:32px;box-shadow:10px 10px 0 var(--ink);padding:34px;text-align:center}
+.machine .win{height:240px;border:3px solid var(--ink);border-radius:20px;background:repeating-linear-gradient(45deg,var(--pink2) 0 14px,#fff 14px 28px);display:grid;place-items:center;overflow:hidden;position:relative}
+.machine .res{background:#fff;border:3px solid var(--ink);border-radius:18px;padding:18px 26px;min-width:70%;transition:transform .4s cubic-bezier(.2,1.6,.4,1)}
+.machine .res .nm{font-weight:900;font-size:24px}
+.machine .res .pr{font-family:"Dela Gothic One";font-size:40px;color:var(--berry)}
+.machine .res .tg{font-family:"DM Mono";font-size:12px;letter-spacing:.15em}
+.machine button{margin-top:22px;font:inherit;font-weight:900;font-size:18px;padding:18px 34px;border:3px solid var(--ink);border-radius:99px;background:var(--lemon);box-shadow:5px 5px 0 var(--ink);cursor:none;transition:transform .15s,box-shadow .15s}
+.machine button:active{transform:translate(5px,5px);box-shadow:0 0 0 var(--ink)}
+.menu .top{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;max-width:1200px;margin:0 auto 34px}
+.tabs{display:flex;gap:8px;background:#fff;border:2px solid var(--ink);border-radius:99px;padding:5px}
+.tabs button{font:inherit;font-weight:900;font-size:14px;border:0;background:none;padding:10px 20px;border-radius:99px;cursor:none}
+.tabs button.on{background:var(--ink);color:#fff}
+.grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.card{position:relative;background:#fff;border:2px solid var(--ink);border-radius:24px;padding:20px 20px 18px;transition:transform .3s cubic-bezier(.2,1.6,.4,1),box-shadow .3s;box-shadow:0 0 0 var(--ink)}
+.card:hover{transform:translate(-4px,-4px) rotate(-1deg);box-shadow:6px 6px 0 var(--ink)}
+.card .ic{height:96px;display:grid;place-items:center}
+.card .ic svg{height:90px;width:auto}
+.card .nm{font-weight:900;font-size:18px;margin-top:10px}
+.card .pr{font-family:"Dela Gothic One";font-size:30px;margin-top:2px}
+.card .pr small{font-family:"Zen Maru Gothic";font-size:13px;margin-left:2px}
+.card .tag{position:absolute;top:14px;right:14px;font-family:"DM Mono";font-size:11px;padding:4px 10px;border-radius:99px;border:1.5px solid var(--ink)}
+.card.hide{display:none}
+@media(max-width:600px){.grid{grid-template-columns:1fr 1fr;gap:10px}.card{padding:14px 12px 12px;border-radius:18px}.card .ic{height:64px}.card .ic svg{height:58px}.card .nm{font-size:14px}.card .pr{font-size:24px}.card .tag{display:none}.fy>div{min-height:0}}
+.menu .note{max-width:1200px;margin:22px auto 0;font-size:13px;opacity:.75;line-height:1.9}
+.cream{background:var(--ink);color:var(--milk);position:relative;overflow:hidden}
+.cream .wrap{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+@media(max-width:860px){.cream .wrap{grid-template-columns:1fr}}
+.cream .h2{color:var(--milk)}
+.cream .h2 em{font-style:normal;color:var(--pink)}
+.cream p{margin-top:24px;line-height:2.1;font-size:16px;opacity:.9}
+.blob{width:100%;max-width:420px;justify-self:center;filter:drop-shadow(0 30px 60px rgba(255,126,182,.35))}
+.foryou .wrap{max-width:1200px;margin:0 auto}
+.fy{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+@media(max-width:860px){.fy{grid-template-columns:1fr}}
+.fy>div{border:2px solid var(--ink);border-radius:28px;padding:30px;min-height:240px;display:flex;flex-direction:column;justify-content:space-between}
+.fy>div:nth-child(1){background:var(--cream)}.fy>div:nth-child(2){background:var(--mint)}.fy>div:nth-child(3){background:var(--lilac)}
+.fy .em{font-size:56px;line-height:1}
+.fy h3{font-weight:900;font-size:24px;margin-top:20px}
+.fy p{margin-top:8px;font-size:14px;line-height:1.9}
+.visit .wrap{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:860px){.visit .wrap{grid-template-columns:1fr}}
+.tile{border:2px solid var(--ink);border-radius:28px;padding:30px;background:#fff}
+.tile.pk{background:var(--pink2)}
+.hrs{margin-top:20px;display:grid;gap:10px}
+.hrs div{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-radius:16px;background:var(--milk);font-weight:900}
+.hrs div.now{background:var(--ink);color:#fff}
+.hrs div span:last-child{font-family:"DM Mono"}
+.addr{font-weight:900;font-size:20px;margin-top:16px;line-height:1.6}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips span{font-size:13px;font-weight:700;padding:7px 14px;border-radius:99px;border:1.5px solid var(--ink);background:#fff}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{font-weight:900;padding:16px 26px;border:2px solid var(--ink);border-radius:99px;box-shadow:4px 4px 0 var(--ink);background:var(--lemon);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(4px,4px);box-shadow:0 0 0 var(--ink)}
+.btn.w{background:#fff}
+footer{background:var(--berry);color:#fff;overflow:hidden;padding:60px 0 110px;text-align:center}
+footer .big{font-family:Pacifico,cursive;font-size:clamp(70px,16vw,220px);line-height:1.2}
+footer p{font-size:12px;opacity:.85;margin-top:10px;letter-spacing:.1em}
+.sample{position:fixed;left:14px;bottom:14px;z-index:60;font-size:11px;font-weight:700;background:var(--ink);color:#fff;padding:7px 13px;border-radius:99px}
+.dock{position:fixed;left:12px;right:12px;bottom:12px;z-index:61;display:none;gap:8px}
+.dock a{flex:1;text-align:center;padding:15px;font-weight:900;border:2px solid var(--ink);border-radius:99px;background:var(--lemon);box-shadow:3px 3px 0 var(--ink)}
+.dock a.w{background:#fff}
+@media(max-width:760px){.dock{display:flex}.sample{bottom:80px}}
+</style>
+</head>
+<body>
+<div class="noise"></div>
+<div class="cur" id="cur">🥞</div>
+<header class="bar">
+  <a class="logo" href="#">Aime crêpe</a>
+  <nav><a href="#gacha">クレープガチャ</a><a href="#menu">メニュー</a><a href="#cream">生クリーム</a><a href="#visit">お店</a></nav>
+  <div class="status" id="status"><i></i><span id="stT">確認中</span></div>
+</header>
+<section class="hero">
+  <svg class="crepe" viewBox="0 0 400 400" aria-hidden="true">
+    <defs><radialGradient id="cg" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffe2a8"/><stop offset=".7" stop-color="#f6c27a"/><stop offset="1" stop-color="#d8914a"/></radialGradient></defs>
+    <circle cx="200" cy="200" r="190" fill="url(#cg)"/>
+    <g fill="#c07a3a" opacity=".35"><circle cx="120" cy="140" r="16"/><circle cx="260" cy="110" r="10"/><circle cx="290" cy="250" r="20"/><circle cx="150" cy="290" r="12"/><circle cx="210" cy="200" r="8"/><circle cx="90" cy="230" r="9"/><circle cx="320" cy="180" r="7"/></g>
+    <circle cx="200" cy="200" r="190" fill="none" stroke="#2a1610" stroke-width="4"/>
+  </svg>
+  <h1 id="h1"><span class="l">焼きたて、</span><span class="l pk">ひとくち目</span><span class="l">から幸せ。</span></h1>
+  <p class="sub">奉還町の、<b>お持ち帰り専門</b>クレープ屋さん。</p>
+  <div class="stk s1">🐄 北海道産 純生クリーム</div>
+  <div class="stk s2">🐶 わんこ用もあるよ</div>
+  <div class="stk s3">🚗 駐車場あり</div>
+  <div class="stk s4">💸 ワンコイン〜</div>
+</section>
+<div class="mq"><div id="mqi"><span>CHOCO BANANA <em>✦</em></span><span>ブリュレ <em>✦</em></span><span>EARL GREY <em>✦</em></span><span>あんバター <em>✦</em></span><span>RARE CHEESE &amp; BERRY <em>✦</em></span><span>ハムチーズたまご <em>✦</em></span><span>クワトロ <em>✦</em></span></div></div>
+<section class="gacha" id="gacha">
+  <div class="wrap">
+    <div class="rv">
+      <h2 class="h2"><small>CAN'T DECIDE?</small>迷ったら、<br>クレープガチャ。</h2>
+      <p class="lead">メニューが多くて決められない日は、<br>ボタンにおまかせ。出たものを頼むのがルール。</p>
+    </div>
+    <div class="machine rv">
+      <div class="win"><div class="res" id="res"><div class="tg">TODAY'S PICK</div><div class="nm">？？？</div><div class="pr">---</div></div></div>
+      <button id="spin" type="button">ガチャを回す 🎰</button>
+    </div>
+  </div>
+</section>
+<section class="menu" id="menu">
+  <div class="top rv">
+    <h2 class="h2"><small>MENU</small>メニュー</h2>
+    <div class="tabs" id="tabs"><button class="on" data-f="all" type="button">ぜんぶ</button><button data-f="sweet" type="button">あまい</button><button data-f="savory" type="button">しょっぱい</button></div>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p class="note">生クリーム増量 ＋50円／氷カフェとセットで50円引き<br>※値段はお店のInstagramのメニュー（2026年11月）から。最新はお店でご確認ください。</p>
+</section>
+<section class="cream" id="cream">
+  <div class="wrap">
+    <div class="rv">
+      <h2 class="h2"><small>OUR SPECIAL CREAM</small>主役は、<br><em>生クリーム。</em></h2>
+      <p>北海道産の生乳でつくった純生クリームを、お店だけの配合で仕上げています。<br>甘すぎないのに、ちゃんとミルクの味がする。<br>焼きたての生地で包むから、あたたかいところと冷たいところ、ふたつの食感が一度に来ます。</p>
+    </div>
+    <svg class="blob rv" viewBox="0 0 300 340" aria-hidden="true">
+      <path d="M70 150 L150 330 L230 150 Z" fill="#f6c27a" stroke="#fff7ef" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M95 205 L205 205 M110 245 L190 245 M125 285 L175 285" stroke="#d8914a" stroke-width="4" stroke-linecap="round"/>
+      <g fill="#fff7ef"><circle cx="90" cy="140" r="38"/><circle cx="150" cy="120" r="46"/><circle cx="210" cy="140" r="38"/><circle cx="120" cy="80" r="34"/><circle cx="180" cy="82" r="32"/><circle cx="150" cy="50" r="28"/></g>
+      <path d="M150 6 c22 0 34 20 26 40 c-6 14-20 20-26 26 c-6-6-20-12-26-26 c-8-20 4-40 26-40z" fill="#e0245e"/>
+      <g fill="#fff27a"><circle cx="140" cy="28" r="2.5"/><circle cx="160" cy="30" r="2.5"/><circle cx="150" cy="46" r="2.5"/></g>
+      <path d="M90 110 q20 30 50 10 M170 100 q22 30 48 12" stroke="#3a1f14" stroke-width="7" fill="none" stroke-linecap="round"/>
+    </svg>
+  </div>
+</section>
+<section class="foryou">
+  <div class="wrap">
+    <h2 class="h2 rv"><small>FOR EVERYONE</small>だれと来ても、<br>ちゃんとある。</h2>
+    <div class="fy">
+      <div class="rv"><span class="em">🍽️</span><div><h3>ランチセット</h3><p>しょっぱいクレープで、お昼ごはんにも。</p></div></div>
+      <div class="rv"><span class="em">🧒</span><div><h3>キッズクレープ</h3><p>小さい子でも食べきれるサイズ。</p></div></div>
+      <div class="rv"><span class="em">🐶</span><div><h3>わんこ用クレープ</h3><p>お散歩のついでに、いっしょにおやつ。</p></div></div>
+    </div>
+  </div>
+</section>
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="tile rv">
+      <h2 class="h2" style="font-size:clamp(34px,5vw,60px)"><small>OPEN</small>営業時間</h2>
+      <div class="hrs"><div id="wd"><span>平日</span><span>13:00 – 20:30</span></div><div id="we"><span>土・日・祝</span><span>11:00 – 20:30</span></div></div>
+      <p style="margin-top:14px;font-size:13px;opacity:.75">不定休／材料がなくなり次第おしまい。お休みはInstagramでお知らせしています。</p>
+    </div>
+    <div class="tile pk rv">
+      <h2 class="h2" style="font-size:clamp(34px,5vw,60px)"><small>ACCESS</small>お店</h2>
+      <p class="addr">岡山市北区奉還町3丁目16-24</p>
+      <div class="chips"><span>🚃 岡山駅 西口から歩ける</span><span>🚗 専用駐車スペースあり</span><span>💴 現金・PayPay</span><span>🥡 お持ち帰り専門</span></div>
+      <div class="btns"><a class="btn" href="https://maps.app.goo.gl/7SPkACTs11kUUyct7" target="_blank" rel="noopener">Googleマップで行く</a><a class="btn w" href="https://www.instagram.com/aimecrepe_okayama/" target="_blank" rel="noopener">Instagram</a></div>
+    </div>
+  </div>
+</section>
+<footer><div class="big">merci ♡</div><p>Aime crêpe ／ 岡山・奉還町</p></footer>
+<div class="sample">SAMPLE ／ 口コミ・マップサポート制作の見本です</div>
+<div class="dock"><a href="https://maps.app.goo.gl/7SPkACTs11kUUyct7" target="_blank" rel="noopener">地図</a><a class="w" href="https://www.instagram.com/aimecrepe_okayama/" target="_blank" rel="noopener">Instagram</a></div>
+<script>
+var M=[
+["バナナクレープ",650,"sweet","#fff27a"],["チョコバナナクレープ",700,"sweet","#3a1f14"],["チョコ生クリーム",550,"sweet","#3a1f14"],["あんバタークレープ",550,"sweet","#7a3b4a"],
+["チョコブラウニー",650,"sweet","#3a1f14"],["キャラメルバナナ",700,"sweet","#c98a3a"],["ブリュレクレープ",600,"sweet","#c98a3a"],["みかんクレープ",650,"sweet","#ff9f3a"],
+["シュガーバター",500,"sweet","#fff27a"],["アールグレイ",700,"sweet","#b48a6a"],["レアチーズとベリーソース",650,"sweet","#e0245e"],["キウイクレープ",650,"sweet","#7ccf5a"],
+["ハムチーズ",550,"savory","#ff9fb0"],["ハムチーズたまご",650,"savory","#ffd23a"],["クワトロクレープ",550,"savory","#ffe08a","NEW"]
+];
+function ic(c){return '<svg viewBox="0 0 120 90"><path d="M10 80 L60 8 L110 80 Z" fill="#f6c27a" stroke="#2a1610" stroke-width="3" stroke-linejoin="round"/><path d="M24 60 Q60 34 96 60" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/><circle cx="46" cy="50" r="7" fill="'+c+'" stroke="#2a1610" stroke-width="2"/><circle cx="66" cy="44" r="7" fill="'+c+'" stroke="#2a1610" stroke-width="2"/><circle cx="80" cy="56" r="6" fill="'+c+'" stroke="#2a1610" stroke-width="2"/></svg>'}
+var g=document.getElementById('grid'),h='';
+M.forEach(function(m){h+='<div class="card" data-k="'+m[2]+'">'+(m[4]?'<span class="tag" style="background:#fff27a">'+m[4]+'</span>':'<span class="tag">'+(m[2]=='sweet'?'SWEET':'SAVORY')+'</span>')+'<div class="ic">'+ic(m[3])+'</div><div class="nm">'+m[0]+'</div><div class="pr">'+m[1]+'<small>円</small></div></div>'});
+g.innerHTML=h;
+document.querySelectorAll('#tabs button').forEach(function(b){b.onclick=function(){document.querySelectorAll('#tabs button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');var f=b.dataset.f;document.querySelectorAll('.card').forEach(function(c){c.classList.toggle('hide',f!='all'&&c.dataset.k!=f)})}});
+var h1=document.getElementById('h1'),d=0;
+h1.querySelectorAll('.l').forEach(function(l){var t=l.textContent;l.innerHTML='';t.split('').forEach(function(ch){var s=document.createElement('span');s.className='c';s.textContent=ch;s.style.animationDelay=(0.15+d*0.05)+'s';d++;l.appendChild(s)})});
+var mq=document.getElementById('mqi');mq.innerHTML+=mq.innerHTML;
+var res=document.getElementById('res'),busy=false;
+document.getElementById('spin').onclick=function(){if(busy)return;busy=true;var n=0,t=setInterval(function(){var m=M[Math.floor(Math.random()*M.length)];res.querySelector('.nm').textContent=m[0];res.querySelector('.pr').textContent=m[1]+'円';res.style.transform='scale(.92) rotate('+(Math.random()*6-3)+'deg)';if(++n>16){clearInterval(t);res.style.transform='scale(1.08) rotate(-2deg)';setTimeout(function(){res.style.transform='none';busy=false},350)}},70)};
+(function(){var j=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Tokyo'})),w=j.getDay(),m=j.getHours()*60+j.getMinutes(),we=(w==0||w==6),o=we?660:780,c=1230,s=document.getElementById('status');
+document.getElementById(we?'we':'wd').classList.add('now');
+if(m>=o&&m<c){s.classList.add('open');document.getElementById('stT').textContent='いま営業中'}else{document.getElementById('stT').textContent=(m<o?'今日は'+(we?'11:00':'13:00')+'から':'今日はおしまい')}})();
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+document.querySelectorAll('.rv,.card').forEach(function(el){if(el.classList.contains('card'))el.classList.add('rv');io.observe(el)});
+var cu=document.getElementById('cur'),x=0,y=0,cx=0,cy=0;
+addEventListener('pointermove',function(e){x=e.clientX;y=e.clientY});
+(function f(){cx+=(x-cx)*.2;cy+=(y-cy)*.2;cu.style.left=cx+'px';cu.style.top=cy+'px';requestAnimationFrame(f)})();
+document.querySelectorAll('a,button,.card').forEach(function(a){a.addEventListener('pointerenter',function(){cu.classList.add('big');cu.textContent='🍓'});a.addEventListener('pointerleave',function(){cu.classList.remove('big');cu.textContent='🥞'})});
+</script>
+</body>
+</html>
