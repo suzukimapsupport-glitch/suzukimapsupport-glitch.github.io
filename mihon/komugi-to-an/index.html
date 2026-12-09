@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>小麦とあん — たい焼き、クレープ、ソフトクリーム。</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yuji+Syuku&family=Zen+Maru+Gothic:wght@500;700;900&family=Kalam:wght@700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#c9852e;--pink2:#f3e4c4;--milk:#fbf5e8;--cream:#efe0bf;--choco:#4a2a1c;--berry:#6b2a2a;--mint:#d9e3dc;--lilac:#e6dbe6;--lemon:#f4c95d;--ink:#22304a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--milk);color:var(--ink);font-family:"Zen Maru Gothic",sans-serif;font-weight:500;overflow-x:hidden;cursor:none}
+a{color:inherit;text-decoration:none}
+@media (hover:none){body{cursor:auto}.cur{display:none}}
+.cur{position:fixed;left:0;top:0;z-index:999;pointer-events:none;font-size:34px;transform:translate(-50%,-50%);transition:font-size .2s}
+.cur.big{font-size:56px}
+.noise{position:fixed;inset:0;z-index:998;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence baseFrequency='.85' numOctaves='2'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+
+/* top bar */
+.bar{position:fixed;inset:12px 12px auto;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:10px 12px 10px 20px;background:color-mix(in srgb,var(--milk) 82%,transparent);backdrop-filter:blur(12px);border:2px solid var(--ink);border-radius:99px}
+.logo{font-family:"Kalam",cursive;font-size:24px;color:var(--berry);line-height:1}
+.bar nav{display:flex;gap:6px}
+.bar nav a{font-weight:700;font-size:13px;padding:8px 14px;border-radius:99px}
+.bar nav a:hover{background:var(--pink2)}
+.status{display:flex;align-items:center;gap:8px;font-weight:900;font-size:13px;background:var(--ink);color:#fff;padding:9px 16px;border-radius:99px}
+.status i{width:9px;height:9px;border-radius:50%;background:#aaa}
+.status.open i{background:#39e58c;box-shadow:0 0 0 0 rgba(57,229,140,.7);animation:pulse 1.6s infinite}
+@keyframes pulse{to{box-shadow:0 0 0 10px rgba(57,229,140,0)}}
+@media(max-width:760px){.bar nav{display:none}}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;place-items:center;overflow:hidden;padding:120px 20px 80px;background:radial-gradient(60% 50% at 20% 20%,var(--pink2),transparent 70%),radial-gradient(50% 50% at 85% 30%,var(--lilac),transparent 70%),radial-gradient(60% 60% at 70% 95%,var(--mint),transparent 70%),var(--milk)}
+.hero h1{position:relative;z-index:2;text-align:center;font-family:"Yuji Syuku",sans-serif;font-weight:400;line-height:.95;letter-spacing:-.01em;font-size:clamp(64px,13vw,200px)}
+.hero h1 .l{display:block}
+.hero h1 .c{display:inline-block;transform:translateY(120%) rotate(8deg);opacity:0;animation:pop .8s cubic-bezier(.2,1.6,.4,1) forwards}
+@keyframes pop{to{transform:none;opacity:1}}
+.hero h1 .pk{color:var(--berry);-webkit-text-stroke:0}
+.hero .sub{position:relative;z-index:2;margin-top:28px;text-align:center;font-weight:900;font-size:clamp(16px,2vw,22px)}
+.hero .sub b{background:var(--lemon);padding:2px 8px;border-radius:6px}
+.crepe{position:absolute;z-index:1;width:min(46vw,520px);left:50%;top:52%;transform:translate(-50%,-50%);animation:spin 26s linear infinite;opacity:.9}
+@keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+.stk{position:absolute;z-index:3;font-weight:900;font-size:14px;padding:10px 16px;border:2px solid var(--ink);border-radius:99px;box-shadow:4px 4px 0 var(--ink);white-space:nowrap;animation:float 4s ease-in-out infinite}
+.stk.s1{left:6%;top:24%;background:var(--lemon);transform:rotate(-8deg)}
+.stk.s2{right:6%;top:30%;background:var(--mint);animation-delay:-1s;transform:rotate(6deg)}
+.stk.s3{left:10%;bottom:16%;background:var(--lilac);animation-delay:-2s;transform:rotate(5deg)}
+.stk.s4{right:9%;bottom:20%;background:#fff;animation-delay:-3s;transform:rotate(-5deg)}
+@keyframes float{50%{translate:0 -12px}}
+@media(max-width:760px){.crepe{top:46%;opacity:.55}.stk{font-size:11px;padding:7px 11px}.stk.s1{top:16%;left:4%}.stk.s2{top:20%;right:4%}.stk.s3{bottom:10%;left:4%}.stk.s4{bottom:16%;right:4%}.crepe{width:86vw}}
+
+/* marquee */
+.mq{background:var(--ink);color:var(--milk);overflow:hidden;border-block:2px solid var(--ink);transform:rotate(-2deg);margin:-20px -10px 0;position:relative;z-index:5}
+.mq div{display:flex;width:max-content;animation:mq 22s linear infinite}
+.mq span{font-family:"Yuji Syuku";font-size:clamp(22px,3vw,34px);padding:14px 24px;white-space:nowrap}
+.mq span em{font-style:normal;color:var(--pink)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* section base */
+section{padding:clamp(90px,12vw,150px) clamp(18px,5vw,64px)}
+.h2{font-family:"Yuji Syuku";font-weight:400;font-size:clamp(40px,7vw,96px);line-height:1;letter-spacing:-.01em}
+.h2 small{display:block;font-family:"DM Mono",monospace;font-size:13px;letter-spacing:.2em;color:var(--berry);margin-bottom:14px}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+/* gacha */
+.gacha{background:var(--pink);position:relative;overflow:hidden}
+.gacha .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;max-width:1200px;margin:0 auto}
+@media(max-width:860px){.gacha .wrap{grid-template-columns:1fr}}
+.gacha .h2{font-size:clamp(40px,5.4vw,76px)}.gacha p.lead{font-weight:900;font-size:18px;margin-top:20px;line-height:1.8}
+.machine{background:var(--milk);border:3px solid var(--ink);border-radius:32px;box-shadow:10px 10px 0 var(--ink);padding:34px;text-align:center}
+.machine .win{height:240px;border:3px solid var(--ink);border-radius:20px;background:repeating-linear-gradient(45deg,var(--pink2) 0 14px,#fff 14px 28px);display:grid;place-items:center;overflow:hidden;position:relative}
+.machine .res{background:#fff;border:3px solid var(--ink);border-radius:18px;padding:18px 26px;min-width:70%;transition:transform .4s cubic-bezier(.2,1.6,.4,1)}
+.machine .res .nm{font-weight:900;font-size:24px}
+.machine .res .pr{font-family:"Yuji Syuku";font-size:40px;color:var(--berry)}
+.machine .res .tg{font-family:"DM Mono";font-size:12px;letter-spacing:.15em}
+.machine button{margin-top:22px;font:inherit;font-weight:900;font-size:18px;padding:18px 34px;border:3px solid var(--ink);border-radius:99px;background:var(--lemon);box-shadow:5px 5px 0 var(--ink);cursor:none;transition:transform .15s,box-shadow .15s}
+.machine button:active{transform:translate(5px,5px);box-shadow:0 0 0 var(--ink)}
+
+/* menu */
+.menu .top{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;max-width:1200px;margin:0 auto 34px}
+.tabs{display:flex;gap:8px;background:#fff;border:2px solid var(--ink);border-radius:99px;padding:5px}
+.tabs button{font:inherit;font-weight:900;font-size:14px;border:0;background:none;padding:10px 20px;border-radius:99px;cursor:none}
+.tabs button.on{background:var(--ink);color:#fff}
+.grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.card{position:relative;background:#fff;border:2px solid var(--ink);border-radius:24px;padding:20px 20px 18px;transition:transform .3s cubic-bezier(.2,1.6,.4,1),box-shadow .3s;box-shadow:0 0 0 var(--ink)}
+.card:hover{transform:translate(-4px,-4px) rotate(-1deg);box-shadow:6px 6px 0 var(--ink)}
+.card .ic{height:96px;display:grid;place-items:center}
+.card .ic svg{height:90px;width:auto}
+.card .nm{font-weight:900;font-size:18px;margin-top:10px}
+.card .pr{font-family:"Yuji Syuku";font-size:30px;margin-top:2px}
+.card .pr small{font-family:"Zen Maru Gothic";font-size:13px;margin-left:2px}
+.card .tag{position:absolute;top:14px;right:14px;font-family:"DM Mono";font-size:11px;padding:4px 10px;border-radius:99px;border:1.5px solid var(--ink)}
+.card.hide{display:none}@media(max-width:600px){.grid{grid-template-columns:1fr 1fr;gap:10px}.card{padding:14px 12px 12px;border-radius:18px}.card .ic{height:64px}.card .ic svg{height:58px}.card .nm{font-size:14px}.card .pr{font-size:24px}.card .tag{display:none}.fy>div{min-height:0}}
+.menu .note{max-width:1200px;margin:22px auto 0;font-size:13px;opacity:.75;line-height:1.9}
+
+/* cream */
+.cream{background:var(--ink);color:var(--milk);position:relative;overflow:hidden}
+.cream .wrap{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+@media(max-width:860px){.cream .wrap{grid-template-columns:1fr}}
+.cream .h2{color:var(--milk)}
+.cream .h2 em{font-style:normal;color:var(--pink)}
+.cream p{margin-top:24px;line-height:2.1;font-size:16px;opacity:.9}
+.blob{width:100%;max-width:420px;justify-self:center;filter:drop-shadow(0 30px 60px rgba(255,126,182,.35))}
+
+/* for you */
+.foryou .wrap{max-width:1200px;margin:0 auto}
+.fy{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+@media(max-width:860px){.fy{grid-template-columns:1fr}}
+.fy>div{border:2px solid var(--ink);border-radius:28px;padding:30px;min-height:240px;display:flex;flex-direction:column;justify-content:space-between}
+.fy>div:nth-child(1){background:var(--cream)}.fy>div:nth-child(2){background:var(--mint)}.fy>div:nth-child(3){background:var(--lilac)}
+.fy .em{font-size:56px;line-height:1}
+.fy h3{font-weight:900;font-size:24px;margin-top:20px}
+.fy p{margin-top:8px;font-size:14px;line-height:1.9}
+
+/* visit */
+.visit .wrap{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:860px){.visit .wrap{grid-template-columns:1fr}}
+.tile{border:2px solid var(--ink);border-radius:28px;padding:30px;background:#fff}
+.tile.pk{background:var(--pink2)}
+.hrs{margin-top:20px;display:grid;gap:10px}
+.hrs div{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-radius:16px;background:var(--milk);font-weight:900}
+.hrs div.now{background:var(--ink);color:#fff}
+.hrs div span:last-child{font-family:"DM Mono"}
+.addr{font-weight:900;font-size:20px;margin-top:16px;line-height:1.6}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips span{font-size:13px;font-weight:700;padding:7px 14px;border-radius:99px;border:1.5px solid var(--ink);background:#fff}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{font-weight:900;padding:16px 26px;border:2px solid var(--ink);border-radius:99px;box-shadow:4px 4px 0 var(--ink);background:var(--lemon);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(4px,4px);box-shadow:0 0 0 var(--ink)}
+.btn.w{background:#fff}
+
+footer{background:var(--berry);color:#fff;overflow:hidden;padding:60px 0 110px;text-align:center}
+footer .big{font-family:"Kalam",cursive;font-size:clamp(70px,16vw,220px);line-height:1.2}
+footer p{font-size:12px;opacity:.85;margin-top:10px;letter-spacing:.1em}
+.sample{position:fixed;left:14px;bottom:14px;z-index:60;font-size:11px;font-weight:700;background:var(--ink);color:#fff;padding:7px 13px;border-radius:99px}
+.dock{position:fixed;left:12px;right:12px;bottom:12px;z-index:61;display:none;gap:8px}
+.dock a{flex:1;text-align:center;padding:15px;font-weight:900;border:2px solid var(--ink);border-radius:99px;background:var(--lemon);box-shadow:3px 3px 0 var(--ink)}
+.dock a.w{background:#fff}
+@media(max-width:760px){.dock{display:flex}.sample{bottom:80px}}
+.hero{background:radial-gradient(circle at 85% 12%,#f3e4c4,transparent 45%),radial-gradient(circle at 8% 92%,#d9e3dc,transparent 40%),var(--milk)}@media(max-width:760px){.crepe{opacity:.35!important}.hero h1{text-shadow:0 0 16px var(--milk),0 0 6px var(--milk)}}
+</style>
+</head>
+<body>
+<div class="noise"></div>
+<div class="cur" id="cur">🐟</div>
+
+<header class="bar">
+  <a class="logo" href="#">小麦とあん</a>
+  <nav><a href="#gacha">たい焼きおみくじ</a><a href="#menu">メニュー</a><a href="#cream">お店のこと</a><a href="#visit">お店</a></nav>
+  <div class="status" id="status"><i></i><span id="stT">確認中</span></div>
+</header>
+
+<section class="hero">
+  <svg class="crepe" viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="190" fill="#f3e4c4" stroke="#22304a" stroke-width="6"/><g fill="none" stroke="#22304a" stroke-width="2" opacity=".18"><path d="M20 60 q15 -14 30 0 t30 0"/><path d="M50 60 q15 -14 30 0 t30 0"/><path d="M80 60 q15 -14 30 0 t30 0"/><path d="M110 60 q15 -14 30 0 t30 0"/><path d="M140 60 q15 -14 30 0 t30 0"/><path d="M170 60 q15 -14 30 0 t30 0"/><path d="M200 60 q15 -14 30 0 t30 0"/><path d="M230 60 q15 -14 30 0 t30 0"/><path d="M260 60 q15 -14 30 0 t30 0"/><path d="M290 60 q15 -14 30 0 t30 0"/><path d="M320 60 q15 -14 30 0 t30 0"/><path d="M350 60 q15 -14 30 0 t30 0"/><path d="M5 340 q15 -14 30 0 t30 0"/><path d="M35 340 q15 -14 30 0 t30 0"/><path d="M65 340 q15 -14 30 0 t30 0"/><path d="M95 340 q15 -14 30 0 t30 0"/><path d="M125 340 q15 -14 30 0 t30 0"/><path d="M155 340 q15 -14 30 0 t30 0"/><path d="M185 340 q15 -14 30 0 t30 0"/><path d="M215 340 q15 -14 30 0 t30 0"/><path d="M245 340 q15 -14 30 0 t30 0"/><path d="M275 340 q15 -14 30 0 t30 0"/><path d="M305 340 q15 -14 30 0 t30 0"/><path d="M335 340 q15 -14 30 0 t30 0"/><path d="M365 340 q15 -14 30 0 t30 0"/></g><g transform="rotate(-12 200 200)"><path d="M70 200 C70 140 130 112 210 118 C260 122 290 150 300 175 L350 140 Q362 200 350 260 L300 225 C290 252 258 280 210 282 C130 288 70 260 70 200Z" fill="#c9852e" stroke="#22304a" stroke-width="6" stroke-linejoin="round"/><path d="M300 175 L300 225" stroke="#22304a" stroke-width="4"/><g fill="none" stroke="#8a4f18" stroke-width="4" stroke-linecap="round"><path d="M170 150 q14 12 0 24 q14 12 0 24 q14 12 0 24 q14 12 0 24"/><path d="M205 146 q14 12 0 24 q14 12 0 24 q14 12 0 24 q14 12 0 24 q14 12 0 24"/><path d="M240 152 q14 12 0 24 q14 12 0 24 q14 12 0 24 q14 12 0 24"/><path d="M318 178 l24 -18 M318 200 h28 M318 222 l24 18"/></g><circle cx="112" cy="188" r="13" fill="#fff" stroke="#22304a" stroke-width="5"/><circle cx="115" cy="188" r="5" fill="#22304a"/><path d="M80 226 q16 10 32 2" stroke="#22304a" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M118 132 q14 -10 30 -6" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" opacity=".6"/></g><text x="200" y="372" text-anchor="middle" font-family="Yuji Syuku" font-size="34" fill="#22304a">小麦とあん</text></svg>
+  <h1 id="h1"><span class="l">こんがり</span><span class="l pk">たい焼き</span><span class="l">あります。</span></h1>
+  <p class="sub">鹿児島市郡山町・R328のファミマ前。<br><b>たい焼き・クレープ・ソフトクリーム</b>のおやつ屋さん。</p>
+  <div class="stk s1">🐟 たい焼き</div>
+  <div class="stk s2">🫓 クレープ</div>
+  <div class="stk s3">🍦 ソフトクリーム</div>
+  <div class="stk s4">🍓 冬季限定いちご</div>
+</section>
+
+<div class="mq"><div id="mqi"><span>TAIYAKI <em>✦</em></span><span>たい焼き <em>✦</em></span><span>CREPE <em>✦</em></span><span>ソフトクリーム <em>✦</em></span><span>おかずクレープ <em>✦</em></span><span>郡山町 <em>✦</em></span></div></div>
+
+<section class="gacha" id="gacha">
+  <div class="wrap">
+    <div class="rv">
+      <h2 class="h2"><small>CAN'T DECIDE?</small>今日のおやつ、<br>どれにする？</h2>
+      <p class="lead">頭から？しっぽから？<br>迷ったら、たい焼きおみくじ。</p>
+    </div>
+    <div class="machine rv">
+      <div class="win"><div class="res" id="res"><div class="tg">TODAY'S PICK</div><div class="nm">？？？</div><div class="pr">---</div></div></div>
+      <button id="spin" type="button">おみくじを引く 🐟</button>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="top rv">
+    <h2 class="h2"><small>MENU</small>メニュー</h2>
+    <div class="tabs" id="tabs"><button class="on" data-f="all" type="button">ぜんぶ</button><button data-f="a" type="button">たい焼き</button><button data-f="b" type="button">クレープ</button></div>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p class="note">※ お店のインスタ（11月の投稿）より。いちごのクレープには、発酵バターと喜界島産きび砂糖の手作りクッキーつき。ほかの値段は入れかえます。</p>
+</section>
+
+<section class="cream" id="cream">
+  <div class="wrap">
+    <div class="rv">
+      <h2 class="h2"><small>KOMUGI &amp; AN</small>小麦の生地と、<br><em>あんこ</em>のお店。</h2>
+      <p>2026年11月8日、鹿児島市郡山町にオープンしました。外はこんがりのたい焼きに、もっちり生地のクレープ、ソフトクリーム。冬は甘酸っぱいいちごのクレープも。オープンから1ヶ月で、のべ2,000人以上のお客さまに来ていただきました。おやつの時間に、気軽に立ち寄ってください。</p>
+    </div>
+    <svg class="blob rv" viewBox="0 0 300 340" aria-hidden="true"><rect x="30" y="120" width="240" height="190" rx="16" fill="#fbf5e8"/><path d="M20 120 L150 50 L280 120Z" fill="#6b2a2a"/><rect x="30" y="120" width="240" height="26" fill="#c9852e"/><g fill="#fbf5e8"><path d="M30 146 h40 v14 a20 20 0 0 1 -40 0Z"/><path d="M110 146 h40 v14 a20 20 0 0 1 -40 0Z" opacity=".0"/></g><g fill="#22304a"><path d="M30 146 h30 v10 a15 15 0 0 1 -30 0Z"/><path d="M90 146 h30 v10 a15 15 0 0 1 -30 0Z"/><path d="M150 146 h30 v10 a15 15 0 0 1 -30 0Z"/><path d="M210 146 h30 v10 a15 15 0 0 1 -30 0Z"/></g><text x="150" y="104" text-anchor="middle" font-family="Yuji Syuku" font-size="26" fill="#fbf5e8">小麦とあん</text><rect x="60" y="200" width="180" height="70" rx="10" fill="#22304a"/><g transform="translate(78 212) scale(.6)"><path d="M10 46 C10 28 34 20 60 22 C76 23 86 32 90 38 L110 26 Q114 46 110 64 L90 54 C86 62 76 70 60 70 C34 72 10 64 10 46Z" fill="#c9852e"/></g><g transform="translate(160 212) scale(.6)"><path d="M10 46 C10 28 34 20 60 22 C76 23 86 32 90 38 L110 26 Q114 46 110 64 L90 54 C86 62 76 70 60 70 C34 72 10 64 10 46Z" fill="#e0a050"/></g></svg>
+  </div>
+</section>
+
+<section class="foryou">
+  <div class="wrap">
+    <h2 class="h2 rv"><small>10:00 – 18:00</small>おやつの時間に、<br>ちょっと寄り道。</h2>
+    <div class="fy"><div class="rv"><span class="em">🐟</span><div><h3>たい焼き</h3><p>外はこんがり、なかはたっぷり。※早い時間はご用意がない日もあります。</p></div></div><div class="rv"><span class="em">🍓</span><div><h3>冬のいちごクレープ</h3><p>いちごチョコ 850円・いちごダブル 900円。数量限定です。</p></div></div><div class="rv"><span class="em">🚗</span><div><h3>車で来るかたへ</h3><p>R328沿い、ファミリーマートの向かい。道案内はインスタの投稿にのせています。</p></div></div></div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="tile rv">
+      <h2 class="h2" style="font-size:clamp(34px,5vw,60px)"><small>OPEN</small>営業時間</h2>
+      <div class="hrs"><div data-d="0,1,2,3,4,5,6"><span>営業時間</span><span>10:00 – 18:00</span></div></div>
+      <p style="margin-top:14px;font-size:13px;opacity:.75">お休みの日はインスタの「営業カレンダー」でお知らせ ／ 平日はクレープの時間が限られる日があります</p>
+    </div>
+    <div class="tile pk rv">
+      <h2 class="h2" style="font-size:clamp(34px,5vw,60px)"><small>ACCESS</small>お店</h2>
+      <p class="addr">鹿児島県鹿児島市郡山町1426（R328 ファミリーマートの向かい）</p>
+      <div class="chips"><span>🐟 たい焼き</span><span>🫓 クレープ</span><span>🍦 ソフトクリーム</span><span>🚗 R328沿い</span></div>
+      <div class="btns"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%B0%8F%E9%BA%A6%E3%81%A8%E3%81%82%E3%82%93%20%E9%B9%BF%E5%85%90%E5%B3%B6%E5%B8%82%E9%83%A1%E5%B1%B1%E7%94%BA1426" target="_blank" rel="noopener">Googleマップで行く</a><a class="btn w" href="https://www.instagram.com/komugi_to_an/" target="_blank" rel="noopener">Instagram</a></div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="big">また、おやつに。</div><p>小麦とあん ／ 鹿児島市郡山町</p></footer>
+<div class="sample">SAMPLE ／ 口コミ・マップサポート制作の見本です</div>
+<div class="dock"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%B0%8F%E9%BA%A6%E3%81%A8%E3%81%82%E3%82%93%20%E9%B9%BF%E5%85%90%E5%B3%B6%E5%B8%82%E9%83%A1%E5%B1%B1%E7%94%BA1426" target="_blank" rel="noopener">地図</a><a class="w" href="https://www.instagram.com/komugi_to_an/" target="_blank" rel="noopener">Instagram</a></div>
+
+<script>
+var M=[["たい焼き", "店頭で", "a", "#c9852e", "看板"], ["ソフトクリーム", "店頭で", "a", "#fbf5e8"], ["ドリンク", "店頭で", "a", "#d9e3dc"], ["いちごチョコ（冬季限定）", 850, "b", "#e8677a", "数量限定"], ["いちごダブル（冬季限定）", 900, "b", "#f08a9a", "数量限定"], ["クレープ", "店頭で", "b", "#f4c95d"], ["おかずクレープ", "店頭で", "b", "#8fb07a"]];function P(v){return typeof v=='number'?v.toLocaleString()+'<small>円</small>':'<small>'+v+'</small>'}
+function ic(c){if(c=='#c9852e')return '<svg viewBox="0 0 120 90"><path d="M10 46 C10 28 34 20 60 22 C76 23 86 32 90 38 L110 26 Q114 46 110 64 L90 54 C86 62 76 70 60 70 C34 72 10 64 10 46Z" fill="#c9852e" stroke="#22304a" stroke-width="3"/><circle cx="26" cy="42" r="4" fill="#22304a"/><path d="M50 32 q6 5 0 10 q6 5 0 10 q6 5 0 10 M66 32 q6 5 0 10 q6 5 0 10 q6 5 0 10" stroke="#8a4f18" stroke-width="2.5" fill="none"/></svg>';if(c=='#fbf5e8'||c=='#d9e3dc')return '<svg viewBox="0 0 120 90"><path d="M46 44 L60 86 L74 44Z" fill="#e0b070" stroke="#22304a" stroke-width="3"/><path d="M42 46 Q40 30 52 26 Q50 12 62 10 Q74 12 70 24 Q82 28 78 46Z" fill="'+c+'" stroke="#22304a" stroke-width="3"/></svg>';return '<svg viewBox="0 0 120 90"><path d="M40 12 L80 12 L60 86Z" fill="#f3e4c4" stroke="#22304a" stroke-width="3"/><path d="M34 22 Q60 0 86 22 Q60 34 34 22Z" fill="#fff" stroke="#22304a" stroke-width="3"/><circle cx="50" cy="18" r="7" fill="'+c+'" stroke="#22304a" stroke-width="2"/><circle cx="70" cy="18" r="7" fill="'+c+'" stroke="#22304a" stroke-width="2"/></svg>'}
+var g=document.getElementById('grid'),h='';
+M.forEach(function(m){h+='<div class="card" data-k="'+m[2]+'">'+(m[4]?'<span class="tag" style="background:#fff27a">'+m[4]+'</span>':'<span class="tag">'+(m[2]=='a'?'TAIYAKI':'CREPE')+'</span>')+'<div class="ic">'+ic(m[3])+'</div><div class="nm">'+m[0]+'</div><div class="pr">'+P(m[1])+'</div></div>'});
+g.innerHTML=h;
+document.querySelectorAll('#tabs button').forEach(function(b){b.onclick=function(){document.querySelectorAll('#tabs button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');var f=b.dataset.f;document.querySelectorAll('.card').forEach(function(c){c.classList.toggle('hide',f!='all'&&c.dataset.k!=f)})}});
+
+/* 見出しを1文字ずつ */
+var h1=document.getElementById('h1'),d=0;
+h1.querySelectorAll('.l').forEach(function(l){var t=l.textContent;l.innerHTML='';t.split('').forEach(function(ch){var s=document.createElement('span');s.className='c';s.textContent=ch;s.style.animationDelay=(0.15+d*0.05)+'s';d++;l.appendChild(s)})});
+
+/* マーキー */
+var mq=document.getElementById('mqi');mq.innerHTML+=mq.innerHTML;
+
+/* ガチャ */
+var res=document.getElementById('res'),busy=false;
+document.getElementById('spin').onclick=function(){if(busy)return;busy=true;var n=0,t=setInterval(function(){var m=M[Math.floor(Math.random()*M.length)];res.querySelector('.nm').textContent=m[0];res.querySelector('.pr').innerHTML=P(m[1]);res.style.transform='scale(.92) rotate('+(Math.random()*6-3)+'deg)';if(++n>16){clearInterval(t);res.style.transform='scale(1.08) rotate(-2deg)';setTimeout(function(){res.style.transform='none';busy=false},350)}},70)};
+
+/* 営業中（日本時間） */
+(function(){var j=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Tokyo'})),w=j.getDay(),m=j.getHours()*60+j.getMinutes(),H=null,t=H?H[w]:null,s=document.getElementById('status');document.querySelectorAll('[data-d]').forEach(function(r){if((','+r.dataset.d+',').indexOf(','+w+',')>=0)r.classList.add('now')});if(H===null){document.getElementById('stT').textContent='10:00 – 18:00';return}
+if(!t){document.getElementById('stT').textContent='今日はお休み'}else{var on=false;for(var i=0;i<t.length;i++){if(m>=t[i][0]&&m<t[i][1])on=true}if(on){s.classList.add('open');document.getElementById('stT').textContent='いま営業中'}else{var nx=null;for(var i=0;i<t.length;i++){if(m<t[i][0]){nx=t[i][0];break}}document.getElementById('stT').textContent=nx!==null?('今日は'+Math.floor(nx/60)+':'+('0'+nx%60).slice(-2)+'から'):'今日はおしまい'}}})();
+
+/* ふわっと出る */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+document.querySelectorAll('.rv,.card').forEach(function(el){if(el.classList.contains('card'))el.classList.add('rv');io.observe(el)});
+
+/* カーソル */
+var cu=document.getElementById('cur'),x=0,y=0,cx=0,cy=0;
+addEventListener('pointermove',function(e){x=e.clientX;y=e.clientY});
+(function f(){cx+=(x-cx)*.2;cy+=(y-cy)*.2;cu.style.left=cx+'px';cu.style.top=cy+'px';requestAnimationFrame(f)})();
+document.querySelectorAll('a,button,.card').forEach(function(a){a.addEventListener('pointerenter',function(){cu.classList.add('big');cu.textContent='🍦'});a.addEventListener('pointerleave',function(){cu.classList.remove('big');cu.textContent='🐟'})});
+</script>
+</body>
+</html>
