@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>しゃもじ — 白馬の、おにぎりと豚汁のお店。</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yusei+Magic&family=Zen+Maru+Gothic:wght@500;700;900&family=Caveat+Brush&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#c8443a;--pink2:#f6d3cf;--milk:#f6f9fc;--cream:#e9eef4;--choco:#3d2a1e;--berry:#8f2a22;--mint:#d6e6d0;--lilac:#dfe5f2;--lemon:#f2d27a;--ink:#1f2d4a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--milk);color:var(--ink);font-family:"Zen Maru Gothic",sans-serif;font-weight:500;overflow-x:hidden;cursor:none}
+a{color:inherit;text-decoration:none}
+@media (hover:none){body{cursor:auto}.cur{display:none}}
+.cur{position:fixed;left:0;top:0;z-index:999;pointer-events:none;font-size:34px;transform:translate(-50%,-50%);transition:font-size .2s}
+.cur.big{font-size:56px}
+.noise{position:fixed;inset:0;z-index:998;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence baseFrequency='.85' numOctaves='2'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+
+/* top bar */
+.bar{position:fixed;inset:12px 12px auto;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:10px 12px 10px 20px;background:color-mix(in srgb,var(--milk) 82%,transparent);backdrop-filter:blur(12px);border:2px solid var(--ink);border-radius:99px}
+.logo{font-family:"Caveat Brush",cursive;font-size:24px;color:var(--berry);line-height:1}
+.bar nav{display:flex;gap:6px}
+.bar nav a{font-weight:700;font-size:13px;padding:8px 14px;border-radius:99px}
+.bar nav a:hover{background:var(--pink2)}
+.status{display:flex;align-items:center;gap:8px;font-weight:900;font-size:13px;background:var(--ink);color:#fff;padding:9px 16px;border-radius:99px;white-space:nowrap}
+.status i{width:9px;height:9px;border-radius:50%;background:#aaa}
+.status.open i{background:#39e58c;box-shadow:0 0 0 0 rgba(57,229,140,.7);animation:pulse 1.6s infinite}
+@keyframes pulse{to{box-shadow:0 0 0 10px rgba(57,229,140,0)}}
+@media(max-width:760px){.bar nav{display:none}}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;place-items:center;overflow:hidden;padding:120px 20px 80px;background:radial-gradient(60% 50% at 20% 20%,var(--pink2),transparent 70%),radial-gradient(50% 50% at 85% 30%,var(--lilac),transparent 70%),radial-gradient(60% 60% at 70% 95%,var(--mint),transparent 70%),var(--milk)}
+.hero h1{position:relative;z-index:2;text-align:center;font-family:"Yusei Magic",sans-serif;font-weight:400;line-height:.95;letter-spacing:-.01em;font-size:clamp(64px,13vw,200px)}
+.hero h1 .l{display:block}
+.hero h1 .c{display:inline-block;transform:translateY(120%) rotate(8deg);opacity:0;animation:pop .8s cubic-bezier(.2,1.6,.4,1) forwards}
+@keyframes pop{to{transform:none;opacity:1}}
+.hero h1 .pk{color:var(--berry);-webkit-text-stroke:0}
+.hero .sub{position:relative;z-index:2;margin-top:28px;text-align:center;font-weight:900;font-size:clamp(16px,2vw,22px)}
+.hero .sub b{background:var(--lemon);padding:2px 8px;border-radius:6px}
+.crepe{position:absolute;z-index:1;width:min(46vw,520px);left:50%;top:52%;transform:translate(-50%,-50%);animation:spin 26s linear infinite;opacity:.9}
+@keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+.stk{position:absolute;z-index:3;font-weight:900;font-size:14px;padding:10px 16px;border:2px solid var(--ink);border-radius:99px;box-shadow:4px 4px 0 var(--ink);white-space:nowrap;animation:float 4s ease-in-out infinite}
+.stk.s1{left:6%;top:24%;background:var(--lemon);transform:rotate(-8deg)}
+.stk.s2{right:6%;top:30%;background:var(--mint);animation-delay:-1s;transform:rotate(6deg)}
+.stk.s3{left:10%;bottom:16%;background:var(--lilac);animation-delay:-2s;transform:rotate(5deg)}
+.stk.s4{right:9%;bottom:20%;background:#fff;animation-delay:-3s;transform:rotate(-5deg)}
+@keyframes float{50%{translate:0 -12px}}
+@media(max-width:760px){.crepe{top:46%;opacity:.55}.stk{font-size:11px;padding:7px 11px}.stk.s1{top:16%;left:4%}.stk.s2{top:20%;right:4%}.stk.s3{bottom:10%;left:4%}.stk.s4{bottom:16%;right:4%}.crepe{width:86vw}}
+
+/* marquee */
+.mq{background:var(--ink);color:var(--milk);overflow:hidden;border-block:2px solid var(--ink);transform:rotate(-2deg);margin:-20px -10px 0;position:relative;z-index:5}
+.mq div{display:flex;width:max-content;animation:mq 22s linear infinite}
+.mq span{font-family:"Yusei Magic";font-size:clamp(22px,3vw,34px);padding:14px 24px;white-space:nowrap}
+.mq span em{font-style:normal;color:var(--pink)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* section base */
+section{padding:clamp(90px,12vw,150px) clamp(18px,5vw,64px)}
+.h2{font-family:"Yusei Magic";font-weight:400;font-size:clamp(40px,7vw,96px);line-height:1;letter-spacing:-.01em}
+.h2 small{display:block;font-family:"DM Mono",monospace;font-size:13px;letter-spacing:.2em;color:var(--berry);margin-bottom:14px}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+/* gacha */
+.gacha{background:var(--pink);position:relative;overflow:hidden}
+.gacha .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;max-width:1200px;margin:0 auto}
+@media(max-width:860px){.gacha .wrap{grid-template-columns:1fr}}
+.gacha .h2{font-size:clamp(40px,5.4vw,76px)}.gacha p.lead{font-weight:900;font-size:18px;margin-top:20px;line-height:1.8}
+.machine{background:var(--milk);border:3px solid var(--ink);border-radius:32px;box-shadow:10px 10px 0 var(--ink);padding:34px;text-align:center}
+.machine .win{height:240px;border:3px solid var(--ink);border-radius:20px;background:repeating-linear-gradient(45deg,var(--pink2) 0 14px,#fff 14px 28px);display:grid;place-items:center;overflow:hidden;position:relative}
+.machine .res{background:#fff;border:3px solid var(--ink);border-radius:18px;padding:18px 26px;min-width:70%;transition:transform .4s cubic-bezier(.2,1.6,.4,1)}
+.machine .res .nm{font-weight:900;font-size:24px}
+.machine .res .pr{font-family:"Yusei Magic";font-size:40px;color:var(--berry)}
+.machine .res .tg{font-family:"DM Mono";font-size:12px;letter-spacing:.15em}
+.machine button{margin-top:22px;font:inherit;font-weight:900;font-size:18px;padding:18px 34px;border:3px solid var(--ink);border-radius:99px;background:var(--lemon);box-shadow:5px 5px 0 var(--ink);cursor:none;transition:transform .15s,box-shadow .15s}
+.machine button:active{transform:translate(5px,5px);box-shadow:0 0 0 var(--ink)}
+
+/* menu */
+.menu .top{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;max-width:1200px;margin:0 auto 34px}
+.tabs{display:flex;gap:8px;background:#fff;border:2px solid var(--ink);border-radius:99px;padding:5px}
+.tabs button{font:inherit;font-weight:900;font-size:14px;border:0;background:none;padding:10px 20px;border-radius:99px;cursor:none}
+.tabs button.on{background:var(--ink);color:#fff}
+.grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.card{position:relative;background:#fff;border:2px solid var(--ink);border-radius:24px;padding:20px 20px 18px;transition:transform .3s cubic-bezier(.2,1.6,.4,1),box-shadow .3s;box-shadow:0 0 0 var(--ink)}
+.card:hover{transform:translate(-4px,-4px) rotate(-1deg);box-shadow:6px 6px 0 var(--ink)}
+.card .ic{height:96px;display:grid;place-items:center}
+.card .ic svg{height:90px;width:auto}
+.card .nm{font-weight:900;font-size:18px;margin-top:10px}
+.card .pr{font-family:"Yusei Magic";font-size:30px;margin-top:2px}
+.card .pr small{font-family:"Zen Maru Gothic";font-size:13px;margin-left:2px}
+.card .tag{position:absolute;top:14px;right:14px;font-family:"DM Mono";font-size:11px;padding:4px 10px;border-radius:99px;border:1.5px solid var(--ink)}
+.card.hide{display:none}@media(max-width:600px){.grid{grid-template-columns:1fr 1fr;gap:10px}.card{padding:14px 12px 12px;border-radius:18px}.card .ic{height:64px}.card .ic svg{height:58px}.card .nm{font-size:14px}.card .pr{font-size:24px}.card .tag{display:none}.fy>div{min-height:0}}
+.menu .note{max-width:1200px;margin:22px auto 0;font-size:13px;opacity:.75;line-height:1.9}
+
+/* cream */
+.cream{background:var(--ink);color:var(--milk);position:relative;overflow:hidden}
+.cream .wrap{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+@media(max-width:860px){.cream .wrap{grid-template-columns:1fr}}
+.cream .h2{color:var(--milk)}
+.cream .h2 em{font-style:normal;color:var(--pink)}
+.cream p{margin-top:24px;line-height:2.1;font-size:16px;opacity:.9}
+.blob{width:100%;max-width:420px;justify-self:center;filter:drop-shadow(0 30px 60px rgba(255,126,182,.35))}
+
+/* for you */
+.foryou .wrap{max-width:1200px;margin:0 auto}
+.fy{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+@media(max-width:860px){.fy{grid-template-columns:1fr}}
+.fy>div{border:2px solid var(--ink);border-radius:28px;padding:30px;min-height:240px;display:flex;flex-direction:column;justify-content:space-between}
+.fy>div:nth-child(1){background:var(--cream)}.fy>div:nth-child(2){background:var(--mint)}.fy>div:nth-child(3){background:var(--lilac)}
+.fy .em{font-size:56px;line-height:1}
+.fy h3{font-weight:900;font-size:24px;margin-top:20px}
+.fy p{margin-top:8px;font-size:14px;line-height:1.9}
+
+/* visit */
+.visit .wrap{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:860px){.visit .wrap{grid-template-columns:1fr}}
+.tile{border:2px solid var(--ink);border-radius:28px;padding:30px;background:#fff}
+.tile.pk{background:var(--pink2)}
+.hrs{margin-top:20px;display:grid;gap:10px}
+.hrs div{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-radius:16px;background:var(--milk);font-weight:900}
+.hrs div.now{background:var(--ink);color:#fff}
+.hrs div span:last-child{font-family:"DM Mono"}
+.addr{font-weight:900;font-size:20px;margin-top:16px;line-height:1.6}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips span{font-size:13px;font-weight:700;padding:7px 14px;border-radius:99px;border:1.5px solid var(--ink);background:#fff}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{font-weight:900;padding:16px 26px;border:2px solid var(--ink);border-radius:99px;box-shadow:4px 4px 0 var(--ink);background:var(--lemon);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(4px,4px);box-shadow:0 0 0 var(--ink)}
+.btn.w{background:#fff}
+
+footer{background:var(--berry);color:#fff;overflow:hidden;padding:60px 0 110px;text-align:center}
+footer .big{font-family:"Caveat Brush",cursive;font-size:clamp(70px,16vw,220px);line-height:1.2}
+footer p{font-size:12px;opacity:.85;margin-top:10px;letter-spacing:.1em}
+.sample{position:fixed;left:14px;bottom:14px;z-index:60;font-size:11px;font-weight:700;background:var(--ink);color:#fff;padding:7px 13px;border-radius:99px}
+.dock{position:fixed;left:12px;right:12px;bottom:12px;z-index:61;display:none;gap:8px}
+.dock a{flex:1;text-align:center;padding:15px;font-weight:900;border:2px solid var(--ink);border-radius:99px;background:var(--lemon);box-shadow:3px 3px 0 var(--ink)}
+.dock a.w{background:#fff}
+@media(max-width:760px){.dock{display:flex}.sample{bottom:80px}}
+@media(max-width:760px){.stk.s3,.stk.s4{display:none}}.hero{background:linear-gradient(180deg,#dfe9f3,#f6f9fc 60%)}@media(max-width:760px){.crepe{opacity:.4!important}.hero h1{text-shadow:0 0 14px #f6f9fc}}
+</style>
+</head>
+<body>
+<div class="noise"></div>
+<div class="cur" id="cur">🍙</div>
+
+<header class="bar">
+  <a class="logo" href="#">しゃもじ</a>
+  <nav><a href="#gacha">おにぎりみくじ</a><a href="#menu">メニュー</a><a href="#cream">白馬の冬に</a><a href="#visit">お店</a></nav>
+  <div class="status" id="status"><i></i><span id="stT">確認中</span></div>
+</header>
+
+<section class="hero">
+  <svg class="crepe" viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="190" fill="#dfe9f3" stroke="#1f2d4a" stroke-width="6"/><path d="M24 250 L110 120 L160 180 L230 80 L376 250Z" fill="#fff" stroke="#1f2d4a" stroke-width="5" stroke-linejoin="round"/><path d="M110 120 L128 146 L112 140 L96 150Z M230 80 L254 112 L232 104 L212 116Z" fill="#9fb6cf"/><rect x="20" y="246" width="360" height="130" fill="#1f2d4a" opacity=".08"/><g transform="translate(150 232)"><path d="M0 80 Q-6 20 50 0 Q106 20 100 80 Q50 100 0 80Z" fill="#fff" stroke="#1f2d4a" stroke-width="5"/><rect x="22" y="48" width="56" height="40" rx="4" fill="#1f2d4a"/><circle cx="36" cy="40" r="5" fill="#1f2d4a"/><circle cx="64" cy="40" r="5" fill="#1f2d4a"/><path d="M42 56 q8 8 16 0" stroke="#fff" stroke-width="3" fill="none"/></g><g transform="translate(262 262)"><path d="M0 0 H76 Q74 50 38 54 Q2 50 0 0Z" fill="#c8443a" stroke="#1f2d4a" stroke-width="5"/><ellipse cx="38" cy="2" rx="38" ry="8" fill="#e8b46a" stroke="#1f2d4a" stroke-width="4"/><g stroke="#9fb6cf" stroke-width="4" fill="none" stroke-linecap="round"><path d="M20 -12 q6 -12 0 -24"/><path d="M38 -14 q6 -12 0 -24"/><path d="M56 -12 q6 -12 0 -24"/></g></g><g fill="#fff"><circle cx="30" cy="40" r="2"/><circle cx="289" cy="93" r="3"/><circle cx="208" cy="146" r="4"/><circle cx="127" cy="89" r="2"/><circle cx="46" cy="142" r="3"/><circle cx="305" cy="85" r="4"/><circle cx="224" cy="138" r="2"/><circle cx="143" cy="81" r="3"/><circle cx="62" cy="134" r="4"/><circle cx="321" cy="77" r="2"/><circle cx="240" cy="130" r="3"/><circle cx="159" cy="73" r="4"/><circle cx="78" cy="126" r="2"/><circle cx="337" cy="69" r="3"/><circle cx="256" cy="122" r="4"/><circle cx="175" cy="65" r="2"/><circle cx="94" cy="118" r="3"/><circle cx="353" cy="61" r="4"/><circle cx="272" cy="114" r="2"/><circle cx="191" cy="57" r="3"/><circle cx="110" cy="110" r="4"/><circle cx="369" cy="53" r="2"/></g><text x="200" y="372" text-anchor="middle" font-family="Yusei Magic" font-size="34" fill="#1f2d4a">しゃもじ</text></svg>
+  <h1 id="h1"><span class="l">雪の白馬で</span><span class="l pk">おにぎりと</span><span class="l">豚汁を。</span></h1>
+  <p class="sub">白馬村の<b>おにぎりと豚汁</b>のお店。<br>12月中オープン予定。</p>
+  <div class="stk s1">🍙 12月中 OPEN</div>
+  <div class="stk s2">🍲 あったか豚汁</div>
+  <div class="stk s3">🥡 テイクアウト</div>
+  <div class="stk s4">🏂 English OK</div>
+</section>
+
+<div class="mq"><div id="mqi"><span>ONIGIRI <em>✦</em></span><span>おにぎり <em>✦</em></span><span>TONJIRU <em>✦</em></span><span>豚汁 <em>✦</em></span><span>HAKUBA <em>✦</em></span><span>TAKEOUT <em>✦</em></span></div></div>
+
+<section class="gacha" id="gacha">
+  <div class="wrap">
+    <div class="rv">
+      <h2 class="h2"><small>CAN'T DECIDE?</small>すべる前に、<br>ひとつどう？</h2>
+      <p class="lead">ゲレンデに行く前、帰り道に。<br>迷ったら、おにぎりみくじ。</p>
+    </div>
+    <div class="machine rv">
+      <div class="win"><div class="res" id="res"><div class="tg">TODAY'S PICK</div><div class="nm">？？？</div><div class="pr">---</div></div></div>
+      <button id="spin" type="button">みくじを引く 🍙</button>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="top rv">
+    <h2 class="h2"><small>MENU</small>メニュー</h2>
+    <div class="tabs" id="tabs"><button class="on" data-f="all" type="button">ぜんぶ</button><button data-f="a" type="button">日本語</button><button data-f="b" type="button">English</button></div>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p class="note">※ おにぎりの具や値段は、オープンのお知らせに合わせて入れかえます。</p>
+</section>
+
+<section class="cream" id="cream">
+  <div class="wrap">
+    <div class="rv">
+      <h2 class="h2"><small>HAKUBA WINTER</small>白馬の冬に、<br><em>ほっと</em>温まるひととき。</h2>
+      <p>「長野県白馬村で、おにぎり屋さん始めます」。雪の白馬で食べる、あったかい豚汁とおにぎり。そんなお店を、12月中のオープンに向けて準備しています。スキーやスノーボードの前に、帰りに、ふらっと寄れるテイクアウトのお店です。A cozy takeout shop in Hakuba — handmade onigiri and warm tonjiru for your winter days.</p>
+    </div>
+    <svg class="blob rv" viewBox="0 0 300 340" aria-hidden="true"><path d="M20 250 L100 110 L150 170 L210 80 L290 250Z" fill="#f6f9fc"/><path d="M100 110 L116 136 L100 130 L86 140Z M210 80 L232 112 L210 104 L192 116Z" fill="#9fb6cf"/><g transform="translate(96 200)"><path d="M0 90 Q-8 24 54 0 Q116 24 108 90 Q54 112 0 90Z" fill="#fff" stroke="#c8443a" stroke-width="5"/><rect x="24" y="56" width="60" height="44" rx="4" fill="#1f2d4a"/></g><g fill="#fff"><circle cx="10" cy="10" r="2"/><circle cx="51" cy="39" r="3"/><circle cx="92" cy="68" r="4"/><circle cx="133" cy="97" r="2"/><circle cx="174" cy="36" r="3"/><circle cx="215" cy="65" r="4"/><circle cx="256" cy="94" r="2"/><circle cx="17" cy="33" r="3"/><circle cx="58" cy="62" r="4"/><circle cx="99" cy="91" r="2"/><circle cx="140" cy="30" r="3"/><circle cx="181" cy="59" r="4"/><circle cx="222" cy="88" r="2"/><circle cx="263" cy="27" r="3"/><circle cx="24" cy="56" r="4"/><circle cx="65" cy="85" r="2"/></g></svg>
+  </div>
+</section>
+
+<section class="foryou">
+  <div class="wrap">
+    <h2 class="h2 rv"><small>FOR YOU</small>こんなときに、<br>どうぞ。</h2>
+    <div class="fy"><div class="rv"><span class="em">🏂</span><div><h3>ゲレンデの前に</h3><p>おにぎりを持って、そのまま山へ。</p></div></div><div class="rv"><span class="em">♨️</span><div><h3>冷えた帰り道に</h3><p>あったかい豚汁で、ほっとひと息。</p></div></div><div class="rv"><span class="em">🌏</span><div><h3>For visitors</h3><p>Welcome to Hakuba! Onigiri & tonjiru to go.</p></div></div></div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="tile rv">
+      <h2 class="h2" style="font-size:clamp(34px,5vw,60px)"><small>OPEN</small>営業時間</h2>
+      <div class="hrs"><div data-d=""><span>オープン</span><span>12月中（予定）</span></div><div data-d=""><span>営業日</span><span>インスタで</span></div></div>
+      <p style="margin-top:14px;font-size:13px;opacity:.75">オープン日やメニューは、インスタで順番にお知らせします</p>
+    </div>
+    <div class="tile pk rv">
+      <h2 class="h2" style="font-size:clamp(34px,5vw,60px)"><small>ACCESS</small>お店</h2>
+      <p class="addr">長野県北安曇郡白馬村（くわしい場所はオープン時にお知らせ）</p>
+      <div class="chips"><span>🍙 手作りおにぎり</span><span>🍲 豚汁</span><span>🥡 テイクアウト</span><span>🌏 English OK</span></div>
+      <div class="btns"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%99%BD%E9%A6%AC%E6%9D%91" target="_blank" rel="noopener">Googleマップで行く</a><a class="btn w" href="https://www.instagram.com/onigiri_syamoji_hakuba/" target="_blank" rel="noopener">Instagram</a></div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="big">see you in Hakuba.</div><p>しゃもじ｜SHAMOJI ／ 白馬村</p></footer>
+<div class="sample">SAMPLE ／ 口コミ・マップサポート制作の見本です</div>
+<div class="dock"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%99%BD%E9%A6%AC%E6%9D%91" target="_blank" rel="noopener">地図</a><a class="w" href="https://www.instagram.com/onigiri_syamoji_hakuba/" target="_blank" rel="noopener">Instagram</a></div>
+
+<script>
+var M=[["手作りおにぎり", "準備中", "a", "#ffffff", "手作り"], ["あったか豚汁", "準備中", "a", "#c8443a", "冬の定番"], ["Handmade ONIGIRI (rice balls)", "coming soon", "b", "#ffffff"], ["Warm TONJIRU (pork miso soup)", "coming soon", "b", "#c8443a"]];function P(v){return typeof v=='number'?v.toLocaleString()+'<small>円</small>':'<small>'+v+'</small>'}
+function ic(c){if(c=='#c8443a')return '<svg viewBox="0 0 120 90"><path d="M22 34 H98 Q96 80 60 82 Q24 80 22 34Z" fill="#c8443a" stroke="#1f2d4a" stroke-width="3"/><ellipse cx="60" cy="34" rx="38" ry="8" fill="#e8b46a" stroke="#1f2d4a" stroke-width="3"/><path d="M46 22 q4 -8 0 -16 M60 22 q4 -8 0 -16 M74 22 q4 -8 0 -16" stroke="#9fb6cf" stroke-width="3" fill="none"/></svg>';return '<svg viewBox="0 0 120 90"><path d="M30 80 Q22 34 60 10 Q98 34 90 80 Q60 90 30 80Z" fill="#fff" stroke="#1f2d4a" stroke-width="3"/><rect x="42" y="52" width="36" height="30" rx="3" fill="#1f2d4a"/></svg>'}
+var g=document.getElementById('grid'),h='';
+M.forEach(function(m){h+='<div class="card" data-k="'+m[2]+'">'+(m[4]?'<span class="tag" style="background:#fff27a">'+m[4]+'</span>':'<span class="tag">'+(m[2]=='a'?'MENU':'EN')+'</span>')+'<div class="ic">'+ic(m[3])+'</div><div class="nm">'+m[0]+'</div><div class="pr">'+P(m[1])+'</div></div>'});
+g.innerHTML=h;
+document.querySelectorAll('#tabs button').forEach(function(b){b.onclick=function(){document.querySelectorAll('#tabs button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');var f=b.dataset.f;document.querySelectorAll('.card').forEach(function(c){c.classList.toggle('hide',f!='all'&&c.dataset.k!=f)})}});
+
+/* 見出しを1文字ずつ */
+var h1=document.getElementById('h1'),d=0;
+h1.querySelectorAll('.l').forEach(function(l){var t=l.textContent;l.innerHTML='';t.split('').forEach(function(ch){var s=document.createElement('span');s.className='c';s.textContent=ch;s.style.animationDelay=(0.15+d*0.05)+'s';d++;l.appendChild(s)})});
+
+/* マーキー */
+var mq=document.getElementById('mqi');mq.innerHTML+=mq.innerHTML;
+
+/* ガチャ */
+var res=document.getElementById('res'),busy=false;
+document.getElementById('spin').onclick=function(){if(busy)return;busy=true;var n=0,t=setInterval(function(){var m=M[Math.floor(Math.random()*M.length)];res.querySelector('.nm').textContent=m[0];res.querySelector('.pr').innerHTML=P(m[1]);res.style.transform='scale(.92) rotate('+(Math.random()*6-3)+'deg)';if(++n>16){clearInterval(t);res.style.transform='scale(1.08) rotate(-2deg)';setTimeout(function(){res.style.transform='none';busy=false},350)}},70)};
+
+/* 営業中（日本時間） */
+(function(){var j=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Tokyo'})),w=j.getDay(),m=j.getHours()*60+j.getMinutes(),H=null,t=H?H[w]:null,s=document.getElementById('status');document.querySelectorAll('[data-d]').forEach(function(r){if((','+r.dataset.d+',').indexOf(','+w+',')>=0)r.classList.add('now')});if(H===null){document.getElementById('stT').textContent='12月中 OPEN予定';return}
+if(!t){document.getElementById('stT').textContent='今日はお休み'}else{var on=false;for(var i=0;i<t.length;i++){if(m>=t[i][0]&&m<t[i][1])on=true}if(on){s.classList.add('open');document.getElementById('stT').textContent='いま営業中'}else{var nx=null;for(var i=0;i<t.length;i++){if(m<t[i][0]){nx=t[i][0];break}}document.getElementById('stT').textContent=nx!==null?('今日は'+Math.floor(nx/60)+':'+('0'+nx%60).slice(-2)+'から'):'今日はおしまい'}}})();
+
+/* ふわっと出る */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+document.querySelectorAll('.rv,.card').forEach(function(el){if(el.classList.contains('card'))el.classList.add('rv');io.observe(el)});
+
+/* カーソル */
+var cu=document.getElementById('cur'),x=0,y=0,cx=0,cy=0;
+addEventListener('pointermove',function(e){x=e.clientX;y=e.clientY});
+(function f(){cx+=(x-cx)*.2;cy+=(y-cy)*.2;cu.style.left=cx+'px';cu.style.top=cy+'px';requestAnimationFrame(f)})();
+document.querySelectorAll('a,button,.card').forEach(function(a){a.addEventListener('pointerenter',function(){cu.classList.add('big');cu.textContent='⛄'});a.addEventListener('pointerleave',function(){cu.classList.remove('big');cu.textContent='🍙'})});
+</script>
+</body>
+</html>
