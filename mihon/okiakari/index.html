@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>炭火焼肉 燠灯 OKIAKARI（制作見本）</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&family=Cormorant+Garamond:wght@500;600&family=Zen+Kaku+Gothic+New:wght@400;500&display=block" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b0807; --bg2:#120d0b; --ink:#f3e9dc; --mute:#a8998a; --gold:#d6a560; --ember:#ff7a2e; --line:rgba(214,165,96,.28);
+  --min:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif;
+  --lat:"Cormorant Garamond","Times New Roman",serif;
+  --got:"Zen Kaku Gothic New","Hiragino Sans",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg)}
+body{background:var(--bg);color:var(--ink);font-family:var(--got);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+/* header */
+.hd{position:fixed;inset:0 0 auto 0;z-index:50;height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 48px;
+  background:linear-gradient(#0b0807 10%,rgba(11,8,7,.0));}
+.logo{display:flex;align-items:center;gap:14px}
+.logo .mk{width:38px;height:38px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-family:var(--min);font-weight:800;color:var(--gold);font-size:18px}
+.logo b{font-family:var(--min);font-weight:800;font-size:22px;letter-spacing:.16em;display:block;line-height:1}
+.logo small{font-family:var(--lat);font-size:11px;letter-spacing:.42em;color:var(--gold);display:block;margin-top:5px}
+.nav{display:flex;gap:34px;font-size:13px;letter-spacing:.14em;color:#d9cbbb}
+.nav a.on{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:12px;border:1px solid var(--gold);color:var(--gold);font-size:13px;letter-spacing:.18em;padding:12px 22px;border-radius:2px;transition:background .3s,color .3s}
+.btn.fill{background:linear-gradient(180deg,#e2b46e,#b9813e);color:#1a100a;border-color:#e2b46e;font-weight:500;box-shadow:0 0 30px rgba(230,150,60,.25)}
+.btn .ar{font-family:var(--lat)}
+.btn.hover{background:#f0c27e;color:#1a100a;box-shadow:0 0 40px rgba(255,150,60,.55)}
+.menu-ic{display:none}
+/* common */
+section{position:relative;overflow:hidden}
+.kick{font-family:var(--lat);font-size:14px;letter-spacing:.5em;color:var(--gold);display:flex;align-items:center;gap:14px}
+.kick:before{content:"";width:36px;height:1px;background:var(--gold)}
+h1,h2{font-family:var(--min);font-weight:800;letter-spacing:.06em;line-height:1.22}
+.sub{color:var(--mute);font-size:15px;line-height:2;letter-spacing:.08em}
+canvas.sp{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+/* hero */
+#hero{height:100vh;min-height:640px;background:radial-gradient(60% 70% at 70% 62%,#3a1a0b 0%,#170c08 45%,var(--bg) 75%)}
+#hero .txt{position:absolute;left:8.5%;top:50%;transform:translateY(-46%);z-index:5;max-width:560px}
+#hero h1{font-size:86px;margin:26px 0 24px;text-shadow:0 4px 30px rgba(0,0,0,.6)}
+#hero h1 em{font-style:normal;color:var(--gold);background:linear-gradient(180deg,#f6cf8a,#c98a3f);-webkit-background-clip:text;color:transparent}
+#hero .ctas{display:flex;gap:16px;margin-top:34px}
+#hero .stage{position:absolute;right:4%;bottom:-2%;width:52%;height:96%;z-index:3}
+#hero .grill{position:absolute;left:8%;bottom:4%;width:84%;filter:drop-shadow(0 40px 50px rgba(0,0,0,.8))}
+#hero .fire{position:absolute;left:16%;bottom:36%;width:68%;mix-blend-mode:screen;opacity:.95;
+  -webkit-mask-image:radial-gradient(50% 55% at 50% 70%,#000 35%,transparent 72%);mask-image:radial-gradient(50% 55% at 50% 70%,#000 35%,transparent 72%)}
+#hero .glow{position:absolute;left:20%;bottom:30%;width:60%;height:36%;background:radial-gradient(closest-side,rgba(255,130,40,.5),transparent);filter:blur(30px);mix-blend-mode:screen}
+#hero .scroll{position:absolute;left:8.5%;bottom:40px;font-family:var(--lat);font-size:12px;letter-spacing:.4em;color:var(--mute);display:flex;align-items:center;gap:12px;z-index:5}
+#hero .scroll:before{content:"";width:1px;height:38px;background:linear-gradient(var(--gold),transparent)}
+.chap{position:absolute;right:48px;top:50%;transform:translateY(-50%);z-index:6;display:flex;flex-direction:column;gap:18px;font-family:var(--lat);font-size:12px;color:#6d6055;letter-spacing:.2em}
+.chap span.on{color:var(--gold)}
+/* menu */
+#menu{padding:130px 8.5% 120px;background:linear-gradient(var(--bg),var(--bg2))}
+.sec-h{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:54px}
+.sec-h h2{font-size:54px;margin-top:18px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.card{background:#140e0b;border:1px solid var(--line);border-radius:4px;overflow:hidden;position:relative}
+.card .ph{aspect-ratio:4/3.3;overflow:hidden;position:relative}
+.card .ph img{width:100%;height:100%;object-fit:cover;filter:saturate(1.05) contrast(1.05) brightness(.92)}
+.card .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,#140e0b)}
+.card .tag{position:absolute;top:16px;left:16px;z-index:2;font-size:11px;letter-spacing:.2em;background:rgba(11,8,7,.7);border:1px solid var(--line);color:var(--gold);padding:6px 10px}
+.card .bd{padding:6px 26px 26px}
+.card h3{font-family:var(--min);font-weight:700;font-size:24px;letter-spacing:.08em}
+.card p{color:var(--mute);font-size:13px;margin:10px 0 18px;line-height:1.8}
+.card .pr{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:14px;font-family:var(--min);font-size:20px;color:var(--gold)}
+.card .pr small{font-family:var(--got);font-size:11px;color:var(--mute);letter-spacing:.12em}
+/* craft + feast scenes */
+.scene{height:100vh;min-height:640px;background:var(--bg)}
+.scene .num{position:absolute;left:8.5%;top:15%;z-index:6}
+.scene .num .n{font-family:var(--lat);font-size:16px;letter-spacing:.4em;color:var(--gold)}
+.scene .num h2{font-size:64px;margin:18px 0 18px}
+.scene .num .sub{max-width:400px}
+#craft{background:radial-gradient(55% 60% at 64% 55%,#2a1209,var(--bg) 70%)}
+#craft .obj{position:absolute;left:44%;top:30%;width:46%;z-index:4;will-change:transform;filter:drop-shadow(0 50px 45px rgba(0,0,0,.85)) drop-shadow(0 0 40px rgba(255,120,50,.18))}
+#craft .cube{position:absolute;left:70%;top:14%;width:15%;z-index:3;filter:drop-shadow(0 30px 30px rgba(0,0,0,.8)) blur(.4px)}
+#craft svg.sw{position:absolute;left:36%;top:22%;width:60%;height:70%;z-index:5;overflow:visible}
+.lbl{position:absolute;z-index:7;font-size:12px;letter-spacing:.16em;color:#e8dccd;white-space:nowrap;opacity:0}
+.lbl b{display:block;font-family:var(--min);font-size:17px;font-weight:700;color:var(--gold);letter-spacing:.1em;margin-bottom:3px}
+.lbl i{position:absolute;height:1px;background:linear-gradient(90deg,var(--gold),rgba(214,165,96,.2));transform-origin:left center}
+.lbl i:after{content:"";position:absolute;right:-3px;top:-3px;width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px var(--ember)}
+#feast{height:190vh!important;overflow:visible;background:var(--bg)}
+#feast .pin{position:sticky;top:0;height:100vh;min-height:640px;overflow:hidden;background:radial-gradient(55% 55% at 60% 60%,#24110a,var(--bg) 72%)}
+#feast .bowl{position:absolute;left:36%;top:40%;width:54%;z-index:4;aspect-ratio:1400/644}
+#feast .bowl>img{position:absolute;display:block}
+#feast .bowl .base{left:0;top:0;width:100%;filter:drop-shadow(0 45px 40px rgba(0,0,0,.9))}
+#feast .bowl .pc{filter:drop-shadow(0 18px 18px rgba(0,0,0,.6));will-change:transform}
+#feast canvas.burst{position:absolute;left:-30%;top:-60%;width:160%;height:220%;pointer-events:none;z-index:5}
+#feast .steam{position:absolute;left:46%;top:0%;width:36%;height:58%;z-index:5;pointer-events:none;
+  -webkit-mask-image:linear-gradient(to top,transparent 0%,#000 25%,#000 55%,transparent 100%);mask-image:linear-gradient(to top,transparent 0%,#000 25%,#000 55%,transparent 100%)}
+#feast .steam img{position:absolute;width:80%;mix-blend-mode:screen;filter:blur(4px) brightness(1.1);opacity:0}
+#feast .steam .s1{left:0;bottom:0;transform-origin:50% 100%}#feast .steam .s2{right:0;bottom:4%;width:62%;transform-origin:50% 100%}
+#feast svg.dz{position:absolute;left:38%;top:20%;width:44%;height:60%;z-index:6;overflow:visible}
+/* reserve */
+#reserve{height:100vh;min-height:640px;background:radial-gradient(50% 55% at 50% 58%,#2d1308,var(--bg) 72%);display:flex;align-items:center}
+#reserve .ring{position:absolute;left:50%;top:56%;width:min(46vw,620px);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;
+  box-shadow:0 0 0 2px rgba(255,190,110,.85),0 0 24px 6px rgba(255,140,50,.55),inset 0 0 30px 4px rgba(255,140,50,.35),0 0 120px 30px rgba(255,90,20,.18)}
+#reserve .ring2{position:absolute;left:50%;top:56%;width:min(46vw,620px);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;
+  background:conic-gradient(from 0deg,transparent 0 70%,rgba(255,220,160,.95) 78%,transparent 86%);-webkit-mask:radial-gradient(closest-side,transparent 97%,#000 98%,#000 100%,transparent 101%);mask:radial-gradient(closest-side,transparent 97%,#000 98%,#000 100%,transparent 101%);filter:blur(1px)}
+#reserve .g2{position:absolute;left:50%;top:60%;width:min(36vw,470px);transform:translate(-50%,-50%);z-index:3;filter:drop-shadow(0 40px 40px rgba(0,0,0,.85))}
+#reserve .fire2{position:absolute;left:50%;top:40%;width:min(30vw,400px);transform:translate(-50%,-50%);z-index:4;mix-blend-mode:screen;opacity:.85;
+  -webkit-mask-image:radial-gradient(50% 50% at 50% 70%,#000 30%,transparent 70%);mask-image:radial-gradient(50% 50% at 50% 70%,#000 30%,transparent 70%)}
+#reserve .rt{position:absolute;left:8.5%;top:50%;transform:translateY(-50%);z-index:6;max-width:460px}
+#reserve h2{font-size:66px;margin:22px 0 20px}
+#reserve .rr{position:absolute;right:8.5%;top:50%;transform:translateY(-50%);z-index:6;text-align:right}
+#reserve .rr .btn{font-size:15px;padding:18px 30px}
+#reserve .rr p{margin-top:18px;font-size:12px;color:var(--mute);letter-spacing:.14em;line-height:2}
+/* footer */
+footer{background:#070505;border-top:1px solid var(--line);padding:64px 8.5% 30px}
+.ft{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:40px}
+.ft h4{font-family:var(--min);font-size:14px;color:var(--gold);letter-spacing:.2em;margin-bottom:16px;font-weight:700}
+.ft p,.ft li{font-size:12.5px;color:var(--mute);line-height:2.1;letter-spacing:.06em;list-style:none}
+.fb{margin-top:46px;padding-top:20px;border-top:1px solid rgba(214,165,96,.14);display:flex;justify-content:space-between;font-size:11px;color:#6f6256;letter-spacing:.12em}
+.fb .mihon{color:#9c8a76}
+/* reveal */
+.rv{opacity:0;transform:translateY(26px)}
+/* marquee */
+.mq{background:#0e0a08;border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;position:relative;padding:22px 0}
+.mq:before,.mq:after{content:"";position:absolute;top:0;bottom:0;width:12%;z-index:2;pointer-events:none}
+.mq:before{left:0;background:linear-gradient(90deg,#0e0a08,transparent)}.mq:after{right:0;background:linear-gradient(-90deg,#0e0a08,transparent)}
+.mq .tr{display:flex;width:max-content;will-change:transform}
+.mq .it{display:flex;align-items:center;gap:38px;padding-right:38px;font-family:var(--min);font-weight:800;font-size:44px;letter-spacing:.12em;white-space:nowrap;color:var(--ink)}
+.mq .it .o{color:transparent;-webkit-text-stroke:1px rgba(214,165,96,.85)}
+.mq .it .st{width:12px;height:12px;transform:rotate(45deg);background:var(--ember);box-shadow:0 0 14px var(--ember)}
+.mq .it .en{font-family:var(--lat);font-weight:500;font-size:22px;letter-spacing:.4em;color:var(--gold)}
+/* menu list (interactive) */
+.ml{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:start}
+.ml h5{font-family:var(--lat);font-size:13px;letter-spacing:.42em;color:var(--gold);margin:6px 0 8px;font-weight:600}
+.ml h5:not(:first-child){margin-top:30px}
+.row{position:relative;display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px 18px;padding:15px 18px 15px 22px;border-bottom:1px solid rgba(214,165,96,.16);cursor:pointer;transition:background .35s,padding .35s}
+.row:before{content:"";position:absolute;left:0;top:10%;bottom:10%;width:2px;background:var(--gold);transform:scaleY(0);transition:transform .35s;box-shadow:0 0 12px var(--ember)}
+.row .nm{font-family:var(--min);font-weight:700;font-size:20px;letter-spacing:.08em;display:flex;align-items:center;gap:12px}
+.row .nm small{font-family:var(--got);font-weight:500;font-size:10.5px;letter-spacing:.16em;color:var(--gold);border:1px solid var(--line);padding:3px 8px}
+.row .ds{grid-column:1;color:var(--mute);font-size:12.5px;letter-spacing:.08em}
+.row .pr{grid-row:1/span 2;grid-column:2;font-family:var(--min);font-size:21px;color:var(--gold);text-align:right;transition:transform .35s}
+.row .pr small{display:block;font-family:var(--got);font-size:10px;color:var(--mute);letter-spacing:.14em}
+.row:hover{background:linear-gradient(90deg,rgba(214,165,96,.07),transparent 70%)}
+.row.on{background:linear-gradient(90deg,rgba(214,165,96,.16),rgba(214,165,96,.03) 75%);padding-left:30px}
+.row.on:before{transform:scaleY(1)}
+.row.on .pr{transform:scale(1.08)}
+.mp{position:sticky;top:110px}
+.mp .fr{position:relative;aspect-ratio:4/4.6;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:#140e0b}
+.mp .fr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .6s,transform 1.2s;filter:brightness(.9) contrast(1.05)}
+.mp .fr img.on{opacity:1;transform:scale(1)}
+.mp .fr:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 50%,rgba(11,8,7,.92))}
+.mp .cap{position:absolute;left:26px;right:26px;bottom:22px;z-index:3;display:flex;justify-content:space-between;align-items:flex-end}
+.mp .cap b{font-family:var(--min);font-size:28px;letter-spacing:.08em;display:block}
+.mp .cap span{font-size:12px;color:var(--mute);letter-spacing:.12em}
+.mp .cap em{font-style:normal;font-family:var(--min);font-size:26px;color:var(--gold)}
+.stamp{position:absolute;right:22px;top:22px;z-index:4;width:104px;height:104px;border-radius:50%;border:2px solid #d9452b;color:#e2553a;display:grid;place-items:center;text-align:center;
+  font-family:var(--min);font-weight:800;font-size:15px;line-height:1.25;letter-spacing:.1em;transform:rotate(-14deg) scale(2.2);opacity:0;transition:transform .32s cubic-bezier(.2,1.6,.4,1),opacity .2s;
+  background:radial-gradient(circle,rgba(217,69,43,.08),transparent 70%);box-shadow:inset 0 0 0 5px rgba(11,8,7,.0),inset 0 0 0 6px rgba(217,69,43,.55)}
+.stamp small{display:block;font-family:var(--lat);font-size:10px;letter-spacing:.3em;margin-top:2px}
+.stamp.on{transform:rotate(-14deg) scale(1);opacity:.92}
+.memo{margin-top:16px;display:flex;justify-content:space-between;align-items:center;border:1px solid var(--line);padding:14px 18px;font-size:12.5px;letter-spacing:.12em;color:var(--mute)}
+.memo b{font-family:var(--min);color:var(--ink);font-size:15px;margin-left:8px}
+.memo .cnt{display:inline-grid;place-items:center;min-width:26px;height:26px;border-radius:13px;background:var(--gold);color:#1a100a;font-weight:500;margin-left:10px;transition:transform .3s cubic-bezier(.2,1.8,.4,1)}
+.memo .cnt.pop{transform:scale(1.35)}
+/* course carousel */
+#course{padding:120px 0 120px 8.5%;background:linear-gradient(var(--bg),#100b09)}
+#course .sec-h{padding-right:8.5%}
+.cnav{display:flex;gap:12px;align-items:center}
+.cnav button{width:54px;height:54px;border-radius:50%;border:1px solid var(--gold);background:transparent;color:var(--gold);font-family:var(--lat);font-size:22px;cursor:pointer;transition:background .3s,color .3s,box-shadow .3s}
+.cnav button:hover{background:var(--gold);color:#1a100a;box-shadow:0 0 30px rgba(255,150,60,.45)}
+.cnav .pg{font-family:var(--lat);font-size:15px;letter-spacing:.2em;color:var(--mute);margin-right:14px}
+.cnav .pg b{color:var(--gold);font-weight:600}
+.cview{overflow:hidden}
+.ctrack{display:flex;gap:28px;transition:transform .8s cubic-bezier(.65,0,.25,1)}
+.cc{flex:0 0 31vw;background:#140e0b;border:1px solid var(--line);border-radius:4px;overflow:hidden;transition:border-color .4s,opacity .5s;opacity:.55}
+.cc.on{border-color:rgba(214,165,96,.7);opacity:1}
+.cc .ph{aspect-ratio:16/10.5;overflow:hidden;position:relative}
+.cc .ph img{width:100%;height:100%;object-fit:cover;filter:brightness(.88) contrast(1.05)}
+.cc .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 50%,#140e0b)}
+.cc .no{position:absolute;left:22px;top:18px;z-index:2;font-family:var(--lat);font-size:13px;letter-spacing:.4em;color:var(--gold)}
+.cc .bd{padding:4px 28px 28px}
+.cc h3{font-family:var(--min);font-weight:800;font-size:28px;letter-spacing:.08em}
+.cc h3 small{font-family:var(--got);font-weight:500;font-size:12px;color:var(--mute);letter-spacing:.14em;margin-left:12px}
+.cc p{color:var(--mute);font-size:13px;line-height:1.9;margin:10px 0 18px;min-height:50px}
+.cc .pr{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:14px;font-family:var(--min);font-size:24px;color:var(--gold)}
+.cc .pr small{font-family:var(--got);font-size:11px;color:var(--mute);letter-spacing:.12em}
+.cbar{margin:36px 8.5% 0 0;height:1px;background:rgba(214,165,96,.18);position:relative}
+.cbar i{position:absolute;left:0;top:-1px;height:3px;background:var(--gold);box-shadow:0 0 10px var(--ember);transition:left .8s cubic-bezier(.65,0,.25,1),width .8s}
+/* gallery */
+#gallery{padding:110px 8.5% 130px;background:#0b0807}
+.gg{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:17vw;gap:16px}
+.gg figure{position:relative;overflow:hidden;border-radius:3px;background:#140e0b}
+.gg figure img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s cubic-bezier(.2,.7,.2,1),filter .6s;filter:brightness(.78) saturate(.95)}
+.gg figure:hover img{transform:scale(1.08);filter:brightness(1) saturate(1.05)}
+.gg figcaption{position:absolute;left:18px;bottom:14px;z-index:2;font-family:var(--min);font-size:15px;letter-spacing:.12em;opacity:0;transform:translateY(8px);transition:opacity .4s,transform .4s}
+.gg figcaption small{display:block;font-family:var(--lat);font-size:10px;letter-spacing:.4em;color:var(--gold)}
+.gg figure:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(11,8,7,.85));opacity:0;transition:opacity .4s}
+.gg figure:hover figcaption{opacity:1;transform:none}.gg figure:hover:after{opacity:1}
+.gg .w2{grid-column:span 2}.gg .h2{grid-row:span 2}
+/* booking widget */
+#reserve .bk{position:absolute;right:7%;top:50%;transform:translateY(-50%);z-index:7;width:520px;background:rgba(18,13,11,.94);border:1px solid rgba(214,165,96,.4);border-radius:6px;padding:30px 32px 30px;box-shadow:0 40px 80px rgba(0,0,0,.6),0 0 60px rgba(255,110,40,.08)}
+.bk .hdr{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:20px}
+.bk .hdr b{font-family:var(--min);font-size:22px;letter-spacing:.12em}
+.bk .hdr span{font-family:var(--lat);font-size:12px;letter-spacing:.4em;color:var(--gold)}
+.bk label{display:block;font-size:11px;letter-spacing:.24em;color:var(--mute);margin:18px 0 9px}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.days button,.slots button,.seat button{background:#1a1310;border:1px solid rgba(214,165,96,.18);color:var(--ink);border-radius:3px;cursor:pointer;font-family:var(--got);transition:background .3s,border-color .3s,color .3s,box-shadow .3s}
+.days button{padding:8px 0 7px;font-size:16px;font-family:var(--min);font-weight:700;line-height:1.2}
+.days button small{display:block;font-family:var(--got);font-weight:400;font-size:10px;color:var(--mute)}
+.days button.sat small{color:#8fb0d6}.days button.sun small{color:#e08a76}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.slots button{padding:10px 0;font-size:14px;letter-spacing:.06em}
+.slots button small{font-size:10px;color:var(--ember);margin-left:4px}
+.slots button[disabled]{opacity:.32;cursor:default;text-decoration:line-through}
+.seat{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.seat button{text-align:left;padding:12px 14px;font-size:14px;font-family:var(--min);font-weight:700;letter-spacing:.08em}
+.seat button small{display:block;font-family:var(--got);font-weight:400;font-size:11px;color:var(--mute);margin-top:3px;letter-spacing:.06em}
+.days button:hover,.slots button:not([disabled]):hover,.seat button:hover{border-color:rgba(214,165,96,.6)}
+.bk .on{background:linear-gradient(180deg,rgba(226,180,110,.28),rgba(185,129,62,.16))!important;border-color:var(--gold)!important;box-shadow:0 0 18px rgba(255,140,50,.25),inset 0 0 0 1px rgba(214,165,96,.5)}
+.bk .on small{color:var(--gold)!important}
+.ppl{display:flex;align-items:center;justify-content:space-between;border:1px solid rgba(214,165,96,.18);border-radius:3px;padding:6px 8px 6px 16px;background:#1a1310}
+.ppl b{font-family:var(--min);font-size:18px}
+.ppl .pm{display:flex;gap:6px}
+.ppl .pm button{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--gold);font-size:18px;cursor:pointer}
+.bk .sum{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;font-size:13px;letter-spacing:.08em;color:var(--mute);min-height:30px}
+.bk .sum b{font-family:var(--min);font-size:16px;color:var(--ink);letter-spacing:.06em}
+.bk .go{margin-top:16px;width:100%;justify-content:center;font-size:15px;padding:16px}
+/* footer big logo */
+.bigl{margin-top:70px;display:flex;align-items:flex-end;justify-content:space-between;gap:30px;overflow:hidden}
+.bigl b{font-family:var(--min);font-weight:800;font-size:19vw;line-height:.86;letter-spacing:.02em;background:linear-gradient(180deg,#f2c983 0%,#b9813e 55%,#3d2412 100%);-webkit-background-clip:text;color:transparent}
+.bigl span{font-family:var(--lat);font-size:5.2vw;letter-spacing:.24em;color:rgba(214,165,96,.5);line-height:1;padding-bottom:1.4vw}
+/* ---------- mobile ---------- */
+@media (max-width:700px){
+  .hd{height:60px;padding:0 20px}
+  .logo .mk{width:30px;height:30px;font-size:14px}
+  .logo b{font-size:17px}.logo small{font-size:9px;letter-spacing:.34em}
+  .nav,.hd .btn{display:none}
+  .menu-ic{display:block;width:24px;height:12px;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold)}
+  .chap{display:none}
+  #hero{height:auto;min-height:0;padding:96px 0 0}
+  #hero .txt{position:relative;left:auto;top:auto;transform:none;padding:0 24px}
+  #hero h1{font-size:46px;margin:16px 0 14px}
+  #hero .sub{font-size:13px}
+  #hero .ctas{margin-top:20px}
+  #hero .ctas .btn{padding:11px 16px;font-size:12px}
+  #hero .stage{position:relative;right:auto;bottom:auto;width:100%;height:auto;aspect-ratio:1/0.95;margin-top:6px}
+  #hero .scroll{display:none}
+  #menu{padding:70px 20px 60px}
+  .sec-h{display:block;margin-bottom:28px}.sec-h h2{font-size:34px}.sec-h .btn{display:none}
+  .cards{grid-template-columns:1fr;gap:18px}
+  .card .ph{aspect-ratio:16/9}
+  .scene{height:auto;min-height:0;padding:80px 0 30px}
+  #feast{padding:0}
+  #feast .pin{padding-top:80px;min-height:0}
+  .scene .num{position:relative;left:auto;top:auto;padding:0 24px}
+  .scene .num h2{font-size:38px;margin:12px 0}
+  .scene .num .sub{font-size:13px}
+  .scene .stagebox{position:relative;height:118vw}
+  #craft .obj{left:8%;top:30%;width:84%}
+  #craft .cube{left:66%;top:4%;width:26%}
+  #craft svg.sw{left:-4%;top:12%;width:108%;height:76%}
+  #feast .bowl{left:2%;top:40%;width:96%}
+  #feast .steam{left:14%;top:6%;width:70%;height:50%}
+  .lbl{font-size:9px}.lbl b{font-size:12px}
+  #feast .lbl.l1{left:62%!important;top:22%!important}
+  #feast .lbl.l2{display:none}
+  #feast .lbl.l3{left:58%!important;top:80%!important}
+  .fb span{display:block}
+  #reserve{height:auto;min-height:0;display:block;padding:70px 0 40px}
+  #reserve .rt{position:relative;left:auto;top:auto;transform:none;padding:0 24px}
+  #reserve h2{font-size:40px;margin:14px 0}
+  #reserve .stagebox{position:relative;height:96vw}
+  #reserve .ring,#reserve .ring2{width:78vw;top:50%}
+  #reserve .g2{width:62vw;top:54%}
+  #reserve .fire2{width:54vw;top:36%}
+  #reserve .rr{position:relative;right:auto;top:auto;transform:none;text-align:center;padding:0 24px}
+  #reserve .rr .btn{width:100%;justify-content:center}
+  .mq .it{font-size:26px;gap:22px;padding-right:22px}.mq .it .en{font-size:14px}
+  .ml{grid-template-columns:1fr;gap:26px}.mp{position:relative;top:auto;order:-1}.mp .fr{aspect-ratio:16/11}
+  .row .nm{font-size:17px}.row .pr{font-size:17px}
+  #course{padding:70px 0 70px 20px}#course .sec-h{padding-right:20px}.cnav{margin-top:16px}
+  .cc{flex-basis:78vw}.cbar{margin-right:20px}
+  #gallery{padding:70px 20px 80px}.gg{grid-template-columns:1fr 1fr;grid-auto-rows:40vw;gap:10px}
+  #reserve .bk{position:relative;right:auto;top:auto;transform:none;width:auto;margin:26px 20px 0;padding:22px 18px}
+  .slots{grid-template-columns:repeat(3,1fr)}
+  footer{padding:44px 24px 26px}
+  .ft{grid-template-columns:1fr 1fr;gap:26px}
+  .ft>div:first-child{grid-column:1/-1}
+  .fb{display:block;line-height:2}
+}
+@media (min-width:701px){.stagebox{position:absolute;inset:0}
+  #reserve .ring,#reserve .ring2{left:42%;width:min(38vw,540px)}#reserve .g2{left:42%;width:min(29vw,410px)}#reserve .fire2{left:42%;width:min(25vw,340px)}}
+</style>
+</head>
+<body>
+<header class="hd">
+  <a class="logo" href="#hero"><span class="mk">燠</span><span><b>燠灯</b><small>OKIAKARI</small></span></a>
+  <nav class="nav"><a class="on" href="#hero">炎</a><a href="#menu">お品書き</a><a href="#course">コース</a><a href="#gallery">ギャラリー</a><a href="#reserve">ご予約</a><a href="#access">店舗情報</a></nav>
+  <a class="btn" href="#reserve">ご予約 <span class="ar">→</span></a>
+  <span class="menu-ic"></span>
+</header>
+
+<div class="chap" id="chap"><span class="on">01</span><span>02</span><span>03</span><span>04</span></div>
+
+<section id="hero" data-scene>
+  <div class="txt">
+    <div class="kick">01　炎</div>
+    <h1>その一枚に<br><em>炎を</em></h1>
+    <p class="sub">備長炭の直火で、黒毛和牛を一枚ずつ<br>静かな夜の、炭火焼肉</p>
+    <div class="ctas"><a class="btn fill" href="#reserve">席を予約する <span class="ar">→</span></a><a class="btn" href="#menu">お品書き</a></div>
+  </div>
+  <div class="stage">
+    <div class="glow"></div>
+    <img class="grill" src="assets/grill.webp" alt="炭火の七輪">
+    <video class="fire" src="assets/fire.webm" muted loop playsinline autoplay preload="auto"></video>
+    <canvas class="sp" data-sparks="60" data-area="0.15,0.0,0.7,0.62"></canvas>
+  </div>
+  <div class="scroll">SCROLL</div>
+</section>
+
+<div class="mq" aria-hidden="true"><div class="tr" id="mqt"><div class="it"><span>備長炭</span><i class="st"></i><span class="o">黒毛和牛 A5</span><i class="st"></i><span>一枚ずつ手切り</span><i class="st"></i><span class="en">SUMIBI YAKINIKU</span><i class="st"></i><span class="o">秘伝のタレ</span><i class="st"></i><span>カウンター8席・個室2部屋</span><i class="st"></i></div><div class="it"><span>備長炭</span><i class="st"></i><span class="o">黒毛和牛 A5</span><i class="st"></i><span>一枚ずつ手切り</span><i class="st"></i><span class="en">SUMIBI YAKINIKU</span><i class="st"></i><span class="o">秘伝のタレ</span><i class="st"></i><span>カウンター8席・個室2部屋</span><i class="st"></i></div></div></div>
+<section id="menu">
+  <div class="sec-h"><div><div class="kick">MENU</div><h2>今夜のお品書き</h2></div><p class="sub" style="text-align:right">気になる品を押すと、写真が出ます<br>メモにためて、お席でお見せください</p></div>
+  <div class="ml">
+    <div class="list"><h5>黒毛和牛</h5><div class="row" data-img="menu_karubi" data-rec="1" data-nm="特選カルビ" data-pr="2,400" data-ds="甘いタレをくぐらせ、炭で香ばしく"><div class="nm">特選カルビ<small>いちばん人気</small></div><div class="ds">甘いタレをくぐらせ、炭で香ばしく</div><div class="pr">2,400円<small>税込</small></div></div><div class="row" data-img="menu_rosu" data-rec="1" data-nm="霜降りロース" data-pr="3,200" data-ds="さっと炙って、塩とわさびで"><div class="nm">霜降りロース</div><div class="ds">さっと炙って、塩とわさびで</div><div class="pr">3,200円<small>税込</small></div></div><div class="row" data-img="menu_rib" data-rec="1" data-nm="厚切りリブロース" data-pr="3,800" data-ds="網の上で、目の前で切り分け"><div class="nm">厚切りリブロース<small>数量限定</small></div><div class="ds">網の上で、目の前で切り分け</div><div class="pr">3,800円<small>税込</small></div></div><div class="row" data-img="gal_block" data-rec="0" data-nm="希少部位 ザブトン" data-pr="3,600" data-ds="その日の一頭から、少しだけ"><div class="nm">希少部位 ザブトン</div><div class="ds">その日の一頭から、少しだけ</div><div class="pr">3,600円<small>税込</small></div></div><div class="row" data-img="wagyu_cube" data-rec="0" data-nm="角切り 炙り" data-pr="2,800" data-ds="表面だけを強火で、中はしっとり"><div class="nm">角切り 炙り</div><div class="ds">表面だけを強火で、中はしっとり</div><div class="pr">2,800円<small>税込</small></div></div><h5>〆</h5><div class="row" data-img="gal_bowl" data-rec="1" data-nm="燠灯丼" data-pr="1,200" data-ds="焼いた肉と白飯に、半熟玉子"><div class="nm">燠灯丼</div><div class="ds">焼いた肉と白飯に、半熟玉子</div><div class="pr">1,200円<small>税込</small></div></div><div class="row" data-img="" data-rec="0" data-nm="冷麺" data-pr="980" data-ds="炭のあとに、冷たい一杯"><div class="nm">冷麺</div><div class="ds">炭のあとに、冷たい一杯</div><div class="pr">980円<small>税込</small></div></div><div class="row" data-img="" data-rec="0" data-nm="羽釜ごはん" data-pr="300" data-ds="一合ずつ炊きあげ"><div class="nm">羽釜ごはん</div><div class="ds">一合ずつ炊きあげ</div><div class="pr">300円<small>税込</small></div></div></div>
+    <div class="mp"><div class="fr"><img src="assets/menu_karubi.webp" data-k="menu_karubi" alt="" class="on"><img src="assets/menu_rosu.webp" data-k="menu_rosu" alt=""><img src="assets/menu_rib.webp" data-k="menu_rib" alt=""><img src="assets/gal_block.webp" data-k="gal_block" alt=""><img src="assets/wagyu_cube.webp" data-k="wagyu_cube" alt=""><img src="assets/gal_bowl.webp" data-k="gal_bowl" alt="">
+      <div class="stamp" id="stamp">店主<br>おすすめ<small>OKIAKARI</small></div>
+      <div class="cap"><div><b id="mpn">特選カルビ</b><span id="mpd">甘いタレをくぐらせ、炭で香ばしく</span></div><em id="mpp">2,400円</em></div></div>
+      <div class="memo"><span>今夜のメモ<b id="memoL">まだ選んでいません</b></span><span class="cnt" id="memoC">0</span></div></div>
+  </div>
+</section>
+
+<section id="craft" class="scene" data-scene>
+  <div class="num"><div class="n">02　技</div><h2>一枚ずつ<br>手で切る</h2><p class="sub">その日の肉を見て、厚さを決める<br>切り置きは、しない</p></div>
+  <div class="stagebox">
+    <img class="cube" src="assets/wagyu_cube.webp" alt="">
+    <svg class="sw" viewBox="0 0 600 420" preserveAspectRatio="none"><defs><linearGradient id="sg" x1="0" x2="1"><stop offset="0" stop-color="#ff8a2a" stop-opacity="0"/><stop offset=".5" stop-color="#ffc27a"/><stop offset="1" stop-color="#ff6a1a" stop-opacity=".1"/></linearGradient><filter id="gl"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+      <path id="swp" d="M40 300 C 120 420, 520 400, 570 250 C 600 150, 430 70, 300 90" fill="none" stroke="url(#sg)" stroke-width="3" filter="url(#gl)" stroke-linecap="round"/></svg>
+    <img class="obj" src="assets/wagyu_block.webp" alt="黒毛和牛の塊">
+    <canvas class="sp" data-sparks="70" data-area="0.3,0.05,0.7,0.9"></canvas>
+    <div class="lbl" data-l="craft" style="left:58%;top:74%"><i style="width:70px;left:-80px;top:8px;transform:rotate(-155deg)"></i><b>黒毛和牛 A5</b>その日いちばんの一頭</div>
+  </div>
+</section>
+
+<section id="course">
+  <div class="sec-h"><div><div class="kick">COURSE</div><h2>今夜のコース</h2></div><div class="cnav"><span class="pg"><b id="cpg">01</b> / 05</span><button id="cprev" aria-label="前へ">←</button><button id="cnext" aria-label="次へ">→</button></div></div>
+  <div class="cview"><div class="ctrack" id="ctr"><div class="cc on"><div class="ph"><img src="assets/gal_grill.webp" alt=""><span class="no">COURSE 01</span></div><div class="bd"><h3>燠コース<small>全8品</small></h3><p>はじめての方に。看板の部位を、ひと通り</p><div class="pr">6,800円<small>税込・お一人さま</small></div></div></div><div class="cc"><div class="ph"><img src="assets/gal_block.webp" alt=""><span class="no">COURSE 02</span></div><div class="bd"><h3>炎コース<small>全10品</small></h3><p>希少部位と厚切りを、炭の前で</p><div class="pr">9,800円<small>税込・お一人さま</small></div></div></div><div class="cc"><div class="ph"><img src="assets/gal_rosu.webp" alt=""><span class="no">COURSE 03</span></div><div class="bd"><h3>記念日コース<small>全11品</small></h3><p>個室のご用意と、〆の燠灯丼まで</p><div class="pr">12,000円<small>税込・お一人さま</small></div></div></div><div class="cc"><div class="ph"><img src="assets/gal_karubi.webp" alt=""><span class="no">COURSE 04</span></div><div class="bd"><h3>タレと塩の食べくらべ<small>全7品</small></h3><p>同じ部位を、二つの味で</p><div class="pr">5,800円<small>税込・お一人さま</small></div></div></div><div class="cc"><div class="ph"><img src="assets/gal_rib.webp" alt=""><span class="no">COURSE 05</span></div><div class="bd"><h3>貸切プラン<small>8名さまから</small></h3><p>カウンターをまるごと。ご相談ください</p><div class="pr">お見積り<small>お気軽に</small></div></div></div></div></div>
+  <div class="cbar"><i id="cbar"></i></div>
+</section>
+
+<section id="gallery">
+  <div class="sec-h"><div><div class="kick">GALLERY</div><h2>炭の前の、夜</h2></div><p class="sub" style="text-align:right">煙と、炭のはぜる音と</p></div>
+  <div class="gg"><figure class="w2 h2"><img src="assets/gal_grill.webp" alt="七輪の火"><figcaption><small>CHARCOAL</small>七輪の火</figcaption></figure><figure class="h2"><img src="assets/gal_cube.webp" alt="角切り"><figcaption><small>CUT</small>角切り</figcaption></figure><figure class=""><img src="assets/gal_smoke.webp" alt="けむり"><figcaption><small>SMOKE</small>けむり</figcaption></figure><figure class=""><img src="assets/gal_karubi.webp" alt="カルビ"><figcaption><small>KARUBI</small>カルビ</figcaption></figure><figure class="h2"><img src="assets/gal_rosu.webp" alt="霜降り"><figcaption><small>MARBLE</small>霜降り</figcaption></figure><figure class="h2"><img src="assets/gal_bowl.webp" alt="燠灯丼"><figcaption><small>BOWL</small>燠灯丼</figcaption></figure><figure class="w2"><img src="assets/gal_block.webp" alt="ザブトン"><figcaption><small>ZABUTON</small>ザブトン</figcaption></figure><figure class=""><img src="assets/gal_rib.webp" alt="リブロース"><figcaption><small>RIB</small>リブロース</figcaption></figure></div>
+</section>
+
+<section id="feast" class="scene" data-scene><div class="pin">
+  <div class="num"><div class="n">03　宴</div><h2>最後の一口まで<br>炎の味</h2><p class="sub">炭で焼いた肉を、炊きたての白飯に<br>とろりと半熟玉子をのせて</p></div>
+  <div class="stagebox">
+    <div class="steam"><img class="s1" src="assets/steam1.webp" alt=""><img class="s2" src="assets/steam2.webp" alt=""></div>
+    <div class="bowl"><img class="base" src="assets/bowl_base.webp" alt="炭火焼肉丼">
+      <img class="pc" data-p="m1" src="assets/bowl_m1.webp" alt="" style="left:10.43%;top:19.57%;width:23.14%">
+      <img class="pc" data-p="m3" src="assets/bowl_m3.webp" alt="" style="left:60.07%;top:36.65%;width:33.14%">
+      <img class="pc" data-p="m2" src="assets/bowl_m2.webp" alt="" style="left:16.14%;top:53.73%;width:21.36%">
+      <img class="pc" data-p="egg" src="assets/bowl_egg.webp" alt="" style="left:32.57%;top:10.09%;width:34.21%">
+      <canvas class="burst"></canvas></div>
+        <canvas class="sp" data-sparks="34" data-area="0.3,0.1,0.6,0.7"></canvas>
+    <div class="lbl l1" data-l="feast" style="left:80%;top:40%"><i style="width:90px;left:-100px;top:24px;transform:rotate(160deg)"></i><b>秘伝のタレ</b>三日かけて煮つめる</div>
+    <div class="lbl l2" data-l="feast" style="left:24%;top:46%;text-align:right"><i style="width:80px;left:calc(100% + 10px);top:24px;transform:rotate(25deg)"></i><b>炭火焼き</b>備長炭の香り</div>
+    <div class="lbl l3" data-l="feast" style="left:76%;top:78%"><i style="width:70px;left:-78px;top:6px;transform:rotate(-160deg)"></i><b>半熟玉子</b>崩して、からめて</div>
+  </div>
+</div></section>
+
+<section id="reserve" data-scene>
+  <div class="rt"><div class="kick">04　予約</div><h2>今夜<br>炎の席へ</h2><p class="sub">カウンター8席・個室2部屋<br>記念日のご相談も<br>当日のご予約はお電話で</p></div>
+  <div class="stagebox">
+    <div class="ring"></div><div class="ring2"></div>
+    <img class="g2" src="assets/grill.webp" alt="">
+    <video class="fire2" src="assets/fire.webm" muted loop playsinline autoplay preload="auto"></video>
+    <canvas class="sp" data-sparks="50" data-area="0.3,0.1,0.4,0.6"></canvas>
+  </div>
+  <div class="bk" id="bk">
+    <div class="hdr"><b>空席を確認</b><span>RESERVE</span></div>
+    <label>日にち</label><div class="days" id="days"></div>
+    <label>人数</label><div class="ppl"><b id="pn">2名</b><span class="pm"><button id="pminus" aria-label="へらす">−</button><button id="pplus" aria-label="ふやす">＋</button></span></div>
+    <label>時間</label><div class="slots" id="slots"></div>
+    <label>お席</label><div class="seat" id="seat"><button data-v="カウンター">カウンター<small>炭の前・8席</small></button><button data-v="個室">個室<small>2〜6名・2部屋</small></button></div>
+    <div class="sum" id="sum">日にちと時間をえらんでください</div>
+    <a class="btn fill go" id="rbtn" href="#">この内容で予約へすすむ <span class="ar">→</span></a>
+  </div>
+</section>
+
+<footer id="access">
+  <div class="ft">
+    <div><a class="logo" href="#hero"><span class="mk">燠</span><span><b>燠灯</b><small>OKIAKARI</small></span></a><p style="margin-top:18px">炭火焼肉 燠灯（おきあかり）<br>静かな夜に、炭と肉を</p></div>
+    <div><h4>営業時間</h4><ul><li>17:00 – 23:00</li><li>L.O. 22:30</li><li>定休日　月曜</li></ul></div>
+    <div><h4>メニュー</h4><ul><li>お品書き</li><li>コース</li><li>飲みもの</li></ul></div>
+    <div><h4>ご予約</h4><ul><li>WEB予約（24時間）</li><li>貸切のご相談</li><li>アクセス</li></ul></div>
+  </div>
+  <div class="bigl"><b>燠灯</b><span>OKIAKARI</span></div>
+  <div class="fb"><span>© OKIAKARI</span><span class="mihon">※制作見本（架空のお店）</span></div>
+</footer>
+
+<script>
+(()=>{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+const eo=t=>1-Math.pow(1-t,3);
+function rnd(i){const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)}
+// deterministic ember sparks
+const cvs=$$('canvas.sp').map(c=>({c,n:+c.dataset.sparks,a:c.dataset.area.split(',').map(Number)}));
+function sizeCanvases(){cvs.forEach(o=>{const r=o.c.getBoundingClientRect(),d=Math.min(2,devicePixelRatio||1);o.c.width=r.width*d;o.c.height=r.height*d;o.d=d})}
+function drawSparks(t){
+  cvs.forEach((o,k)=>{const {c,n,a,d}=o,x=c.getContext('2d'),W=c.width,H=c.height;x.clearRect(0,0,W,H);x.globalCompositeOperation='lighter';
+    for(let i=0;i<n;i++){const s=i+k*100,sp=.05+.09*rnd(s+1),life=(t*sp+rnd(s+2))%1;
+      const px=(a[0]+a[2]*rnd(s+3))*W+Math.sin(t*(.8+rnd(s+4))+s)*22*d+life*40*d*(rnd(s+5)-.5);
+      const py=(a[1]+a[3])*H-life*a[3]*H*1.1;
+      const al=Math.sin(life*Math.PI)*(.45+.55*Math.abs(Math.sin(t*9+s))),r=(.8+1.8*rnd(s+6))*d;
+      const g=x.createRadialGradient(px,py,0,px,py,r*4);g.addColorStop(0,`rgba(255,${190+40*rnd(s+7)|0},120,${al})`);g.addColorStop(.3,`rgba(255,120,40,${al*.6})`);g.addColorStop(1,'rgba(255,80,20,0)');
+      x.fillStyle=g;x.beginPath();x.arc(px,py,r*4,0,7);x.fill()}
+  })
+}
+const swp=$('#swp'),swL=swp.getTotalLength();
+swp.style.strokeDasharray=swL;
+function prog(el){const r=el.getBoundingClientRect(),vh=innerHeight;return (vh-r.top)/(r.height+vh)} // 0 entering bottom .. 1 leaving top
+function center(el){const r=el.getBoundingClientRect();return 1-(r.top+r.height/2)/innerHeight} // .5 when centred
+const mob=()=>innerWidth<=700;
+function render(t){
+  // hero idle + parallax
+  const hp=prog($('#hero'));
+  $('#hero .grill').style.transform=`translateY(${(hp-.5)*-60}px) scale(${1+.02*Math.sin(t*1.3)})`;
+  $('#hero .txt').style.opacity=mob()?1:clamp(1-scrollY/(innerHeight*.75));
+  // menu cards reveal
+  $$('#menu .card').forEach((c,i)=>{const r=c.getBoundingClientRect();const p=clamp((innerHeight*.98-r.top)/(innerHeight*.35)-i*(mob()?0:.18));c.style.opacity=eo(p);c.style.transform=`translateY(${(1-eo(p))*50}px)`});
+  // craft
+  const cr=$('#craft'), cp=mob()?clamp((center(cr.querySelector('.stagebox'))-.05)/.5):clamp((center(cr)-.12)/.45);
+  const e=eo(cp);
+  $('#craft .obj').style.transform=`translate(${(1-e)*30}%,${(1-e)*-70 + Math.sin(t*1.6)*1.2}%) rotate(${-16+16*e+Math.sin(t)*.8}deg) scale(${.72+.28*e})`;
+  $('#craft .obj').style.opacity=clamp(cp*3);
+  $('#craft .cube').style.transform=`translate(${(1-e)*60}%,${(1-e)*-50+Math.sin(t*1.2+1)*3}%) rotate(${12-8*e}deg)`;
+  $('#craft .cube').style.opacity=clamp(cp*2.5-.3)*.9;
+  swp.style.strokeDashoffset=swL*(1-clamp((cp-.15)/.6));
+  $$('[data-l=craft]').forEach(l=>{const q=clamp((cp-.7)/.25);l.style.opacity=q;l.style.transform=`translateY(${(1-q)*10}px)`});
+  // feast
+  const fe=$('#feast'), fr=fe.getBoundingClientRect(), fp=clamp(-fr.top/(fr.height-innerHeight)*1.05);
+  const f=eo(fp);
+  // toppings fly in one by one and land on their own place; the full bowl rises in underneath them
+  const FROM={m1:[-70,-150,-38],m3:[80,-170,30],m2:[-90,-60,24],egg:[10,-230,-14]};
+  const pcs=$$('#feast .pc'), land=[];
+  const ORD={egg:0,m1:1,m3:2,m2:3};
+  pcs.forEach((p)=>{const k=p.dataset.p,i=ORD[k],[dx,dy,rr]=FROM[k],s0=.14+i*.09,u=clamp((fp-s0)/.28),e=1-Math.pow(1-u,4);
+    const bounce=Math.sin(clamp((fp-s0-.28)/.06)*Math.PI)*-3;
+    p.style.opacity=clamp((fp-s0+.08)*8);
+    p.style.transform=`translate(${(1-e)*dx}%,${(1-e)*dy+bounce}%) rotate(${(1-e)*rr+Math.sin(t*2+i)*(1-e)*6}deg) scale(${1+.25*(1-e)})`;
+    land.push([p.offsetLeft+p.offsetWidth/2,p.offsetTop+p.offsetHeight/2,(fp-s0-.28)/.12]);});
+  const bw=$('#feast .bowl .base'),bu=eo(clamp((fp-.3)/.32));
+  bw.style.opacity=bu;bw.style.transform=`translateY(${(1-bu)*22}%) scale(${.9+.1*bu})`;
+  {const c=$('#feast canvas.burst'),r=c.getBoundingClientRect(),d=Math.min(2,devicePixelRatio||1);if(c.width!==Math.round(r.width*d)){c.width=Math.round(r.width*d);c.height=Math.round(r.height*d)}
+   const x=c.getContext('2d');x.clearRect(0,0,c.width,c.height);x.globalCompositeOperation='lighter';
+   const ox=c.offsetLeft,oy=c.offsetTop,sc=c.width/c.offsetWidth;
+   land.forEach(([lx,ly,a],j)=>{if(a<=0||a>=1)return;for(let i=0;i<22;i++){const s=j*50+i,ang=-Math.PI*(.1+.8*rnd(s)),sp=(60+120*rnd(s+9))*sc,
+     px=(lx-ox)*sc+Math.cos(ang)*sp*a,py=(ly-oy)*sc+Math.sin(ang)*sp*a+90*sc*a*a,al=(1-a)*(.6+.4*rnd(s+3)),rad=(1.2+2*rnd(s+4))*sc;
+     const g=x.createRadialGradient(px,py,0,px,py,rad*4);g.addColorStop(0,`rgba(255,220,150,${al})`);g.addColorStop(.35,`rgba(255,130,40,${al*.6})`);g.addColorStop(1,'rgba(255,80,20,0)');
+     x.fillStyle=g;x.beginPath();x.arc(px,py,rad*4,0,7);x.fill()}})}
+  {const so=clamp((fp-.7)/.2);const a=$('#feast .s1'),b=$('#feast .s2');a.style.opacity=.42*so;b.style.opacity=.3*so;a.style.transform=`translateY(${-((t*4)%30)}%) scale(${1+.04*Math.sin(t)}) skewX(${Math.sin(t*.7)*4}deg)`;b.style.transform=`translateY(${-((t*3+12)%30)}%) scaleX(-1) skewX(${Math.sin(t*.9+1)*5}deg)`}
+  $$('[data-l=feast]').forEach((l,i)=>{const q=clamp((fp-.8-i*.05)/.12);l.style.opacity=q;l.style.transform=`translateY(${(1-q)*10}px)`;l.querySelector('i').style.scale=`${q} 1`});
+  // reserve ring
+  const rp=clamp(center($('#reserve'))*1.4);
+  $('#reserve .ring2').style.transform=`translate(-50%,-50%) rotate(${t*70}deg)`;
+  $('#reserve .ring').style.opacity=.35+.65*eo(rp);$('#reserve .ring2').style.opacity=eo(rp);
+  // chapter dots
+  const ids=['hero','craft','feast','reserve'];let on=0;ids.forEach((id,i)=>{if($('#'+id).getBoundingClientRect().top<innerHeight*.5)on=i});
+  $$('#chap span').forEach((s,i)=>s.classList.toggle('on',i===on));
+  drawSparks(t);marquee(t);
+}
+
+// ---- marquee (time driven, leans a little with scroll speed)
+const mqt=$('#mqt');let lastY=scrollY,lean=0;
+function marquee(t){const w=mqt.scrollWidth/2;const v=scrollY-lastY;lastY=scrollY;lean+= (clamp(v/40,-1,1)*6-lean)*.15;
+  mqt.style.transform=`translateX(${-((t*70)%w)}px) skewX(${-lean}deg)`}
+// ---- menu list: click a row -> highlight, photo, stamp, memo
+const memo=[];
+$$('#menu .row').forEach(r=>r.addEventListener('click',()=>{
+  $$('#menu .row').forEach(x=>x.classList.toggle('on',x===r));
+  const k=r.dataset.img; if(k) $$('#menu .fr img').forEach(i=>i.classList.toggle('on',i.dataset.k===k));
+  $('#mpn').textContent=r.dataset.nm;$('#mpd').textContent=r.dataset.ds;$('#mpp').textContent=r.dataset.pr+'円';
+  const st=$('#stamp');st.classList.toggle('on',false);void st.offsetWidth;if(r.dataset.rec==='1')st.classList.add('on');
+  if(!memo.includes(r.dataset.nm))memo.push(r.dataset.nm);
+  $('#memoL').textContent=memo.join('・');const c=$('#memoC');c.textContent=memo.length;c.classList.add('pop');setTimeout(()=>c.classList.toggle('pop',false),260);
+}));
+// ---- course carousel
+let ci=0;const cards=$$('#ctr .cc');
+function cgo(i){ci=Math.max(0,Math.min(cards.length-1,i));const c=cards[0],step=c.offsetWidth+28;
+  const max=Math.max(0,cards.length*step-28-$('.cview').offsetWidth);
+  $('#ctr').style.transform=`translateX(${-Math.min(ci*step,max)}px)`;cards.forEach((c,k)=>c.classList.toggle('on',k===ci));
+  $('#cpg').textContent=String(ci+1).padStart(2,'0');const b=$('#cbar');b.style.width=(100/cards.length)+'%';b.style.left=(ci*100/cards.length)+'%'}
+$('#cnext').addEventListener('click',()=>cgo(ci+1));$('#cprev').addEventListener('click',()=>cgo(ci-1));cgo(0);
+// ---- booking widget (next 7 open days from today; closed on Mondays)
+const W='日月火水木金土',bk={d:null,t:null,s:null,n:2};
+{const days=$('#days');let d=new Date();d.setHours(12);let n=0;while(n<7){if(d.getDay()!==1){const b=document.createElement('button');
+  b.innerHTML=`${d.getMonth()+1}/${d.getDate()}<small>${W[d.getDay()]}</small>`;b.dataset.v=`${d.getMonth()+1}月${d.getDate()}日（${W[d.getDay()]}）`;
+  if(d.getDay()===6)b.className='sat';if(d.getDay()===0)b.className='sun';days.appendChild(b);n++}d.setDate(d.getDate()+1)}}
+{const T=[['17:00'],['17:30'],['18:00','残1'],['18:30'],['19:00','満'],['19:30','残2'],['20:00'],['20:30']];
+ $('#slots').innerHTML=T.map(([t,f])=>`<button data-v="${t}"${f==='満'?' disabled':''}>${t}${f&&f!=='満'?`<small>${f}</small>`:''}</button>`).join('')}
+function sum(){const el=$('#sum');if(!bk.d||!bk.t){el.textContent='日にちと時間をえらんでください';return}
+  el.innerHTML=`<span>${bk.s||'お席はおまかせ'}・${bk.n}名</span><b>${bk.d}　${bk.t}</b>`}
+function pick(box,key){$(box).addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;
+  $$(box+' button').forEach(x=>x.classList.toggle('on',x===b));bk[key]=b.dataset.v;sum()})}
+pick('#days','d');pick('#slots','t');pick('#seat','s');
+$('#pplus').addEventListener('click',()=>{bk.n=Math.min(12,bk.n+1);$('#pn').textContent=bk.n+'名';sum()});
+$('#pminus').addEventListener('click',()=>{bk.n=Math.max(1,bk.n-1);$('#pn').textContent=bk.n+'名';sum()});
+$('#rbtn').addEventListener('click',e=>e.preventDefault());
+window.__render=render; window.__size=sizeCanvases;
+sizeCanvases(); addEventListener('resize',sizeCanvases);
+if(!window.__manual){const t0=performance.now();(function loop(){render((performance.now()-t0)/1000);requestAnimationFrame(loop)})()}
+})();
+</script>
+</body>
+</html>
