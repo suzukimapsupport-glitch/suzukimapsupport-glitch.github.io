@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#1d4a36">
+<title>MAGARI COFFEE（マガリ珈琲）｜小樽のスペシャルティコーヒー テイクアウト専門店</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Shippori+Mincho+B1:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/latte.webp">
+<style>
+:root{--cream:#f6ead8;--ink:#1d140d;--vh:1svh;--accent:#d68136}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--base,#0c0907);color:var(--cream);font-family:"Zen Kaku Gothic New",sans-serif;font-size:14px;line-height:1.85;letter-spacing:.04em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:none;user-select:none;-webkit-user-drag:none}
+a{color:inherit;text-decoration:none}
+.anton{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:-.01em;text-transform:uppercase}
+.serif{font-family:"Cormorant Garamond",serif}
+.min{font-family:"Shippori Mincho B1",serif;font-weight:800}
+
+/* film grain */
+body:after{content:"";position:fixed;inset:-50%;z-index:90;pointer-events:none;opacity:.09;mix-blend-mode:overlay;
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* header */
+.hd{position:fixed;left:0;right:0;top:0;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 5vw;color:var(--cream);transition:color .5s,background .5s}
+.hd.dark{color:var(--ink)}
+.hd.solid{background:rgba(20,13,8,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}.hd.solid.dark{background:rgba(241,228,205,.92)}
+.logo{line-height:1.05;min-width:0}
+.logo b{display:block;font-family:"Cormorant Garamond",serif;font-weight:600;font-size:21px;letter-spacing:.02em;white-space:nowrap}
+.logo b i{font-style:normal;font-family:Anton,sans-serif;font-weight:400;letter-spacing:.06em;font-size:18px;margin-left:4px}
+.logo b.jp{font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:19px;letter-spacing:.08em}
+.logo small{display:block;font-size:9px;letter-spacing:.32em;opacity:.75;white-space:nowrap;margin-top:3px}
+.hd nav{display:flex;gap:30px;font-size:12px;letter-spacing:.18em}
+.hd .tel{flex:none;border:1px solid currentColor;padding:9px 18px;font-size:12px;letter-spacing:.14em;border-radius:40px;white-space:nowrap}
+@media(max-width:820px){.hd{padding:14px 5vw}.hd nav{display:none}.hd .tel{padding:7px 13px;font-size:11px}}
+@media(max-width:360px){.logo small{letter-spacing:.2em}}
+
+/* progress */
+.rail{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:60;display:flex;flex-direction:column;gap:12px;align-items:flex-end;transition:color .5s;color:var(--cream)}
+.rail.dark{color:var(--ink)}
+.rail span{display:block;height:1px;width:18px;background:currentColor;opacity:.35;transition:width .4s,opacity .4s}
+.rail span.on{width:44px;opacity:1}
+.rail em{font-style:normal;font-family:Anton,sans-serif;font-size:12px;letter-spacing:.2em;writing-mode:vertical-rl;margin-top:10px;opacity:.8}
+.bar{position:fixed;left:0;top:0;height:2px;z-index:70;background:var(--cream);width:0;mix-blend-mode:difference}
+@media(max-width:820px){.rail{display:none}}
+
+/* scenes: each sticks, the next slides over it */
+.scene{position:relative;height:calc(var(--h,230) * var(--vh))}
+.scene + .scene{margin-top:calc(-100 * var(--vh))}
+.pane{position:sticky;top:0;height:calc(100 * var(--vh));overflow:hidden;background:var(--bg);color:var(--fg,var(--cream));
+  transform:scale(calc(1 - var(--c,0) * .08));transform-origin:50% 0;filter:brightness(calc(1 - var(--c,0) * .55));border-radius:calc(var(--c,0) * 28px)}
+.scene + .scene .pane{box-shadow:0 -30px 60px rgba(0,0,0,.35)}
+.word{position:absolute;left:0;right:0;text-align:center;white-space:nowrap;line-height:.82;will-change:transform;pointer-events:none;color:var(--wc);z-index:1}
+.fl{position:absolute;will-change:transform}
+.fl img{width:100%;height:auto;animation:bob var(--t,7s) ease-in-out infinite alternate;filter:drop-shadow(0 18px 18px var(--sh,rgba(0,0,0,.45)))}
+@keyframes bob{from{transform:translateY(-8px) rotate(var(--r0,-4deg))}to{transform:translateY(10px) rotate(var(--r1,5deg))}}
+.dust{position:absolute;inset:0;pointer-events:none;z-index:2}
+.dust i{position:absolute;border-radius:50%;background:var(--dust,#fff8ec);will-change:transform}
+.beam{position:absolute;inset:0;pointer-events:none;z-index:2;background:linear-gradient(112deg,rgba(255,240,210,0) 30%,rgba(255,240,210,.10) 42%,rgba(255,240,210,0) 52%,rgba(255,240,210,.07) 62%,rgba(255,240,210,0) 70%);mix-blend-mode:screen}
+.copy{position:absolute;left:6vw;bottom:calc(9 * var(--vh));max-width:500px;z-index:5}
+.catch{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;opacity:.9}
+.catch:before{content:"";display:inline-block;width:26px;height:1px;background:currentColor;vertical-align:middle;margin-right:12px;opacity:.7}
+.copy h1,.copy h2{font-size:clamp(23px,2.3vw,32px);line-height:1.55;margin:10px 0 10px;letter-spacing:.06em}
+.copy p{font-size:13px;line-height:1.95;opacity:.88;max-width:34em}
+.btn{display:inline-flex;align-items:center;gap:14px;margin-top:18px;padding:14px 24px 14px 26px;border-radius:50px;background:var(--cream);color:var(--ink);font-size:13px;font-weight:700;letter-spacing:.12em;box-shadow:0 14px 30px rgba(0,0,0,.28);transition:transform .25s}
+.btn:active{transform:scale(.96)}
+.btn b{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--cream);font-family:"Cormorant Garamond";font-size:16px}
+.btn.ghost{background:transparent;color:inherit;border:1px solid currentColor;box-shadow:none}
+.no{position:absolute;right:6vw;bottom:calc(9 * var(--vh));font-family:Anton,sans-serif;font-size:13px;letter-spacing:.25em;opacity:.7;z-index:5}
+.no b{font-size:44px;display:block;line-height:1;letter-spacing:0;font-weight:400;opacity:1}
+.prod{position:absolute;left:0;top:0;will-change:transform;z-index:3}
+.prod img{width:100%;height:auto;filter:drop-shadow(0 34px 34px var(--sh,rgba(0,0,0,.6))) drop-shadow(0 6px 8px var(--sh2,rgba(0,0,0,.3))) saturate(1.06) contrast(1.04)}
+.glow{position:absolute;left:50%;top:50%;border-radius:50%;pointer-events:none;transform:translate(-50%,-50%);width:110vmax;height:70vmax;background:radial-gradient(closest-side,var(--glow,rgba(255,170,90,.2)),rgba(0,0,0,0))}
+.floor{position:absolute;left:0;top:0;height:60px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.5),rgba(0,0,0,0));z-index:2;pointer-events:none}
+.tate{position:absolute;right:6vw;top:calc(20 * var(--vh));writing-mode:vertical-rl;font-size:clamp(18px,1.9vw,26px);letter-spacing:.32em;line-height:2;z-index:4;text-shadow:0 2px 20px rgba(0,0,0,.25)}
+.tate small{font-size:.5em;letter-spacing:.3em;opacity:.75;margin-top:1em;font-family:"Zen Kaku Gothic New";font-weight:500}
+.tate.big{font-size:clamp(30px,4vw,60px);letter-spacing:.14em;line-height:1.35;right:8vw;top:calc(14 * var(--vh))}
+@media(max-width:820px){.tate{display:none}}
+
+/* cards (photos that are not cut out) */
+.pane.persp{perspective:1200px}
+.card{position:absolute;left:0;top:0;z-index:3;border-radius:14px;overflow:hidden;will-change:transform;box-shadow:0 50px 80px rgba(0,0,0,.5),0 10px 20px rgba(0,0,0,.3)}
+.card img{width:100%;height:100%;object-fit:cover}
+.card:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.28) 0,rgba(255,255,255,0) 38%,rgba(0,0,0,0) 60%,rgba(0,0,0,.25) 100%);mix-blend-mode:soft-light}
+.card+.card{z-index:4}
+.card em{position:absolute;left:12px;bottom:12px;max-width:calc(100% - 24px);line-height:1.5;font-style:normal;font-size:10px;letter-spacing:.1em;background:rgba(20,13,8,.72);color:#f6ead8;padding:4px 10px;border-radius:10px;z-index:2}
+
+/* reveal: photo opens from a card to the full screen */
+.rv-ph{position:absolute;inset:0;z-index:1;clip-path:inset(calc((1 - var(--k,0)) * var(--iy,22%)) calc((1 - var(--k,0)) * var(--ix,14%)) round calc((1 - var(--k,0)) * 22px))}
+.rv-ph img{width:100%;height:100%;object-fit:cover;transform:scale(calc(1.22 - var(--k,0) * .14));will-change:transform}
+.rv-ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.38) 0,rgba(0,0,0,0) 26%,rgba(0,0,0,0) 46%,rgba(0,0,0,.78) 100%);opacity:calc(.35 + var(--k,0) * .65)}
+.reveal .word{z-index:2;color:var(--wc);text-shadow:0 12px 60px rgba(0,0,0,.45);opacity:calc(1 - var(--k,0) * .25)}
+.reveal .copy{opacity:calc(var(--k,0) * 1.4 - .2);transform:translateY(calc((1 - var(--k,0)) * 30px))}
+
+/* ring */
+.kanji{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:calc(40 * var(--vh));line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--ks,rgba(230,200,140,.55));z-index:1;pointer-events:none;white-space:nowrap}
+.ring{position:absolute;left:50%;top:52%;width:0;height:0;z-index:3}
+.item{position:absolute;left:0;top:0;width:var(--iw);will-change:transform}
+.item img{width:100%;height:auto;filter:drop-shadow(0 26px 22px rgba(0,0,0,.55))}
+.item.ph img{aspect-ratio:var(--ar,4/5);object-fit:cover;border-radius:12px;filter:none;box-shadow:0 30px 50px rgba(0,0,0,.5)}
+.label{font-family:Anton,sans-serif;font-size:13px;letter-spacing:.24em;opacity:.8}
+.label b{font-size:42px;font-weight:400;letter-spacing:0;margin-right:10px;vertical-align:-4px}
+.cap{display:block;transition:opacity .35s,transform .35s}
+.cap.swap{opacity:0;transform:translateY(10px)}
+@media(max-width:820px){.ring{top:44%}.kanji{top:40%;font-size:calc(30 * var(--vh))}}
+
+/* list section (menu / works) */
+.menu{position:relative;z-index:5;background:var(--mbg,#f1e4cd);color:var(--ink);margin-top:calc(-100 * var(--vh));border-radius:28px 28px 0 0;box-shadow:0 -30px 60px rgba(0,0,0,.35);padding:110px 6vw 120px;overflow:hidden;overflow:clip}
+.menu .grid{display:grid;grid-template-columns:auto 1fr 1fr;gap:5vw;max-width:1240px;margin:0 auto;align-items:start}
+.menu .tt{writing-mode:vertical-rl;font-size:clamp(64px,9vw,128px);line-height:1;letter-spacing:.08em;color:var(--mac,#8f2f12)}
+@media(min-width:821px){.menu .tt{position:sticky;top:96px}}
+.menu .tt small{font-family:"Zen Kaku Gothic New";font-size:12px;letter-spacing:.3em;color:#6b5a48;margin-top:1.4em;font-weight:500}
+.menu .catch{color:var(--mac,#8f2f12)}
+.menu h2{font-size:clamp(24px,2.6vw,36px);line-height:1.5;margin:12px 0 26px}
+.menu ul{list-style:none;border-top:1px solid rgba(29,20,13,.2)}
+.menu li{display:flex;align-items:baseline;gap:12px;padding:13px 0;border-bottom:1px solid rgba(29,20,13,.14)}
+.menu li span{font-weight:700;font-size:15px}
+.menu li small{color:#7a6957;font-size:11px}
+.menu li i{flex:1;border-bottom:1px dotted rgba(29,20,13,.3);transform:translateY(-4px)}
+.menu li b{font-family:"Cormorant Garamond",serif;font-size:24px;font-weight:600;letter-spacing:.02em;white-space:nowrap}
+.menu li.np{display:block}
+.menu li.np span{display:block}
+.menu li.np small{display:block;font-size:12px;margin-top:2px;line-height:1.7}
+.menu .src{font-size:11px;color:#7a6957;margin-top:16px;line-height:1.8}
+.menu .ph{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:3/4;box-shadow:0 40px 70px rgba(60,30,10,.35)}
+.menu .ph img{width:100%;height:118%;object-fit:cover;will-change:transform}
+.menu .ph em{position:absolute;left:14px;bottom:14px;font-style:normal;font-size:11px;background:rgba(241,228,205,.92);padding:5px 12px;border-radius:30px;letter-spacing:.1em}
+@media(max-width:820px){.menu{padding:84px 6vw 110px}.menu .grid{grid-template-columns:1fr;gap:28px}.menu .tt{writing-mode:horizontal-tb;font-size:clamp(44px,15vw,64px)}.menu .tt small{display:block;margin:10px 0 0}}
+
+/* visit */
+.visit{position:relative;z-index:6;background:var(--vbg,#140d08);color:var(--cream);overflow:hidden}
+.visit .hero{position:relative;height:calc(92 * var(--vh));min-height:560px;overflow:hidden}
+.visit .hero img{position:absolute;left:0;top:-10%;width:100%;height:120%;object-fit:cover;filter:brightness(.42) saturate(.9);will-change:transform}
+.visit .word{bottom:calc(6 * var(--vh));color:rgba(246,234,216,.88)}
+.visit .copy{bottom:auto;top:calc(18 * var(--vh))}
+.visit .info{display:grid;grid-template-columns:1.1fr 1fr;gap:6vw;padding:80px 6vw 70px;max-width:1240px;margin:0 auto}
+.visit dl{display:grid;grid-template-columns:90px 1fr;gap:14px 18px;font-size:14px;border-top:1px solid rgba(246,234,216,.2);padding-top:22px}
+.visit dt{opacity:.6;font-size:12px;letter-spacing:.2em}
+.visit dd{min-width:0;overflow-wrap:anywhere}
+.visit .rate{font-family:"Cormorant Garamond",serif;font-size:60px;line-height:1;font-weight:600}
+.visit .rate small{font-family:"Zen Kaku Gothic New";font-size:12px;opacity:.7;margin-left:8px;letter-spacing:.1em}
+.visit q{display:block;quotes:none;font-family:"Shippori Mincho B1",serif;font-weight:600;font-size:16px;line-height:1.9;padding:18px 0;border-bottom:1px solid rgba(246,234,216,.15)}
+.visit q:before{content:"\201C";font-family:"Cormorant Garamond";font-size:30px;line-height:0;color:var(--accent);margin-right:6px;vertical-align:-8px}
+.visit q cite{display:block;font-style:normal;font-family:"Zen Kaku Gothic New";font-weight:400;font-size:11px;opacity:.55;margin-top:4px}
+.visit .vsrc{font-size:11px;opacity:.55;margin-top:10px}
+.visit .side h3{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;opacity:.8;margin-bottom:6px}
+.visit .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.visit .btns .btn{margin-top:0}
+@media(max-width:820px){.visit .info{grid-template-columns:1fr;padding:60px 6vw 40px}.visit .copy{top:calc(16 * var(--vh))}.visit .word{bottom:104px}}
+footer{position:relative;z-index:6;background:var(--vbg,#140d08);text-align:center;padding:40px 6vw 140px;color:rgba(246,234,216,.6);font-size:11px;letter-spacing:.2em}
+footer .anton{display:block;font-size:clamp(40px,9vw,120px);color:rgba(246,234,216,.1);letter-spacing:.02em;line-height:1;margin-bottom:20px;white-space:nowrap}
+
+.note{position:fixed;left:10px;bottom:10px;z-index:80;font-size:10px;background:rgba(20,13,8,.85);color:#f6ead8;padding:5px 11px;letter-spacing:.08em;border-radius:20px}
+.dock{position:fixed;left:10px;right:10px;bottom:10px;z-index:75;display:none;grid-template-columns:1fr 1fr;gap:8px}
+.dock a{display:block;text-align:center;padding:14px 0;font-size:13px;font-weight:700;letter-spacing:.14em;border-radius:40px;background:rgba(20,13,8,.92);color:#f6ead8;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.dock a+a{background:#f6ead8;color:#1d140d}
+@media(max-width:820px){
+.catch{font-size:13px;letter-spacing:.1em}
+.copy h1,.copy h2{font-size:21px}
+.pane .copy p{display:none}
+.pane .copy.keep p{display:block}
+.dock{display:grid}.note{bottom:66px}
+.pane .copy{left:6vw;right:6vw;bottom:calc(104px + env(safe-area-inset-bottom))}
+.no{display:none}.copy p{font-size:12.5px}
+}
+@media(max-width:820px) and (max-height:700px){.pane .copy.keep p{display:none}}
+@media(prefers-reduced-motion:reduce){.fl img{animation:none}}
+
+:root{--base:#061710;--accent:#f6cf3a}.visit,footer{--vbg:#0f140f}
+
+
+
+</style>
+</head>
+<body>
+<header class="hd" id="hd">
+  <a class="logo" href="#s1"><b>MAGARI<i>COFFEE</i></b><small>OTARU · HOKKAIDO</small></a>
+  <nav><a href="#s2">お店</a><a href="#s3">これまで</a><a href="#s4">コーヒー</a><a href="#menu">メニュー</a><a href="#visit">お店の場所</a></nav>
+  <a class="tel" href="https://www.instagram.com/magari.coffee/">インスタを見る</a>
+</header>
+<div class="bar" id="bar"></div>
+<div class="rail" id="rail"><span></span><span></span><span></span><span></span><span></span><span></span><em id="railname"></em></div>
+<section id="s1" class="scene" data-name="MAGARI" style="--h:240;--bg:radial-gradient(105% 78% at 50% 44%,#2f6a4e 0,#1d4a36 45%,#0e2a1e 82%,#061710 100%);--wc:#f6cf3a;--sh:rgba(0,15,8,.7);--dust:#fff8dc;--glow:rgba(255,226,140,.16);--ks:rgba(255,236,170,.45)" data-underm="0.85"><div class="pane"><div class="glow"></div><div class="word anton" data-fit="0.92" data-cap="0.4">MAGARI</div><div class="dust" data-n="18" data-s="0.8"></div><div class="floor"></div><div class="prod" data-ar="0.8236" data-m="rise" data-mw="0.8" data-mh="0.56" data-tilt="-4"><img src="img/latte.webp" alt="MAGARI COFFEE のカフェラテ" fetchpriority="high"></div><div class="fl" data-d="-55" style="width:min(18vw,150px);right:-4vw;top:calc(40 * var(--vh));filter:blur(3.5px);z-index:4"><img src="img/tumbler2.webp" alt="" loading="lazy" style="--r0:8deg;--r1:14deg;--t:7s"></div><div class="tate min">小樽の、<br>テイクアウト珈琲。</div><div class="copy"><div class="catch">Specialty coffee to go</div><h1 class="min">曲がり角のコーヒーが、<br>小樽にお店を。</h1><p>MAGARI COFFEE（マガリ珈琲）は、スペシャルティコーヒーのテイクアウト専門店です。2026年12月3日、北海道・小樽にお店をオープンしました。</p><a class="btn" href="https://www.instagram.com/magari.coffee/">インスタを見る <b>→</b></a></div><div class="no"><b>01</b>/ 06</div></div></section><section id="s2" class="scene reveal" data-name="OTARU" style="--h:260;--bg:radial-gradient(80% 60% at 50% 45%,#3b3a37 0,#1f1e1c 55%,#0b0b0a 100%);--wc:#e9e1d3;--sh:rgba(0,0,0,.8);--dust:#fff9ef;--glow:rgba(255,230,190,.14)"><div class="pane"><div class="rv-ph"><img src="img/shop-sign.webp" alt="緑の外観と MAGARI COFFEE の看板（インスタの投稿より）" loading="lazy" style="object-position:50% 40%"></div><div class="word anton" data-fit="0.92" data-cap="0.4">OTARU</div><div class="copy keep"><div class="catch">Since 2026.12.3</div><h2 class="min">第2章の始まり。<br>緑の扉のお店です。</h2><p>小樽市稲穂の、緑の外観に「MAGARI COFFEE」の看板。朝7時30分から開いています。</p></div><div class="no"><b>02</b>/ 06</div></div></section><section id="s3" class="scene" data-name="5 YEARS" style="--h:240;--bg:radial-gradient(100% 75% at 50% 42%,#f7f4ee 0,#e7e1d6 55%,#c9c0b0 100%);--wc:#1d4a36;--sh:rgba(40,30,20,.42);--dust:#ffffff;--glow:rgba(255,255,255,.3);--fg:#1a1611" data-dark="1"><div class="pane"><div class="word anton" data-fit="0.92" data-cap="0.4">5 YEARS</div><div class="dust" data-n="26" data-s="0.7"></div><div class="floor"></div><div class="prod" data-ar="0.6370" data-m="enter" data-mw="0.5" data-mh="0.52" data-tilt="3"><img src="img/tumbler.webp" alt="MAGARI COFFEE のロゴ入りタンブラー（キッチンカーの頃の投稿より）" loading="lazy"></div><div class="tate min">計画を始めて、<br>5年。</div><div class="copy keep"><div class="catch">Tokyo → UK → Otaru</div><h2 class="min">高田馬場の曲がり角から、<br>イギリス、そして小樽へ。</h2><p>東京・高田馬場の曲がり角でキッチンカーのコーヒースタンドとして始まり、2024年からはイギリス・チェスターで2年間バリスタとして働いて、2026年4月に帰国しました。</p></div><div class="no"><b>03</b>/ 06</div></div></section><section id="s4" class="scene" data-name="TAKEOUT" style="--h:240;--bg:radial-gradient(90% 70% at 50% 45%,#2b3b5c 0,#18233b 52%,#080d18 100%);--wc:#f6cf3a;--sh:rgba(0,5,20,.7);--dust:#eef4ff;--glow:rgba(255,220,140,.16);--ks:rgba(255,236,170,.45)" data-under="0.72" data-underm="0.78"><div class="pane persp"><div class="word anton" data-fit="0.92" data-cap="0.4">TAKEOUT</div><div class="dust" data-n="10" data-s="0.5"></div><div class="card" data-ar="1.0000"><img src="img/latte-photo.webp" alt="ロゴ入りの紙カップのカフェラテ（キッチンカーの頃の投稿より）" loading="lazy"><em>カフェラテ</em></div><div class="card" data-ar="1.2836"><img src="img/beans.webp" alt="ロゴ入りのコーヒー豆の袋（キッチンカーの頃の投稿より）" loading="lazy"><em>コーヒー豆</em></div><div class="copy keep"><div class="catch">Specialty coffee</div><h2 class="min">テイクアウト専門の、<br>スペシャルティコーヒー。</h2><p>洋菓子の販売や、コーヒー豆のオンライン販売の声もいただいていて、少しずつ準備しています。</p></div><div class="no"><b>04</b>/ 06</div></div></section><section class="menu" id="menu" data-name="MENU" style="--mbg:#f4f1ea;--mac:#1d4a36"><div class="grid"><div class="tt min">メニュー<small>MENU</small></div><div><div class="catch">Takeout only</div><h2 class="min">スペシャルティコーヒーの、<br>テイクアウト専門店。</h2><ul><li class="np"><span>スペシャルティコーヒー</span><small>テイクアウト専門</small></li><li class="np"><span>アメリカーノ</span><small>Googleマップの口コミより</small></li><li class="np"><span>洋菓子</span><small>「もう少しお待ちください」</small></li><li class="np"><span>コーヒー豆のオンライン販売</span><small>「もう少しお待ちください」</small></li></ul><p class="src">※ インスタの投稿とGoogleマップより。メニューと値段は、お店の情報に合わせて入れます。</p></div><div class="ph"><img src="img/shop.webp" alt="緑の外観の MAGARI COFFEE（インスタの投稿より）" loading="lazy" id="menuimg" style="object-position:50% 50%"><em>緑の外観の MAGARI COFFEE（インスタの投稿より）</em></div></div></section><section class="visit" id="visit" data-name="VISIT"><div class="hero"><img src="img/shop.webp" alt="" loading="lazy" id="visimg" style="object-position:50% 50%"><div class="copy"><div class="catch">Visit us</div><h2 class="min">北海道に来たら、<br>小樽まで。</h2><p>駐車場はありません。</p></div><div class="word anton" data-fit="0.92" data-cap=".24">INAHO</div></div><div class="info"><div><dl><dt>住所</dt><dd>北海道小樽市稲穂2-13-7</dd><dt>営業時間</dt><dd>7:30〜15:00</dd><dt>お休み</dt><dd>月曜日<br>（変わることがあります。最新はインスタで）</dd><dt>お車</dt><dd>駐車場はありません</dd><dt>スタイル</dt><dd>テイクアウト専門</dd><dt>オープン</dt><dd>2026年12月3日</dd><dt>インスタ</dt><dd>@magari.coffee</dd></dl><div class="btns"><a class="btn" href="https://www.instagram.com/magari.coffee/">インスタを見る <b>→</b></a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=MAGARI%20COFFEE%20%E5%8C%97%E6%B5%B7%E9%81%93%E5%B0%8F%E6%A8%BD%E5%B8%82%E7%A8%B2%E7%A9%822-13-7">地図で道順</a></div></div><div class="side"><div class="rate">5.0<small>Googleマップ（口コミ55件）</small></div><h3>From Instagram</h3><q>小さいお店ですが、パワフルなお店にしていきます。<cite>オープンの投稿より</cite></q><q>北海道に来た際は、小樽まで足を延ばしてください！<cite>オープンの投稿より</cite></q></div></div></section>
+<footer><span class="anton">Thank you, MAGARI.</span>MAGARI COFFEE ／ OTARU · HOKKAIDO</footer>
+<div class="note">SAMPLE ／ 口コミ・マップサポート制作の見本です</div>
+<div class="dock"><a href="#menu">メニュー</a><a href="#visit">お店の場所</a></div>
+<script>
+(function(){
+var R=document.documentElement,vhUnit,Q=function(s,el){return [].slice.call((el||document).querySelectorAll(s))};
+function cl(v){return v<0?0:v>1?1:v}
+function setVh(){vhUnit=innerHeight/100;R.style.setProperty('--vh',vhUnit+'px')}
+setVh();
+var hd=document.getElementById('hd'),bar=document.getElementById('bar'),railEl=document.getElementById('rail'),railname=document.getElementById('railname');
+var rail=Q('#rail span'),scenes=Q('.scene'),menu=document.getElementById('menu'),visit=document.getElementById('visit');
+var menuimg=document.getElementById('menuimg'),visimg=document.getElementById('visimg');
+var names=scenes.map(function(s){return s.dataset.name});if(menu)names.push(menu.dataset.name||'MENU');if(visit)names.push(visit.dataset.name||'VISIT');
+
+/* giant words: fit to the width, never wider than the screen */
+function fitWord(el){var t=(+el.dataset.fit||.92)*(innerWidth>820?.9:1),w=el.parentNode.clientWidth;el.style.fontSize='100px';el.style.display='inline-block';el.style.left='auto';el.style.right='auto';var sw=el.getBoundingClientRect().width;el.style.display='';el.style.left='';el.style.right='';var fs=100*w*t/sw;var cap=innerHeight*(+el.dataset.cap||.40);el.style.fontSize=Math.min(fs,cap)+'px'}
+
+/* layout: place product / cards between the header+word and the text block */
+function layout(){
+  var vw=innerWidth,vh=innerHeight,mob=vw<=820,hdH=hd.offsetHeight;
+  Q('.word').forEach(fitWord);
+  scenes.forEach(function(s){
+    var pane=s.querySelector('.pane'),word=pane.querySelector('.word'),copy=pane.querySelector('.copy');
+    var wt=0,wh=0;
+    if(word&&!s.classList.contains('reveal')){wt=mob?Math.max(hdH+6,vh*(+word.dataset.top||11)/100):vh*(+word.dataset.dtop||12)/100;word.style.top=wt+'px';wh=word.offsetHeight}
+    if(word&&s.classList.contains('reveal')){wt=Math.max(hdH+10,vh*(mob?.2:.16));word.style.top=wt+'px'}
+    var cTop=copy?copy.offsetTop:vh*.9,cRight=copy?copy.offsetLeft+copy.offsetWidth:0;
+    var und=+s.dataset[mob?'underm':'under'];
+    var top=Math.max(hdH+8,wt+wh*(und||(mob?.5:.32)));
+    var tate=pane.querySelector('.tate');if(tate&&!mob){tate.style.fontSize='';tate.style.top=Math.max(vh*.14,wt+wh+24)+'px';for(var g=0;g<8&&tate.offsetTop+tate.offsetHeight>vh-50;g++){tate.style.fontSize=(parseFloat(getComputedStyle(tate).fontSize)*.9)+'px'}}
+    var bottom=mob?cTop-14:vh*.93;
+    var prod=pane.querySelector('.prod');
+    if(prod){
+      var ar=+prod.dataset.ar,mw=(+prod.dataset.mw||(mob?.68:.5))*vw,mh=(+prod.dataset.mh||(mob?.42:.66))*vh,grow=1.08;
+      var avail=(bottom-top)/grow,h=Math.min(avail,mh),w=h*ar;if(w>mw){w=mw;h=w/ar}
+      var x=(vw-w)/2+(+prod.dataset.ox||0)*vw,y=top+(avail*grow-h)*(+prod.dataset.vy||.5);
+      if(!mob&&copy&&x<cRight+16&&y+h*grow>cTop){var rb=vw*.86;if(tate&&tate.offsetWidth)rb=Math.min(rb,tate.offsetLeft-24);var nx=cRight+64,Wr=rb-nx;if(w>Wr){w=Wr;h=w/ar}x=nx+(Wr-w)/2;y=top+(avail*grow-h)*(+prod.dataset.vy||.5)}
+      prod.style.width=w+'px';prod._x=x;prod._y=y;prod._h=h;
+      var fl=pane.querySelector('.floor');if(fl){fl.style.width=w*.8+'px';fl.style.left=(x+w*.1)+'px';fl.style.top=(y+h*.93-30)+'px'}
+    }
+    var cards=Q('.card',pane);
+    if(cards.length){
+      var L=mob?vw*.06:vw*.4,Rr=mob?vw*.94:vw*.9,W=Rr-L,top2=Math.max(hdH+10,wt+wh*(und||.45)),bot2=mob?cTop-18:vh*.88,H=bot2-top2;
+      if(cards.length===1){var c=cards[0],a=+c.dataset.ar,hh=H*.94,ww=hh*a;if(ww>W*.9){ww=W*.9;hh=ww/a}c.style.width=ww+'px';c.style.height=hh+'px';c._x=L+(W-ww)/2;c._y=top2+(H-hh)/2}
+      else{var c1=cards[0],c2=cards[1],a1=+c1.dataset.ar,a2=+c2.dataset.ar;
+        var h1=H*(mob?.74:.86),w1=h1*a1;if(w1>W*.7){w1=W*.7;h1=w1/a1}
+        var h2=H*(mob?.5:.56),w2=h2*a2;if(w2>W*.52){w2=W*.52;h2=w2/a2}
+        c1.style.width=w1+'px';c1.style.height=h1+'px';c1._x=L+W*.02;c1._y=top2;
+        c2.style.width=w2+'px';c2.style.height=h2+'px';c2._x=Rr-w2;c2._y=bot2-h2}
+    }
+  });
+}
+layout();
+if(document.fonts)document.fonts.ready.then(layout);
+addEventListener('load',layout);
+var lastW=innerWidth;addEventListener('resize',function(){if(innerWidth!==lastW||Math.abs(innerHeight-vhUnit*100)>140){lastW=innerWidth;setVh();layout()}});
+
+/* dust (flour, sugar, sawdust, steam ...) */
+var dust=[];Q('.dust').forEach(function(d){var n=+d.dataset.n,s=+d.dataset.s;for(var i=0;i<n;i++){var e=document.createElement('i'),z=Math.random(),sz=(2+z*z*9)*s;e.style.cssText='width:'+sz+'px;height:'+sz+'px;left:'+(Math.random()*100)+'%;top:'+(Math.random()*100)+'%;opacity:'+(.25+z*.6)+';filter:blur('+(z>.75?2.5:z<.2?1:0)+'px)';d.appendChild(e);dust.push({el:e,z:z,sc:d.closest('.scene'),ph:Math.random()*6.28})}});
+
+/* ring */
+var rings=Q('.ring').map(function(r){var s=r.closest('.scene');return{el:r,sc:s,items:[].slice.call(r.children),cap:s.querySelector('.cap'),ix:s.querySelector('.ix'),caps:JSON.parse(r.dataset.caps||'[]'),cur:-1}});
+
+function frame(){
+  var vh=innerHeight,vw=innerWidth,y=scrollY,t=performance.now()/1000,active=0,under=0,mob=vw<=820;
+  scenes.forEach(function(s,k){
+    var r=s.getBoundingClientRect(),H=r.height,last=k===scenes.length-1;
+    var own=Math.max(1,H-2*vh);
+    var p=cl(-r.top/own),e=cl(1-r.top/vh),c=last?0:cl((-r.top-own)/vh);
+    if(last&&menu){var mt=menu.getBoundingClientRect().top;c=cl(mt<vh?1-mt/vh:0)}
+    s.style.setProperty('--p',p.toFixed(4));s.style.setProperty('--e',e.toFixed(4));s.style.setProperty('--c',c.toFixed(4));
+    s._p=p;if(r.top<=vh*.5)active=k;if(r.top<=60)under=k;
+    if(r.bottom<-10||r.top>vh+10)return;
+    var amp=(mob?3:4)*vw/100,word=s.querySelector('.word');
+    if(word){var mv=s.dataset.wm||'slide';word.style.transform=mv==='none'?'':'translate3d('+((.5-p)*2*amp*(k%2?-1:1))+'px,0,0)'}
+    Q('.fl',s).forEach(function(f){f.style.transform='translate3d(0,'+(p*(+f.dataset.d)*vh/100)+'px,0)'});
+    var prod=s.querySelector('.prod');
+    if(prod&&prod._x!=null){var m=prod.dataset.m||'rise',tilt=+(prod.dataset.tilt||(m==='rise'?-3:4)),ty,sc,ro;
+      if(m==='rise'){ty=-p*.035*vh;sc=1+p*.08;ro=tilt-p*7}else if(m==='lift'){ty=(1-e)*.12*vh-p*.05*vh;sc=.96+p*.08;ro=tilt}else{ty=(1-e)*.18*vh;sc=.94+p*.12;ro=tilt-p*6}
+      prod.style.transform='translate3d('+prod._x+'px,'+(prod._y+ty)+'px,0) scale('+sc+') rotate('+ro+'deg)'}
+    var cards=Q('.card',s);
+    if(cards.length===1){var c0=cards[0];c0.style.transform='translate3d('+c0._x+'px,'+(c0._y+(1-e)*.2*vh)+'px,0) rotateY('+(-16+p*26)+'deg) rotateX(6deg) rotateZ('+(-3+p*3)+'deg)'}
+    else if(cards.length>1){var a=cards[0],b=cards[1];
+      a.style.transform='translate3d('+a._x+'px,'+(a._y+(1-e)*.24*vh)+'px,0) rotateY('+(-22+p*36)+'deg) rotateX(8deg) rotateZ(-5deg)';
+      b.style.transform='translate3d('+b._x+'px,'+(b._y+(1-e)*.4*vh-p*.06*vh)+'px,0) rotateY('+(16-p*28)+'deg) rotateZ(6deg)'}
+    if(s.classList.contains('reveal'))s.style.setProperty('--k',cl(p/.55).toFixed(4));
+  });
+  dust.forEach(function(d){var p=d.sc._p||0;d.el.style.transform='translate3d('+(Math.sin(t*.6+d.ph)*8*d.z)+'px,'+(-p*vh*(.1+d.z*.6)+Math.cos(t*.5+d.ph)*6)+'px,0)'});
+  rings.forEach(function(g){
+    if(g.mw==null||g.vw!==vw){g.vw=vw;g.mw=Math.max.apply(null,g.items.map(function(it){return it.offsetWidth}))}
+    var p4=g.sc._p||0,rad=mob?Math.max(vw*.18,Math.min(vw*.40,vh*.24,vw/2-g.mw*.46-6)):Math.min(vh*.36,vw*.26),rot=-p4*300,n=g.items.length,front=0,best=-9;
+    g.items.forEach(function(it,i){
+      var a=(i/n*360+rot)*Math.PI/180,x=Math.sin(a)*rad*(mob?1:1.55),yy=-Math.cos(a)*rad*(mob?.5:.36),depth=(1-Math.cos(a))/2,sc=mob?(.5+depth*.75):(.55+depth*.65);
+      it.style.transform='translate3d(calc(-50% + '+x+'px),calc(-50% + '+yy+'px),0) scale('+sc+') rotate('+(Math.sin(a)*10)+'deg)';
+      it.style.zIndex=Math.round(depth*100);it.style.opacity=(.62+depth*.38).toFixed(2);if(depth>best){best=depth;front=i}});
+    if(front!==g.cur){var first=g.cur<0;g.cur=front;if(g.cap){if(first){g.cap.textContent=g.caps[front]||''}else{g.cap.classList.add('swap');setTimeout(function(){g.cap.textContent=g.caps[g.cur]||'';g.cap.classList.remove('swap')},200)}}if(g.ix)g.ix.textContent=('0'+(front+1)).slice(-2)}
+  });
+  var mr=menu?menu.getBoundingClientRect():{top:9e9,bottom:9e9,height:0},vr=visit?visit.getBoundingClientRect():{top:9e9};
+  if(mr.top<vh*.5)active=scenes.length;if(vr.top<vh*.5)active=scenes.length+(menu?1:0);
+  if(menuimg)menuimg.style.transform='translate3d(0,'+(cl(1-(mr.top+mr.height*.3)/vh)*-60)+'px,0)';
+  if(visimg)visimg.style.transform='translate3d(0,'+(Math.min(0,vr.top)*-.25)+'px,0) scale(1.05)';
+  rail.forEach(function(r,i){r.classList.toggle('on',i===active)});railname.textContent=names[active]||'';
+  /* header colour follows the section under it */
+  var dark=false,solid=false;
+  if(mr.top<60&&mr.bottom>60){dark=true;solid=true}else if(vr.top<60){solid=true}else{dark=!!scenes[under].dataset.dark}
+  hd.classList.toggle('dark',dark);hd.classList.toggle('solid',solid);railEl.classList.toggle('dark',dark);
+  bar.style.width=(y/(R.scrollHeight-vh)*100)+'%';
+}
+function loop(){frame();requestAnimationFrame(loop)}
+requestAnimationFrame(loop);
+})();
+
+
+
+</script>
+</body>
+</html>
