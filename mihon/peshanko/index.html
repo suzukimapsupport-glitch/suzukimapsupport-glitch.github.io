@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ぺしゃんこ堂｜スマッシュバーガー</title>
+<meta name="description" content="鉄板でぺしゃんこに焼く、スマッシュバーガーの店。（制作見本・架空の店舗）">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hd">
+  <a class="logo" href="#top" aria-label="ぺしゃんこ堂 トップへ"><b>ぺしゃんこ堂</b><small>SMASH BURGER</small></a>
+  <nav class="nav" aria-label="メニュー"><a href="#menu">バーガー</a><a href="#course">サイド</a><a href="#gallery">お店</a></nav>
+  <a class="btn" href="#reserve" aria-label="予約する">予約</a>
+</header>
+
+<main id="top">
+  <div class="stage" aria-hidden="true">
+    <div class="word"><span>SMASH</span><span>FIRE</span><span>MELT</span><span>READY</span><span>BURN</span></div>
+    <div class="media">
+      <video class="v" src="assets/v/s1_smash.mp4" muted playsinline preload="auto"></video>
+      <video class="v" src="assets/v/s2_fire.mp4" muted playsinline preload="auto"></video>
+      <video class="v" src="assets/v/s3_cheese.mp4" muted playsinline preload="auto"></video>
+      <video class="v" src="assets/v/s4_macro.mp4" muted playsinline preload="auto"></video>
+      <video class="v" src="assets/v/s5_reveal.mp4" muted playsinline preload="auto"></video>
+    </div>
+    <canvas class="sparks"></canvas>
+  </div>
+
+  <div class="copy" aria-live="polite">
+    <h1 class="hl"><em>01 — SMASH</em><span>まず、</span><span>つぶす。</span></h1>
+    <h2 class="hl"><em>02 — FIRE</em><span>火力は、</span><span>強め。</span></h2>
+    <h2 class="hl"><em>03 — CHEESE</em><span>チーズは、</span><span>どばっ。</span></h2>
+    <h2 class="hl"><em>04 — READY</em><span>お待たせ</span><span>しました。</span></h2>
+    <h2 class="hl big"><em>05 — ぺしゃんこ堂</em><span>燃えて</span><span>ますが、</span><span>仕様です。</span>
+      <small>スマッシュバーガー ¥1,380〜　11:00 — 21:00　水曜休み</small></h2>
+  </div>
+
+  <p class="note">※このサイトは制作見本です（架空の店舗）</p>
+
+  <section id="s1" class="sec"></section>
+  <section id="s2" class="sec"></section>
+  <section id="s3" class="sec"></section>
+  <section id="s4" class="sec"></section>
+  <section id="s5" class="sec"></section>
+</main>
+<div class="more" id="more">
+  <div class="mq" aria-hidden="true">
+    <div class="tape ta"><div class="tr"><div class="it"><span>SMASH!</span><b>★</b><span class="j">ぺしゃんこ</span><b>★</b><span>230℃ IRON</span><b>★</b><span class="j">毎朝ひく牛100%</span><b>★</b><span>NO FROZEN</span><b>★</b></div><div class="it"><span>SMASH!</span><b>★</b><span class="j">ぺしゃんこ</span><b>★</b><span>230℃ IRON</span><b>★</b><span class="j">毎朝ひく牛100%</span><b>★</b><span>NO FROZEN</span><b>★</b></div></div></div>
+    <div class="tape tb"><div class="tr"><div class="it"><span>焼きたて</span><i>/</i><span>カリカリのふち</span><i>/</i><span>チーズどばっ</span><i>/</i><span>11:00 — 21:00</span><i>/</i><span>水曜休み</span><i>/</i></div><div class="it"><span>焼きたて</span><i>/</i><span>カリカリのふち</span><i>/</i><span>チーズどばっ</span><i>/</i><span>11:00 — 21:00</span><i>/</i><span>水曜休み</span><i>/</i></div></div></div>
+  </div>
+
+  <section id="menu" class="blk">
+    <header class="sh"><p class="kick">01 — MENU</p><h2><span class="en">BURGERS</span><span class="ja">ぺしゃんこの、ぜんぶ。</span></h2></header>
+    <div class="order">
+      <ol class="list">
+        <li class="row on" data-k="0"><span class="no">01</span><div class="nm"><strong>ぺしゃんこ</strong><small>まずはこれ。シングル・チーズ・玉ねぎ</small></div><span class="pr">1,380</span></li>
+        <li class="row" data-k="1"><span class="no">02</span><div class="nm"><strong>ダブルぺしゃんこ</strong><small>パティ2枚。ふちのカリカリも2倍</small></div><span class="pr">1,780</span></li>
+        <li class="row" data-k="2"><span class="no">03</span><div class="nm"><strong>チーズどばっ</strong><small>とろけるチェダーを、上からどばっ</small></div><span class="pr">1,680</span></li>
+        <li class="row" data-k="3"><span class="no">04</span><div class="nm"><strong>燃えるハラペーニョ</strong><small>辛いの好きな人へ。ピリッと強め</small></div><span class="pr">1,580</span></li>
+        <li class="row" data-k="4"><span class="no">05</span><div class="nm"><strong>カリカリチキン</strong><small>牛じゃない日に。ザクザクのむね肉</small></div><span class="pr">1,480</span></li>
+      </ol>
+      <div class="show"><div class="ph"><img src="assets/p/m1.jpg" alt="ぺしゃんこ"></div><span class="nmx">ぺしゃんこ</span><span class="hot">焼き上がり 約7分</span></div>
+      <div class="ticket">
+        <div class="tk-h"><b>ぺしゃんこ堂</b><span>ORDER No.027</span></div>
+        <ul class="tk-l"><li><span>ぺしゃんこ</span><em>¥1,380</em></li></ul>
+        <div class="tk-t"><span>ごうけい</span><b id="tot">¥1,380</b></div>
+        <div class="stamp">焼きます!</div>
+        <p class="tk-f">押すと、伝票にのります</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="course" class="blk">
+    <header class="sh row2"><div><p class="kick">02 — SIDES &amp; SHAKES</p><h2><span class="en">ON THE SIDE</span><span class="ja">いっしょに、どうぞ。</span></h2></div>
+      <div class="nav2"><button id="cprev" aria-label="前へ">←</button><span class="cnt"><b>01</b>/05</span><button id="cnext" aria-label="次へ">→</button></div></header>
+    <div class="vp"><div class="track">
+      <article class="cd"><div class="im"><img src="assets/p/c1.jpg" alt="チーズポテト"><span class="stk">人気</span></div><h3>チーズポテト</h3><p class="d">揚げたてに、削りたてのチーズ。</p><p class="p"><small>¥</small>580</p></article>
+      <article class="cd"><div class="im"><img src="assets/p/c2.jpg" alt="ポテト"></div><h3>ふつうのポテト</h3><p class="d">太め。塩だけ。これでいい。</p><p class="p"><small>¥</small>380</p></article>
+      <article class="cd"><div class="im"><img src="assets/p/c3.jpg" alt="チョコシェイク"><span class="stk y">冬も</span></div><h3>チョコシェイク</h3><p class="d">こってり。ストロー2本つき。</p><p class="p"><small>¥</small>680</p></article>
+      <article class="cd"><div class="im"><img src="assets/p/c4.jpg" alt="パーティーボックス"></div><h3>みんなでボックス</h3><p class="d">バーガー5つ。前の日までに予約。</p><p class="p"><small>¥</small>6,800</p></article>
+      <article class="cd"><div class="im"><img src="assets/p/c5.jpg" alt="食べくらべ"><span class="stk">はじめて</span></div><h3>食べくらべ3つ</h3><p class="d">ミニサイズで3種類。迷う人へ。</p><p class="p"><small>¥</small>1,980</p></article>
+    </div></div>
+  </section>
+
+  <section id="gallery" class="blk">
+    <header class="sh row2"><div><p class="kick">03 — IN THE SHOP</p><h2><span class="en">HOT IRON</span><span class="ja">鉄板の前は、いつも満員。</span></h2></div><p class="lead r">カウンター8席・テーブル12席<br>ベビーカーもそのまま入れます</p></header>
+    <div class="gg">
+      <figure class="w2"><img src="assets/p/g1.jpg" alt="鉄板でつぶす"><figcaption>つぶす</figcaption></figure>
+      <figure class="h2"><img src="assets/p/g2.jpg" alt="鉄板の湯気"><figcaption>じゅっ</figcaption></figure>
+      <figure><img src="assets/p/g8.jpg" alt="火"><figcaption>火</figcaption></figure>
+      <figure><img src="assets/p/g3.jpg" alt="切る"><figcaption>切る</figcaption></figure>
+      <figure><img src="assets/p/g6.jpg" alt="手で持つ"><figcaption>持つ</figcaption></figure>
+      <figure><img src="assets/p/g4.jpg" alt="シェイクのネオン"><figcaption>ネオン</figcaption></figure>
+      <figure class="w2"><img src="assets/p/g5.jpg" alt="店内の灯り"><figcaption>店内</figcaption></figure>
+      <figure class="w2"><img src="assets/p/g7.jpg" alt="バーガー"><figcaption>どーん</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="reserve" class="blk">
+    <div class="rv">
+      <div class="rl"><div class="ph"><img src="assets/p/m3.jpg" alt="チーズどばっ"><span class="badge"><b>7</b>分で<br>焼けます</span></div>
+        <div class="rt"><p class="kick">04 — TAKEOUT</p><h2>並ばずに、<br><em>焼きたて</em>を。</h2><p class="lead">時間を選んでおけば、<br>ちょうど焼き上がりで渡せます。</p></div></div>
+      <div class="panel">
+        <div class="ph-h"><b>テイクアウト予約</b><span>STEP 1 → 4</span></div>
+        <p class="pl"><i>1</i>受け取る日</p><div id="days" class="chips days"></div>
+        <p class="pl"><i>2</i>時間</p><div id="slots" class="chips"><button>11:30</button><button disabled>12:00<small>いっぱい</small></button><button>12:30</button><button>13:00</button><button>18:00</button><button>19:00</button></div>
+        <div class="two">
+          <div><p class="pl"><i>3</i>個数</p><div id="ppl" class="chips"><button class="on">1個</button><button>2個</button><button>3個</button><button>4個</button></div></div>
+          <div><p class="pl"><i>4</i>受け取り</p><div id="seat" class="chips"><button class="on">お店で</button><button>車まで</button></div></div>
+        </div>
+        <div class="sum"><span>受け取り</span><b id="rsum">—</b></div>
+        <button id="rbtn" class="go">この内容で予約する <i>→</i></button>
+        <p class="ps">※制作見本のため、実際の予約はできません</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="ft">
+    <div class="big"><span class="ja">ぺしゃんこ堂</span><span class="en">SMASH BURGER</span></div>
+    <div class="cols">
+      <dl><dt>営業</dt><dd>11:00 — 21:00（L.O. 20:30）</dd><dt>休み</dt><dd>水曜日</dd></dl>
+      <dl><dt>席</dt><dd>カウンター8・テーブル12</dd><dt>持ち帰り</dt><dd>できます（予約で待ち時間なし）</dd></dl>
+      <dl><dt>メニュー</dt><dd><a href="#menu">バーガー</a>　<a href="#course">サイド</a>　<a href="#reserve">テイクアウト</a></dd></dl>
+    </div>
+    <p class="cp">※このサイトは制作見本です（架空の店舗）　© PESHANKO-DO</p>
+  </footer>
+</div>
+<link rel="stylesheet" href="css/more.css">
+<script src="js/more.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
