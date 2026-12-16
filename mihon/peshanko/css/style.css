@@ -1,0 +1,29 @@
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#f6efe6;--ember:#ff5a1f}
+html,body{background:#000;color:var(--ink);font-family:"Zen Kaku Gothic New",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+
+.hd{position:fixed;inset:0 0 auto 0;height:110px;padding:0 64px;display:flex;align-items:center;justify-content:space-between;z-index:10}
+.logo{line-height:1}
+.logo b{display:block;font-family:"Dela Gothic One",sans-serif;font-weight:400;font-size:24px;letter-spacing:.04em}
+.logo small{display:block;margin-top:7px;font-family:"Anton",sans-serif;font-size:12px;letter-spacing:.42em;color:var(--ember)}
+.btn{width:76px;height:76px;display:grid;place-items:center;background:var(--ember);color:#160702;font-family:"Dela Gothic One",sans-serif;font-size:20px;letter-spacing:.08em;transition:background .2s,color .2s,transform .2s}
+.btn:hover,.btn.hover{background:var(--ink);color:#160702;transform:scale(1.06)}
+
+.stage{position:fixed;inset:0;overflow:hidden;background:#000}
+.media{position:absolute;inset:0;mix-blend-mode:screen}
+.v{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;will-change:opacity,transform}
+/* giant word behind the subject: the clips sit on pure black and are screen-blended, so the word shows only in the dark */
+.word{position:absolute;inset:0}
+.word span{position:absolute;right:-10px;top:50%;font-family:"Anton",sans-serif;font-size:470px;line-height:1;letter-spacing:-.01em;color:#2b0d04;opacity:0;transform:translateY(-52%);white-space:nowrap;will-change:opacity,transform}
+.sparks{position:absolute;inset:0;width:100%;height:100%;mix-blend-mode:screen;pointer-events:none}
+
+.copy{position:fixed;left:64px;top:214px;z-index:5;pointer-events:none}
+.hl{position:absolute;left:0;top:0;white-space:nowrap;font-family:"Dela Gothic One",sans-serif;font-weight:400;font-size:132px;line-height:1.1;letter-spacing:-.01em;font-feature-settings:"palt";color:var(--ink);text-shadow:0 6px 40px rgba(0,0,0,.6)}
+.hl.big{font-size:118px;top:-40px}
+.hl em{display:block;margin:0 0 26px 6px;font-style:normal;font-family:"Anton",sans-serif;font-size:22px;letter-spacing:.34em;color:var(--ember);opacity:0}
+.hl span{display:block;opacity:0;will-change:transform,opacity}
+.hl small{display:block;margin:34px 0 0 6px;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:700;font-size:22px;line-height:1.6;letter-spacing:.08em;color:rgba(246,239,230,.86);opacity:0}
+
+.note{position:fixed;left:68px;bottom:44px;z-index:5;font-size:14px;font-weight:500;letter-spacing:.06em;color:rgba(246,239,230,.62)}
+.sec{height:100vh}
