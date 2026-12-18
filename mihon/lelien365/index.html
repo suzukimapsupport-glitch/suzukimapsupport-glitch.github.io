@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>LeLien365（ルリアン365）｜千里山駅すぐの小さなパティスリー【制作見本】</title>
+<meta name="description" content="暮らしに甘いご縁を。阪急千里山駅すぐの小さなパティスリー、LeLien365（ルリアン365）。2026年12月15日オープン。（制作見本）">
+<!--
+  制作見本（口コミ・マップサポート）。事実はお店のインスタ @lelien_365 とGoogleマップだけ（12/19確認）：
+  プロフィール：暮らしに甘いご縁を・千里山駅すぐの小さなパティスリー・ルリアンはフランス語で『ご縁』
+  Dg8m28PSutw（12/14 グランドオープン告知）：12月15日 11:00 グランドオープン・「大切な人との特別な日にも、何気ない日常のひとときにも」・「ひとつひとつ心を込めてお作りしてまいります」→ 写真のフルーツのケーキを切り抜き（fruit.webp）。ヒーロー・02・12.15で使用
+  Dgzy6TjS0p_（12/11）：オープンまであと4日・クリスマスケーキ 数量限定・ご予約をお受けする予定 → 写真のチョコレートのクリスマスケーキ（choco.webp）。12.11で使用
+  DguvBwjMeud（12/9）：オープン日 12月15日(火)・「たくさんの方々に支えて頂き」→ 写真のいちごとサンタのクリスマスケーキ（noel.webp）。03 クリスマスで使用
+  DfwFM1VEnfl（11/14 スタッフ募集）：阪急千里山駅前・「新しいお店で、新しい仲間とともに」→ 写真のいちごのショートケーキを切り抜き（short.webp）。01で使用
+  DfQ6VoKy-F7（11/2）：閉店された店舗を引き継ぎ新たなお店に・住所 〒565-0851 大阪府吹田市千里山西5丁目1-3 → お店のロゴ（logo.webp、色だけクリーム色に変えた）
+  営業時間・定休日・値段・メニュー名・電話は出ていないので書いていない。ケーキの呼び方は写真に写っている見た目だけ。
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,600&family=Shippori+Mincho+B1:wght@600;800&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cocoa:#24130d; --cocoa2:#3a2016; --rasp:#b3223c; --pista:#4d6a33; --butter:#efbd45; --cream:#f6e7d3; --plum:#3a1426; --fir:#173a2c;
+  --lat:'Cormorant Garamond',serif; --min:'Shippori Mincho B1',serif; --goth:'Zen Kaku Gothic New',sans-serif;
+  --pad:clamp(18px,4vw,64px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--cocoa);color:var(--cream);font-family:var(--goth);font-weight:500;line-height:1.85;overflow-x:hidden;font-variant-numeric:lining-nums}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+.stage{position:sticky;top:0;height:100vh;overflow:hidden}
+
+/* bar */
+.bar{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;gap:16px;padding:16px var(--pad);transition:background .4s}
+.bar.on{background:rgba(36,19,13,.78);backdrop-filter:blur(10px)}
+.logo{font-family:var(--lat);font-weight:700;font-size:26px;letter-spacing:.01em;line-height:1}
+.logo i{font-style:italic;font-weight:600}
+.mihon{font-size:11px;font-weight:700;background:var(--butter);color:var(--cocoa);padding:3px 9px;letter-spacing:.12em;line-height:1.6}
+.bar nav{margin-left:auto;display:flex;gap:28px;font-family:var(--min);font-weight:800;font-size:14px;letter-spacing:.14em}
+.bar nav a{opacity:.85}.bar nav a:hover{opacity:1}
+
+/* buttons：太い・角ばった・押すと沈む */
+.btn{display:inline-flex;align-items:center;gap:.7em;font-family:var(--min);font-weight:800;font-size:16px;letter-spacing:.1em;padding:16px 28px;background:var(--cream);color:var(--cocoa);box-shadow:6px 6px 0 var(--rasp);transition:transform .12s,box-shadow .12s}
+.btn:hover,.btn:active{transform:translate(3px,3px);box-shadow:3px 3px 0 var(--rasp)}
+.btn.b2{background:var(--butter);box-shadow:6px 6px 0 var(--cocoa)}
+.btn.b2:hover{box-shadow:3px 3px 0 var(--cocoa)}
+
+/* ===== 1 HERO：ケーキがのぼって 365 がかぞえる ===== */
+.hero{position:relative;height:230vh}
+.hbg{position:absolute;inset:0;background:radial-gradient(120% 90% at 50% 100%,#5a2a1c 0%,var(--cocoa) 60%)}
+.hbg2{position:absolute;inset:0;background:radial-gradient(120% 90% at 50% 100%,#e0475e 0%,var(--rasp) 55%,#7d1328 100%);opacity:0}
+.hword{position:absolute;left:0;right:0;top:12vh;text-align:center;font-family:var(--lat);font-style:italic;font-weight:600;font-size:clamp(120px,25vw,420px);line-height:.82;letter-spacing:-.02em;color:#f3d9bd;white-space:nowrap;will-change:transform,opacity}
+.hnum{position:absolute;left:0;right:0;top:7vh;text-align:center;font-family:var(--lat);font-weight:700;font-size:clamp(170px,25vw,440px);line-height:.8;letter-spacing:-.04em;color:#ffd4d6;opacity:0;font-variant-numeric:lining-nums tabular-nums;white-space:nowrap}
+.hcake{position:absolute;left:50%;top:42vh;width:min(40vw,700px);transform:translate(-50%,0);filter:drop-shadow(0 50px 50px rgba(10,2,0,.6));will-change:transform}
+.hshade{position:absolute;left:0;right:0;bottom:0;height:34vh;background:linear-gradient(0deg,rgba(20,8,5,.85),rgba(20,8,5,0));z-index:4;pointer-events:none}
+.hcopy{position:absolute;left:var(--pad);bottom:6vh;z-index:5;max-width:640px}
+.hcopy small{display:block;font-family:var(--min);font-weight:800;font-size:15px;letter-spacing:.26em;color:var(--butter);margin-bottom:8px}
+.hcopy h1{font-family:var(--min);font-weight:800;font-size:clamp(34px,3.6vw,58px);line-height:1.25;letter-spacing:.06em}
+.hside{position:absolute;right:var(--pad);bottom:6vh;z-index:5;text-align:right;font-size:14px;letter-spacing:.06em;line-height:1.8}
+.hside b{display:block;font-family:var(--lat);font-weight:700;font-size:54px;line-height:1;letter-spacing:0}
+.hside b em{font-family:var(--min);font-style:normal;font-size:20px;font-weight:800;margin-left:6px;letter-spacing:.1em}
+.hint{position:absolute;left:50%;bottom:3vh;transform:translateX(-50%);font-size:12px;letter-spacing:.3em;opacity:.6}
+
+/* ===== 2 le lien ＝ ご縁 ===== */
+.lien{position:relative;height:220vh;background:var(--rasp)}
+.lien .stage{display:flex;align-items:center;justify-content:center}
+.lw{position:absolute;top:50%;font-family:var(--lat);font-style:italic;font-weight:600;font-size:clamp(130px,24vw,400px);line-height:1;color:#ffd9d4;transform:translateY(-58%);white-space:nowrap;will-change:transform}
+.lw.l1{right:50%}.lw.l2{left:50%}
+.goen{position:relative;z-index:2;text-align:center;font-family:var(--min);font-weight:800;color:var(--cream);opacity:0;will-change:transform,opacity}
+.goen b{display:block;font-size:clamp(110px,15vw,240px);line-height:1;letter-spacing:.08em;color:#fff3e4;text-shadow:0 20px 60px rgba(80,0,20,.45)}
+.goen span{display:block;font-size:clamp(16px,1.4vw,21px);letter-spacing:.2em;margin-top:18px}
+.lquote{position:absolute;left:var(--pad);right:var(--pad);bottom:7vh;display:flex;justify-content:space-between;align-items:flex-end;gap:30px;opacity:0}
+.lquote p{font-family:var(--min);font-weight:800;font-size:clamp(20px,1.9vw,30px);line-height:1.6;letter-spacing:.06em;max-width:640px}
+.lquote small{font-size:13px;letter-spacing:.08em;opacity:.85;text-align:right}
+
+/* ===== 3 どんな日にも（番号つき切りかえ） ===== */
+.days{position:relative;height:480vh}
+.dbg{position:absolute;inset:0;background:var(--pista);transition:background .7s}
+.dphoto{position:absolute;top:0;bottom:0;right:0;left:36%;background:url(noel.webp) 60% 55%/cover no-repeat;opacity:0;transform:scale(1.06);transition:opacity .8s,transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.dphoto:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#173a2c 0%,rgba(23,58,44,.55) 22%,rgba(23,58,44,0) 45%)}
+.days.ph .dphoto{opacity:1;transform:scale(1)}
+.dno{position:absolute;right:-1vw;top:50%;transform:translateY(-52%);font-family:var(--lat);font-weight:700;font-size:clamp(260px,46vw,780px);line-height:.8;letter-spacing:-.05em;color:rgba(255,255,255,.1);transition:color .7s}
+.dcake{position:absolute;filter:drop-shadow(0 45px 45px rgba(0,0,0,.42));will-change:transform,opacity;transition:opacity .6s}
+.dcake.c1{right:0;top:50%;width:min(46vw,640px);margin-top:calc(min(46vw,640px) * -.38)}
+.dcake.c2{right:6vw;top:50%;width:min(52vw,820px);margin-top:calc(min(52vw,820px) * -.39)}
+.dtext{position:absolute;left:var(--pad);top:50%;transform:translateY(-50%);max-width:520px;z-index:3;transition:color .6s}
+.dtext .no{font-family:var(--lat);font-weight:700;font-size:28px;letter-spacing:.06em}
+.dtext h2{font-family:var(--min);font-weight:800;font-size:clamp(46px,5.6vw,92px);line-height:1.12;letter-spacing:.04em;margin:8px 0 20px}
+.dtext p{font-family:var(--min);font-weight:600;font-size:clamp(17px,1.35vw,21px);line-height:1.9;letter-spacing:.05em}
+.dtext small{display:block;font-family:var(--goth);font-size:13px;margin-top:12px;opacity:.85;letter-spacing:.05em}
+.drail{position:absolute;left:var(--pad);bottom:6vh;display:flex;gap:30px;z-index:3;font-family:var(--lat);font-weight:700;font-size:22px;transition:color .6s}
+.drail div{opacity:.35;transition:opacity .3s}
+.drail div.on{opacity:1}
+.drail div span{font-family:var(--min);font-size:14px;font-weight:800;margin-left:8px;letter-spacing:.1em}
+.dsrc{position:absolute;right:var(--pad);bottom:6vh;font-size:11px;letter-spacing:.08em;opacity:.75;z-index:3}
+
+/* ===== 4 遊び：365日 ===== */
+.play{position:relative;min-height:100vh;padding:120px var(--pad) 90px;transition:background .6s,color .6s;background:var(--plum);overflow:hidden}
+.play .pin{display:grid;grid-template-columns:1.05fr .95fr;gap:4vw;align-items:center;max-width:1400px;margin:0 auto}
+.play h2{font-family:var(--min);font-weight:800;font-size:clamp(36px,4.4vw,70px);line-height:1.2;letter-spacing:.05em}
+.play .lead{font-size:15px;margin:12px 0 0;opacity:.9}
+.date{display:flex;align-items:flex-end;gap:18px;margin:26px 0 0;font-family:var(--lat);font-weight:700;line-height:.8;font-variant-numeric:lining-nums tabular-nums}
+.date b{font-size:clamp(130px,15vw,250px);letter-spacing:-.04em}
+.date em{font-style:normal;font-family:var(--min);font-weight:800;font-size:clamp(20px,2vw,30px);padding-bottom:.6em;letter-spacing:.1em}
+.what{font-family:var(--min);font-weight:800;font-size:clamp(28px,3vw,48px);line-height:1.25;letter-spacing:.05em;margin-top:22px;min-height:2.5em}
+.whatp{font-family:var(--min);font-weight:600;font-size:17px;margin-top:8px;letter-spacing:.04em;min-height:3.6em}
+.dial{position:relative;margin-top:30px}
+.dial input{-webkit-appearance:none;appearance:none;width:100%;height:120px;background:transparent;cursor:grab;touch-action:pan-y}
+.dial input::-webkit-slider-runnable-track{height:16px;background:var(--fg,#f6e7d3);border-radius:0}
+.dial input::-moz-range-track{height:16px;background:var(--fg,#f6e7d3)}
+.dial input::-webkit-slider-thumb{-webkit-appearance:none;width:130px;height:110px;margin-top:-50px;background:url(fruit.webp) center/contain no-repeat;border:0;filter:drop-shadow(0 12px 14px rgba(0,0,0,.45))}
+.dial input::-moz-range-thumb{width:130px;height:110px;background:url(fruit.webp) center/contain no-repeat;border:0}
+.months{display:flex;justify-content:space-between;font-family:var(--lat);font-weight:700;font-size:20px;margin-top:4px}
+.months button{all:unset;cursor:pointer;opacity:.55;padding:2px 4px}
+.months button.on{opacity:1}
+.jump{display:flex;gap:22px;flex-wrap:wrap;margin-top:30px;font-family:var(--min);font-weight:800;font-size:18px;letter-spacing:.06em}
+.jump button{all:unset;cursor:pointer;border-bottom:4px solid currentColor;padding-bottom:2px}
+.mine{margin-top:22px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-family:var(--min);font-weight:800;font-size:17px}
+.mine select{font:inherit;font-family:var(--lat);font-weight:700;font-size:24px;background:rgba(0,0,0,.18);color:inherit;border:0;padding:4px 10px;cursor:pointer}
+.mine select option{color:#222}
+.count{font-family:var(--lat);font-weight:700;font-size:clamp(190px,22vw,360px);line-height:.8;letter-spacing:-.05em;text-align:right;opacity:.2;font-variant-numeric:lining-nums tabular-nums}
+.countl{text-align:right;font-family:var(--min);font-weight:800;font-size:18px;letter-spacing:.12em;margin-top:22px}
+
+/* ===== 5 ここまでの日々（横に進む） ===== */
+.road{position:relative;height:560vh}
+.track{position:absolute;top:0;left:0;height:100%;display:flex;will-change:transform}
+.pan{position:relative;width:100vw;height:100%;flex:none;overflow:hidden;display:flex;align-items:center;padding:90px var(--pad) 60px}
+.pan .dd{position:absolute;font-family:var(--lat);font-weight:700;line-height:.8;letter-spacing:-.04em;white-space:nowrap}
+.pan .tx{position:relative;z-index:3;max-width:560px}
+.pan h3{font-family:var(--min);font-weight:800;font-size:clamp(38px,4.6vw,76px);line-height:1.18;letter-spacing:.04em;margin-bottom:22px}
+.pan p{font-family:var(--min);font-weight:600;font-size:clamp(16px,1.3vw,20px);line-height:1.95;letter-spacing:.04em}
+.pan small{display:block;margin-top:16px;font-size:12px;letter-spacing:.1em;opacity:.8}
+.p1{background:var(--cocoa)}
+.p1 .dd{right:-2vw;bottom:-3vh;font-size:clamp(220px,34vw,560px);color:#3c2219}
+.p1 .lg{position:absolute;right:9vw;top:50%;width:min(30vw,420px);transform:translateY(-50%) rotate(-8deg);opacity:.95}
+.p2{background:var(--rasp)}
+.p2 .dd{left:50%;top:50%;transform:translate(-10%,-50%);font-size:clamp(220px,34vw,560px);color:#c93450}
+.p3{background:var(--pista)}
+.p3 .dd{right:3vw;top:8vh;font-size:clamp(200px,28vw,460px);color:#5c7c3f}
+.p3 .big15{position:absolute;right:var(--pad);bottom:8vh;z-index:2;text-align:right;font-family:var(--min);font-weight:800;line-height:1}
+.p3 .big15 b{display:block;font-family:var(--lat);font-weight:700;font-size:clamp(120px,14vw,230px);letter-spacing:-.03em;color:var(--butter)}
+.p3 .big15 span{font-size:clamp(22px,2.2vw,34px);letter-spacing:.14em}
+.p4{background:#120a07}
+.p4 .ph{position:absolute;right:0;top:0;bottom:0;width:56%;background:url(choco.webp) 50% 55%/cover no-repeat}
+.p4 .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#120a07 0%,rgba(18,10,7,.25) 40%,rgba(18,10,7,0) 70%)}
+.p4 .dd{left:var(--pad);top:7vh;font-size:clamp(220px,30vw,500px);color:#2c1a12}
+.p4 .four{font-family:var(--lat);font-weight:700;font-size:clamp(160px,18vw,300px);line-height:.8;color:var(--butter);display:block;margin-bottom:6px}
+.p4 .four em{font-family:var(--min);font-style:normal;font-size:.2em;color:var(--cream);letter-spacing:.1em;margin-left:.2em}
+.p5{background:var(--butter);color:var(--cocoa)}
+.p5 .dd{left:var(--pad);top:13vh;font-size:clamp(180px,22vw,380px);color:#f7d272}
+.p5 .ck{position:absolute;left:50%;top:50%;width:min(44vw,700px);transform:translate(-8%,-30%);filter:drop-shadow(0 40px 40px rgba(90,50,0,.4));z-index:2}
+.p5 .tx{align-self:flex-end;margin-bottom:4vh}
+.p5 h3 b{font-family:var(--lat);font-weight:700;font-size:1.5em;letter-spacing:0}
+.rnav{position:absolute;left:var(--pad);top:90px;z-index:6;display:flex;gap:20px;font-family:var(--lat);font-weight:700;font-size:19px;color:var(--cream);mix-blend-mode:difference}
+.rnav span{opacity:.4;transition:opacity .3s}.rnav span.on{opacity:1}
+
+/* ===== 6 end ===== */
+.end{position:relative;background:var(--rasp);padding:120px var(--pad) 40px;overflow:hidden}
+.end .grid{display:grid;grid-template-columns:1.1fr 1fr;gap:5vw;align-items:end;margin-bottom:60px}
+.end h2{font-family:var(--min);font-weight:800;font-size:clamp(40px,5vw,84px);line-height:1.15;letter-spacing:.05em}
+.end .info{display:grid;gap:22px}
+.end .info b{display:block;font-family:var(--min);font-weight:800;font-size:14px;letter-spacing:.24em;color:var(--butter);margin-bottom:2px}
+.end .info p{font-size:17px;line-height:1.7}
+.end .row{display:flex;gap:18px;flex-wrap:wrap;margin-top:30px}
+.giant{font-family:var(--lat);font-weight:700;font-size:clamp(110px,21vw,370px);line-height:.8;letter-spacing:-.04em;color:#ffd6cf;white-space:nowrap;margin-left:-.03em}
+.giant i{font-weight:600}
+.credits{margin-top:40px;font-size:12px;letter-spacing:.05em;line-height:1.9;opacity:.85;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.lastline{margin-top:14px;font-size:12px;letter-spacing:.04em;opacity:.85}
+.fix{display:none}
+br.sp{display:none}
+
+/* ===== スマホ ===== */
+@media (max-width:760px){
+  .bar{padding:12px 16px;gap:10px}
+  .bar nav{display:none}
+  .logo{font-size:22px}
+  .hword{top:15vh;font-size:30vw}
+  .hnum{top:14vh;font-size:40vw}
+  .hcake{width:96vw;top:36vh}
+  .hcopy{left:16px;right:16px;bottom:calc(84px + 64px)}
+  .hcopy h1{font-size:34px}
+  .hcopy small{font-size:13px;letter-spacing:.16em}
+  .hside{left:16px;right:auto;bottom:84px;text-align:left;font-size:13px}
+  .hside b{font-size:34px;display:inline}
+  .hside b em{font-size:15px}
+  .hint{display:none}
+  .lw{font-size:30vw;transform:translateY(-120%)}
+  .goen b{font-size:27vw}
+  .lquote{flex-direction:column;align-items:flex-start;bottom:5vh;gap:8px}
+  .lquote p{font-size:19px}
+  .lquote small{text-align:left}
+  .dno{font-size:70vw;top:30%}
+  .dcake.c1{width:84vw;top:12vh;margin-top:0;right:0}
+  .dcake.c2{width:96vw;right:-6vw;top:12vh;margin-top:0}
+  .dtext{top:auto;bottom:13vh;transform:none;left:16px;right:16px}
+  .dtext h2{font-size:42px;margin:4px 0 10px}
+  .dtext p{font-size:16px}
+  .drail{left:16px;bottom:5vh;gap:16px;font-size:18px}
+  .drail div span{display:none}
+  .dsrc{right:16px;bottom:5.4vh}
+  .dphoto{left:0;background-position:70% 30%}
+  .dphoto:after{background:linear-gradient(0deg,rgba(23,58,44,.97) 0%,rgba(23,58,44,.85) 45%,rgba(23,58,44,0) 75%)}
+  .play{padding:96px 16px 110px}
+  .play .pin{grid-template-columns:1fr}
+  .count{text-align:left;font-size:44vw}
+  .countl{text-align:left}
+  .date b{font-size:33vw}
+  .dial input::-webkit-slider-thumb{width:96px;height:82px;margin-top:-36px}
+  .months{font-size:15px}
+  .pan{padding:80px 16px 50px;align-items:flex-end}
+  .pan .tx{margin-bottom:6vh}
+  .pan h3{font-size:34px;margin-bottom:12px}
+  .pan p{font-size:15px}
+  .p1 .lg{width:62vw;top:30%;right:8vw}
+  .p1 .dd{font-size:56vw;bottom:auto;top:12vh;right:-4vw}
+  .p2 .dd{font-size:56vw;left:-4vw;top:24vh;transform:none}
+  .p3 .dd{font-size:44vw;top:11vh}
+  .p3 .big15{top:33vh;bottom:auto;right:16px}
+  .p3 .big15 b{font-size:30vw}
+  .p3 .tx{margin-bottom:6vh}
+  .p4 .ph{width:100%;height:56%;bottom:auto}
+  .p4 .ph:after{background:linear-gradient(0deg,#120a07 0%,rgba(18,10,7,0) 50%)}
+  .p4 .dd{display:none}
+  .p4 .four{font-size:34vw}
+  .p5 .dd{font-size:30vw;top:12vh;left:16px}
+  .p5 .ck{width:92vw;left:50%;top:22vh;transform:translate(-50%,0)}
+  .rnav{left:16px;top:70px;font-size:15px;gap:12px}
+  .end{padding:96px 16px 120px}
+  .end .grid{grid-template-columns:1fr}
+  .giant{font-size:23vw}
+  .fix{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:60}
+  .fix .btn{width:100%;justify-content:center}
+  br.sp{display:inline}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="bar" id="bar">
+  <a href="#top" class="logo">Le<i>Lien</i>365</a>
+  <span class="mihon">制作見本</span>
+  <nav><a href="#lien">ルリアンとは</a><a href="#days">どんな日にも</a><a href="#play">365日</a><a href="#road">ここまで</a><a href="#access">場所</a></nav>
+</header>
+
+<!-- 1 hero -->
+<section class="hero" id="top">
+  <div class="stage">
+    <div class="hbg"></div><div class="hbg2" id="hbg2"></div>
+    <div class="hword" id="hword">Le Lien</div>
+    <div class="hnum" id="hnum">001</div>
+    <img class="hcake" id="hcake" src="fruit.webp" alt="フルーツがたっぷりのったケーキ（お店のインスタより）" width="865" height="678">
+    <div class="hshade"></div>
+    <div class="hcopy">
+      <small>千里山駅すぐの 小さなパティスリー</small>
+      <h1>暮らしに<br class="sp">甘いご縁を</h1>
+    </div>
+    <div class="hside"><b>12.15<em>オープン</em></b><br>大阪府吹田市千里山西5-1-3</div>
+    <p class="hint">スクロール</p>
+  </div>
+</section>
+
+<!-- 2 le lien -->
+<section class="lien" id="lien">
+  <div class="stage">
+    <div class="lw l1" id="l1">le&nbsp;</div>
+    <div class="lw l2" id="l2">lien</div>
+    <div class="goen" id="goen"><b>ご縁</b><span>ルリアンは、フランス語で「ご縁」</span></div>
+    <div class="lquote" id="lq">
+      <p>「たくさんの方に愛されるお店を目指して、ひとつひとつ心を込めてお作りしてまいります」</p>
+      <small>グランドオープンの日の<br>お店のインスタより</small>
+    </div>
+  </div>
+</section>
+
+<!-- 3 どんな日にも -->
+<section class="days" id="days">
+  <div class="stage">
+    <div class="dbg" id="dbg"></div>
+    <div class="dphoto"></div>
+    <div class="dno" id="dno">01</div>
+    <img class="dcake c1" id="c1" src="short.webp" alt="いちごのショートケーキ（お店のインスタより）" width="670" height="510">
+    <img class="dcake c2" id="c2" src="fruit.webp" alt="フルーツのケーキ（お店のインスタより）" width="865" height="678" style="opacity:0">
+    <div class="dtext" id="dtext">
+      <div class="no" id="dn">01</div>
+      <h2 id="dh">特別な日にも</h2>
+      <p id="dp">大切な人との、特別な日に</p>
+      <small id="ds">誕生日に、記念日に</small>
+    </div>
+    <div class="drail" id="drail">
+      <div class="on">01<span>特別な日</span></div>
+      <div>02<span>なんでもない日</span></div>
+      <div>03<span>クリスマス</span></div>
+    </div>
+    <p class="dsrc" id="dsrc">写真：お店のインスタより</p>
+  </div>
+</section>
+
+<!-- 4 遊び 365日 -->
+<section class="play" id="play">
+  <div class="pin">
+    <div>
+      <h2>365日の、<br class="sp">どの日に</h2>
+      <p class="lead">ケーキを動かして、日をえらぶ</p>
+      <div class="date"><b id="pd">12.15</b><em id="pw">火</em></div>
+      <p class="what" id="pt">ルリアンの<br>はじまりの日</p>
+      <p class="whatp" id="pp">2026年12月15日 11:00 グランドオープン</p>
+      <div class="dial" id="dial"><input type="range" id="range" min="0" max="364" value="348" aria-label="日をえらぶ"></div>
+      <div class="months" id="months"></div>
+      <div class="jump">
+        <button data-j="today">今日</button>
+        <button data-j="open">オープンの日</button>
+        <button data-j="xmas">クリスマス</button>
+      </div>
+      <div class="mine">あなたの記念日
+        <select id="mm" aria-label="月"></select>月
+        <select id="md" aria-label="日"></select>日
+      </div>
+    </div>
+    <div>
+      <div class="count" id="pc">349</div>
+      <p class="countl" id="pcl">365日のうち、349日目</p>
+    </div>
+  </div>
+</section>
+
+<!-- 5 ここまでの日々 -->
+<section class="road" id="road">
+  <div class="stage">
+    <div class="rnav" id="rnav"><span class="on">11.02</span><span>11.14</span><span>12.09</span><span>12.11</span><span>12.15</span></div>
+    <div class="track" id="track">
+      <div class="pan p1">
+        <div class="dd">11.02</div>
+        <img class="lg" src="logo.webp" alt="LeLien365のロゴ（お店のインスタより）" loading="lazy">
+        <div class="tx">
+          <h3>ご縁があって<br>引き継いだ場所</h3>
+          <p>「ご縁があり、閉店された店舗を引き継ぎ、新たなお店としてスタートすることとなりました。これまで地域の皆さまに愛されてきた場所への感謝の気持ちを大切にしながら」</p>
+          <small>11月2日 お店のインスタより</small>
+        </div>
+      </div>
+      <div class="pan p2">
+        <div class="dd">11.14</div>
+        <div class="tx">
+          <h3>新しい仲間と<br>いっしょに</h3>
+          <p>「新しいお店で、新しい仲間とともに。お客様の日常に小さな幸せをお届けできる、そんな温かいお店を一緒につくっていきませんか？」</p>
+          <small>11月14日 オープニングスタッフ募集のお知らせより</small>
+        </div>
+      </div>
+      <div class="pan p3">
+        <div class="dd">12.09</div>
+        <div class="big15"><b>12.15</b><span>火曜日に決定</span></div>
+        <div class="tx">
+          <h3>オープンの日<br>決まる</h3>
+          <p>「たくさんの方々に支えて頂き、オープンできることをとても幸せに思います」</p>
+          <small>12月9日 お店のインスタより</small>
+        </div>
+      </div>
+      <div class="pan p4">
+        <div class="ph" role="img" aria-label="チョコレートのクリスマスケーキ（お店のインスタより）"></div>
+        <div class="dd">12.11</div>
+        <div class="tx">
+          <span class="four">4<em>日</em></span>
+          <h3>オープンまで<br>あと4日</h3>
+          <p>「けど、それ以上にとてもドキドキワクワクします！」</p>
+          <small>12月11日 お店のインスタより</small>
+        </div>
+      </div>
+      <div class="pan p5">
+        <div class="dd">12.15</div>
+        <img class="ck" src="fruit.webp" alt="フルーツのケーキ（お店のインスタより）" loading="lazy">
+        <div class="tx">
+          <h3><b>11:00</b><br>グランドオープン</h3>
+          <p>「皆さまにケーキを通して幸せをお届けできますように」</p>
+          <small>12月14日 お店のインスタより</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 end -->
+<footer class="end" id="access">
+  <div class="grid">
+    <h2>千里山駅<br>すぐ</h2>
+    <div class="info">
+      <div><b>場所</b><p>阪急 千里山駅前</p></div>
+      <div><b>住所</b><p>〒565-0851<br>大阪府吹田市千里山西5丁目1-3</p></div>
+      <div><b>お知らせ</b><p>オープンやクリスマスケーキのお知らせは、お店のインスタで</p></div>
+    </div>
+  </div>
+  <div class="row">
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%90%B9%E7%94%B0%E5%B8%82%E5%8D%83%E9%87%8C%E5%B1%B1%E8%A5%BF5-1-3" target="_blank" rel="noopener">地図で見る →</a>
+    <a class="btn b2" href="https://www.instagram.com/lelien_365/" target="_blank" rel="noopener">インスタを見る</a>
+  </div>
+  <div class="giant" style="margin-top:80px">Le<i>Lien</i>365</div>
+  <div class="credits">
+    <span>LeLien365（ルリアン365）　暮らしに甘いご縁を</span>
+    <span>写真：すべてお店のインスタより　<span class="mihon">制作見本</span></span>
+  </div>
+  <p class="lastline">このページは口コミ・マップサポートが作った制作見本です。写真・情報はお店のインスタグラム（とGoogleマップ）から。</p>
+</footer>
+
+<div class="fix"><a class="btn b2" href="#play">365日の、どの日に</a></div>
+
+<script>
+const $=s=>document.querySelector(s), clamp=(v,a,b)=>Math.min(b,Math.max(a,v)), lerp=(a,b,t)=>a+(b-a)*t;
+const ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
+const prog=el=>{const r=el.getBoundingClientRect();return clamp(-r.top/(r.height-innerHeight),0,1)};
+const pad3=n=>String(n).padStart(3,'0');
+
+/* 3 どんな日にも */
+const SC=[
+  {no:'01',h:'特別な日にも',p:'大切な人との、特別な日に',s:'お店の言葉「大切な人との特別な日にも」より',bg:'#4d6a33',fg:'#f6e7d3',num:'rgba(255,255,255,.1)'},
+  {no:'02',h:'なんでもない<br>日にも',p:'何気ない日常の、ひとときに',s:'お店の言葉「何気ない日常のひとときにも」より',bg:'#efbd45',fg:'#24130d',num:'rgba(255,255,255,.28)'},
+  {no:'03',h:'クリスマス<br>にも',p:'「クリスマスケーキも数量限定ですが、ご予約をお受けする予定です」',s:'12月11日 お店のインスタより',bg:'#173a2c',fg:'#f6e7d3',num:'rgba(255,255,255,0)',photo:1}
+];
+let cur=-1; const daysEl=$('#days'), rails=[...document.querySelectorAll('#drail div')];
+function setScene(i){
+  if(i===cur)return; cur=i; const s=SC[i];
+  $('#dbg').style.background=s.bg; $('#dno').textContent=s.no; $('#dno').style.color=s.num;
+  $('#dn').textContent=s.no; $('#dh').innerHTML=s.h; $('#dp').textContent=s.p; $('#ds').textContent=s.s;
+  $('#dtext').style.color=s.fg; $('#drail').style.color=s.fg; $('#dsrc').style.color=s.fg;
+  daysEl.classList.toggle('ph',!!s.photo);
+  rails.forEach((r,j)=>r.classList.toggle('on',j===i));
+}
+setScene(0);
+
+/* 5 横に進む */
+const track=$('#track'), rn=[...document.querySelectorAll('#rnav span')];
+
+function frame(){
+  const mob=innerWidth<760;
+  /* hero */
+  const hp=prog($('.hero')), e=ease(clamp(hp*1.2,0,1));
+  $('#hcake').style.transform=`translate(-50%,${lerp(0,mob?-8:-6,e)}%) scale(${lerp(1,1.1,e)}) rotate(${lerp(-3,4,e)}deg)`;
+  $('#hbg2').style.opacity=clamp((hp-.25)*1.8,0,1);
+  const wo=clamp(1-hp*2.4,0,1); $('#hword').style.opacity=wo; $('#hword').style.transform=`translateY(${lerp(0,-6,1-wo)}vh) scale(${lerp(1,.92,1-wo)})`;
+  const nt=clamp((hp-.3)/.55,0,1); $('#hnum').style.opacity=clamp((hp-.28)*5,0,1);
+  $('#hnum').textContent=Math.max(1,Math.round(1+364*ease(nt)));
+  /* lien */
+  const lp=prog($('.lien')), a=ease(clamp(lp*1.4,0,1));
+  const gap=mob?lerp(0,34,a):lerp(0,30,a);
+  $('#l1').style.transform=`translate(${-gap}vw,${mob?-120:-58}%)`; $('#l2').style.transform=`translate(${gap}vw,${mob?-120:-58}%)`;
+  $('#l1').style.opacity=$('#l2').style.opacity=lerp(1,.35,a);
+  const g=clamp((lp-.2)*2.6,0,1); $('#goen').style.opacity=g; $('#goen').style.transform=`translateY(${lerp(40,0,ease(g))}px) scale(${lerp(.85,1,ease(g))})`;
+  $('#lq').style.opacity=clamp((lp-.5)*3,0,1);
+  /* days */
+  const dp=prog(daysEl), idx=clamp(Math.floor(dp*3),0,2); setScene(idx);
+  const loc=dp*3-idx;
+  const c1=$('#c1'), c2=$('#c2');
+  c1.style.opacity=idx===0?1:0; c2.style.opacity=idx===1?1:0;
+  const fl=Math.sin(loc*Math.PI);
+  c1.style.transform=`translateY(${lerp(5,-5,loc)}vh) rotate(${lerp(-4,2,loc)}deg) scale(${lerp(.95,1.04,fl)})`;
+  c2.style.transform=`translateY(${lerp(6,-6,loc)}vh) rotate(${lerp(6,-4,loc)}deg) scale(${lerp(.92,1.05,fl)})`;
+  /* road */
+  const rp=prog($('#road')), n=5, L=clamp(rp*1.04,0,1)*(n-1), sg=Math.min(Math.floor(L),n-2), pos=sg+ease(clamp((L-sg-.4)/.6,0,1));
+  track.style.transform=`translateX(${-pos*100}vw)`;
+  const ri=clamp(Math.round(pos),0,n-1); rn.forEach((x,j)=>x.classList.toggle('on',j===ri));
+  $('#bar').classList.toggle('on',scrollY>innerHeight*.4);
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+
+/* 4 遊び：365日 */
+const Y=2026, W='日月火水木金土';
+const dayDate=i=>new Date(Y,0,1+i);
+const idxOf=(m,d)=>Math.round((new Date(Y,m-1,d)-new Date(Y,0,1))/864e5);
+const OPEN=idxOf(12,15);
+const range=$('#range'), play=$('#play'), months=$('#months');
+for(let m=1;m<=12;m++){const b=document.createElement('button');b.textContent=m;b.onclick=()=>{range.value=idxOf(m,1);show()};months.appendChild(b)}
+const mm=$('#mm'), md=$('#md');
+mm.innerHTML='<option value="">--</option>'+Array.from({length:12},(_,i)=>`<option>${i+1}</option>`).join('');
+function fillD(){const m=+mm.value||1;const n=new Date(Y,m,0).getDate();const v=md.value;md.innerHTML='<option value="">--</option>'+Array.from({length:n},(_,i)=>`<option>${i+1}</option>`).join('');if(v&&+v<=n)md.value=v}
+fillD();
+let mine=null;
+function setMine(){fillD(); if(mm.value&&md.value){mine=idxOf(+mm.value,+md.value);range.value=mine;show()}else mine=null}
+mm.onchange=setMine; md.onchange=setMine;
+const jst=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Tokyo'}));
+const todayIdx=Math.round((new Date(Y,jst.getMonth(),jst.getDate())-new Date(Y,0,1))/864e5);
+document.querySelectorAll('.jump button').forEach(b=>b.onclick=()=>{const j=b.dataset.j;range.value=j==='today'?todayIdx:j==='open'?OPEN:idxOf(12,24);show()});
+function show(){
+  const i=+range.value, d=dayDate(i), m=d.getMonth()+1, dd=d.getDate();
+  $('#pd').textContent=`${m}.${String(dd).padStart(2,'0')}`; $('#pw').textContent=W[d.getDay()];
+  $('#pc').textContent=pad3(i+1); $('#pcl').textContent=`365日のうち、${i+1}日目`;
+  [...months.children].forEach((b,k)=>b.classList.toggle('on',k===m-1));
+  let t,p,bg,fg;
+  if(i===OPEN){t='ルリアンの<br>はじまりの日';p='2026年12月15日 11:00 グランドオープン';bg='#b3223c';fg='#f6e7d3'}
+  else if(mine!==null&&i===mine){t='あなたの<br>特別な日';p='「大切な人との特別な日にも」';bg='#efbd45';fg='#24130d'}
+  else if(m===12&&(dd===24||dd===25)){t='クリスマス';p='「クリスマスケーキも数量限定ですが、ご予約をお受けする予定です」（12月11日 お店のインスタより）';bg='#173a2c';fg='#f6e7d3'}
+  else{t='なんでもない<br>一日';p='「何気ない日常のひとときにも」';bg='#3a1426';fg='#f6e7d3'}
+  if(i===todayIdx&&i!==OPEN)p='今日。'+p;
+  $('#pt').innerHTML=t; $('#pp').textContent=p; play.style.background=bg; play.style.color=fg; play.style.setProperty('--fg',fg);
+}
+range.addEventListener('input',show); show();
+</script>
+</body>
+</html>
