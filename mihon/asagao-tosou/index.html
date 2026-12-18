@@ -1,0 +1,602 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>あさがお塗装株式会社｜諏訪・岡谷・茅野・北杜の外壁塗装・屋根塗装（制作見本）</title>
+<meta name="description" content="長野県諏訪地域の建築塗装専門店。外壁塗装・屋根塗装・防水工事・雨漏り調査。自社職人による責任施工。諏訪市・岡谷市・茅野市・山梨県北杜市。（制作見本）">
+<meta name="theme-color" content="#0b1626">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2032%2032%27%3E%3Crect%20width%3D%2732%27%20height%3D%2732%27%20rx%3D%278%27%20fill%3D%27%23a99bff%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=Noto+Sans+JP:wght@900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<!--
+  制作見本（口コミ・マップサポート）。kit=koumuten / 色=seto-navy / 字=grotesk / 並び=hero,scrub,num,joke,ask,acc
+  事実：インスタのプロフィールと投稿（DhCxImNFFqc・DhAObo7mQl4・Dg9m8y9GbI9・Dg7Ewlemekq・Dg19X3YGfuK ほか）だけ。値段・電話・営業時間は書いていない。
+  おふざけ：ウッドデッキの「ぬりかえの合図」を押して確かめる →「それ、ぬりかえの合図です。」
+  下半分：相談メモ（選ぶと相談で話すことが1枚に）・諏訪湖のまわりの町が光る地図
+-->
+<style>:root{--bg:#0b1626;--ink:#eef1f4;--mute:#97a5b6;--acc:#a99bff;--acc2:#5b6fd6;--paper:#e9ecef;--pink:#0f1d31;--on-acc:#14112e;--f-lat:'Space Grotesk',Impact,sans-serif;--w-lat:700;--f-jp:'Noto Sans JP',sans-serif;--w-jp:900;--f-body:'Noto Sans JP',sans-serif}
+/* ===== base：全部の見本で共通（色・字は build.py が :root に入れる） =====
+   色の役割：--bg 地 / --ink 地の上の字 / --mute 弱い字 / --acc ボタン・強調 / --acc2 2つ目の色 / --paper 明るい面 / --pink 明るい面の上の字
+   字の役割：--f-lat 巨大な英字 / --f-jp 日本語の見出し / --f-body 本文 */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.85;letter-spacing:.02em;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,svg,canvas,video{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3,h4,p,ol,ul,dl,dd{margin:0;padding:0}
+ol,ul{list-style:none}
+.inner{width:min(100% - 40px,1180px);margin-inline:auto}
+.jp{font-family:var(--f-jp);font-weight:var(--w-jp,800);letter-spacing:.04em;line-height:1.35}
+.lat{font-family:var(--f-lat);font-weight:var(--w-lat,400);line-height:.86;letter-spacing:-.01em}
+.vis-h{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+section{position:relative}
+/* 固定する場面：.pw（高さ＝スクロールの長さ）の中に .stage（画面に貼りつく） */
+.pw{position:relative}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+
+/* ボタン：押すと沈む */
+.btn{display:inline-flex;align-items:center;gap:.6em;padding:.95em 1.5em;border-radius:999px;font-weight:700;font-size:14px;text-decoration:none;border:0;line-height:1.2;transition:transform .15s,box-shadow .15s,background .2s}
+.btn.solid{background:var(--acc);color:var(--on-acc,#fff);box-shadow:0 6px 0 rgba(0,0,0,.28)}
+.btn.solid:active{transform:translateY(4px);box-shadow:0 2px 0 rgba(0,0,0,.28)}
+.btn.line{border:1.5px solid currentColor;background:transparent}
+.btn.line:hover{background:rgba(255,255,255,.08)}
+.btn i{width:22px;height:22px;border-radius:50%;background:rgba(0,0,0,.18);display:grid;place-items:center;font-style:normal;font-size:12px}
+
+/* ヘッダー */
+.hd{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;gap:14px;padding:14px clamp(16px,3vw,36px);transition:background .3s,backdrop-filter .3s}
+.hd.on{background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.logo{display:flex;align-items:baseline;gap:10px;text-decoration:none;white-space:nowrap}
+.logo b{font-family:var(--f-jp);font-weight:var(--w-jp,800);font-size:20px;letter-spacing:.04em}
+.logo span{font-size:11px;color:var(--mute)}
+.open{display:none;align-items:center;gap:6px;font-size:11px;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.1);white-space:nowrap}
+.open.show{display:inline-flex}
+.open i{width:7px;height:7px;border-radius:50%;background:#8a8a8a}
+.open.is-open i{background:var(--ok,#4ade80);box-shadow:0 0 0 4px color-mix(in srgb,var(--ok,#4ade80) 30%,transparent);animation:blink 1.6s infinite}
+@keyframes blink{50%{box-shadow:0 0 0 0 transparent}}
+.nav{margin-left:auto;display:flex;gap:22px;font-size:13px}
+.nav a{text-decoration:none;opacity:.85}
+.nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:5px}
+.mbtn{display:none;margin-left:auto;width:42px;height:42px;border:0;background:transparent;position:relative}
+.mbtn i{position:absolute;left:10px;right:10px;height:2px;background:currentColor;transition:transform .3s}
+.mbtn i:first-child{top:16px}.mbtn i:last-child{top:24px}
+.mbtn[aria-expanded=true] i:first-child{transform:translateY(4px) rotate(45deg)}
+.mbtn[aria-expanded=true] i:last-child{transform:translateY(-4px) rotate(-45deg)}
+@media (max-width:860px){
+  .nav{position:fixed;top:0;right:0;bottom:0;width:min(80vw,320px);flex-direction:column;gap:0;padding:90px 28px 28px;background:var(--bg);transform:translateX(100%);transition:transform .35s cubic-bezier(.2,.8,.2,1);box-shadow:-20px 0 60px rgba(0,0,0,.4);margin:0}
+  .nav.on{transform:none}
+  .nav a{font-family:var(--f-jp);font-weight:var(--w-jp,800);font-size:20px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+  .mbtn{display:block;z-index:2}
+  .logo span{display:none}
+}
+
+/* 下に固定のボタン（スマホ・パソコン共通。小さく右下） */
+.fixcta{position:fixed;right:14px;bottom:14px;z-index:40;display:flex;flex-direction:column;align-items:flex-start;padding:12px 18px;border-radius:16px;background:var(--acc);color:var(--on-acc,#fff);text-decoration:none;font-weight:800;font-size:14px;line-height:1.3;box-shadow:0 10px 30px rgba(0,0,0,.35);transform:translateY(140%);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.fixcta small{font-size:10px;font-weight:500;opacity:.85}
+.fixcta.show{transform:none}
+
+/* 見出しの共通 */
+.h2{word-break:auto-phrase;font-family:var(--f-jp);font-weight:var(--w-jp,800);font-size:clamp(30px,5.2vw,64px);line-height:1.22;letter-spacing:.03em}
+.lead{font-size:15px;color:var(--mute);max-width:34em}
+.sec-pad{padding:clamp(80px,12vw,160px) 0}
+
+/* フッター */
+.ft{position:relative;overflow:hidden;padding:clamp(60px,10vw,120px) 0 28px;background:var(--ft-bg,var(--bg))}
+.ft .bigname{font-family:var(--f-lat);font-weight:var(--w-lat,400);white-space:nowrap;line-height:.82;color:var(--acc);margin:0 auto;text-align:center}
+.ft .bigname.jpname{font-family:var(--f-jp);font-weight:var(--w-jp,800)}
+.ft .fbye{font-family:var(--f-jp);font-weight:var(--w-jp,800);font-size:clamp(18px,2.4vw,28px);margin:28px 0 30px}
+.ft .fbot{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;font-size:12px;color:var(--mute);border-top:1px solid rgba(255,255,255,.14);padding-top:18px}
+.ft .mihon{display:inline-block;background:var(--ink);color:var(--bg);font-weight:800;padding:4px 10px;border-radius:6px}
+.ft .cr{margin-left:auto}
+@media (max-width:700px){.ft .cr{margin-left:0}}
+
+/* 見本の札（ヘッダーの中に小さく） */
+.smp{font-size:10px;font-weight:700;padding:3px 8px;border-radius:6px;border:1px solid currentColor;opacity:.75;white-space:nowrap}
+
+/* 出てくる動き（1種類だけ：下からふわっと） */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+/* 動きを減らす設定 */
+html.rm *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+html.rm .rv{opacity:1;transform:none}
+html.rm .pw{height:auto!important}
+html.rm .stage{position:relative;height:auto;min-height:0;overflow:visible}
+/* ===== hero：巨大な文字の「前」に、本物の写真の切りぬき（奥行き） =====
+   型：hv-word（英字が横いっぱい）/ hv-split（2つの言葉の間に主役）/ hv-tate（たて書きの巨大な日本語） */
+.hero .stage{display:grid}
+.h-bg{position:absolute;inset:0;background:var(--h-bg,radial-gradient(80% 70% at 60% 45%,color-mix(in srgb,var(--acc2) 38%,var(--bg)) 0,var(--bg) 70%))}
+.h-grain{position:absolute;inset:0;opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.h-wordwrap{position:absolute;left:2vw;right:2vw;top:var(--wy,17vh);display:flex;justify-content:center;pointer-events:none}
+.h-word{white-space:nowrap;color:var(--h-word,var(--ink));will-change:transform}
+.h-main{position:absolute;left:var(--mx,58%);top:var(--my,56%);margin:0;transform:translate(-50%,-50%);z-index:3;will-change:transform}
+.h-main img{width:auto;height:auto;max-height:var(--mh,64vh);max-width:var(--mw,44vw);filter:drop-shadow(0 40px 50px rgba(0,0,0,.55)) drop-shadow(0 6px 10px rgba(0,0,0,.35));animation:hdrop 1.3s cubic-bezier(.2,.9,.25,1.15) both}
+@keyframes hdrop{from{opacity:0;transform:translateY(-14vh) rotate(-8deg) scale(.9)}}
+.h-fl{position:absolute;left:var(--x);top:var(--y);width:var(--w);z-index:var(--z,2);filter:blur(var(--b,0)) drop-shadow(0 20px 30px rgba(0,0,0,.45));will-change:transform;pointer-events:none}
+.h-copy{position:absolute;left:clamp(20px,4vw,64px);bottom:clamp(28px,6vh,70px);width:min(36vw,470px);z-index:5}
+.h-copy h1{font-family:var(--f-jp);font-weight:var(--w-jp,800);font-size:clamp(26px,3vw,40px);line-height:1.3;letter-spacing:.04em;margin-bottom:14px}
+.h-copy p{font-size:14px;color:var(--h-mute,var(--mute));margin-bottom:20px}
+.h-copy .btns{display:flex;flex-wrap:wrap;gap:10px}
+.h-side{position:absolute;right:clamp(20px,4vw,64px);bottom:clamp(28px,6vh,70px);z-index:5;text-align:right;font-size:12px;line-height:1.8;color:var(--h-mute,var(--mute))}
+.h-side b{display:block;color:var(--ink);font-size:14px}
+.h-hint{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);font-size:10px;letter-spacing:.2em;color:var(--mute);z-index:5;display:flex;flex-direction:column;align-items:center;gap:6px}
+.h-hint span{width:1px;height:34px;background:linear-gradient(var(--ink),transparent);animation:hint 1.8s infinite}
+@keyframes hint{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* split：言葉A［主役］言葉B */
+.hv-split .h-wordwrap{top:50%;transform:translateY(-58%);justify-content:space-between;align-items:center;left:3vw;right:3vw}
+.hv-split .h-word{flex:0 0 auto}
+.hv-split .h-main{--mx:50%;--my:46%}
+/* tate：右にたて書きの巨大な日本語・左に主役 */
+.hv-tate .h-wordwrap{left:auto;right:clamp(10px,5vw,90px);top:9vh;bottom:20vh;width:auto;display:block}
+.hv-tate .h-word{writing-mode:vertical-rl;text-orientation:upright;letter-spacing:-.02em;line-height:1;height:100%}
+.hv-tate .h-sublat{position:absolute;left:clamp(20px,4vw,64px);top:13vh;font-family:var(--f-lat);font-weight:var(--w-lat,400);font-size:clamp(18px,2.2vw,30px);letter-spacing:.12em;color:var(--acc);z-index:4}
+.hv-tate .h-main{--mx:46%;--my:50%}
+
+@media (max-width:760px){
+  .h-wordwrap{top:var(--wy-m,13vh);left:4vw;right:4vw}
+  .h-main{--mx:var(--mx-m,52%);--my:var(--my-m,47%)}
+  .h-main img{max-height:var(--mh-m,44vh);max-width:var(--mw-m,84vw)}
+  .h-copy{left:20px;right:20px;width:auto;bottom:26px}
+  .h-copy h1{font-size:26px}
+  .h-copy p{font-size:13px;margin-bottom:16px;display:var(--lead-m,block)}
+  .h-side,.h-hint{display:none}
+  .hv-split .h-wordwrap{top:9vh;bottom:auto;transform:none;flex-direction:column;align-items:flex-start;height:64vh;justify-content:space-between}
+  .hv-split .h-wordwrap .h-word:last-child{align-self:flex-end}
+  .hv-split .h-main{--my:var(--my-m,40%)}
+  .hv-tate .h-wordwrap{right:4vw;top:9vh;bottom:auto;height:58vh}
+  .hv-tate .h-main{--mx:var(--mx-m,40%);--my:var(--my-m,40%)}
+  .hv-tate .h-sublat{top:11vh}
+}
+html.rm .hero .stage{height:100vh;height:100svh}
+/* ===== scrub：画面に貼りついて、スクロールで映像（コマ）が進む＋番号つきの手順 =====
+   型：sv-frame（パソコンは右に縦長の窓）/ sv-full（画面いっぱい） */
+.scrub .stage{background:var(--s-bg,var(--bg));transition:background .6s}
+.s-frame{position:absolute;top:0;bottom:0;right:0;width:min(50vw,calc(100svh * .8));overflow:hidden;background:#000}
+.s-frame canvas{width:100%;height:100%}
+.s-shade{position:absolute;inset:0;background:linear-gradient(90deg,var(--s-bg,var(--bg)) 0,transparent 30%),linear-gradient(0deg,rgba(0,0,0,.35),transparent 40%)}
+.sv-full .s-frame{left:0;width:auto}
+.sv-full .s-shade{background:linear-gradient(90deg,rgba(0,0,0,.78) 0,rgba(0,0,0,.25) 55%,transparent),linear-gradient(0deg,rgba(0,0,0,.5),transparent 40%)}
+.s-note{position:absolute;right:12px;bottom:10px;font-size:10px;color:rgba(255,255,255,.7);z-index:2}
+.s-text{position:absolute;left:clamp(20px,5vw,80px);top:0;bottom:0;width:min(40vw,520px);display:flex;flex-direction:column;justify-content:center;gap:28px;z-index:2}
+.s-h{font-size:clamp(28px,3.4vw,46px);line-height:1.25}
+.s-steps{position:relative;min-height:220px}
+.s-step{position:absolute;inset:0 0 auto 0;opacity:0;transform:translateY(24px);transition:opacity .5s,transform .5s}
+.s-step.on{opacity:1;transform:none}
+.s-no{font-size:clamp(70px,9vw,128px);color:var(--acc);line-height:.9;display:flex;align-items:flex-end;gap:12px}
+.s-no small{font-family:var(--f-body);font-size:12px;font-weight:700;color:var(--mute);letter-spacing:.1em;padding-bottom:10px}
+.s-step h3{font-size:clamp(24px,2.6vw,34px);margin:10px 0 8px}
+.s-step p{color:var(--mute);font-size:14px;max-width:28em}
+.s-step .s-still{display:none}
+.s-rail{display:flex;gap:4px;position:relative;font-size:11px;color:var(--mute);border-top:1px solid rgba(255,255,255,.18);padding-top:10px}
+.s-rail li{flex:1;transition:color .3s}
+.s-rail li.on{color:var(--ink);font-weight:700}
+.s-fill{position:absolute;left:0;top:-1px;height:2px;width:0;background:var(--acc)}
+@media (max-width:760px){
+  .s-frame{left:0;width:auto}
+  .s-shade{background:linear-gradient(180deg,rgba(0,0,0,.6) 0,transparent 26%),linear-gradient(0deg,var(--s-bg,var(--bg)) 0,color-mix(in srgb,var(--s-bg,var(--bg)) 80%,transparent) 34%,transparent 62%)}
+  .s-text{left:20px;right:20px;width:auto;top:78px;bottom:24px;justify-content:flex-start;gap:16px}
+  .s-h{font-size:24px;text-shadow:0 2px 18px rgba(0,0,0,.6)}
+  .s-steps{margin-top:auto}
+  .s-steps{min-height:190px}
+  .s-no{font-size:64px}
+  .s-step h3{font-size:24px;margin:6px 0}
+  .s-step p{font-size:13px;color:var(--ink);opacity:.85}
+  .s-note{left:20px;right:auto;bottom:6px;font-size:9px}
+}
+/* 動きを減らす：コマは止めて、手順を縦にならべる（各手順の写真を出す） */
+html.rm .scrub .s-frame,html.rm .s-rail{display:none}
+html.rm .s-text{position:relative;width:auto;left:0!important;right:0!important;top:auto!important;bottom:auto!important;padding:90px 20px;max-width:1100px;margin:0 auto}
+html.rm .s-steps{display:grid;gap:40px;min-height:0}
+html.rm .s-step{position:relative;opacity:1;transform:none}
+html.rm .s-step .s-still{display:block;width:min(100%,520px);aspect-ratio:4/5;object-fit:cover;border-radius:10px;margin-top:14px}
+html.rm .s-h{position:relative;display:block}
+/* ===== num：番号つきの商品・しごと。1つずつ入れかわり、背景の色が丸く広がって変わる =====
+   型：nv-right（主役は右・説明は左）/ nv-center（主役はまん中・巨大な言葉の前） */
+.n-h{position:absolute;left:clamp(20px,4vw,64px);top:84px;z-index:6;font-size:clamp(18px,1.8vw,22px);color:var(--nw,var(--ink))}
+.n-item{position:absolute;inset:0;color:var(--nw,#fff)}
+.n-bg{position:absolute;inset:0;background:var(--nb);clip-path:circle(0% at var(--cx,70%) 50%);transition:clip-path .9s cubic-bezier(.7,0,.2,1)}
+.n-item.past .n-bg,.n-item.on .n-bg{clip-path:circle(150% at var(--cx,70%) 50%)}
+.n-word{position:absolute;left:50%;width:max-content;top:var(--wt,30%);transform:translate(-50%,-50%);white-space:nowrap;color:var(--nw);opacity:0;transition:opacity .6s .2s,transform .9s cubic-bezier(.2,.8,.2,1);z-index:1}
+.n-word.out{-webkit-text-stroke:1.5px var(--nw);color:transparent}
+.n-num{position:absolute;right:clamp(20px,4vw,64px);top:84px;font-size:clamp(70px,8vw,130px);color:transparent;-webkit-text-stroke:1.5px var(--nw);opacity:0;transition:opacity .5s .3s;z-index:2}
+.n-img{position:absolute;left:var(--ix,62%);top:56%;width:auto;height:auto;max-height:var(--ih,66vh);max-width:var(--iw,40vw);transform:translate(-50%,-30%) rotate(10deg) scale(.85);opacity:0;transition:transform 1s cubic-bezier(.2,.9,.2,1.1),opacity .5s;filter:drop-shadow(0 40px 40px rgba(0,0,0,.45));z-index:3}
+.n-img.ph{border-radius:14px;aspect-ratio:var(--ar,4/5);object-fit:cover;width:var(--iw,min(34vw,460px));max-width:none;height:auto;filter:drop-shadow(0 30px 40px rgba(0,0,0,.4))}
+.n-info{position:absolute;left:clamp(20px,4vw,64px);bottom:clamp(40px,10vh,110px);width:min(34vw,420px);z-index:4;opacity:0;transform:translateY(20px);transition:opacity .5s .35s,transform .6s .35s}
+.n-tag{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;background:rgba(0,0,0,.22);margin-bottom:10px}
+.n-info h3{font-size:clamp(26px,3vw,40px);margin-bottom:6px}
+.n-pr{font-family:var(--f-lat);font-weight:var(--w-lat,400);font-size:clamp(30px,3.6vw,48px);line-height:1.1}
+.n-pr small{font-family:var(--f-body);font-size:14px;margin-left:2px}
+.n-tx{font-size:14px;opacity:.88;margin-top:8px}
+.n-item.on .n-word{opacity:var(--wo,.95)}
+.n-item.on .n-num{opacity:.7}
+.n-item.on .n-img{opacity:1;transform:translate(-50%,-50%) rotate(var(--rot,-4deg))}
+.n-item.on .n-info{opacity:1;transform:none}
+.n-item.past .n-img{opacity:0;transform:translate(-50%,-90%) rotate(-14deg) scale(.8)}
+.n-idx{position:absolute;right:clamp(16px,3vw,48px);bottom:clamp(40px,10vh,110px);z-index:6;display:flex;flex-direction:column;gap:6px;text-align:right}
+.n-idx button{background:none;border:0;padding:2px 0;font-size:12px;color:var(--nw,#fff);opacity:.55;display:flex;gap:10px;justify-content:flex-end;align-items:center}
+.n-idx button b{font-family:var(--f-lat);font-weight:var(--w-lat,400);font-size:15px}
+.n-idx button.on{opacity:1}
+.n-idx button.on::after{content:"";width:26px;height:2px;background:currentColor}
+.nv-center .n-img{--ix:50%}
+@media (max-width:760px){
+  .n-h{top:76px}
+  .n-num{left:20px;right:auto;top:104px;font-size:84px}
+  .n-word{top:var(--wt-m,27%)}
+  .n-img{--ix:52%;top:52%;max-height:var(--ih-m,40vh);max-width:var(--iw-m,80vw)}
+  .n-img.ph{width:var(--iw-m,64vw);max-height:44vh}
+  .n-info{left:20px;right:20px;width:auto;bottom:30px}
+  .n-info h3{font-size:24px}
+  .n-tx{font-size:13px}
+  .n-idx{right:20px;top:82px;bottom:auto;flex-direction:row;gap:14px}
+  .n-idx button span{display:none}
+  .n-idx button.on::after{width:14px}
+}
+@media (max-width:760px) and (max-height:700px){.n-tx{display:none}.n-img{top:48%;max-height:36vh}}
+/* 動きを減らす：全部を縦にならべる */
+html.rm .num .stage{overflow:visible}
+html.rm .n-items{position:relative}
+html.rm .n-item{position:relative;min-height:100svh}
+html.rm .n-bg{clip-path:none}
+html.rm .n-word,html.rm .n-num,html.rm .n-img,html.rm .n-info{opacity:1}
+html.rm .n-img{transform:translate(-50%,-50%)}
+html.rm .n-info{transform:none}
+html.rm .n-idx{display:none}
+/* ===== joke：ページに1か所だけの「おふざけ」。押すと何かが起きて、最後に突っ込みの見出し =====
+   型：jk-bite（かじられていく）/ jk-wobble（ぐらぐら→たおれる）/ jk-escape（にげる→もどってくる） */
+.joke{background:var(--j-bg,var(--acc2));color:var(--j-ink,var(--bg));overflow:hidden}
+.j-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,60px);align-items:center;min-height:min(86vh,760px);padding:90px 0}
+.j-q{transition:opacity .4s;font-size:clamp(28px,4vw,52px)}
+.j-line{font-family:var(--f-jp);font-weight:var(--w-jp,800);font-size:clamp(16px,1.8vw,22px);min-height:1.6em;margin:18px 0 6px;opacity:.85}
+.j-punch{font-size:clamp(28px,4vw,52px);color:var(--j-punch,var(--acc));max-height:0;opacity:0;overflow:hidden;transform:translateY(20px);transition:opacity .5s,transform .6s cubic-bezier(.3,1.5,.5,1),max-height .5s}
+.joke.done .j-punch{max-height:4em;opacity:1;transform:none}
+.j-note{font-size:13px;opacity:.75;margin:10px 0 22px;max-width:30em}
+.j-btn{background:var(--j-ink,var(--bg))!important;color:var(--j-bg,var(--acc2))!important}
+.j-stage{position:relative;height:min(62vh,560px);display:grid;place-items:center}
+.j-obj{position:relative;width:min(100%,460px);transform-origin:50% 100%}
+.j-obj img{width:100%;filter:drop-shadow(0 30px 30px rgba(0,0,0,.3))}
+.j-obj.ph img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.j-bite{position:absolute;width:var(--s);height:var(--s);border-radius:50%;background:var(--j-bg,var(--acc2));transform:translate(-50%,-50%) scale(0);animation:jb .25s cubic-bezier(.3,1.6,.5,1) forwards;box-shadow:inset 0 0 0 0 transparent}
+@keyframes jb{to{transform:translate(-50%,-50%) scale(1)}}
+.j-crumb{position:absolute;width:10px;height:7px;border-radius:40%;background:var(--crumb,#c98b3c);animation:jc 1s ease-in forwards}
+@keyframes jc{to{transform:translate(var(--dx),260px) rotate(300deg);opacity:0}}
+.j-shake{animation:js .45s}
+@keyframes js{20%{transform:rotate(-4deg)}40%{transform:rotate(3deg)}60%{transform:rotate(-2deg)}80%{transform:rotate(1deg)}}
+.jk-wobble .j-obj.w1{animation:jw 1.2s ease-in-out infinite}
+.jk-wobble .j-obj.w2{animation:jw 0.6s ease-in-out infinite}
+@keyframes jw{25%{transform:rotate(-2.5deg)}75%{transform:rotate(2.5deg)}}
+.jk-wobble.done .j-obj{animation:jf 1s cubic-bezier(.55,0,.8,.3) forwards}
+@keyframes jf{to{transform:rotate(-78deg) translate(-10%,14%);opacity:.95}}
+.j-dust{position:absolute;left:10%;right:10%;bottom:4%;height:40px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.7),transparent);opacity:0;transform:scale(.4)}
+.jk-wobble.done .j-dust{animation:jd 1.4s .75s ease-out}
+@keyframes jd{30%{opacity:1;transform:scale(1.3)}100%{opacity:0;transform:scale(1.8)}}
+.jk-escape .j-obj{transition:transform .45s cubic-bezier(.3,1.5,.5,1)}
+@media (max-width:760px){
+  .j-grid{grid-template-columns:minmax(0,1fr);min-height:0;padding:80px 0 70px;gap:10px}
+  .j-stage{height:300px;order:2}
+  .j-obj{width:min(58vw,250px)}
+}
+html.rm .jk-wobble.done .j-obj{transform:rotate(-78deg)}
+/* ===== ask：相談メモを作る（工務店・リフォーム・教室など）。選ぶ→電話で話すことが1枚のメモになる ===== */
+.ask{background:var(--a-bg,var(--paper));color:var(--pink)}
+.ask .lead{color:color-mix(in srgb,var(--pink) 72%,transparent)}
+.a-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,80px);align-items:start}
+.a-q{margin-top:28px}
+.a-q h3{display:flex;align-items:baseline;gap:12px;font-size:18px;margin-bottom:12px}
+.a-q h3 i{font-style:normal;font-family:var(--f-lat);font-weight:var(--w-lat,400);font-size:28px;color:var(--acc)}
+.a-chips{display:flex;flex-wrap:wrap;gap:8px}
+.a-chips button{border:2px solid var(--pink);background:transparent;border-radius:999px;padding:8px 16px;font-size:14px;font-weight:700;transition:transform .12s}
+.a-chips button:active{transform:scale(.95)}
+.a-chips button.on{background:var(--pink);color:var(--paper)}
+.a-memo{position:sticky;top:90px;background:#fffef8;color:#222;border-radius:6px;padding:26px 24px;box-shadow:0 24px 50px rgba(0,0,0,.2);transform:rotate(1.2deg);background-image:repeating-linear-gradient(transparent 0 31px,#e6dfcf 31px 32px);line-height:32px}
+.a-memo::before{content:"";position:absolute;top:-12px;left:50%;width:110px;height:26px;transform:translateX(-50%) rotate(-3deg);background:color-mix(in srgb,var(--acc2) 60%,#fff);opacity:.85}
+.a-memo h4{font-family:var(--f-jp);font-weight:var(--w-jp,800);font-size:15px;line-height:32px}
+.a-txt{font-size:15px;min-height:96px;white-space:pre-wrap}
+.a-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;line-height:1.2}
+.a-done{font-size:12px;min-height:1.4em;line-height:1.6;margin-top:8px;color:#666}
+.a-tel{font-size:12px;line-height:1.6;margin-top:8px;color:#555}
+@media (max-width:860px){.a-grid{grid-template-columns:minmax(0,1fr)}.a-memo{position:relative;top:0;transform:none}}
+/* ===== acc：アクセス。夜の地図に、駅からの道が光って伸びる（route）／対応エリアが順に光る（area） ===== */
+.acc{background:var(--m-bg,#0b0d12);color:#eee8de;overflow:hidden}
+.acc .a-photo{position:absolute;inset:0;opacity:.22}
+.acc .a-photo img{width:100%;height:100%;object-fit:cover;filter:grayscale(.4) blur(2px)}
+.acc .a-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--m-bg,#0b0d12) 20%,transparent),linear-gradient(0deg,var(--m-bg,#0b0d12),transparent 40%)}
+.m-grid{position:relative;display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(28px,5vw,80px);align-items:center}
+.m-info dl{margin-top:26px;border-top:1px solid rgba(255,255,255,.15)}
+.m-info dl div{display:grid;grid-template-columns:6.5em 1fr;gap:12px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.15);font-size:14px}
+.m-info dt{color:#a39a8c;font-size:12px;padding-top:2px}
+.m-info dd small{display:block;font-size:11.5px;color:#a39a8c}
+.m-info .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.m-map{position:relative;border-radius:22px;overflow:hidden;background:#0b0d12;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 40px 80px rgba(0,0,0,.5)}
+.m-map svg{width:100%;height:auto}
+.m-note{position:absolute;left:14px;bottom:10px;font-size:10.5px;color:rgba(255,255,255,.55)}
+.m-pin .pg{animation:pglow 2.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.m-pin .pr{animation:pring 2.2s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pglow{50%{opacity:.25}}
+@keyframes pring{from{transform:scale(.7);opacity:1}to{transform:scale(2.1);opacity:0}}
+.m-area{transition:opacity .6s,transform .8s cubic-bezier(.3,1.4,.5,1);opacity:.25;transform-box:fill-box;transform-origin:center;transform:scale(.8)}
+.m-area.on{opacity:1;transform:none}
+.m-area .ag{animation:pglow 2.6s ease-in-out infinite}
+@media (max-width:860px){.m-grid{grid-template-columns:minmax(0,1fr)}.m-map{order:-1}}
+html.rm .m-area{opacity:1;transform:none}
+</style>
+
+</head>
+<body>
+<header class="hd" id="hd">
+  <a class="logo" href="#top"><b>あさがお塗装</b><span>諏訪の建築塗装</span></a>
+  <p class="open" id="open"><i></i><span></span></p>
+  <span class="smp">制作見本</span>
+  <nav class="nav" id="nav"><a href="#make">現場</a><a href="#work">しごと</a><a href="#ask">ご相談</a><a href="#access">会社</a></nav>
+  <button class="mbtn" id="mbtn" aria-label="メニューを開く" aria-expanded="false"><i></i><i></i></button>
+</header>
+<main>
+<section class="hero hv-word" id="top" data-mod="hero" style="--h-bg:radial-gradient(40% 34% at 62% 50%,#f6d9c4 0,#b99ad6 40%,rgba(91,84,170,0) 74%),linear-gradient(180deg,#1b1a4d 0,#34357f 45%,#2a2a6a 100%);--h-word:rgba(244,240,255,.9);--mh:56vh;--mw:40vw;--mx:66%;--my:62%;--mh-m:34vh;--mw-m:80vw;--mx-m:52%;--my-m:46%">
+  <div class="pw" style="height:170vh"><div class="stage">
+    <div class="h-bg"></div><div class="h-grain"></div>
+    <div class="h-wordwrap"><p class="h-word lat fit" data-fit="0.96" aria-hidden="true">ASAGAO</p></div>
+    <figure class="h-main" data-tilt="-2"><img src="house.webp" alt="ぬり終わった白い外壁の家（あさがお塗装のインスタより）" fetchpriority="high"></figure>
+    
+    <div class="h-copy">
+      <h1>諏訪の家を、<br>ぬりかえる。</h1>
+      <p>長野県・諏訪地域の建築塗装専門店。外壁塗装、屋根塗装、防水工事、雨漏り調査。自社職人による責任施工です。</p>
+      <div class="btns"><a class="btn solid " href="#ask">相談メモを作る</a><a class="btn line " href="#work">しごとを見る</a></div>
+    </div>
+    <p class="h-side">施工実績 <b>1,000棟以上</b>（あさがお塗装のプロフィールより）<br>押し売りなし、適正価格</p>
+    <p class="h-hint"><span></span>スクロール</p>
+  </div></div>
+</section>
+<section class="scrub sv-frame" id="make" data-mod="scrub" data-frames="[&quot;f000.webp&quot;, &quot;f001.webp&quot;, &quot;f002.webp&quot;, &quot;f003.webp&quot;, &quot;f004.webp&quot;, &quot;f005.webp&quot;, &quot;f006.webp&quot;, &quot;f007.webp&quot;, &quot;f008.webp&quot;, &quot;f009.webp&quot;, &quot;f010.webp&quot;, &quot;f011.webp&quot;, &quot;f012.webp&quot;, &quot;f013.webp&quot;, &quot;f014.webp&quot;, &quot;f015.webp&quot;, &quot;f016.webp&quot;, &quot;f017.webp&quot;, &quot;f018.webp&quot;, &quot;f019.webp&quot;, &quot;f020.webp&quot;, &quot;f021.webp&quot;, &quot;f022.webp&quot;, &quot;f023.webp&quot;, &quot;f024.webp&quot;, &quot;f025.webp&quot;, &quot;f026.webp&quot;, &quot;f027.webp&quot;, &quot;f028.webp&quot;, &quot;f029.webp&quot;, &quot;f030.webp&quot;, &quot;f031.webp&quot;, &quot;f032.webp&quot;, &quot;f033.webp&quot;, &quot;f034.webp&quot;, &quot;f035.webp&quot;, &quot;f036.webp&quot;, &quot;f037.webp&quot;, &quot;f038.webp&quot;, &quot;f039.webp&quot;, &quot;f040.webp&quot;, &quot;f041.webp&quot;, &quot;f042.webp&quot;, &quot;f043.webp&quot;]" data-bgs="[&quot;#15163a&quot;, &quot;#1b1d44&quot;, &quot;#1a2238&quot;, &quot;#16263a&quot;]">
+  <div class="pw" style="height:400vh"><div class="stage">
+    <div class="s-frame"><canvas aria-hidden="true"></canvas><div class="s-shade"></div><p class="s-note">写真：あさがお塗装のインスタより（いろいろな現場の写真です）</p></div>
+    <div class="s-text">
+      <h2 class="s-h jp">諏訪の現場から。</h2>
+      <div class="s-steps"><article class="s-step on"><p class="s-no lat">01<small>着工</small></p><h3 class="jp">天気と 気温を見て</h3><p>岡谷市内山で、屋根・外壁の工事が始まりました。天候と気温を見て、日程を決めます。（12/14の投稿）</p><img class="s-still" src="f005.webp" alt="" loading="lazy"></article><article class="s-step"><p class="s-no lat">02<small>木部</small></p><h3 class="jp">木の外壁に ぬる</h3><p>茅野市玉川の、木の外壁。キシラデコールでぬっていきます。</p><img class="s-still" src="f016.webp" alt="" loading="lazy"></article><article class="s-step"><p class="s-no lat">03<small>屋根</small></p><h3 class="jp">3回 ぬって 仕上げる</h3><p>ケレン・目荒らしのあと、錆止め、ファインパーフェクトベスト。諏訪市中洲神宮寺の現場です。（12/15の投稿）</p><img class="s-still" src="f027.webp" alt="" loading="lazy"></article><article class="s-step"><p class="s-no lat">04<small>地元</small></p><h3 class="jp">寒さも 雪も 知っている</h3><p>標高が高く、寒暖差が大きく、雪もつもる町。立石公園や霧ヶ峰から見える、この景色が地元です。</p><img class="s-still" src="f038.webp" alt="" loading="lazy"></article></div>
+      <ol class="s-rail"><li>着工</li><li>木部</li><li>屋根</li><li>地元</li><i class="s-fill"></i></ol>
+    </div>
+  </div></div>
+</section>
+<section class="num nv-right" id="work" data-mod="num">
+  <div class="pw" style="height:500vh"><div class="stage">
+    <div class="n-items"><article class="n-item on" style="--nb:#3e3f96;--nw:#f1f0fb;--rot:-4deg;--cx:70%;--iw:min(28vw,380px);--iw-m:60vw;--ar:720/899">
+      <div class="n-bg"></div>
+      <p class="n-word lat fit" data-fit="0.94" aria-hidden="true">WALL</p>
+      <p class="n-num lat" aria-hidden="true">01</p>
+      <img class="n-img ph" src="wall-grey.webp" alt="ぬり終わった外壁（諏訪市高島・あさがお塗装のインスタより）" loading="lazy">
+      <div class="n-info"><p class="n-tag">外壁塗装</p><h3 class="jp">家の外壁を、ぬりかえる。</h3><p class="n-tx">諏訪市高島の現場より。防水工事・雨漏り調査も、あさがお塗装のしごとです。</p></div>
+    </article><article class="n-item" style="--nb:#1c2a44;--nw:#eef1f6;--rot:-4deg;--cx:70%;--iw:min(42vw,580px);--iw-m:84vw;--ar:4/3">
+      <div class="n-bg"></div>
+      <p class="n-word lat fit" data-fit="0.94" aria-hidden="true">ROOF</p>
+      <p class="n-num lat" aria-hidden="true">02</p>
+      <img class="n-img ph" src="roof.webp" alt="ぬり終わった屋根と山（諏訪市中洲神宮寺・あさがお塗装のインスタより）" loading="lazy">
+      <div class="n-info"><p class="n-tag">屋根塗装</p><h3 class="jp">3回ぬって、仕上げる。</h3><p class="n-tx">ケレン・目荒らし → 錆止め → ファインパーフェクトベスト。諏訪大社上社のお膝元の現場です。</p></div>
+    </article><article class="n-item" style="--nb:#e9d3b8;--nw:#2a160c;--rot:-4deg;--cx:70%;--iw:min(42vw,580px);--iw-m:84vw;--ar:4/3">
+      <div class="n-bg"></div>
+      <p class="n-word lat fit" data-fit="0.94" aria-hidden="true">WOOD</p>
+      <p class="n-num lat" aria-hidden="true">03</p>
+      <img class="n-img ph" src="deck.webp" alt="ぬり終わったウッドデッキ（あさがお塗装のインスタより）" loading="lazy">
+      <div class="n-info"><p class="n-tag">木部・ウッドデッキ</p><h3 class="jp">木に、しみこむ塗料で。</h3><p class="n-tx">浸透タイプの木材保護塗料でぬります。</p></div>
+    </article><article class="n-item" style="--nb:#efeee9;--nw:#1b1c26;--rot:-4deg;--cx:70%;--iw:min(44vw,600px);--iw-m:86vw;--ar:1000/570">
+      <div class="n-bg"></div>
+      <p class="n-word lat fit" data-fit="0.94" aria-hidden="true">ROOM</p>
+      <p class="n-num lat" aria-hidden="true">04</p>
+      <img class="n-img ph" src="room.webp" alt="ぬり終わった和室の壁（茅野市・あさがお塗装のインスタより）" loading="lazy">
+      <div class="n-info"><p class="n-tag">室内塗装</p><h3 class="jp">和室を、明るい白に。</h3><p class="n-tx">茅野市の和室6畳。ヤニ止めシーラーで下ぬりをして、EP塗装で仕上げました。</p></div>
+    </article><article class="n-item" style="--nb:#a99bff;--nw:#14112e;--rot:-4deg;--cx:40%;--iw:min(42vw,580px);--iw-m:84vw;--ar:4/3">
+      <div class="n-bg"></div>
+      <p class="n-word lat fit" data-fit="0.94" aria-hidden="true">BLACK</p>
+      <p class="n-num lat" aria-hidden="true">05</p>
+      <img class="n-img ph" src="black.webp" alt="黒くぬりかえた家（茅野市・あさがお塗装のインスタより）" loading="lazy">
+      <div class="n-info"><p class="n-tag">漆喰</p><h3 class="jp">白から、黒へ。</h3><p class="n-tx">茅野市の現場。漆喰を白から黒にぬりかえました。</p></div>
+    </article></div>
+    <h2 class="n-h jp">ぬる しごと</h2>
+    <ol class="n-idx"><li><button class=on><span>外壁</span><b>01</b></button></li><li><button><span>屋根</span><b>02</b></button></li><li><button><span>木部</span><b>03</b></button></li><li><button><span>室内</span><b>04</b></button></li><li><button><span>漆喰</span><b>05</b></button></li></ol>
+  </div></div>
+</section>
+<section class="joke jk-wobble" id="joke" data-mod="joke" data-kind="wobble" data-lines="[&quot;……ちょっと 色あせてきた。&quot;, &quot;……雨のあと、なかなか かわかない。&quot;, &quot;……さわると カサカサ。&quot;]" data-reset="もとにもどす" style="--j-bg:#efeaf9;--j-ink:#14112e;--j-punch:#5b4fd6">
+  <div class="inner j-grid">
+    <div class="j-text">
+      <h2 class="h2 j-q">色あせ、水を吸う、カサつき。<br>おうちのデッキは どうですか？</h2>
+      <p class="j-line" aria-live="polite"></p>
+      <h2 class="h2 j-punch">それ、ぬりかえの合図です。</h2>
+      <p class="j-note">木の「劣化サイン」は、あさがお塗装の12/16の投稿より。</p>
+      <button class="btn solid j-btn">たしかめてみる</button>
+    </div>
+    <div class="j-stage"><div class="j-obj ph"><img src="deck.webp" alt="ウッドデッキ（あさがお塗装のインスタより）" loading="lazy"></div><i class="j-dust"></i></div>
+  </div>
+</section>
+<section class="ask sec-pad" id="ask" data-mod="ask" data-tpl="{2}の家の、{0}のことで相談です。{1}。一度、見に来てもらえますか？">
+  <div class="inner a-grid">
+    <div><h2 class="h2 rv">相談の前に、<br>メモを作る。</h2><p class="lead rv" style="margin-top:14px">押していくと、相談で話すことが1枚のメモになります。コピーして、公式LINEにそのまま送れます。</p><div class="a-q" data-multi=1><h3 class="jp"><i>1</i>どこを？</h3><div class="a-chips"><button>外壁</button><button>屋根</button><button>木部・ウッドデッキ</button><button>室内</button><button>防水</button><button>雨漏り</button></div></div><div class="a-q"><h3 class="jp"><i>2</i>どうしたい？</h3><div class="a-chips"><button>色あせが気になる</button><button>雨漏りを調べてほしい</button><button>色を変えたい</button><button>まず見てほしい</button></div></div><div class="a-q"><h3 class="jp"><i>3</i>どこの家？</h3><div class="a-chips"><button>諏訪市</button><button>岡谷市</button><button>茅野市</button><button>下諏訪町</button><button>富士見町</button><button>原村</button><button>北杜市</button></div></div></div>
+    <div class="a-memo rv"><h4>相談で話すこと</h4><p class="a-txt"></p>
+      <div class="a-btns"><button class="btn line a-copy">メモをコピー</button></div><p class="a-done" aria-live="polite"></p></div>
+  </div>
+</section>
+<section class="acc sec-pad" id="access" data-mod="acc" style="--m-bg:#0c1230">
+  <div class="a-photo"><img src="view.webp" alt="" loading="lazy"></div>
+  <div class="inner m-grid">
+    <div class="m-info"><h2 class="h2 rv">諏訪湖の<br>まわりへ。</h2><p class="lead rv" style="margin-top:14px;color:#b9b1a5">諏訪市中洲から、諏訪地域と山梨県北杜市の家へうかがいます。</p><dl><div><dt>会社</dt><dd>あさがお塗装株式会社</dd></div><div><dt>住所</dt><dd>長野県諏訪市中洲4561-3</dd></div><div><dt>エリア</dt><dd>諏訪市・岡谷市・茅野市・北杜市<small>投稿では下諏訪町・富士見町・原村の現場も</small></dd></div><div><dt>しごと</dt><dd>外壁塗装／屋根塗装／防水工事／雨漏り調査<small>投稿では木部・ウッドデッキ、室内の塗装も</small></dd></div><div><dt>施工</dt><dd>自社職人による責任施工<small>施工実績1,000棟以上（お店の言葉）</small></dd></div><div><dt>ご相談</dt><dd>公式LINEあり</dd></div><div><dt>サイト</dt><dd>asagao-toso.com</dd></div></dl><div class="btns"><a class="btn solid " href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%82%E3%81%95%E3%81%8C%E3%81%8A%E5%A1%97%E8%A3%85%20%E9%95%B7%E9%87%8E%E7%9C%8C%E8%AB%8F%E8%A8%AA%E5%B8%82%E4%B8%AD%E6%B4%B24561-3" target="_blank" rel="noopener">地図で見る</a><a class="btn line " href="https://asagao-toso.com" target="_blank" rel="noopener">サイトを見る</a></div></div>
+    <div class="m-map rv"><svg viewBox="0 0 600 480" role="img" aria-label="諏訪湖のまわりと北杜市の地図（イメージ）"><defs><filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><filter id="gl2" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="16"/></filter></defs><rect width="600" height="480" fill="#0c1230"/><path d="M130 170 Q140 125 212 120 Q290 124 296 170 Q290 212 214 216 Q142 214 130 170 Z" fill="#0d1a2a"/><g fill="#141820"></g><g stroke="#1d232d" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M30 150 Q140 250 300 262 T470 300 T560 470"/></g><path d="M90 140 Q150 90 220 62" stroke="#a99bff" stroke-opacity=".35" stroke-width="2" stroke-dasharray="4 8" fill="none"/><path d="M220 62 Q300 120 330 215" stroke="#a99bff" stroke-opacity=".35" stroke-width="2" stroke-dasharray="4 8" fill="none"/><path d="M90 140 Q200 250 330 215" stroke="#a99bff" stroke-opacity=".35" stroke-width="2" stroke-dasharray="4 8" fill="none"/><path d="M330 215 Q390 200 440 215" stroke="#a99bff" stroke-opacity=".35" stroke-width="2" stroke-dasharray="4 8" fill="none"/><path d="M440 215 Q470 260 470 310" stroke="#a99bff" stroke-opacity=".35" stroke-width="2" stroke-dasharray="4 8" fill="none"/><path d="M470 310 Q420 330 360 360" stroke="#a99bff" stroke-opacity=".35" stroke-width="2" stroke-dasharray="4 8" fill="none"/><path d="M360 360 Q420 400 480 425" stroke="#a99bff" stroke-opacity=".35" stroke-width="2" stroke-dasharray="4 8" fill="none"/><g class="m-area"><circle cx="90" cy="140" r="40" fill="#a99bff" opacity=".16" class="ag" filter="url(#gl2)"/><circle cx="90" cy="140" r="40" fill="none" stroke="#a99bff" stroke-width="1.5" stroke-opacity=".8"/><text x="90" y="147" fill="#fff" font-size="17" font-weight="800" text-anchor="middle">岡谷</text></g><g class="m-area"><circle cx="220" cy="62" r="38" fill="#a99bff" opacity=".16" class="ag" filter="url(#gl2)"/><circle cx="220" cy="62" r="38" fill="none" stroke="#a99bff" stroke-width="1.5" stroke-opacity=".8"/><text x="220" y="69" fill="#fff" font-size="17" font-weight="800" text-anchor="middle">下諏訪</text></g><g class="m-area"><circle cx="330" cy="215" r="46" fill="#a99bff" opacity=".16" class="ag" filter="url(#gl2)"/><circle cx="330" cy="215" r="46" fill="none" stroke="#a99bff" stroke-width="2.5" stroke-opacity=".8"/><text x="330" y="222" fill="#fff" font-size="22" font-weight="800" text-anchor="middle">諏訪</text></g><g class="m-area"><circle cx="440" cy="215" r="42" fill="#a99bff" opacity=".16" class="ag" filter="url(#gl2)"/><circle cx="440" cy="215" r="42" fill="none" stroke="#a99bff" stroke-width="1.5" stroke-opacity=".8"/><text x="440" y="222" fill="#fff" font-size="17" font-weight="800" text-anchor="middle">茅野</text></g><g class="m-area"><circle cx="470" cy="310" r="32" fill="#a99bff" opacity=".16" class="ag" filter="url(#gl2)"/><circle cx="470" cy="310" r="32" fill="none" stroke="#a99bff" stroke-width="1.5" stroke-opacity=".8"/><text x="470" y="317" fill="#fff" font-size="17" font-weight="800" text-anchor="middle">原村</text></g><g class="m-area"><circle cx="360" cy="360" r="36" fill="#a99bff" opacity=".16" class="ag" filter="url(#gl2)"/><circle cx="360" cy="360" r="36" fill="none" stroke="#a99bff" stroke-width="1.5" stroke-opacity=".8"/><text x="360" y="367" fill="#fff" font-size="17" font-weight="800" text-anchor="middle">富士見</text></g><g class="m-area"><circle cx="480" cy="425" r="40" fill="#a99bff" opacity=".16" class="ag" filter="url(#gl2)"/><circle cx="480" cy="425" r="40" fill="none" stroke="#a99bff" stroke-width="1.5" stroke-opacity=".8"/><text x="480" y="432" fill="#fff" font-size="17" font-weight="800" text-anchor="middle">北杜</text></g><text x="213" y="172" fill="#8b93a0" font-size="12.5" text-anchor="middle">諏訪湖</text><text x="390" y="80" fill="#8b93a0" font-size="12.5" text-anchor="middle">霧ヶ峰</text><text x="545" y="370" fill="#8b93a0" font-size="12.5" text-anchor="middle">山梨県</text><g class="m-pin"><circle class="pg" cx="292" cy="288" r="44" fill="#a99bff" opacity=".5" filter="url(#gl2)"/><circle class="pr" cx="292" cy="288" r="28" fill="none" stroke="#d9d2ff" stroke-width="2"/><circle cx="292" cy="288" r="25" fill="#a99bff"/><text x="292" y="296" fill="#111" font-size="20" font-weight="900" text-anchor="middle">A</text><text x="292" y="250" fill="#fff" font-size="15" font-weight="900" text-anchor="middle">中洲</text></g></svg><p class="m-note">地図はイメージです（位置はおおよそ）</p></div>
+  </div>
+</section>
+</main>
+<footer class="ft" id="ft">
+  <div class="inner">
+    <p class="bigname fit" data-fit="1" aria-hidden="true">ASAGAO</p>
+    <p class="fbye">押し売りなし、適正価格。</p>
+    <div class="fbot"><p>あさがお塗装株式会社　長野県諏訪市中洲4561-3</p><p class="mihon">制作見本</p><p class="cr">写真：あさがお塗装のインスタより</p></div>
+  </div>
+</footer>
+<a class="fixcta" id="fixcta" href="#ask">相談メモを作る<small>公式LINEあり</small></a>
+<script>/* ===== core：全部の見本で共通の動き =====
+   KM.on(el, fn)  … el（.pw）のスクロールの進み 0〜1 を fn(p) に渡す（画面の近くにあるときだけ）
+   KM.fit()       … .fit の文字を、親の幅（data-fit の割合）にぴったり合わせる
+   KM.hours       … 営業時間（build.py が入れる）。KM.isOpen(date) で営業中か調べる
+   ?shot=1 で開くと、画像を全部読みこんでから KM.ready = true（スクショ用） */
+(function () {
+  const KM = window.KM = { subs: [], ready: false, rm: matchMedia('(prefers-reduced-motion: reduce)').matches || /[?&]rm=1/.test(location.search) };
+  const D = document, html = D.documentElement;
+  if (KM.rm) html.classList.add('rm');
+  KM.$ = (s, r) => (r || D).querySelector(s);
+  KM.$$ = (s, r) => [...(r || D).querySelectorAll(s)];
+  KM.clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+  KM.lerp = (a, b, t) => a + (b - a) * t;
+  KM.ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+  KM.on = (el, fn, view) => { if (el) KM.subs.push({ el, fn, view, near: true }); };
+  KM.prog = (el, view) => { const r = el.getBoundingClientRect(), h = r.height - innerHeight; return h > 0 && !view ? KM.clamp(-r.top / h) : KM.clamp((innerHeight - r.top) / (innerHeight + r.height)); };
+  let tick = false;
+  const run = () => { tick = false; for (const s of KM.subs) if (s.near) s.fn(KM.prog(s.el, s.view)); };
+  KM.update = () => { if (!tick) { tick = true; requestAnimationFrame(run); } };
+  addEventListener('scroll', KM.update, { passive: true });
+  addEventListener('resize', () => { KM.fit(); KM.update(); });
+  const io = new IntersectionObserver(es => es.forEach(e => { const s = KM.subs.find(x => x.el === e.target); if (s) s.near = e.isIntersecting; }), { rootMargin: '50% 0px' });
+
+  // 巨大な文字を幅に合わせる（はみ出し防止）
+  KM.fit = () => KM.$$('.fit').forEach(el => {
+    const par = el.parentElement.getBoundingClientRect(), k = (innerWidth < 760 && el.dataset.fitM ? +el.dataset.fitM : +el.dataset.fit) || 1, max = +el.dataset.max || 9999;
+    el.style.fontSize = '100px';
+    const rg = D.createRange(); rg.selectNodeContents(el); const t = rg.getBoundingClientRect();
+    const fs = el.dataset.vert ? 100 * par.height * k / (t.height || 1) : 100 * par.width * k / (t.width || 1);
+    el.style.fontSize = Math.min(max, fs) + 'px';
+  });
+
+  // 営業時間：KM.hours = {weekly:{"0":[["11:30","20:00"]],...}, dates:{"2026-12-21":null,...}, lo:30}
+  const ymd = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  KM.ymd = ymd;
+  KM.dayHours = d => { const H = KM.hours; if (!H) return undefined; const k = ymd(d); if ((H.from && k < H.from) || (H.until && k > H.until)) return undefined; if (H.dates && k in H.dates) return H.dates[k]; if (H.weekly && String(d.getDay()) in H.weekly) return H.weekly[String(d.getDay())]; return undefined; };
+  const mins = s => { const [h, m] = s.split(':').map(Number); return h * 60 + m; };
+  KM.isOpen = (d = new Date()) => { const hs = KM.dayHours(d); if (!hs) return hs === null ? false : undefined; const n = d.getHours() * 60 + d.getMinutes(); return hs.some(([a, b]) => n >= mins(a) && n < mins(b)); };
+
+  D.addEventListener('DOMContentLoaded', () => {
+    const hj = KM.$('#km-hours'); if (hj) KM.hours = JSON.parse(hj.textContent);
+    // 営業中の札
+    const op = KM.$('#open');
+    if (op && KM.hours) { const o = KM.isOpen(); if (o !== undefined) { op.classList.add('show'); op.classList.toggle('is-open', o); op.querySelector('span').textContent = o ? '営業中' : (KM.dayHours(new Date()) === null ? '本日おやすみ' : '準備中'); } }
+    // ヘッダー・メニュー
+    const hd = KM.$('#hd'), nav = KM.$('#nav'), mb = KM.$('#mbtn'), cta = KM.$('#fixcta');
+    const onS = () => { hd.classList.toggle('on', scrollY > 40); if (cta) { const pinned = KM.$$('.pw').some(p => { const r = p.getBoundingClientRect(); return r.top < 2 && r.bottom > innerHeight - 2 && r.height > innerHeight * 1.2; }); cta.classList.toggle('show', !pinned && scrollY > innerHeight * .8 && innerHeight + scrollY < D.documentElement.scrollHeight - 300); } };
+    addEventListener('scroll', onS, { passive: true }); onS();
+    if (mb) { mb.onclick = () => { const o = nav.classList.toggle('on'); mb.setAttribute('aria-expanded', o); }; KM.$$('a', nav).forEach(a => a.onclick = () => { nav.classList.remove('on'); mb.setAttribute('aria-expanded', false); }); }
+    // ふわっと出る
+    const rio = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); rio.unobserve(e.target); } }), { rootMargin: '0px 0px -12% 0px' });
+    KM.$$('.rv').forEach(e => rio.observe(e));
+    // 各部品の初期化（data-mod="名前" → KM.mods[名前](el)）
+    KM.$$('[data-mod]').forEach(el => { const f = KM.mods && KM.mods[el.dataset.mod]; if (f) try { f(el); } catch (e) { console.warn(el.dataset.mod, e); } });
+    KM.subs.forEach(s => io.observe(s.el));
+    const go = () => { KM.fit(); KM.update(); };
+    go(); (D.fonts ? D.fonts.ready : Promise.resolve()).then(go);
+    addEventListener('load', () => { go(); Promise.all(KM.waits || []).then(() => { KM.ready = true; }); });
+  });
+  KM.mods = KM.mods || {};
+})();
+/* hero：スクロールで 文字は上へ・主役は大きく前へ・浮く物は奥行きの差で動く */
+KM.mods.hero = sec => {
+  const pw = KM.$('.pw', sec), w = KM.$$('.h-word', sec), m = KM.$('.h-main', sec), fl = KM.$$('.h-fl', sec), cp = KM.$('.h-copy', sec);
+  const tilt = +(m && m.dataset.tilt || -4);
+  if (KM.rm) { if (m) m.style.transform = 'translate(-50%,-50%)'; return; }
+  KM.on(pw, p => {
+    const e = KM.ease(p);
+    w.forEach((x, i) => x.style.transform = `translate3d(${(i ? 1 : -1) * e * (sec.classList.contains('hv-split') && innerWidth > 760 ? 6 : 0)}vw,${-e * 9}vh,0)`);
+    if (m) m.style.transform = `translate(-50%,-50%) translate3d(0,${-e * 5}vh,0) rotate(${tilt * (1 - e * 1.6)}deg) scale(${1 + e * .14})`;
+    fl.forEach(f => { const d = +f.dataset.d || 20; f.style.transform = `translate3d(0,${-e * d}vh,0) rotate(${(+f.dataset.r || 0) + e * 25}deg)`; });
+    if (cp) cp.style.opacity = 1 - KM.clamp(p * 2.2);
+  });
+};
+/* scrub：コマ（s-000.webp…）をキャンバスに、スクロールの進みに合わせて描く */
+KM.mods.scrub = sec => {
+  const pw = KM.$('.pw', sec), cv = KM.$('canvas', sec), steps = KM.$$('.s-step', sec), rail = KM.$$('.s-rail li', sec), fill = KM.$('.s-fill', sec), stage = KM.$('.stage', sec);
+  const src = JSON.parse(sec.dataset.frames || '[]'), bgs = JSON.parse(sec.dataset.bgs || '[]');
+  if (KM.rm || !cv || !src.length) return;
+  const ctx = cv.getContext('2d'), imgs = [];
+  // スマホは1コマおきに読む（軽くする）
+  const skip = innerWidth < 760 && src.length > 40 ? 2 : 1;
+  let last = -1;
+  const waits = src.map((s, i) => new Promise(r => { if (i % skip) return r(); const im = new Image(); im.decoding = 'async'; im.onload = im.onerror = () => { r(); if (Math.abs(i - last) < 3) draw(last, true); }; im.src = s; imgs[i] = im; }));
+  (KM.waits = KM.waits || []).push(Promise.all(waits));
+  const size = () => { const r = cv.getBoundingClientRect(), d = Math.min(2, devicePixelRatio || 1); cv.width = r.width * d; cv.height = r.height * d; last = -1; KM.update(); };
+  addEventListener('resize', size); size();
+  function draw(i, force) {
+    if (i === last && !force) return;
+    let k = i; while (k > 0 && !(imgs[k] && imgs[k].complete && imgs[k].naturalWidth)) k--;
+    const im = imgs[k]; if (!im || !im.naturalWidth) return;
+    last = i;
+    const W = cv.width, H = cv.height, s = Math.max(W / im.naturalWidth, H / im.naturalHeight), w = im.naturalWidth * s, h = im.naturalHeight * s;
+    ctx.drawImage(im, (W - w) / 2, (H - h) / 2, w, h);
+  }
+  KM.on(pw, p => {
+    draw(Math.round(p * (src.length - 1)));
+    const n = steps.length, a = Math.min(n - 1, Math.floor(p * n * .999));
+    steps.forEach((s, i) => s.classList.toggle('on', i === a));
+    rail.forEach((s, i) => s.classList.toggle('on', i === a));
+    if (fill) fill.style.width = p * 100 + '%';
+    if (bgs[a]) stage.style.setProperty('--s-bg', bgs[a]);
+  });
+};
+/* num：スクロールの進みで 01→02→03 と入れかえる。右下の番号を押すとそこへ飛ぶ */
+KM.mods.num = sec => {
+  const pw = KM.$('.pw', sec), it = KM.$$('.n-item', sec), bt = KM.$$('.n-idx button', sec), h = KM.$('.n-h', sec);
+  if (KM.rm) return;
+  let cur = -1;
+  const set = a => {
+    if (a === cur) return; cur = a;
+    it.forEach((x, i) => { x.classList.toggle('on', i === a); x.classList.toggle('past', i < a); });
+    bt.forEach((x, i) => x.classList.toggle('on', i === a));
+    if (h) h.style.color = getComputedStyle(it[a]).getPropertyValue('--nw');
+  };
+  set(0);
+  KM.on(pw, p => set(Math.min(it.length - 1, Math.floor(p * it.length * .999))));
+  bt.forEach((b, i) => b.onclick = () => { const r = pw.getBoundingClientRect(); scrollTo({ top: scrollY + r.top + (r.height - innerHeight) * (i + .5) / it.length }); });
+};
+/* joke：ボタンを押すたびに data-lines を1行ずつ出す。最後で .done（突っ込みの見出しが出る）。もう一度押すと元にもどる */
+KM.mods.joke = sec => {
+  const kind = sec.dataset.kind, lines = JSON.parse(sec.dataset.lines || '[]'), btns = JSON.parse(sec.dataset.btns || '[]');
+  const obj = KM.$('.j-obj', sec), line = KM.$('.j-line', sec), btn = KM.$('.j-btn', sec), b0 = btn.textContent;
+  // かじる位置（主役の写真の右上→右→左上…の順。割合）
+  const B = [[.86, .22, 34], [.95, .45, 30], [.72, .08, 30], [.9, .66, 26], [.6, .02, 26]];
+  let k = 0;
+  const reset = () => { k = 0; sec.classList.remove('done'); KM.$$('.j-bite,.j-crumb', obj).forEach(e => e.remove()); obj.className = obj.className.replace(/\bw\d\b/g, '').trim(); obj.style.transform = ''; line.textContent = ''; btn.textContent = b0; };
+  btn.onclick = () => {
+    if (sec.classList.contains('done')) return reset();
+    const t = lines[k] || ''; line.textContent = t; k++;
+    if (kind === 'bite') {
+      const [x, y, s] = B[(k - 1) % B.length], w = obj.offsetWidth;
+      const d = document.createElement('i'); d.className = 'j-bite'; d.style.left = x * 100 + '%'; d.style.top = y * 100 + '%'; d.style.setProperty('--s', s / 100 * w + 'px'); obj.appendChild(d);
+      for (let i = 0; i < 6; i++) { const c = document.createElement('i'); c.className = 'j-crumb'; c.style.left = x * 100 + '%'; c.style.top = y * 100 + '%'; c.style.setProperty('--dx', (Math.random() * 120 - 60) + 'px'); obj.appendChild(c); }
+      obj.classList.remove('j-shake'); void obj.offsetWidth; obj.classList.add('j-shake');
+    } else if (kind === 'wobble') {
+      obj.classList.remove('w1', 'w2'); if (k < lines.length) obj.classList.add(k === 1 ? 'w1' : 'w2');
+    } else if (kind === 'escape') {
+      obj.style.transform = k < lines.length ? `translate(${(k % 2 ? 1 : -1) * (30 + k * 12)}%,${-k * 6}%) rotate(${(k % 2 ? 12 : -12)}deg) scale(${1 - k * .12})` : '';
+    }
+    if (btns[k]) btn.textContent = btns[k];
+    if (k >= lines.length) { sec.classList.add('done'); btn.textContent = sec.dataset.reset || 'もとにもどす'; }
+  };
+};
+/* ask：質問ごとに1つ（data-multi="1" なら複数）選ぶ → メモの文を作る。テンプレートは data-tpl の {0}{1}{2} */
+KM.mods.ask = sec => {
+  const qs = KM.$$('.a-q', sec), txt = KM.$('.a-txt', sec), done = KM.$('.a-done', sec), tpl = sec.dataset.tpl, empty = sec.dataset.empty || '上の質問を押すと、ここにメモができます。';
+  const val = q => KM.$$('button.on', q).map(b => b.textContent).join('・');
+  const upd = () => { const v = qs.map(val); txt.textContent = v.some(Boolean) ? tpl.replace(/\{(\d)\}/g, (_, i) => v[i] || '（まだ）') : empty; done.textContent = ''; };
+  qs.forEach(q => KM.$$('.a-chips button', q).forEach(b => b.onclick = () => { if (!q.dataset.multi) KM.$$('button', q).forEach(x => x !== b && x.classList.remove('on')); b.classList.toggle('on'); upd(); }));
+  const cp = KM.$('.a-copy', sec);
+  if (cp) cp.onclick = async () => { try { await navigator.clipboard.writeText(txt.textContent); done.textContent = 'メモをコピーしました。'; } catch (e) { done.textContent = 'コピーできませんでした。メモを長押ししてコピーしてください。'; } };
+  upd();
+};
+/* acc：見えている間のスクロールで、道（#route）が伸びて点が歩く／エリア（.m-area）が順に光る */
+KM.mods.acc = sec => {
+  const rt = KM.$('.m-route', sec), dot = KM.$('.m-dot', sec), lab = KM.$('.m-min', sec), areas = KM.$$('.m-area', sec);
+  const done = () => { if (rt) rt.style.strokeDashoffset = 0; if (lab) lab.style.opacity = 1; areas.forEach(a => a.classList.add('on')); if (dot && rt) { const L = rt.getTotalLength(), p = rt.getPointAtLength(L); dot.setAttribute('cx', p.x); dot.setAttribute('cy', p.y); } };
+  if (KM.rm) return done();
+  const L = rt ? rt.getTotalLength() : 0;
+  KM.on(sec, p => {
+    const k = KM.clamp((p - .25) / .35), e = KM.ease(k);
+    if (rt) { rt.style.strokeDashoffset = 1 - e; const q = rt.getPointAtLength(L * e); dot.setAttribute('cx', q.x); dot.setAttribute('cy', q.y); }
+    if (lab) lab.style.opacity = KM.clamp((k - .5) * 3);
+    areas.forEach((a, i) => a.classList.toggle('on', k > i / Math.max(1, areas.length) + .05));
+  }, true);
+};
+</script>
+</body>
+</html>
