@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<script>/*fixvh*/(function(){var d=document.documentElement,w=-1;function m(){var p=document.createElement('div');p.style.cssText='position:absolute;top:0;left:0;width:1px;visibility:hidden;pointer-events:none;height:100lvh';d.appendChild(p);var h=p.offsetHeight;d.removeChild(p);if(!h||h<innerHeight)h=innerHeight;return h}function s(){if(innerWidth!==w){w=innerWidth;d.style.setProperty('--vh',m()/100+'px')}}s();addEventListener('resize',s);addEventListener('orientationchange',function(){w=-1;setTimeout(s,200)})})();</script>
+<style>/*fixvh*/html{overflow-anchor:none}</style>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>喫茶テイク — Take a break.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Shippori+Mincho+B1:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#efe5d3;--milk:#f7f1e6;--ink:#1d1510;--bean:#3b2518;--mute:#8a7663;--red:#a8432a;--line:rgba(29,21,16,.16);
+--serif:"Shippori Mincho B1",serif;--sans:"Zen Kaku Gothic New",sans-serif;--en:"Cormorant Garamond",serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html.lenis{height:auto}.lenis.lenis-smooth{scroll-behavior:auto}
+body{background:var(--cream);color:var(--ink);font-family:var(--sans);letter-spacing:.04em;line-height:1.9;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.grain{position:fixed;inset:-50%;z-index:90;pointer-events:none;opacity:.18;mix-blend-mode:multiply;animation:g 1s steps(3) infinite;
+background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/><feColorMatrix values='0 0 0 0 .1 0 0 0 0 .08 0 0 0 0 .05 0 0 0 .6 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+@keyframes g{0%{transform:translate(0)}33%{transform:translate(-2%,3%)}66%{transform:translate(3%,-1%)}}
+
+/* ---------- ローディング ---------- */
+.loader{position:fixed;inset:0;z-index:200;background:var(--bean);color:var(--cream);display:flex;flex-direction:column;justify-content:space-between;padding:28px clamp(20px,4vw,48px)}
+.loader .row{display:flex;justify-content:space-between;font-family:var(--en);font-style:italic;font-size:18px;opacity:.7}
+.loader .count{font-family:var(--en);font-size:clamp(120px,22vw,300px);line-height:.8;letter-spacing:-.04em;align-self:flex-end}
+.loader .bar{height:1px;background:rgba(239,229,211,.25);position:relative;margin-bottom:18px}
+.loader .bar i{position:absolute;inset:0;background:var(--cream);transform-origin:left;transform:scaleX(0)}
+
+/* ---------- カーソル ---------- */
+.cur{position:fixed;left:0;top:0;z-index:150;pointer-events:none;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:var(--red);mix-blend-mode:normal;transition:width .35s,height .35s,margin .35s,background .35s}
+.cur span{position:absolute;inset:0;display:grid;place-items:center;font-size:11px;letter-spacing:.15em;color:#fff;opacity:0;transition:opacity .3s}
+.cur.big{width:84px;height:84px;margin:-42px 0 0 -42px}
+.cur.big span{opacity:1}
+@media (hover:none){.cur{display:none}}
+
+/* ---------- ヘッダー ---------- */
+.top{position:fixed;inset:0 0 auto;z-index:80;display:flex;justify-content:space-between;align-items:center;padding:22px clamp(20px,4vw,48px);color:var(--milk);mix-blend-mode:difference}
+.top .mk{font-family:var(--serif);font-weight:800;letter-spacing:.4em;font-size:15px}
+.top nav{display:flex;gap:30px;font-family:var(--en);font-style:italic;font-size:17px}
+@media(max-width:760px){.top nav{display:none}}
+
+/* ---------- ヒーロー（WebGLのコーヒー） ---------- */
+.hero{position:relative;height:calc(var(--vh,1vh)*100);overflow:hidden;background:#2a180e;color:var(--milk)}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero .veil{position:absolute;inset:0;background:radial-gradient(120% 80% at 50% 110%,rgba(20,10,5,.55),transparent 60%),linear-gradient(rgba(20,10,5,.25),transparent 30%)}
+.hero .tate{position:absolute;right:clamp(20px,6vw,90px);top:50%;transform:translateY(-50%);writing-mode:vertical-rl;font-family:var(--serif);font-weight:800;font-size:clamp(56px,min(9vw,calc(var(--vh,1vh)*11)),120px);letter-spacing:.25em;line-height:1;white-space:nowrap}
+.hero .tate .c{display:inline-block;opacity:0;transform:translateY(-40px);filter:blur(10px)}
+.hero .en{position:absolute;left:clamp(20px,6vw,90px);bottom:clamp(90px,calc(var(--vh,1vh)*14),150px);font-family:var(--en);font-style:italic;font-weight:400;font-size:clamp(64px,11vw,170px);line-height:.85;letter-spacing:-.02em}
+.hero .en .l{display:block;overflow:hidden}.hero .en .l span{display:block;transform:translateY(110%)}
+.hero .meta{position:absolute;left:clamp(20px,6vw,90px);right:clamp(20px,6vw,90px);bottom:28px;display:flex;justify-content:space-between;font-size:12px;letter-spacing:.2em;opacity:0}
+.hero .hint{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-family:var(--en);font-style:italic;font-size:15px;opacity:0;pointer-events:none}
+.sign{position:absolute;right:calc(clamp(20px,6vw,90px) + clamp(90px,10vw,150px));top:clamp(110px,calc(var(--vh,1vh)*18),190px);transform-origin:50% -46px}
+.sign::before,.sign::after{content:"";position:absolute;top:-46px;width:1px;height:48px;background:var(--milk);opacity:.6}
+.sign::before{left:22%;transform:rotate(16deg)}.sign::after{right:22%;transform:rotate(-16deg)}
+.sign b{display:block;writing-mode:vertical-rl;font-family:var(--serif);font-weight:700;letter-spacing:.4em;font-size:14px;padding:14px 10px;background:var(--milk);color:var(--bean)}
+.sign.open b{background:var(--red);color:#fff}
+@media(max-width:760px){.hero .tate{top:120px;transform:none;font-size:64px}.sign{right:120px;top:130px}.hero .en{bottom:110px;font-size:76px}.hero .meta{flex-direction:column;gap:2px;bottom:86px}.hero .en{bottom:170px}.times .txt{bottom:100px}}
+
+/* ---------- 文章が浮かぶ ---------- */
+.intro{padding:clamp(120px,18vw,220px) clamp(20px,8vw,140px)}
+.intro .kick{font-family:var(--en);font-style:italic;color:var(--red);font-size:18px}
+.intro p.big{font-family:var(--serif);font-weight:700;font-size:clamp(26px,3.6vw,50px);line-height:1.8;letter-spacing:.1em;margin-top:24px;max-width:22em}
+.intro p.big .w{opacity:.12}
+
+/* ---------- ふたつの時間（ピン留め） ---------- */
+.times{position:relative;height:calc(var(--vh,1vh)*300)}
+.times .stage{position:sticky;top:0;height:calc(var(--vh,1vh)*100);overflow:hidden;display:grid;place-items:center}
+.times .sky{position:absolute;inset:0;background:linear-gradient(180deg,#f8e9c4,#f3d7a5 55%,#efc58c)}
+.times .sky2{position:absolute;inset:0;background:linear-gradient(180deg,#3b2a4a,#a4513a 55%,#e48a4f);opacity:0}
+.times .sun{position:absolute;width:38vmin;height:38vmin;border-radius:50%;left:50%;top:50%;margin:-19vmin 0 0 -19vmin;background:radial-gradient(circle,#fff6d8,#ffd27a 55%,rgba(255,210,122,0) 70%);filter:blur(2px)}
+.clock{position:relative;width:min(62vmin,520px);aspect-ratio:1;border-radius:50%;border:1px solid rgba(29,21,16,.35)}
+.clock .h,.clock .m{position:absolute;left:50%;bottom:50%;transform-origin:50% 100%;background:var(--ink);border-radius:4px}
+.clock .h{width:6px;height:26%;margin-left:-3px}.clock .m{width:3px;height:40%;margin-left:-1.5px}
+.clock .dot{position:absolute;left:50%;top:50%;width:14px;height:14px;margin:-7px;border-radius:50%;background:var(--red)}
+.clock .tick{position:absolute;inset:0}
+.times .txt{position:absolute;left:clamp(20px,6vw,90px);bottom:clamp(40px,calc(var(--vh,1vh)*10),110px);color:var(--ink)}
+.times .txt .lb{font-family:var(--serif);font-weight:700;letter-spacing:.5em;font-size:14px}
+.times .txt .tm{font-family:var(--en);font-size:clamp(56px,9vw,140px);line-height:1;letter-spacing:-.03em}
+.times .txt .lo{font-size:12px;letter-spacing:.2em;opacity:.7}
+.times .t2{opacity:0;color:var(--milk)}
+.times .side{position:absolute;right:clamp(20px,6vw,90px);top:clamp(90px,calc(var(--vh,1vh)*14),140px);writing-mode:vertical-rl;font-family:var(--serif);font-weight:700;font-size:clamp(22px,2.4vw,32px);letter-spacing:.4em}
+@media(max-width:760px){.times .side{font-size:20px}}
+
+/* ---------- お品書き（横スクロール） ---------- */
+.menu{position:relative;background:var(--milk)}
+.menu .head{padding:clamp(100px,12vw,160px) clamp(20px,6vw,90px) 40px;display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.menu h2{font-family:var(--serif);font-weight:800;font-size:clamp(40px,6vw,88px);letter-spacing:.2em;line-height:1.2}
+.menu .head p{color:var(--mute);font-size:14px;max-width:22em}
+.track-wrap{overflow:hidden}
+.track{display:flex;gap:clamp(16px,2vw,28px);padding:20px clamp(20px,6vw,90px) clamp(100px,12vw,160px);width:max-content}
+.dish{flex:0 0 clamp(270px,26vw,380px);aspect-ratio:3/4;position:relative;background:var(--cream);border:1px solid var(--line);padding:28px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+.dish .num{font-family:var(--en);font-style:italic;color:var(--red);font-size:16px}
+.dish svg{width:70%;align-self:center;overflow:visible}
+.dish svg path,.dish svg circle,.dish svg ellipse,.dish svg rect{fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.dish .nm{font-family:var(--serif);font-weight:700;font-size:22px;letter-spacing:.18em}
+.dish .pr{font-family:var(--en);font-size:56px;line-height:1;letter-spacing:-.02em}
+.dish .pr small{font-family:var(--sans);font-size:12px;color:var(--mute);margin-left:6px;letter-spacing:.1em}
+.dish .x{font-size:12px;color:var(--mute)}
+.dish.feat{background:var(--bean);color:var(--milk)}
+.dish.feat svg *{stroke:var(--milk)}
+.dish.feat .x{color:rgba(247,241,230,.7)}
+@media(max-width:760px){.track{width:auto;flex-direction:column;padding:10px 20px 100px}.dish{flex:auto;aspect-ratio:auto;min-height:340px}}
+.menu .note{position:absolute;left:clamp(20px,6vw,90px);bottom:40px;font-size:12px;color:var(--mute)}
+
+/* ---------- 長居 ---------- */
+.stay{background:var(--bean);color:var(--milk);padding:clamp(120px,16vw,220px) clamp(20px,8vw,140px);position:relative;overflow:hidden}
+.stay .v{writing-mode:vertical-rl;font-family:var(--serif);font-weight:800;font-size:clamp(44px,7vw,110px);letter-spacing:.3em;line-height:1.6;position:absolute;right:clamp(20px,6vw,90px);top:clamp(80px,10vw,140px)}
+.stay q{display:block;quotes:none;font-family:var(--serif);font-size:clamp(20px,2.4vw,32px);line-height:2.1;letter-spacing:.12em;max-width:19em}
+.stay q .w{opacity:.15}
+.stay cite{display:block;margin-top:30px;font-style:normal;font-size:12px;letter-spacing:.25em;opacity:.6}
+@media(max-width:760px){.stay .v{position:static;writing-mode:horizontal-tb;font-size:44px;margin-bottom:40px}}
+
+/* ---------- アクセス ---------- */
+.acc{padding:clamp(110px,14vw,190px) clamp(20px,6vw,90px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,100px);align-items:center}
+@media(max-width:860px){.acc{grid-template-columns:1fr}}
+.acc h2{font-family:var(--serif);font-weight:800;font-size:clamp(34px,4.6vw,64px);line-height:1.4;letter-spacing:.12em}
+.acc dl{margin-top:40px;border-top:1px solid var(--line)}
+.acc dl div{display:grid;grid-template-columns:84px 1fr;padding:16px 0;border-bottom:1px solid var(--line);font-size:14px}
+.acc dt{font-family:var(--serif);letter-spacing:.3em;color:var(--mute)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{position:relative;isolation:isolate;overflow:hidden;display:inline-flex;align-items:center;padding:18px 30px;border:1px solid var(--ink);font-size:13px;letter-spacing:.25em}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--ink);border-radius:50% 50% 0 0;transform:translateY(100%);transition:transform .6s cubic-bezier(.7,0,.2,1),border-radius .6s}
+.btn:hover{color:var(--milk)}.btn:hover::before{transform:none;border-radius:0}
+.btn.solid{background:var(--red);border-color:var(--red);color:#fff}
+.route{width:100%;max-width:560px;justify-self:center}
+.route .p{fill:none;stroke:var(--red);stroke-width:3;stroke-linecap:round}
+
+/* ---------- フッター ---------- */
+footer{background:var(--ink);color:var(--milk);overflow:hidden;padding:80px 0 120px}
+.mq{white-space:nowrap;font-family:var(--en);font-style:italic;font-size:clamp(90px,16vw,240px);line-height:1;letter-spacing:-.02em}
+.mq span{display:inline-block;padding-right:.4em}
+.mq em{color:var(--red)}
+footer .f{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:40px clamp(20px,6vw,90px) 0;font-size:12px;letter-spacing:.2em;opacity:.7}
+.sample{position:fixed;left:14px;bottom:14px;z-index:85;font-size:10px;letter-spacing:.12em;background:rgba(29,21,16,.85);color:var(--milk);padding:6px 12px;border-radius:99px;backdrop-filter:blur(6px)}
+.dock{position:fixed;left:12px;right:12px;bottom:12px;z-index:86;display:none;gap:8px}
+.dock a{flex:1;text-align:center;padding:15px;font-size:13px;letter-spacing:.2em;background:var(--ink);color:var(--milk);border-radius:99px}
+.dock a.solid{background:var(--red)}
+@media(max-width:760px){.dock{display:flex}.sample{top:auto;bottom:78px;left:12px;right:auto;opacity:.85}footer{padding-bottom:160px}}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<div class="cur" id="cur"><span id="curT">TAP</span></div>
+
+<div class="loader" id="loader">
+  <div class="row"><span>Kissa Take</span><span>Sumiyoshi, Kobe</span></div>
+  <div><div class="bar"><i id="lbar"></i></div><div class="count" id="lcount">00</div></div>
+</div>
+
+<header class="top">
+  <a class="mk" href="#">喫茶テイク</a>
+  <nav><a href="#times">Hours</a><a href="#menu">Menu</a><a href="#stay">Stay</a><a href="#access">Access</a></nav>
+</header>
+
+<section class="hero" id="hero">
+  <canvas id="gl"></canvas>
+  <div class="veil"></div>
+  <div class="tate" id="tate">喫茶テイク</div>
+  <div class="sign" id="sign"><b id="signT">準備中</b></div>
+  <div class="en"><span class="l"><span>Take a</span></span><span class="l"><span>break.</span></span></div>
+  <div class="hint" id="hint">— stir the coffee —</div>
+  <div class="meta" id="meta"><span>SINCE 2026.12.3</span><span>JR住吉駅から歩いて二分</span><span>7:00–10:30 / 15:30–18:30</span></div>
+</section>
+
+<section class="intro">
+  <div class="kick">— Our story</div>
+  <p class="big split">日常の中で、ふと立ち寄りたくなる場所。そして、ほっと一息つける場所に。朝から夕方まで、いつでも同じメニューで、あなたを待っています。</p>
+</section>
+
+<section class="times" id="times">
+  <div class="stage">
+    <div class="sky"></div><div class="sky2" id="sky2"></div><div class="sun" id="sun"></div>
+    <div class="clock" id="clock"><svg class="tick" viewBox="0 0 100 100" id="ticks"></svg><div class="h" id="hh"></div><div class="m" id="mm"></div><div class="dot"></div></div>
+    <div class="side" id="side">朝と夕、ふたつの時間</div>
+    <div class="txt t1" id="t1"><div class="lb">朝の部　MORNING</div><div class="tm">7:00 – 10:30</div><div class="lo">LAST ORDER 10:00　／　モーニングセット 500円</div></div>
+    <div class="txt t2" id="t2"><div class="lb">夕の部　EVENING</div><div class="tm">15:30 – 18:30</div><div class="lo">LAST ORDER 18:00　／　お仕事帰りのひと休みに</div></div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="head"><h2>お品書き</h2><p>喫茶店の定番を、ひと皿ずつ。値段はすべて税込です。</p></div>
+  <div class="track-wrap"><div class="track" id="track">
+    <article class="dish feat"><span class="num">No.01 — Morning</span>
+      <svg viewBox="0 0 200 140"><ellipse cx="100" cy="90" rx="90" ry="38"/><circle cx="72" cy="80" r="20"/><circle cx="72" cy="80" r="8"/><rect x="108" y="66" width="56" height="30" rx="6"/><path d="M118 74 h36 M118 84 h36"/></svg>
+      <div><div class="nm">モーニングセット</div><div class="pr">500<small>円</small></div><div class="x">スクランブルエッグは、オムレツか目玉焼きにも</div></div></article>
+    <article class="dish"><span class="num">No.02</span>
+      <svg viewBox="0 0 200 140"><ellipse cx="100" cy="92" rx="90" ry="36"/><path d="M50 86 q20 -30 40 -6 q20 -26 40 -4 q18 -20 30 6"/><path d="M60 98 q24 -22 44 -2 q22 -20 40 0"/></svg>
+      <div><div class="nm">ナポリタン</div><div class="pr">750<small>円</small></div></div></article>
+    <article class="dish"><span class="num">No.03</span>
+      <svg viewBox="0 0 200 140"><ellipse cx="100" cy="94" rx="90" ry="34"/><path d="M40 92 q60 -80 120 0z"/><path d="M70 66 q30 16 60 0"/></svg>
+      <div><div class="nm">オムライス</div><div class="pr">800<small>円</small></div></div></article>
+    <article class="dish"><span class="num">No.04</span>
+      <svg viewBox="0 0 200 140"><ellipse cx="100" cy="94" rx="90" ry="34"/><path d="M20 98 q80 30 160 0"/><path d="M52 90 q48 -60 96 0z"/></svg>
+      <div><div class="nm">オムカレー</div><div class="pr">650<small>円</small></div></div></article>
+    <article class="dish"><span class="num">No.05</span>
+      <svg viewBox="0 0 200 140"><path d="M30 100 h140 l-14 26 h-112z"/><rect x="62" y="70" width="76" height="22" rx="10"/><circle cx="100" cy="58" r="14"/><circle cx="100" cy="58" r="5"/></svg>
+      <div><div class="nm">ロコモコ丼</div><div class="pr">900<small>円</small></div></div></article>
+    <article class="dish"><span class="num">No.06</span>
+      <svg viewBox="0 0 200 140"><path d="M40 60 h120 v50 h-120z"/><path d="M40 60 q60 -24 120 0"/><path d="M52 82 h96"/></svg>
+      <div><div class="nm">クロックムッシュ</div><div class="pr">600<small>円</small></div></div></article>
+    <article class="dish"><span class="num">No.07 — Sweets</span>
+      <svg viewBox="0 0 200 140"><rect x="40" y="56" width="120" height="56" rx="10"/><path d="M70 56 q30 -34 60 0"/><circle cx="148" cy="44" r="4"/><circle cx="58" cy="40" r="3"/></svg>
+      <div><div class="nm">フレンチトースト</div><div class="pr">700<small>円</small></div><div class="x">コーヒー付きのセットは 750円</div></div></article>
+    <article class="dish"><span class="num">No.08</span>
+      <svg viewBox="0 0 200 140"><ellipse cx="100" cy="96" rx="80" ry="30"/><path d="M50 92 q50 -54 100 0z"/></svg>
+      <div><div class="nm">オムレツ</div><div class="pr">500<small>円</small></div></div></article>
+  </div></div>
+  <p class="note">※ 値段はお店のInstagram（2026年11月）にのっているものです。</p>
+</section>
+
+<section class="stay" id="stay">
+  <div class="v">長居、歓迎。</div>
+  <q class="split">お食事やカフェタイムはもちろん、ゆっくりと過ごしたい方も大歓迎です。デスクワークや読書、学生さんの勉強など、さまざまなシーンでお気軽にご利用ください。</q>
+  <cite>— 喫茶 Take　オープンのお知らせより</cite>
+</section>
+
+<section class="acc" id="access">
+  <div>
+    <h2>JR住吉駅から、<br>歩いて二分。</h2>
+    <dl>
+      <div><dt>住所</dt><dd>〒658-0051　神戸市東灘区住吉本町1丁目4-3　網代ビル2階</dd></div>
+      <div><dt>電車</dt><dd>JR住吉駅から徒歩2分／阪神 御影駅から徒歩12分</dd></div>
+      <div><dt>電話</dt><dd><a href="tel:080-2468-6139" data-cur="CALL">080-2468-6139</a></dd></div>
+      <div><dt>予約</dt><dd>お電話か、InstagramのDMで</dd></div>
+    </dl>
+    <div class="btns">
+      <a class="btn solid" href="tel:080-2468-6139" data-cur="CALL">電話する</a>
+      <a class="btn" href="https://maps.app.goo.gl/Ntj8852tGV7v58aWA" target="_blank" rel="noopener" data-cur="MAP">Googleマップ</a>
+      <a class="btn" href="https://www.instagram.com/kissa.take/" target="_blank" rel="noopener" data-cur="INSTA">Instagram</a>
+    </div>
+  </div>
+  <svg class="route" viewBox="0 0 400 320" aria-label="JR住吉駅から喫茶テイクまでの道">
+    <g stroke="rgba(29,21,16,.14)"><path d="M0 64H400M0 128H400M0 192H400M0 256H400M80 0V320M160 0V320M240 0V320M320 0V320"/></g>
+    <path d="M0 236H400" stroke="#1d1510" stroke-width="7"/><path d="M0 236H400" stroke="#efe5d3" stroke-width="3" stroke-dasharray="16 16"/>
+    <rect x="60" y="216" width="120" height="40" fill="#1d1510"/>
+    <text x="120" y="242" text-anchor="middle" fill="#efe5d3" font-family="Shippori Mincho B1" font-weight="700" font-size="15" letter-spacing="3">JR住吉駅</text>
+    <path class="p" id="route" d="M120 216 C120 160 190 150 262 118"/>
+    <circle cx="270" cy="114" r="9" fill="#a8432a"/>
+    <text x="270" y="80" text-anchor="middle" fill="#1d1510" font-family="Shippori Mincho B1" font-weight="700" font-size="18" letter-spacing="4">喫茶テイク 2F</text>
+    <text x="196" y="190" fill="#a8432a" font-family="Cormorant Garamond" font-style="italic" font-size="20">2 min.</text>
+  </svg>
+</section>
+
+<footer>
+  <div class="mq" id="mq"><span>Take a <em>break.</em></span><span>Take a <em>break.</em></span><span>Take a <em>break.</em></span><span>Take a <em>break.</em></span></div>
+  <div class="f"><span>喫茶テイク　神戸・住吉</span><span>© Kissa Take</span></div>
+</footer>
+
+<div class="sample">SAMPLE ／ 口コミ・マップサポート制作の見本です</div>
+<div class="dock"><a class="solid" href="tel:080-2468-6139">電話</a><a href="https://maps.app.goo.gl/Ntj8852tGV7v58aWA" target="_blank" rel="noopener">地図</a></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+/* ===== WebGL：かきまぜられるコーヒー ===== */
+(function(){
+  const c=document.getElementById('gl'),gl=c.getContext('webgl');
+  if(!gl){c.style.background='radial-gradient(circle at 50% 50%,#c89a6b,#3a2213)';return;}
+  const vs='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+  const fs=`precision highp float;uniform vec2 r;uniform float t;uniform vec2 m;uniform float s;
+  float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+  float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+  float fb(vec2 p){float v=0.,a=.5;for(int i=0;i<6;i++){v+=a*n(p);p=p*2.03+vec2(1.7,9.2);a*=.5;}return v;}
+  void main(){
+    vec2 uv=(gl_FragCoord.xy-.5*r)/min(r.x,r.y);
+    vec2 mm=(m-.5*r)/min(r.x,r.y);
+    float d=length(uv);
+    // 渦（中心とマウスのまわりで回る）
+    float ang=1.6/(d+.35)+t*.12;
+    float dm=length(uv-mm);ang+=s*1.4*exp(-dm*dm*7.);
+    mat2 R=mat2(cos(ang),-sin(ang),sin(ang),cos(ang));
+    vec2 q=R*uv;
+    float f=fb(q*2.2+vec2(t*.05,-t*.04));
+    float g=fb(q*4.5-f*1.6+t*.03);
+    float cream=smoothstep(.48,.78,g+f*.35);
+    vec3 coffee=mix(vec3(.17,.09,.045),vec3(.42,.24,.12),f);
+    vec3 milk=vec3(.93,.84,.70);
+    vec3 col=mix(coffee,milk,cream*.9);
+    // カップのふち
+    float rim=smoothstep(.98,1.0,d*1.05)-smoothstep(1.0,1.05,d*1.05);
+    col+=vec3(.25,.2,.15)*rim;
+    // 光の反射
+    float spec=pow(max(0.,1.-length(uv-vec2(-.35,.32))*2.2),6.);
+    col+=spec*.35;
+    col*=1.-.55*smoothstep(.55,1.35,d);
+    gl_FragColor=vec4(col,1.);
+  }`;
+  function sh(tp,src){const o=gl.createShader(tp);gl.shaderSource(o,src);gl.compileShader(o);return o;}
+  const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,vs));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,fs));gl.linkProgram(pr);gl.useProgram(pr);
+  const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+  const lp=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(lp);gl.vertexAttribPointer(lp,2,gl.FLOAT,false,0,0);
+  const ur=gl.getUniformLocation(pr,'r'),ut=gl.getUniformLocation(pr,'t'),um=gl.getUniformLocation(pr,'m'),us=gl.getUniformLocation(pr,'s');
+  let W,H,dpr=Math.min(1.5,devicePixelRatio||1),mx=0,my=0,tx=0,ty=0,stir=0,lx=0,ly=0;
+  function rs(){W=c.clientWidth;H=c.clientHeight;c.width=W*dpr;c.height=H*dpr;gl.viewport(0,0,c.width,c.height);tx=mx=W/2;ty=my=H/2;}
+  rs();addEventListener('resize',rs);
+  function mv(x,y){const rc=c.getBoundingClientRect();tx=x-rc.left;ty=y-rc.top;}
+  c.parentElement.addEventListener('pointermove',e=>mv(e.clientX,e.clientY));
+  c.parentElement.addEventListener('touchmove',e=>{const p=e.touches[0];mv(p.clientX,p.clientY)},{passive:true});
+  const t0=performance.now();
+  (function loop(){
+    mx+=(tx-mx)*.08;my+=(ty-my)*.08;
+    const sp=Math.hypot(mx-lx,my-ly);lx=mx;ly=my;stir+=(Math.min(1.5,sp*.05)-stir)*.05;
+    gl.uniform2f(ur,c.width,c.height);gl.uniform1f(ut,(performance.now()-t0)/1000);
+    gl.uniform2f(um,mx*dpr,(H-my)*dpr);gl.uniform1f(us,.35+stir);
+    gl.drawArrays(gl.TRIANGLES,0,3);requestAnimationFrame(loop);
+  })();
+})();
+
+/* ===== 看板（日本時間） ===== */
+(function(){
+  const now=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Tokyo'}));const m=now.getHours()*60+now.getMinutes();
+  if((m>=420&&m<630)||(m>=930&&m<1110)){document.getElementById('sign').classList.add('open');document.getElementById('signT').textContent='営業中';}
+})();
+
+/* ===== 文字を1文字ずつに ===== */
+document.querySelectorAll('.split').forEach(el=>{el.innerHTML=[...el.textContent].map(ch=>'<span class="w">'+ch+'</span>').join('');});
+document.getElementById('tate').innerHTML=[...'喫茶テイク'].map(ch=>'<span class="c">'+ch+'</span>').join('');
+
+/* ===== カーソル ===== */
+(function(){
+  const cu=document.getElementById('cur'),ct=document.getElementById('curT');let x=0,y=0,cx=0,cy=0;
+  addEventListener('pointermove',e=>{x=e.clientX;y=e.clientY});
+  (function f(){cx+=(x-cx)*.18;cy+=(y-cy)*.18;cu.style.transform=`translate(${cx}px,${cy}px)`;requestAnimationFrame(f)})();
+  document.querySelectorAll('[data-cur]').forEach(a=>{a.addEventListener('pointerenter',()=>{ct.textContent=a.dataset.cur;cu.classList.add('big')});a.addEventListener('pointerleave',()=>cu.classList.remove('big'))});
+})();
+
+/* ===== 時計の目盛り ===== */
+(function(){const s=document.getElementById('ticks');let h='';for(let i=0;i<60;i++){const a=i*6*Math.PI/180,r1=i%5?46:43;h+=`<line x1="${50+r1*Math.sin(a)}" y1="${50-r1*Math.cos(a)}" x2="${50+48*Math.sin(a)}" y2="${50-48*Math.cos(a)}" stroke="#1d1510" stroke-opacity="${i%5?.25:.6}" stroke-width="${i%5?.3:.6}"/>`}s.innerHTML=h;})();
+
+/* ===== 動き（GSAP） ===== */
+window.addEventListener('load',()=>{
+  const hasG=window.gsap&&window.ScrollTrigger;
+  if(!hasG){document.getElementById('loader').remove();return;}
+  gsap.registerPlugin(ScrollTrigger);
+  let lenis=null;
+  if(window.Lenis){lenis=new Lenis({lerp:.09});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);}
+  // ローディング
+  const o={v:0};const tl=gsap.timeline();
+  tl.to(o,{v:100,duration:1.6,ease:'power2.inOut',onUpdate(){document.getElementById('lcount').textContent=String(Math.round(o.v)).padStart(2,'0');document.getElementById('lbar').style.transform=`scaleX(${o.v/100})`;}})
+    .to('#loader',{yPercent:-100,duration:1.1,ease:'expo.inOut'})
+    .to('#tate .c',{opacity:1,y:0,filter:'blur(0px)',duration:1.2,stagger:.09,ease:'expo.out'},'-=.5')
+    .to('.hero .en .l span',{y:0,duration:1.3,stagger:.12,ease:'expo.out'},'<.2')
+    .fromTo('#sign',{rotate:18},{rotate:0,duration:2.6,ease:'elastic.out(1,.3)'},'<')
+    .to('#meta',{opacity:.8,duration:1},'<.4')
+    .to('#hint',{opacity:.7,duration:1},'<').to('#hint',{opacity:0,duration:1,delay:2});
+  // ヒーローを離れるとき
+  gsap.to('.hero .en',{yPercent:-30,opacity:.2,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+  gsap.to('#tate',{yPercent:-15,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+  // 1文字ずつ濃くなる文章
+  document.querySelectorAll('.split').forEach(el=>{
+    gsap.to(el.querySelectorAll('.w'),{opacity:1,stagger:.02,ease:'none',scrollTrigger:{trigger:el,start:'top 80%',end:'bottom 45%',scrub:true}});
+  });
+  // ふたつの時間：時計が7:00→18:30、空が朝→夕
+  const st={min:420};const setClock=()=>{const mi=st.min,hh=(mi/60)%12,mm=mi%60;document.getElementById('hh').style.transform=`rotate(${hh*30}deg)`;document.getElementById('mm').style.transform=`rotate(${mm*6}deg)`;};setClock();
+  const tt=gsap.timeline({scrollTrigger:{trigger:'#times',start:'top top',end:'bottom bottom',scrub:1}});
+  tt.to(st,{min:630,ease:'none',onUpdate:setClock,duration:1})
+    .to(st,{min:930,ease:'none',onUpdate:setClock,duration:1})
+    .to('#t1',{opacity:0,y:-30,duration:.3},'<')
+    .to('#sky2',{opacity:1,duration:1},'<')
+    .to('#sun',{y:'30vh',scale:1.3,duration:1},'<')
+    .to('#t2',{opacity:1,y:0,duration:.3},'>-.3')
+    .to('#side',{color:'#f7f1e6',duration:.3},'<')
+    .to(st,{min:1110,ease:'none',onUpdate:setClock,duration:1});
+  // お品書き：横に流れる（パソコン）
+  ScrollTrigger.matchMedia({
+    '(min-width:761px)':function(){
+      const tr=document.getElementById('track');
+      gsap.to(tr,{x:()=>-(tr.scrollWidth-innerWidth),ease:'none',scrollTrigger:{trigger:'.track-wrap',start:'top 12%',end:()=>'+='+(tr.scrollWidth-innerWidth),pin:'.menu',scrub:1,invalidateOnRefresh:true}});
+    }
+  });
+  // 料理の線画が描かれる
+  document.querySelectorAll('.dish svg').forEach(s=>{
+    s.querySelectorAll('path,circle,ellipse,rect').forEach(p=>{const L=p.getTotalLength?p.getTotalLength():400;p.style.strokeDasharray=L;p.style.strokeDashoffset=L;});
+    gsap.to(s.querySelectorAll('path,circle,ellipse,rect'),{strokeDashoffset:0,duration:1.8,stagger:.15,ease:'power2.out',scrollTrigger:{trigger:s,start:'left 90%',containerAnimation:undefined,start:'top 85%'}});
+  });
+  // 駅からの道
+  const rp=document.getElementById('route');const L=rp.getTotalLength();rp.style.strokeDasharray=L;rp.style.strokeDashoffset=L;
+  gsap.to(rp,{strokeDashoffset:0,ease:'none',scrollTrigger:{trigger:'#access',start:'top 70%',end:'center 50%',scrub:true}});
+  // 見出しがせり上がる
+  gsap.utils.toArray('.acc h2,.menu h2,.stay .v').forEach(h=>gsap.from(h,{y:60,opacity:0,duration:1.4,ease:'expo.out',scrollTrigger:{trigger:h,start:'top 85%'}}));
+  // フッターの流れる文字（スクロールの速さに合わせる）
+  const mq=document.getElementById('mq');let x=0,v=1;
+  if(lenis) lenis.on('scroll',e=>{v=1+Math.min(8,Math.abs(e.velocity)*.5)});
+  gsap.ticker.add(()=>{x-=v*.6;v+=(1-v)*.05;const w=mq.scrollWidth/2;if(-x>w)x+=w;mq.style.transform=`translateX(${x}px)`;});
+  // アンカーをなめらかに
+  document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=a.getAttribute('href');if(t.length>1&&lenis){e.preventDefault();lenis.scrollTo(t,{duration:1.6});}}));
+});
+</script>
+</body>
+</html>
