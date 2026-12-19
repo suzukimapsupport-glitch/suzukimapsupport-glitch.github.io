@@ -1,40 +1,52 @@
 <!doctype html>
 <html lang="ja">
 <head>
+<script>/*fixvh*/(function(){var d=document.documentElement,w=-1;function m(){var p=document.createElement('div');p.style.cssText='position:absolute;top:0;left:0;width:1px;visibility:hidden;pointer-events:none;height:100lvh';d.appendChild(p);var h=p.offsetHeight;d.removeChild(p);if(!h||h<innerHeight)h=innerHeight;return h}function s(){if(innerWidth!==w){w=innerWidth;d.style.setProperty('--vh',m()/100+'px')}}s();addEventListener('resize',s);addEventListener('orientationchange',function(){w=-1;setTimeout(s,200)})})();</script>
+<style>/*fixvh*/html{overflow-anchor:none}</style>
+
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex">
 <title>シノノメ製麺所</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f6f1e7;--paper:#fffaf0;--ink:#1d2433;--sub:#5b6577;--indigo:#22305a;--dawn:#e8875a;--gold:#e9b85c;--line:#1d243322}
-@media (prefers-color-scheme: dark){:root{--bg:#121726;--paper:#1a2133;--ink:#f3ede2;--sub:#b8bfcc;--indigo:#0c1124;--dawn:#f0996f;--gold:#f1c673;--line:#f3ede222}}
+:root{
+  --bg:#f6f1e7; --paper:#fffaf0; --ink:#1d2433; --sub:#5b6577; --indigo:#22305a; --dawn:#e8875a; --gold:#e9b85c; --line:#1d243322;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){ --bg:#121726; --paper:#1a2133; --ink:#f3ede2; --sub:#b8bfcc; --indigo:#0c1124; --dawn:#f0996f; --gold:#f1c673; --line:#f3ede222; }
+}
+:root[data-theme="dark"]{ --bg:#121726; --paper:#1a2133; --ink:#f3ede2; --sub:#b8bfcc; --indigo:#0c1124; --dawn:#f0996f; --gold:#f1c673; --line:#f3ede222; }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--ink);font-family:"Zen Kaku Gothic New",sans-serif;line-height:1.9;overflow-x:hidden}
 a{color:inherit}
 .ribbon{background:var(--dawn);color:#fff;text-align:center;font-size:12px;padding:6px 16px}
 .mincho{font-family:"Shippori Mincho B1",serif}
-.hero{position:relative;min-height:92vh;color:#fff;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center;padding:60px 16px}
+
+/* hero: dawn sky */
+.hero{position:relative;min-height:calc(var(--vh,1vh)*92);color:#fff;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center;padding:60px 16px}
 .sky{position:absolute;inset:0;background:linear-gradient(180deg,#141c3c 0%,#2c3a6e 38%,#c46a5a 72%,#f1b36b 100%)}
 .sun{position:absolute;left:50%;bottom:-120px;width:360px;height:360px;margin-left:-180px;border-radius:50%;background:radial-gradient(circle,#ffe2a6 0%,#f7b45e 45%,#f7b45e00 70%);animation:rise 6s ease-out forwards}
 @keyframes rise{from{transform:translateY(160px);opacity:.3}to{transform:translateY(0);opacity:1}}
 .stars i{position:absolute;width:2px;height:2px;background:#fff;border-radius:50%;opacity:.7;animation:tw 3s infinite alternate}
 @keyframes tw{to{opacity:.1}}
 .hero .inner{position:relative;z-index:2}
-.vert{writing-mode:vertical-rl;font-size:clamp(44px,8vw,84px);letter-spacing:.18em;line-height:1.2;margin:0 auto;font-weight:800;text-shadow:0 4px 30px #0006}
+.vert{writing-mode:vertical-rl;font-size:clamp(44px,8vw,84px);letter-spacing:.18em;line-height:1.2;margin:0 auto;height:auto;font-weight:800;text-shadow:0 4px 30px #0006}
 .hero .en{font-size:12px;letter-spacing:.5em;opacity:.85;margin-bottom:22px}
 .hero .catch{margin-top:26px;font-size:clamp(16px,2.2vw,20px);text-shadow:0 2px 12px #0008}
 .open{display:inline-block;margin-top:18px;border:1px solid #fff9;border-radius:999px;padding:4px 16px;font-size:13px;letter-spacing:.1em;background:#ffffff14;backdrop-filter:blur(4px)}
-.noodles{position:absolute;left:0;right:0;bottom:0;width:100%;height:120px;z-index:1;opacity:.55}
+.noodles{position:absolute;left:0;right:0;bottom:0;height:120px;z-index:1;opacity:.55}
 .noodles path{fill:none;stroke:#fff6e3;stroke-width:2.5;stroke-dasharray:900;stroke-dashoffset:900;animation:draw 4s ease forwards}
 .noodles path:nth-child(2){animation-delay:.4s}.noodles path:nth-child(3){animation-delay:.8s}
 @keyframes draw{to{stroke-dashoffset:0}}
+
 section{padding:96px clamp(16px,5vw,56px)}
 .wrap{max-width:1080px;margin:0 auto}
 .kicker{color:var(--dawn);font-size:13px;letter-spacing:.3em;font-weight:700}
 h2{font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:clamp(28px,4.2vw,44px);line-height:1.4;margin:8px 0 26px}
+
+/* three pillars */
 .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 @media(max-width:820px){.pillars{grid-template-columns:1fr}}
 .pillar{background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:34px 26px;position:relative;overflow:hidden}
@@ -42,6 +54,8 @@ h2{font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:clamp(28px,4
 .pillar svg{width:72px;height:72px}
 .pillar h3{font-family:"Shippori Mincho B1",serif;font-size:24px;margin:14px 0 8px}
 .pillar p{font-size:14px;color:var(--sub)}
+
+/* story */
 .story{background:var(--indigo);color:#f3ede2}
 .story .wrap{display:grid;grid-template-columns:auto 1fr;gap:56px;align-items:start}
 @media(max-width:760px){.story .wrap{grid-template-columns:1fr}}
@@ -52,9 +66,13 @@ h2{font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:clamp(28px,4
 .timeline div{position:relative;margin-bottom:18px}
 .timeline div::before{content:"";position:absolute;left:-29px;top:9px;width:12px;height:12px;border-radius:50%;background:var(--gold)}
 .timeline b{color:var(--gold);margin-right:8px}
+
+/* menu note */
 .menucard{background:var(--paper);border:1px solid var(--line);padding:36px clamp(20px,4vw,48px);border-radius:4px;display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
 @media(max-width:760px){.menucard{grid-template-columns:1fr}}
 .photo-slot{aspect-ratio:4/3;border:2px dashed var(--line);border-radius:4px;display:grid;place-items:center;text-align:center;color:var(--sub);font-size:14px;background:repeating-linear-gradient(45deg,transparent 0 12px,#e8875a0d 12px 24px)}
+
+/* info */
 .info{display:grid;grid-template-columns:1fr 1fr;gap:28px}
 @media(max-width:760px){.info{grid-template-columns:1fr}}
 .card{background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:30px}
@@ -69,6 +87,7 @@ dt{color:var(--sub);font-weight:700}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--ink)}
 .btn.main{background:var(--dawn);border-color:var(--dawn);color:#fff}
+
 footer{background:#0e1428;color:#f3ede2;text-align:center;padding:64px 16px 120px}
 footer .logo{font-family:"Shippori Mincho B1",serif;font-size:32px;letter-spacing:.2em;font-weight:800}
 footer small{display:block;margin-top:24px;opacity:.6;font-size:12px}
@@ -82,6 +101,7 @@ footer small{display:block;margin-top:24px;opacity:.6;font-size:12px}
 </head>
 <body>
 <div class="ribbon">これは見本です。口コミ・マップサポートが、シノノメ製麺所さん用に作りました。</div>
+
 <div class="hero">
   <div class="sky"></div>
   <div class="stars" id="stars"></div>
@@ -98,6 +118,7 @@ footer small{display:block;margin-top:24px;opacity:.6;font-size:12px}
     <span class="open">2026.12.3 OPEN ／ 福岡市早良区 四箇田団地</span>
   </div>
 </div>
+
 <section>
   <div class="wrap">
     <div class="kicker reveal">こだわり</div>
@@ -115,6 +136,7 @@ footer small{display:block;margin-top:24px;opacity:.6;font-size:12px}
     </div>
   </div>
 </section>
+
 <section class="story">
   <div class="wrap">
     <div class="vt reveal">休みの日に通い続けた、<br>うどん修行。</div>
@@ -128,6 +150,7 @@ footer small{display:block;margin-top:24px;opacity:.6;font-size:12px}
     </div>
   </div>
 </section>
+
 <section>
   <div class="wrap">
     <div class="kicker reveal">おしながき</div>
@@ -141,6 +164,7 @@ footer small{display:block;margin-top:24px;opacity:.6;font-size:12px}
     </div>
   </div>
 </section>
+
 <section style="padding-top:0">
   <div class="wrap info">
     <div class="card reveal">
@@ -158,18 +182,21 @@ footer small{display:block;margin-top:24px;opacity:.6;font-size:12px}
       <div class="park"><span class="p">P</span><div><b>敷地内のコインパーキング 51台</b><br><small>1時間無料です</small></div></div>
       <div class="btns">
         <a class="btn main" href="tel:070-9043-5189">📞 電話する</a>
-        <a class="btn" href="https://www.google.com/maps/search/シノノメ製麺所+早良区" target="_blank" rel="noopener">📍 地図を見る</a>
+        <a class="btn" href="https://www.google.com/maps/search/%E3%82%B7%E3%83%8E%E3%83%8E%E3%83%A1%E8%A3%BD%E9%BA%BA%E6%89%80" target="_blank" rel="noopener">📍 地図を見る</a>
         <a class="btn" href="https://www.instagram.com/sinonome.noodle.factory/" target="_blank" rel="noopener">Instagram</a>
       </div>
     </div>
   </div>
 </section>
+
 <footer>
   <div class="logo">シノノメ製麺所</div>
   <p style="margin-top:8px;opacity:.8">福岡市早良区 四箇田団地</p>
   <small>このページは見本です。口コミ・マップサポートが、シノノメ製麺所さん用に作りました。<br>内容はお店のInstagramにのっていた情報です。</small>
 </footer>
-<div class="bar"><a class="main" href="tel:070-9043-5189">📞 電話</a><a href="https://www.google.com/maps/search/シノノメ製麺所+早良区" target="_blank" rel="noopener">📍 地図</a></div>
+
+<div class="bar"><a class="main" href="tel:070-9043-5189">📞 電話</a><a href="https://www.google.com/maps/search/%E3%82%B7%E3%83%8E%E3%83%8E%E3%83%A1%E8%A3%BD%E9%BA%BA%E6%89%80" target="_blank" rel="noopener">📍 地図</a></div>
+
 <script>
 (function(){
   const s=document.getElementById('stars');
