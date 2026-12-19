@@ -1,6 +1,9 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
+<script>/*fixvh*/(function(){var d=document.documentElement,w=-1;function m(){var p=document.createElement('div');p.style.cssText='position:absolute;top:0;left:0;width:1px;visibility:hidden;pointer-events:none;height:100lvh';d.appendChild(p);var h=p.offsetHeight;d.removeChild(p);if(!h||h<innerHeight)h=innerHeight;return h}function s(){if(innerWidth!==w){w=innerWidth;d.style.setProperty('--vh',m()/100+'px')}}s();addEventListener('resize',s);addEventListener('orientationchange',function(){w=-1;setTimeout(s,200)})})();</script>
+<style>/*fixvh*/html{overflow-anchor:none}</style>
+
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
@@ -60,26 +63,26 @@ a{color:inherit;text-decoration:none}
 .ruler span{position:absolute;right:36px;font-family:var(--num);font-weight:700;font-size:13px;color:var(--shu);top:0;transform:translateY(-50%);white-space:nowrap;will-change:transform;text-shadow:0 1px 0 rgba(0,0,0,.3)}
 
 /* ---------- 1 大工（引き戸がひらく） ---------- */
-.hero{position:relative;height:210vh}
-.stage{position:sticky;top:0;height:100vh;overflow:hidden}
+.hero{position:relative;height:calc(var(--vh,1vh)*210)}
+.stage{position:sticky;top:0;height:calc(var(--vh,1vh)*100);overflow:hidden}
 .hero .bg{position:absolute;inset:0;background:radial-gradient(120% 80% at 50% 60%,#3a2414 0%,#15110d 70%)}
 .hero .bg2{position:absolute;inset:0;background:radial-gradient(120% 90% at 50% 55%,#e9b874 0%,#b9773a 55%,#5b3315 100%);opacity:0}
-.door{position:absolute;top:0;bottom:0;width:50%;display:flex;align-items:center;font-family:var(--min);font-weight:800;font-size:min(48vw,82vh);line-height:1;color:#f0d6aa;will-change:transform;z-index:2}
+.door{position:absolute;top:0;bottom:0;width:50%;display:flex;align-items:center;font-family:var(--min);font-weight:800;font-size:min(48vw,calc(var(--vh,1vh)*82));line-height:1;color:#f0d6aa;will-change:transform;z-index:2}
 .door.l{left:0;justify-content:flex-end}
 .door.r{right:0;justify-content:flex-start}
 .door span{display:block;transform:translateY(-4vh)}
 .ita{position:absolute;left:50%;top:50%;width:min(50vw,690px);z-index:3;transform:translate(-50%,-50%);filter:drop-shadow(0 50px 40px rgba(0,0,0,.55)) drop-shadow(0 10px 10px rgba(0,0,0,.35));will-change:transform}
-.hcopy{position:absolute;left:clamp(16px,4vw,64px);bottom:6vh;z-index:5;max-width:760px}
+.hcopy{position:absolute;left:clamp(16px,4vw,64px);bottom:calc(var(--vh,1vh)*6);z-index:5;max-width:760px}
 .hcopy small{display:inline-block;background:#15110d;padding:2px 10px;font-weight:700;font-size:14px;letter-spacing:.24em;margin-bottom:8px;color:#f3d29c}
 .hcopy h1{font-family:var(--min);font-weight:800;font-size:clamp(34px,4.2vw,64px);line-height:1.2;letter-spacing:.08em;text-shadow:0 6px 30px rgba(0,0,0,.45)}
-.hside{position:absolute;right:calc(clamp(16px,4vw,64px) + 30px);bottom:6.6vh;z-index:5;text-align:right;font-size:14px;letter-spacing:.08em;line-height:1.9}
+.hside{position:absolute;right:calc(clamp(16px,4vw,64px) + 30px);bottom:calc(var(--vh,1vh)*6.6);z-index:5;text-align:right;font-size:14px;letter-spacing:.08em;line-height:1.9}
 .hside b{display:block;font-family:var(--min);font-weight:800;font-size:24px;letter-spacing:.1em}
 .cap{position:absolute;font-size:11px;letter-spacing:.12em;opacity:.75}
-.hero .cap{right:calc(clamp(16px,4vw,64px) + 30px);bottom:2.2vh;z-index:5}
-.open-line{position:absolute;left:50%;top:15vh;transform:translateX(-50%);z-index:4;font-family:var(--min);font-weight:800;font-size:clamp(20px,2vw,30px);letter-spacing:.3em;color:#2a1708;opacity:0;white-space:nowrap}
+.hero .cap{right:calc(clamp(16px,4vw,64px) + 30px);bottom:calc(var(--vh,1vh)*2.2);z-index:5}
+.open-line{position:absolute;left:50%;top:calc(var(--vh,1vh)*15);transform:translateX(-50%);z-index:4;font-family:var(--min);font-weight:800;font-size:clamp(20px,2vw,30px);letter-spacing:.3em;color:#2a1708;opacity:0;white-space:nowrap}
 
 /* ---------- 2 見積書には書ききれない ---------- */
-.mitsu{position:relative;height:330vh;background:var(--ai)}
+.mitsu{position:relative;height:calc(var(--vh,1vh)*330);background:var(--ai)}
 .mitsu .stage{display:grid;grid-template-columns:1fr 1.05fr;align-items:center;gap:4vw;padding:90px calc(clamp(16px,4vw,64px) + 30px) 40px clamp(16px,4vw,64px)}
 .mitsu h2{font-family:var(--min);font-weight:800;font-size:clamp(40px,5.2vw,86px);line-height:1.15;letter-spacing:.04em}
 .mitsu h2 em{font-style:normal;color:var(--shu);background:linear-gradient(transparent 62%,rgba(200,54,29,.25) 62%)}
@@ -103,10 +106,10 @@ a{color:inherit;text-decoration:none}
 .replay{all:unset;cursor:pointer;margin-top:18px;font-weight:900;font-size:14px;letter-spacing:.16em;color:var(--ki);border-bottom:3px solid var(--ki);padding-bottom:3px;display:inline-block}
 
 /* ---------- 3 見えなくなる仕事（01/02/03） ---------- */
-.hide{position:relative;height:480vh}
+.hide{position:relative;height:calc(var(--vh,1vh)*480)}
 .hide .bgc{position:absolute;inset:0;transition:background .8s}
-.hide .big{position:absolute;right:calc(clamp(16px,4vw,64px) + 30px);top:50%;transform:translateY(-50%);font-family:var(--num);font-weight:700;font-size:min(46vw,90vh);line-height:.8;letter-spacing:-.04em;transition:color .8s;z-index:1}
-.shot{position:absolute;left:56%;top:52%;height:min(80vh,860px);aspect-ratio:3/4;transform:translate(-50%,-50%);z-index:2;box-shadow:0 50px 80px rgba(0,0,0,.45);overflow:hidden;will-change:transform}
+.hide .big{position:absolute;right:calc(clamp(16px,4vw,64px) + 30px);top:50%;transform:translateY(-50%);font-family:var(--num);font-weight:700;font-size:min(46vw,calc(var(--vh,1vh)*90));line-height:.8;letter-spacing:-.04em;transition:color .8s;z-index:1}
+.shot{position:absolute;left:56%;top:52%;height:min(calc(var(--vh,1vh)*80),860px);aspect-ratio:3/4;transform:translate(-50%,-50%);z-index:2;box-shadow:0 50px 80px rgba(0,0,0,.45);overflow:hidden;will-change:transform}
 .shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .5s}
 .shot .cover{position:absolute;left:0;right:0;bottom:0;height:100%;transform:translateY(100%);will-change:transform;display:flex;align-items:flex-start;justify-content:center;padding-top:22px;font-family:var(--min);font-weight:800;font-size:clamp(16px,1.5vw,22px);letter-spacing:.2em;box-shadow:0 -20px 40px rgba(0,0,0,.35)}
 .htext{position:absolute;left:clamp(16px,4vw,64px);top:50%;transform:translateY(-50%);max-width:min(27vw,370px);z-index:3}
@@ -114,10 +117,10 @@ a{color:inherit;text-decoration:none}
 .htext h2{font-family:var(--min);font-weight:800;font-size:clamp(36px,4vw,64px);line-height:1.2;letter-spacing:.06em;margin:10px 0 16px}
 .htext p{font-size:15px;letter-spacing:.03em}
 .htext .q{margin-top:16px;font-family:var(--min);font-weight:800;font-size:17px;line-height:1.7;padding-left:14px;border-left:5px solid currentColor}
-.nums{position:absolute;left:clamp(16px,4vw,64px);bottom:6vh;z-index:3;display:flex;gap:22px;font-family:var(--num);font-weight:700;font-size:24px}
+.nums{position:absolute;left:clamp(16px,4vw,64px);bottom:calc(var(--vh,1vh)*6);z-index:3;display:flex;gap:22px;font-family:var(--num);font-weight:700;font-size:24px}
 .nums span{opacity:.35;transition:opacity .3s}
 .nums span.on{opacity:1;border-bottom:4px solid currentColor}
-.hide .cap{left:50%;transform:translateX(-50%);bottom:2.4vh;z-index:3}
+.hide .cap{left:50%;transform:translateX(-50%);bottom:calc(var(--vh,1vh)*2.4);z-index:3}
 
 /* ---------- 4 家に合わせて作る（猫の柵） ---------- */
 .neko{position:relative;background:var(--koge);padding:140px calc(clamp(16px,4vw,64px) + 30px) 140px clamp(16px,4vw,64px);overflow:hidden;display:grid;grid-template-columns:auto 1fr 1fr;gap:4vw;align-items:start}
@@ -133,7 +136,7 @@ a{color:inherit;text-decoration:none}
 .neko .say{font-family:var(--min);font-weight:800;font-size:clamp(20px,1.8vw,26px);line-height:1.6;color:var(--ki)}
 
 /* ---------- 5 小さな工事（横に流れる） ---------- */
-.yoko{position:relative;height:360vh;background:var(--shu)}
+.yoko{position:relative;height:calc(var(--vh,1vh)*360);background:var(--shu)}
 .yoko .stage{display:flex;align-items:center}
 .track{display:flex;gap:5vw;padding:0 8vw 0 clamp(16px,4vw,64px);will-change:transform;align-items:center;height:100%}
 .pane{flex:0 0 auto;position:relative;color:#fff4e6}
@@ -141,8 +144,8 @@ a{color:inherit;text-decoration:none}
 .pane.intro .qq{font-family:var(--min);font-weight:800;font-size:clamp(44px,5.6vw,92px);line-height:1.18;letter-spacing:.02em}
 .pane.intro p{margin-top:24px;font-family:var(--min);font-weight:800;font-size:clamp(20px,2vw,30px);letter-spacing:.08em;color:#ffd9b0}
 .pane.ph{display:flex;align-items:flex-end;gap:32px}
-.pane.ph img{height:min(76vh,800px);width:auto;aspect-ratio:3/4;object-fit:cover;box-shadow:24px 30px 0 rgba(60,10,0,.45)}
-.pane.ph .t{width:min(28vw,380px);padding-bottom:4vh}
+.pane.ph img{height:min(calc(var(--vh,1vh)*76),800px);width:auto;aspect-ratio:3/4;object-fit:cover;box-shadow:24px 30px 0 rgba(60,10,0,.45)}
+.pane.ph .t{width:min(28vw,380px);padding-bottom:calc(var(--vh,1vh)*4)}
 .pane .no{font-family:var(--num);font-weight:700;font-size:clamp(70px,8vw,140px);line-height:.85;color:#ffcfa8}
 .pane h3{font-family:var(--min);font-weight:800;font-size:clamp(28px,3vw,46px);line-height:1.3;letter-spacing:.05em;margin:10px 0 12px}
 .pane p{font-size:15px}
@@ -192,12 +195,12 @@ br.sp{display:none}
   .door{font-size:46vw}
   .door span{transform:translateY(-20vh)}
   .ita{width:86vw;top:55%}
-  .hcopy{left:16px;right:28px;bottom:13vh}
+  .hcopy{left:16px;right:28px;bottom:calc(var(--vh,1vh)*13)}
   .hcopy small{font-size:12px;letter-spacing:.14em}
   .hcopy h1{font-size:34px}
   .hside{display:none}
   .hero .cap{right:22px;top:66px;bottom:auto}
-  .open-line{top:20vh;font-size:15px;letter-spacing:.16em}
+  .open-line{top:calc(var(--vh,1vh)*20);font-size:15px;letter-spacing:.16em}
   .mitsu .stage{display:block;padding:74px 24px 20px 16px}
   .mitsu h2{font-size:34px}
   .mitsu .lead{font-size:13px;margin-top:8px;line-height:1.7}
@@ -214,7 +217,7 @@ br.sp{display:none}
   .paper .src{font-size:9px;margin-top:6px}
   .hide .big{font-size:62vw;top:auto;bottom:-4vh;transform:none;right:22px}
   .shot{height:auto;width:66vw;top:66px;left:16px;transform:none}
-  .htext{top:auto;bottom:5vh;transform:none;left:16px;right:28px;max-width:none}
+  .htext{top:auto;bottom:calc(var(--vh,1vh)*5);transform:none;left:16px;right:28px;max-width:none}
   .htext h2{font-size:30px;margin:4px 0 8px}
   .htext p{font-size:13px;line-height:1.7}
   .htext .q{display:none}
@@ -227,12 +230,12 @@ br.sp{display:none}
   .neko .p2{margin-top:30px;width:78%;margin-left:auto}
   .neko .txt{display:block;clear:both;margin-top:36px}
   .neko .txt>div+div{margin-top:30px}
-  .yoko{height:420vh}
+  .yoko{height:calc(var(--vh,1vh)*420)}
   .track{gap:9vw;padding:0 20vw 0 16px}
   .pane.intro{width:84vw}
   .pane.intro .qq{font-size:36px}
   .pane.ph{flex-direction:column;align-items:flex-start;gap:16px}
-  .pane.ph img{height:46vh}
+  .pane.ph img{height:calc(var(--vh,1vh)*46)}
   .pane.ph .t{width:74vw;padding:0}
   .pane .no{font-size:56px}
   .pane h3{font-size:26px;margin:4px 0 6px}
