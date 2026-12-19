@@ -124,7 +124,7 @@ h2 em{font-style:normal;color:var(--tile)}
 .side{align-self:stretch;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-end;padding:calc(var(--hd) + 2svh) var(--side) clamp(40px,7svh,90px) 0;z-index:3}
 .harch{width:min(16vw,230px)}
 .tate{writing-mode:vertical-rl;margin-right:8px;font-family:var(--min);font-weight:900;font-size:clamp(18px,1.5vw,22px);letter-spacing:.3em;line-height:2}
-.rn .hero:not(.lettered) h1 .ch{opacity:0;transform:translate3d(0,-70px,0) rotate(-10deg)}
+@media(min-width:981px){.rn .hero:not(.lettered) h1 .ch{opacity:0;transform:translate3d(0,-70px,0) rotate(-10deg)}}
 .hero.lettered h1 .ch{transition:transform .65s cubic-bezier(.3,1.7,.45,1) calc(var(--i)*80ms),opacity .15s calc(var(--i)*80ms)}
 /* hero wip: roller */
 .hwip .wall{clip-path:inset(0 0 0 var(--rx,0px))}
@@ -145,14 +145,16 @@ h2 em{font-style:normal;color:var(--tile)}
 @media(max-width:980px){
   .hero{grid-template-columns:1fr;height:auto;min-height:0;align-items:start}
   .hero .copy{order:2;padding:8px var(--side) 48px}
-  .stage{order:1;height:min(50svh,420px);margin-top:4px}
-  .kanji{font-size:min(82vw,48svh);top:52%;left:40%}
-  .gor{left:68%;height:84%}
+  .stage{order:1;height:330px;height:min(42vh,380px);height:min(42svh,380px);margin-top:4px;overflow:hidden;contain:layout paint}
+  .kanji{font-size:270px;font-size:min(72vw,36vh);font-size:min(72vw,36svh);top:52%;left:36%}
+  .gor{left:64%;height:94%;max-height:100%}
   .gor .say{left:auto;right:66%;top:2%;font-size:15px;padding:8px 12px;white-space:normal;width:9em}
   .gor .say:after{left:auto;right:18px}
   .hero h1{font-size:clamp(46px,13vw,60px)}
   .hero .ctas .btn{flex:1 1 100%}
-  .rl .wk{height:230px;left:100px}
+  .rl .wk{height:min(230px,70%);left:100px}
+  .rn .hwip{bottom:auto;height:calc(var(--hd) + 334px);height:calc(var(--hd) + 4px + min(42vh,380px));height:calc(var(--hd) + 4px + min(42svh,380px))}
+  .hwip .wipnote{bottom:4%;font-size:17px;right:var(--side)}
   .rl .rod{width:100px}
 }
 
@@ -861,13 +863,14 @@ var hero=$('#top'),hw=$('#hwip'),h1=$('#h1');
 (function(){var i=0;function split(n){[].slice.call(n.childNodes).forEach(function(c){if(c.nodeType===3){var f=document.createDocumentFragment();c.textContent.split('').forEach(function(ch){var s=document.createElement('span');s.className='ch';s.style.setProperty('--i',i++);s.textContent=ch;f.appendChild(s)});n.replaceChild(f,c)}else if(c.nodeType===1&&c.tagName!=='BR')split(c)})}split(h1)})();
 function heroDone(){hero.classList.add('done');setTimeout(function(){hero.classList.add('lettered')},60);window.__reno.hero=1}
 function heroPaint(){
+  if(innerWidth<=980){var stg=$('.stage',hero);hw.style.bottom='auto';hw.style.height=(stg.offsetTop+stg.offsetHeight)+'px';hero.classList.add('lettered')}
   var W=hero.clientWidth,wk=$('.wk',hw),gw=(wk.offsetWidth||300)+140,from=0,to=W+gw;
-  tween(2600,function(k){var x=from+(to-from)*(k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2);hw.style.setProperty('--rx',Math.max(0,x).toFixed(1)+'px')},function(){hw.style.display='none';heroDone()});
+  tween(innerWidth<=980?1600:2600,function(k){var x=from+(to-from)*(k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2);hw.style.setProperty('--rx',Math.max(0,x).toFixed(1)+'px')},function(){hw.style.display='none';heroDone()});
 }
 if(!RN){hero.classList.add('done','lettered')}
 else{
   var startHero=function(){var r=hero.getBoundingClientRect();if(r.bottom<innerHeight*.3||r.top>innerHeight){hw.style.display='none';heroDone();return}heroPaint()};
-  var gimg=$('.wk img',hw);var st=false;function s(){if(st)return;st=true;setTimeout(startHero,350)}
+  var gimg=$('.wk img',hw);var st=false;function s(){if(st)return;st=true;setTimeout(startHero,innerWidth<=980?150:350)}
   if(gimg.complete)s();else{gimg.addEventListener('load',s);gimg.addEventListener('error',s)}setTimeout(s,1500);
 }
 var LINES=['どんな小さな事でも、全力で！','相談・見積は無料！','完全自社施工！','浦添から県内どこでも！','壁も床も、まかせて！'],li=0,gor=$('#gor'),say=$('#say');
