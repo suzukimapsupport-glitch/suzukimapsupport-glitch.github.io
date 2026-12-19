@@ -1,301 +1,287 @@
 <!doctype html>
 <html lang="ja">
 <head>
+<script>/*fixvh*/(function(){var d=document.documentElement,w=-1;function m(){var p=document.createElement('div');p.style.cssText='position:absolute;top:0;left:0;width:1px;visibility:hidden;pointer-events:none;height:100lvh';d.appendChild(p);var h=p.offsetHeight;d.removeChild(p);if(!h||h<innerHeight)h=innerHeight;return h}function s(){if(innerWidth!==w){w=innerWidth;d.style.setProperty('--vh',m()/100+'px')}}s();addEventListener('resize',s);addEventListener('orientationchange',function(){w=-1;setTimeout(s,200)})})();</script>
+<style>/*fixvh*/html{overflow-anchor:none}</style>
+
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="robots" content="noindex,nofollow">
-<meta name="theme-color" content="#1d2835">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
 <title>I企画｜福岡県の家屋解体・空き家解体</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Shippori+Mincho+B1:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="img/excavator.webp">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--cream:#f6ead8;--ink:#1d140d;--vh:1svh;--accent:#d68136}
+:root{--paper:#eeefec;--paper2:#dcdfda;--ink:#14181d;--wood:#f0b323;--moss:#1f3b5c;--line:rgba(0,0,0,.13)}
 *{box-sizing:border-box;margin:0;padding:0}
-html{-webkit-text-size-adjust:100%}
-body{background:var(--base,#0c0907);color:var(--cream);font-family:"Zen Kaku Gothic New",sans-serif;font-size:14px;line-height:1.85;letter-spacing:.04em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img{display:block;max-width:none;user-select:none;-webkit-user-drag:none}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:"Zen Kaku Gothic New",sans-serif;font-size:15px;line-height:1.9;letter-spacing:.04em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}
 a{color:inherit;text-decoration:none}
-.anton{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:-.01em;text-transform:uppercase}
-.serif{font-family:"Cormorant Garamond",serif}
-.min{font-family:"Shippori Mincho B1",serif;font-weight:800}
-
-/* film grain */
-body:after{content:"";position:fixed;inset:-50%;z-index:90;pointer-events:none;opacity:.09;mix-blend-mode:overlay;
-background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.min{font-family:"Shippori Mincho B1",serif}
+.en{font-family:"Cormorant Garamond",serif;letter-spacing:.02em}
+.wrap{max-width:1180px;margin:0 auto;padding:0 6vw}
 
 /* header */
-.hd{position:fixed;left:0;right:0;top:0;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 5vw;color:var(--cream);transition:color .5s,background .5s}
-.hd.dark{color:var(--ink)}
-.hd.solid{background:rgba(20,13,8,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}.hd.solid.dark{background:rgba(241,228,205,.92)}
-.logo{line-height:1.05;min-width:0}
-.logo b{display:block;font-family:"Cormorant Garamond",serif;font-weight:600;font-size:21px;letter-spacing:.02em;white-space:nowrap}
-.logo b i{font-style:normal;font-family:Anton,sans-serif;font-weight:400;letter-spacing:.06em;font-size:18px;margin-left:4px}
-.logo b.jp{font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:19px;letter-spacing:.08em}
-.logo small{display:block;font-size:9px;letter-spacing:.32em;opacity:.75;white-space:nowrap;margin-top:3px}
-.hd nav{display:flex;gap:30px;font-size:12px;letter-spacing:.18em}
-.hd .tel{flex:none;border:1px solid currentColor;padding:9px 18px;font-size:12px;letter-spacing:.14em;border-radius:40px;white-space:nowrap}
-@media(max-width:820px){.hd{padding:14px 5vw}.hd nav{display:none}.hd .tel{padding:7px 13px;font-size:11px}}
-@media(max-width:360px){.logo small{letter-spacing:.2em}}
+header{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:18px 4vw;transition:background .4s,color .4s;color:#fff}
+header.solid{background:rgba(243,239,231,.92);backdrop-filter:blur(8px);color:var(--ink);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.12em}
+.logo svg{width:28px;height:28px}
+.logo small{display:block;font-size:9px;letter-spacing:.3em;opacity:.7;font-weight:500}
+nav{display:flex;gap:28px;font-size:13px}
+nav a{opacity:.85}
+.hbtn{border:1px solid currentColor;padding:8px 18px;font-size:12px;letter-spacing:.15em}
+@media(max-width:760px){nav{display:none}.hbtn{padding:7px 12px;font-size:11px}}
 
-/* progress */
-.rail{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:60;display:flex;flex-direction:column;gap:12px;align-items:flex-end;transition:color .5s;color:var(--cream)}
-.rail.dark{color:var(--ink)}
-.rail span{display:block;height:1px;width:18px;background:currentColor;opacity:.35;transition:width .4s,opacity .4s}
-.rail span.on{width:44px;opacity:1}
-.rail em{font-style:normal;font-family:Anton,sans-serif;font-size:12px;letter-spacing:.2em;writing-mode:vertical-rl;margin-top:10px;opacity:.8}
-.bar{position:fixed;left:0;top:0;height:2px;z-index:70;background:var(--cream);width:0;mix-blend-mode:difference}
-@media(max-width:820px){.rail{display:none}}
+/* hero */
+.hero{position:relative;height:calc(var(--vh,1vh)*100);min-height:620px;overflow:hidden;color:#fff}
+.hero .bg{position:absolute;inset:-6% 0 0 0;will-change:transform}
+.hero .bg img{filter:brightness(.62) saturate(.9)}
+.hero .big{position:absolute;left:4vw;bottom:calc(var(--vh,1vh)*13);font-size:clamp(64px,13vw,190px);line-height:.86;font-weight:500}
+.hero .big i{display:block;font-weight:500;padding-left:.6em}
+.hero .tate{position:absolute;right:6vw;top:calc(var(--vh,1vh)*18);writing-mode:vertical-rl;font-size:clamp(22px,2.6vw,34px);line-height:1.9;letter-spacing:.25em;font-weight:700}
+.hero .meta{position:absolute;left:4vw;bottom:calc(var(--vh,1vh)*5);display:flex;gap:28px;font-size:11px;letter-spacing:.25em;opacity:.85}
+.hero .status{position:absolute;right:4vw;bottom:calc(var(--vh,1vh)*5);display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.12em;background:rgba(255,255,255,.12);backdrop-filter:blur(6px);padding:9px 16px;border:1px solid rgba(255,255,255,.35)}
+.dot{width:8px;height:8px;border-radius:50%;background:#7fd18b;box-shadow:0 0 0 0 rgba(127,209,139,.7);animation:pulse 2s infinite}
+.dot.off{background:#c9a07a;animation:none}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(127,209,139,0)}100%{box-shadow:0 0 0 0 rgba(127,209,139,0)}}
+.scroll{position:absolute;left:50%;bottom:calc(var(--vh,1vh)*4);width:1px;height:56px;background:rgba(255,255,255,.35);overflow:hidden}
+.scroll:after{content:"";position:absolute;left:0;top:-56px;width:1px;height:56px;background:#fff;animation:sc 2.2s infinite}
+@keyframes sc{to{top:56px}}
+@media(max-width:760px){.hero .big{bottom:calc(var(--vh,1vh)*20)}.hero .tate{top:calc(var(--vh,1vh)*14);right:7vw}.hero .meta{flex-direction:column;gap:2px;bottom:calc(var(--vh,1vh)*4)}.hero .status{bottom:auto;top:76px;right:4vw;font-size:11px}.scroll{display:none}}
 
-/* scenes: each sticks, the next slides over it */
-.scene{position:relative;height:calc(var(--h,230) * var(--vh))}
-.scene + .scene{margin-top:calc(-100 * var(--vh))}
-.pane{position:sticky;top:0;height:calc(100 * var(--vh));overflow:hidden;background:var(--bg);color:var(--fg,var(--cream));
-  transform:scale(calc(1 - var(--c,0) * .08));transform-origin:50% 0;filter:brightness(calc(1 - var(--c,0) * .55));border-radius:calc(var(--c,0) * 28px)}
-.scene + .scene .pane{box-shadow:0 -30px 60px rgba(0,0,0,.35)}
-.word{position:absolute;left:0;right:0;text-align:center;white-space:nowrap;line-height:.82;will-change:transform;pointer-events:none;color:var(--wc);z-index:1}
-.fl{position:absolute;will-change:transform}
-.fl img{width:100%;height:auto;animation:bob var(--t,7s) ease-in-out infinite alternate;filter:drop-shadow(0 18px 18px var(--sh,rgba(0,0,0,.45)))}
-@keyframes bob{from{transform:translateY(-8px) rotate(var(--r0,-4deg))}to{transform:translateY(10px) rotate(var(--r1,5deg))}}
-.dust{position:absolute;inset:0;pointer-events:none;z-index:2}
-.dust i{position:absolute;border-radius:50%;background:var(--dust,#fff8ec);will-change:transform}
-.beam{position:absolute;inset:0;pointer-events:none;z-index:2;background:linear-gradient(112deg,rgba(255,240,210,0) 30%,rgba(255,240,210,.10) 42%,rgba(255,240,210,0) 52%,rgba(255,240,210,.07) 62%,rgba(255,240,210,0) 70%);mix-blend-mode:screen}
-.copy{position:absolute;left:6vw;bottom:calc(9 * var(--vh));max-width:500px;z-index:5}
-.catch{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;opacity:.9}
-.catch:before{content:"";display:inline-block;width:26px;height:1px;background:currentColor;vertical-align:middle;margin-right:12px;opacity:.7}
-.copy h1,.copy h2{font-size:clamp(23px,2.3vw,32px);line-height:1.55;margin:10px 0 10px;letter-spacing:.06em}
-.copy p{font-size:13px;line-height:1.95;opacity:.88;max-width:34em}
-.btn{display:inline-flex;align-items:center;gap:14px;margin-top:18px;padding:14px 24px 14px 26px;border-radius:50px;background:var(--cream);color:var(--ink);font-size:13px;font-weight:700;letter-spacing:.12em;box-shadow:0 14px 30px rgba(0,0,0,.28);transition:transform .25s}
-.btn:active{transform:scale(.96)}
-.btn b{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--cream);font-family:"Cormorant Garamond";font-size:16px}
-.btn.ghost{background:transparent;color:inherit;border:1px solid currentColor;box-shadow:none}
-.no{position:absolute;right:6vw;bottom:calc(9 * var(--vh));font-family:Anton,sans-serif;font-size:13px;letter-spacing:.25em;opacity:.7;z-index:5}
-.no b{font-size:44px;display:block;line-height:1;letter-spacing:0;font-weight:400;opacity:1}
-.prod{position:absolute;left:0;top:0;will-change:transform;z-index:3}
-.prod img{width:100%;height:auto;filter:drop-shadow(0 34px 34px var(--sh,rgba(0,0,0,.6))) drop-shadow(0 6px 8px var(--sh2,rgba(0,0,0,.3))) saturate(1.06) contrast(1.04)}
-.glow{position:absolute;left:50%;top:50%;border-radius:50%;pointer-events:none;transform:translate(-50%,-50%);width:110vmax;height:70vmax;background:radial-gradient(closest-side,var(--glow,rgba(255,170,90,.2)),rgba(0,0,0,0))}
-.floor{position:absolute;left:0;top:0;height:60px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.5),rgba(0,0,0,0));z-index:2;pointer-events:none}
-.tate{position:absolute;right:6vw;top:calc(20 * var(--vh));writing-mode:vertical-rl;font-size:clamp(18px,1.9vw,26px);letter-spacing:.32em;line-height:2;z-index:4;text-shadow:0 2px 20px rgba(0,0,0,.25)}
-.tate small{font-size:.5em;letter-spacing:.3em;opacity:.75;margin-top:1em;font-family:"Zen Kaku Gothic New";font-weight:500}
-.tate.big{font-size:clamp(30px,4vw,60px);letter-spacing:.14em;line-height:1.35;right:8vw;top:calc(14 * var(--vh))}
-@media(max-width:820px){.tate{display:none}}
+/* intro + numbers */
+.intro{padding:150px 0 110px;display:grid;grid-template-columns:1fr 1.1fr;gap:8vw;align-items:end}
+.intro h2{font-size:clamp(26px,3.2vw,42px);line-height:1.7;font-weight:700}
+.intro p{color:#4b463f}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.nums div{padding:34px 20px;border-right:1px solid var(--line)}
+.nums div:last-child{border:none}
+.nums b{font-size:clamp(40px,5vw,68px);font-weight:500;line-height:1}
+.nums span{display:block;font-size:12px;color:#6c655b;margin-top:8px;letter-spacing:.12em}
+@media(max-width:760px){.intro{grid-template-columns:1fr;padding:100px 0 70px;gap:28px}.nums{grid-template-columns:1fr 1fr}.nums div:nth-child(2){border-right:none}.nums div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
 
-/* cards (photos that are not cut out) */
-.pane.persp{perspective:1200px}
-.card{position:absolute;left:0;top:0;z-index:3;border-radius:14px;overflow:hidden;will-change:transform;box-shadow:0 50px 80px rgba(0,0,0,.5),0 10px 20px rgba(0,0,0,.3)}
-.card img{width:100%;height:100%;object-fit:cover}
-.card:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.28) 0,rgba(255,255,255,0) 38%,rgba(0,0,0,0) 60%,rgba(0,0,0,.25) 100%);mix-blend-mode:soft-light}
-.card+.card{z-index:4}
-.card em{position:absolute;left:12px;bottom:12px;max-width:calc(100% - 24px);line-height:1.5;font-style:normal;font-size:10px;letter-spacing:.1em;background:rgba(20,13,8,.72);color:#f6ead8;padding:4px 10px;border-radius:10px;z-index:2}
+/* section head */
+.sh{display:flex;align-items:baseline;gap:18px;margin-bottom:46px}
+.sh .no{font-size:15px;letter-spacing:.2em;color:var(--wood)}
+.sh h3{font-size:clamp(44px,6vw,84px);font-weight:500;line-height:1}
+.sh .jp{font-size:13px;letter-spacing:.3em;color:#6c655b}
+@media(max-width:760px){.sh{flex-wrap:wrap;gap:6px 14px;margin-bottom:30px}}
 
-/* reveal: photo opens from a card to the full screen */
-.rv-ph{position:absolute;inset:0;z-index:1;clip-path:inset(calc((1 - var(--k,0)) * var(--iy,22%)) calc((1 - var(--k,0)) * var(--ix,14%)) round calc((1 - var(--k,0)) * 22px))}
-.rv-ph img{width:100%;height:100%;object-fit:cover;transform:scale(calc(1.22 - var(--k,0) * .14));will-change:transform}
-.rv-ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.38) 0,rgba(0,0,0,0) 26%,rgba(0,0,0,0) 46%,rgba(0,0,0,.78) 100%);opacity:calc(.35 + var(--k,0) * .65)}
-.reveal .word{z-index:2;color:var(--wc);text-shadow:0 12px 60px rgba(0,0,0,.45);opacity:calc(1 - var(--k,0) * .25)}
-.reveal .copy{opacity:calc(var(--k,0) * 1.4 - .2);transform:translateY(calc((1 - var(--k,0)) * 30px))}
+/* works */
+.works{padding:120px 0 40px}
+.rail{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 6vw 30px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.card{flex:0 0 min(420px,78vw);scroll-snap-align:start}
+.card .ph{aspect-ratio:4/5;overflow:hidden;position:relative}
+.card .ph img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.card:hover .ph img{transform:scale(1.06)}
+.card .tag{position:absolute;left:14px;top:14px;background:var(--paper);font-size:11px;padding:4px 10px;letter-spacing:.15em}
+.card h4{font-size:19px;margin-top:16px;font-weight:700}
+.card p{font-size:12px;color:#6c655b;letter-spacing:.1em}
+.railnav{display:flex;justify-content:space-between;align-items:center;padding:0 6vw;font-size:12px;letter-spacing:.2em;color:#6c655b}
+.bar{flex:1;height:1px;background:var(--line);margin:0 20px;position:relative}
+.bar i{position:absolute;left:0;top:0;height:1px;background:var(--ink);width:20%}
 
-/* ring */
-.kanji{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:calc(40 * var(--vh));line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--ks,rgba(230,200,140,.55));z-index:1;pointer-events:none;white-space:nowrap}
-.ring{position:absolute;left:50%;top:52%;width:0;height:0;z-index:3}
-.item{position:absolute;left:0;top:0;width:var(--iw);will-change:transform}
-.item img{width:100%;height:auto;filter:drop-shadow(0 26px 22px rgba(0,0,0,.55))}
-.item.ph img{aspect-ratio:var(--ar,4/5);object-fit:cover;border-radius:12px;filter:none;box-shadow:0 30px 50px rgba(0,0,0,.5)}
-.label{font-family:Anton,sans-serif;font-size:13px;letter-spacing:.24em;opacity:.8}
-.label b{font-size:42px;font-weight:400;letter-spacing:0;margin-right:10px;vertical-align:-4px}
-.cap{display:block;transition:opacity .35s,transform .35s}
-.cap.swap{opacity:0;transform:translateY(10px)}
-@media(max-width:820px){.ring{top:44%}.kanji{top:40%;font-size:calc(30 * var(--vh))}}
+/* before after */
+.ba{padding:110px 0}
+.ba .box{position:relative;aspect-ratio:16/9;overflow:hidden;user-select:none;touch-action:pan-y}
+.ba .box img{position:absolute;inset:0}
+.ba .after{clip-path:inset(0 0 0 50%)}
+.ba .knob{position:absolute;top:0;bottom:0;left:50%;width:2px;background:#fff;cursor:ew-resize}
+.ba .knob:after{content:"⟷";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:#fff;color:var(--ink);display:grid;place-items:center;font-size:20px;box-shadow:0 6px 24px rgba(0,0,0,.25)}
+.ba .lb{position:absolute;top:18px;font-size:12px;letter-spacing:.25em;color:#fff;background:rgba(0,0,0,.35);padding:5px 12px}
+.ba .lb.l{left:18px}.ba .lb.r{right:18px}
+.ba .cap{display:grid;grid-template-columns:1fr 1fr;gap:6vw;margin-top:34px}
+.ba .cap h4{font-size:22px;line-height:1.7}
+.ba dl{display:grid;grid-template-columns:auto 1fr;gap:8px 24px;font-size:13px}
+.ba dt{color:#6c655b;letter-spacing:.15em}
+@media(max-width:760px){.ba .box{aspect-ratio:4/3}.ba .cap{grid-template-columns:1fr;gap:18px}}
 
-/* list section (menu / works) */
-.menu{position:relative;z-index:5;background:var(--mbg,#f1e4cd);color:var(--ink);margin-top:calc(-100 * var(--vh));border-radius:28px 28px 0 0;box-shadow:0 -30px 60px rgba(0,0,0,.35);padding:110px 6vw 120px;overflow:hidden;overflow:clip}
-.menu .grid{display:grid;grid-template-columns:auto 1fr 1fr;gap:5vw;max-width:1240px;margin:0 auto;align-items:start}
-.menu .tt{writing-mode:vertical-rl;font-size:clamp(64px,9vw,128px);line-height:1;letter-spacing:.08em;color:var(--mac,#8f2f12)}
-@media(min-width:821px){.menu .tt{position:sticky;top:96px}}
-.menu .tt small{font-family:"Zen Kaku Gothic New";font-size:12px;letter-spacing:.3em;color:#6b5a48;margin-top:1.4em;font-weight:500}
-.menu .catch{color:var(--mac,#8f2f12)}
-.menu h2{font-size:clamp(24px,2.6vw,36px);line-height:1.5;margin:12px 0 26px}
-.menu ul{list-style:none;border-top:1px solid rgba(29,20,13,.2)}
-.menu li{display:flex;align-items:baseline;gap:12px;padding:13px 0;border-bottom:1px solid rgba(29,20,13,.14)}
-.menu li span{font-weight:700;font-size:15px}
-.menu li small{color:#7a6957;font-size:11px}
-.menu li i{flex:1;border-bottom:1px dotted rgba(29,20,13,.3);transform:translateY(-4px)}
-.menu li b{font-family:"Cormorant Garamond",serif;font-size:24px;font-weight:600;letter-spacing:.02em;white-space:nowrap}
-.menu li.np{display:block}
-.menu li.np span{display:block}
-.menu li.np small{display:block;font-size:12px;margin-top:2px;line-height:1.7}
-.menu .src{font-size:11px;color:#7a6957;margin-top:16px;line-height:1.8}
-.menu .ph{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:3/4;box-shadow:0 40px 70px rgba(60,30,10,.35)}
-.menu .ph img{width:100%;height:118%;object-fit:cover;will-change:transform}
-.menu .ph em{position:absolute;left:14px;bottom:14px;font-style:normal;font-size:11px;background:rgba(241,228,205,.92);padding:5px 12px;border-radius:30px;letter-spacing:.1em}
-@media(max-width:820px){.menu{padding:84px 6vw 110px}.menu .grid{grid-template-columns:1fr;gap:28px}.menu .tt{writing-mode:horizontal-tb;font-size:clamp(44px,15vw,64px)}.menu .tt small{display:block;margin:10px 0 0}}
+/* craft */
+.craft{background:var(--ink);color:var(--paper);padding:140px 0;position:relative;overflow:hidden}
+.craft .g{display:grid;grid-template-columns:1.1fr 1fr;gap:6vw;align-items:center}
+.craft .p1{aspect-ratio:4/5;overflow:hidden}
+.craft .p2{width:52%;aspect-ratio:1;overflow:hidden;margin:-120px 0 0 auto;border:10px solid var(--ink)}
+.craft .tate2{writing-mode:vertical-rl;font-size:clamp(26px,3vw,40px);line-height:2;letter-spacing:.2em;font-weight:700;height:min(520px,calc(var(--vh,1vh)*70));margin-bottom:30px}
+.craft p{color:#cfc6b6;max-width:30em}
+.craft .sh .jp{color:#a39a8b}
+.craft .sh h3{color:var(--paper)}
+@media(max-width:760px){.craft{padding:100px 0}.craft .g{grid-template-columns:1fr}.craft .tate2{height:auto;writing-mode:horizontal-tb;font-size:26px;margin:10px 0 18px}.craft .p2{margin-top:-80px}}
 
-/* visit */
-.visit{position:relative;z-index:6;background:var(--vbg,#140d08);color:var(--cream);overflow:hidden}
-.visit .hero{position:relative;height:calc(92 * var(--vh));min-height:560px;overflow:hidden}
-.visit .hero img{position:absolute;left:0;top:-10%;width:100%;height:120%;object-fit:cover;filter:brightness(.42) saturate(.9);will-change:transform}
-.visit .word{bottom:calc(6 * var(--vh));color:rgba(246,234,216,.88)}
-.visit .copy{bottom:auto;top:calc(18 * var(--vh))}
-.visit .info{display:grid;grid-template-columns:1.1fr 1fr;gap:6vw;padding:80px 6vw 70px;max-width:1240px;margin:0 auto}
-.visit dl{display:grid;grid-template-columns:90px 1fr;gap:14px 18px;font-size:14px;border-top:1px solid rgba(246,234,216,.2);padding-top:22px}
-.visit dt{opacity:.6;font-size:12px;letter-spacing:.2em}
-.visit dd{min-width:0;overflow-wrap:anywhere}
-.visit .rate{font-family:"Cormorant Garamond",serif;font-size:60px;line-height:1;font-weight:600}
-.visit .rate small{font-family:"Zen Kaku Gothic New";font-size:12px;opacity:.7;margin-left:8px;letter-spacing:.1em}
-.visit q{display:block;quotes:none;font-family:"Shippori Mincho B1",serif;font-weight:600;font-size:16px;line-height:1.9;padding:18px 0;border-bottom:1px solid rgba(246,234,216,.15)}
-.visit q:before{content:"\201C";font-family:"Cormorant Garamond";font-size:30px;line-height:0;color:var(--accent);margin-right:6px;vertical-align:-8px}
-.visit q cite{display:block;font-style:normal;font-family:"Zen Kaku Gothic New";font-weight:400;font-size:11px;opacity:.55;margin-top:4px}
-.visit .vsrc{font-size:11px;opacity:.55;margin-top:10px}
-.visit .side h3{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;opacity:.8;margin-bottom:6px}
-.visit .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
-.visit .btns .btn{margin-top:0}
-@media(max-width:820px){.visit .info{grid-template-columns:1fr;padding:60px 6vw 40px}.visit .copy{top:calc(16 * var(--vh))}.visit .word{bottom:104px}}
-footer{position:relative;z-index:6;background:var(--vbg,#140d08);text-align:center;padding:40px 6vw 140px;color:rgba(246,234,216,.6);font-size:11px;letter-spacing:.2em}
-footer .anton{display:block;font-size:clamp(40px,9vw,120px);color:rgba(246,234,216,.1);letter-spacing:.02em;line-height:1;margin-bottom:20px;white-space:nowrap}
+/* omikuji */
+.kuji{padding:130px 0;text-align:center;background:var(--paper2)}
+.kuji h3{font-size:clamp(26px,3.4vw,40px);line-height:1.6;margin:10px 0 14px}
+.kuji .lead{color:#6c655b;font-size:14px}
+.stick{margin:46px auto 30px;width:min(520px,100%);min-height:240px;background:var(--paper);border:1px solid var(--line);position:relative;display:grid;place-items:center;padding:34px 30px;overflow:hidden}
+.stick .res{transition:opacity .3s,transform .3s}
+.stick .res.spin{opacity:0;transform:translateY(14px)}
+.stick .k{font-size:12px;letter-spacing:.35em;color:var(--wood)}
+.stick .t{font-size:clamp(24px,3vw,32px);font-weight:700;margin:8px 0}
+.stick .d{font-size:13px;color:#4b463f}
+.stick .m{display:flex;gap:16px;justify-content:center;margin-top:14px;font-size:12px;letter-spacing:.12em}
+.stick .m span{border:1px solid var(--line);padding:4px 12px}
+.kbtn{display:inline-flex;align-items:center;gap:12px;background:var(--ink);color:var(--paper);padding:16px 38px;font-size:14px;letter-spacing:.2em;border:none;cursor:pointer;font-family:inherit;transition:transform .2s}
+.kbtn:active{transform:scale(.97)}
+.kuji small{display:block;margin-top:16px;font-size:11px;color:#8a8275}
 
-.note{position:fixed;left:10px;bottom:10px;z-index:80;font-size:10px;background:rgba(20,13,8,.85);color:#f6ead8;padding:5px 11px;letter-spacing:.08em;border-radius:20px}
-.dock{position:fixed;left:10px;right:10px;bottom:10px;z-index:75;display:none;grid-template-columns:1fr 1fr;gap:8px}
-.dock a{display:block;text-align:center;padding:14px 0;font-size:13px;font-weight:700;letter-spacing:.14em;border-radius:40px;background:rgba(20,13,8,.92);color:#f6ead8;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
-.dock a+a{background:#f6ead8;color:#1d140d}
-@media(max-width:820px){
-.catch{font-size:13px;letter-spacing:.1em}
-.copy h1,.copy h2{font-size:21px}
-.pane .copy p{display:none}
-.pane .copy.keep p{display:block}
-.dock{display:grid}.note{bottom:66px}
-.pane .copy{left:6vw;right:6vw;bottom:calc(104px + env(safe-area-inset-bottom))}
-.no{display:none}.copy p{font-size:12.5px}
-}
-@media(max-width:820px) and (max-height:700px){.pane .copy.keep p{display:none}}
-@media(prefers-reduced-motion:reduce){.fl img{animation:none}}
+/* flow */
+.flow{padding:130px 0}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--ink)}
+.steps li{list-style:none;padding:26px 18px 0 0;position:relative}
+.steps .n{font-size:46px;line-height:1;color:var(--wood)}
+.steps h4{font-size:16px;margin:14px 0 6px}
+.steps p{font-size:12px;color:#6c655b;line-height:1.8}
+@media(max-width:760px){.steps{grid-template-columns:1fr}.steps li{display:grid;grid-template-columns:64px 1fr;padding:20px 0;border-bottom:1px solid var(--line)}.steps h4{margin:2px 0 4px}.steps li div{grid-column:2}}
 
-:root{--base:#080c12;--accent:#e39a3c}.visit,footer{--vbg:#12100d}
+/* voice */
+.voice{padding:0 0 130px}
+.vg{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.v{background:#fff;padding:34px 28px;position:relative}
+.v:before{content:"“";position:absolute;top:-8px;left:20px;font-family:"Cormorant Garamond";font-size:90px;color:var(--wood);line-height:1}
+.v p{font-size:14px;line-height:2;margin-top:18px}
+.v span{display:block;margin-top:16px;font-size:12px;color:#8a8275;letter-spacing:.12em}
+@media(max-width:760px){.vg{grid-template-columns:1fr}}
 
-footer .anton{font-size:min(9vw,120px)}.card em{white-space:nowrap}@media(max-width:820px){.pane .copy{bottom:calc(114px + env(safe-area-inset-bottom))}}@media(max-width:820px) and (max-height:700px){#s2 .copy.keep p{display:block;font-size:12px;line-height:1.75}#s2 .catch{display:none}}
+/* area + contact */
+.area{display:grid;grid-template-columns:1fr 1fr;min-height:560px}
+.area .ph{overflow:hidden}
+.area .tx{background:var(--moss);color:#eef0e8;padding:90px 6vw}
+.area .tx h3{font-size:clamp(28px,3.4vw,42px);line-height:1.6;margin:12px 0 22px}
+.area ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 34px}
+.area li{border:1px solid rgba(238,240,232,.45);padding:5px 14px;font-size:13px}
+.cta{display:flex;flex-direction:column;gap:12px;max-width:360px}
+.cta a{display:flex;justify-content:space-between;align-items:center;padding:17px 22px;font-size:14px;letter-spacing:.12em}
+.cta .a1{background:var(--paper);color:var(--ink)}
+.cta .a2{border:1px solid rgba(238,240,232,.6)}
+.cta small{font-size:11px;opacity:.8}
+@media(max-width:760px){.area{grid-template-columns:1fr}.area .ph{height:52vw}.area .tx{padding:70px 7vw}}
+
+footer{padding:90px 0 120px;text-align:center}
+footer .big{font-size:clamp(44px,8vw,110px);line-height:1;font-weight:500;font-style:italic}
+footer p{font-size:12px;color:#8a8275;margin-top:24px;letter-spacing:.15em}
+.note{position:fixed;left:12px;bottom:12px;z-index:60;font-size:10px;background:rgba(29,27,24,.85);color:#f3efe7;padding:6px 12px;letter-spacing:.08em}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:55;display:none;grid-template-columns:1fr 1fr;background:var(--ink)}
+.dock a{color:var(--paper);text-align:center;padding:15px 0;font-size:13px;letter-spacing:.15em}
+.dock a+a{background:var(--wood)}
+@media(max-width:760px){.dock{display:grid}.note{bottom:58px}}
+
+.rv{opacity:0;transform:translateY(34px);transition:opacity 1.1s cubic-bezier(.2,.7,.2,1),transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.ph.rv{clip-path:inset(12% 0 0 0);transition:clip-path 1.3s cubic-bezier(.2,.7,.2,1),opacity 1s}
+.ph.rv.in{clip-path:inset(0)}
 </style>
 </head>
 <body>
-<header class="hd" id="hd">
-  <a class="logo" href="#s1"><b class="jp">I企画</b><small>I KIKAKU · FUKUOKA</small></a>
-  <nav><a href="#s2">お悩み</a><a href="#s3">I企画のしごと</a><a href="#s4">できる工事</a><a href="#menu">見積もり</a><a href="#visit">ご相談</a></nav>
-  <a class="tel" href="tel:080-2719-7646">電話で相談</a>
+<header id="hd">
+  <a class="logo" href="#"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M16 3c6 6 9 11 9 16a9 9 0 0 1-18 0c0-5 3-10 9-16z"/><path d="M16 9v20M16 16l5-4M16 21l-5-4"/></svg><span>I企画<small>I KIKAKU · FUKUOKA</small></span></a>
+  <nav><a href="#works">できる工事</a><a href="#craft">I企画のしごと</a><a href="#flow">ご相談の流れ</a><a href="#area">対応エリア</a></nav>
+  <a class="hbtn" href="#area">無料見積もり</a>
 </header>
-<div class="bar" id="bar"></div>
-<div class="rail" id="rail"><span></span><span></span><span></span><span></span><span></span><span></span><em id="railname"></em></div>
-<section id="s1" class="scene" data-name="I KIKAKU" style="--h:240;--bg:radial-gradient(95% 72% at 50% 44%,#3a4a5c 0,#1d2835 52%,#080c12 100%);--wc:#dfe6ee;--sh:rgba(0,5,15,.75);--dust:#f1f6ff;--glow:rgba(255,190,110,.16);--ks:rgba(220,230,245,.45)"><div class="pane"><div class="glow"></div><div class="word anton" data-fit="0.92" data-cap="0.4">DEMOLITION</div><div class="beam"></div><div class="dust" data-n="16" data-s="0.5"></div><div class="floor"></div><div class="prod" data-ar="1.0259" data-m="lift" data-mw="0.7" data-mh="0.56" data-vy="0.62" data-tilt="0"><img src="img/excavator.webp" alt="解体工事の重機（イメージ）" fetchpriority="high"></div><div class="tate min">解体のことなら、<br>I企画に。</div><div class="copy"><div class="catch">Fukuoka</div><h1 class="min">家屋解体・空き家解体、<br>小さなご相談から。</h1><p>福岡県内を中心に、家屋解体・空き家解体などの解体工事を行っている<span style="white-space:nowrap">I企画</span>です。現地調査・お見積もりは無料です。</p><a class="btn" href="tel:080-2719-7646">電話で相談する <b>→</b></a></div><div class="no"><b>01</b>/ 06</div></div></section><section id="s2" class="scene" data-name="AKIYA" style="--h:240;--bg:radial-gradient(100% 75% at 50% 42%,#a4572c 0,#7a3916 48%,#341607 100%);--wc:#fbe0c8;--sh:rgba(40,12,0,.65);--dust:#fff2e2;--glow:rgba(255,200,150,.18)" data-under="0.6" data-underm="0.8"><div class="pane persp"><div class="word anton" data-fit="0.92" data-cap="0.4">AKIYA</div><div class="dust" data-n="20" data-s="0.45"></div><div class="card" data-ar="1.3333"><img src="img/house-demo.webp" alt="家屋の解体（イメージ）" loading="lazy"><em>家屋解体</em></div><div class="card" data-ar="1.5005"><img src="img/akiya-demo-w.webp" alt="古い建物の解体（イメージ）" loading="lazy"><em>空き家</em></div><div class="copy keep"><div class="catch">Your worries</div><h2 class="min">こんなお悩み、<br>ありませんか。</h2><p>相続した空き家をどうにかしたい。古くなった家を解体したい。土地を売却するために更地にしたい。不用品もまとめて処分したい。そのお悩み、<span style="white-space:nowrap">I企画</span>が解決します。</p></div><div class="no"><b>02</b>/ 06</div></div></section><section id="s3" class="scene reveal" data-name="MACHINE" style="--h:260;--bg:radial-gradient(80% 60% at 50% 45%,#3b3a37 0,#1f1e1c 55%,#0b0b0a 100%);--wc:#e9e1d3;--sh:rgba(0,0,0,.8);--dust:#fff9ef;--glow:rgba(255,230,190,.14)"><div class="pane"><div class="rv-ph"><img src="img/breaker.webp" alt="重機での解体（イメージ）" loading="lazy" style="object-position:50% 50%"></div><div class="word anton" data-fit="0.92" data-cap="0.4">MACHINE</div><div class="copy keep"><div class="catch">Heavy machinery</div><h2 class="min">重機で、<br>迅速・丁寧に。</h2><p>お客様一人ひとりのご要望に寄り添い、丁寧で安心できる施工を心がけています。</p></div><div class="no"><b>03</b>/ 06</div></div></section><section id="s4" class="scene" data-name="WORKS" style="--h:420;--bg:radial-gradient(100% 75% at 50% 45%,#7a4a2c 0,#4c2b18 52%,#22120a 100%);--wc:#f3d3b4;--sh:rgba(20,8,0,.7);--dust:#fff1e2;--glow:rgba(255,200,150,.16)"><div class="pane"><div class="word anton" data-fit="0.92" data-cap="0.4">WORKS</div><div class="kanji">解</div><div class="ring" data-caps="[&quot;木造住宅の解体&quot;, &quot;鉄骨の解体&quot;, &quot;空き家の解体&quot;, &quot;ブロック塀の撤去&quot;, &quot;不用品回収・片付け&quot;]"><div class="item ph" style="--iw:min(36vw,250px);--ar:4/5"><img src="img/house-demo.webp" alt="木造住宅の解体" loading="lazy"></div><div class="item ph" style="--iw:min(34vw,240px);--ar:4/5"><img src="img/steel.webp" alt="鉄骨の解体" loading="lazy"></div><div class="item ph" style="--iw:min(34vw,240px);--ar:4/5"><img src="img/akiya-demo-w.webp" alt="空き家の解体" loading="lazy"></div><div class="item ph" style="--iw:min(34vw,240px);--ar:4/5"><img src="img/wall-demo.webp" alt="ブロック塀の撤去" loading="lazy"></div><div class="item ph" style="--iw:min(34vw,240px);--ar:4/5"><img src="img/debris.webp" alt="不用品回収・片付け" loading="lazy"></div></div><div class="copy keep"><div class="label"><b class="ix">01</b>/ 05 — IMAGE</div><h2 class="min"><span class="cap">木造住宅の解体</span></h2><p>写真はイメージです。実際の現場写真に入れかえます。</p></div><div class="no"><b>04</b>/ 06</div></div></section><section class="menu" id="menu" data-name="MENU" style="--mbg:#f1ede6;--mac:#a4572c"><div class="grid"><div class="tt min">できる工事<small>WHAT WE DO</small></div><div><div class="catch">What we do</div><h2 class="min">解体から、<br>片付けまで。</h2><ul><li class="np"><span>木造住宅の解体</span></li><li class="np"><span>鉄骨の解体</span></li><li class="np"><span>倉庫・車庫の解体</span></li><li class="np"><span>空き家の解体</span></li><li class="np"><span>ブロック塀の撤去</span></li><li class="np"><span>不用品回収・片付け</span></li><li><span>現地調査・お見積もり</span><i></i><b>無料</b></li></ul><p class="src">※ インスタの投稿・チラシより。写真はすべてイメージです。</p></div><div class="ph"><img src="img/steel.webp" alt="解体中の建物（イメージ）" loading="lazy" id="menuimg" style="object-position:50% 50%"><em>解体中の建物（イメージ）</em></div></div></section><section class="visit" id="visit" data-name="CONTACT"><div class="hero"><img src="img/site.webp" alt="" loading="lazy" id="visimg" style="object-position:50% 60%"><div class="copy"><div class="catch">Contact</div><h2 class="min">福岡県内、<br>全域に伺います。</h2><p>現地調査・お見積もりは無料です。</p></div><div class="word anton" data-fit="0.92" data-cap=".24">FUKUOKA</div></div><div class="info"><div><dl><dt>会社名</dt><dd>I企画</dd><dt>対応エリア</dt><dd>福岡県全域</dd><dt>電話</dt><dd><a href="tel:080-2719-7646">080-2719-7646</a></dd><dt>お見積もり</dt><dd>現地調査・お見積もり無料</dd><dt>インスタ</dt><dd>@ikikaku2.2023</dd></dl><div class="btns"><a class="btn" href="tel:080-2719-7646">電話で相談する <b>→</b></a><a class="btn ghost" href="https://www.instagram.com/ikikaku2.2023/">インスタのDMで相談</a></div></div><div class="side"><h3>From Instagram</h3><q>解体のことなら I企画 にお任せください！<cite>はじめての投稿より</cite></q><q>小さなご相談からお気軽にお問い合わせください！<cite>はじめての投稿より</cite></q></div></div></section>
-<footer><span class="anton">Thank you, Fukuoka.</span>I企画 ／ I KIKAKU · FUKUOKA</footer>
+
+<section class="hero">
+  <div class="bg" id="hbg"><img referrerpolicy="no-referrer" loading="lazy" src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=2000&q=75&auto=format&fit=crop" alt=""></div>
+  <div class="tate min">解体のことなら、<br>まかせてください。</div>
+  <div class="big en">Demolition<i>I Kikaku</i></div>
+  <div class="meta en"><span>FUKUOKA</span><span>DEMOLITION / AKIYA</span></div>
+  <div class="status"><span class="dot" id="dot"></span><span id="st">見積もり無料</span></div>
+  <div class="scroll"></div>
+</section>
+
+<div class="wrap">
+  <section class="intro">
+    <h2 class="min rv">家屋解体・空き家解体、<br>小さなご相談から。</h2>
+    <p class="rv">福岡県内を中心に、家屋解体・空き家解体などの解体工事を行っているI企画です。重機による迅速・丁寧な解体工事で、お客様一人ひとりのご要望に寄り添い、丁寧で安心できる施工を心がけています。</p>
+  </section>
+  <div class="nums"><div><b class="min" style="font-size:clamp(26px,3.4vw,44px)">福岡県</b><span>県内全域に対応</span></div><div><b class="min" style="font-size:clamp(26px,3.4vw,44px)">無料</b><span>現地調査・お見積もり</span></div><div><b class="min" style="font-size:clamp(26px,3.4vw,44px)">迅速</b><span>重機による解体</span></div><div><b class="min" style="font-size:clamp(26px,3.4vw,44px)">片付け</b><span>不用品回収も</span></div></div>
+</div>
+
+<section class="works" id="works">
+  <div class="wrap"><div class="sh rv"><span class="no en">01 —</span><h3 class="en">Works</h3><span class="jp">できる工事（写真はイメージ。実際の現場写真に入れかえます）</span></div></div>
+  <div class="rail" id="rail"><div class="card"><div class="ph"><img referrerpolicy="no-referrer" loading="lazy" src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=900&q=75&auto=format&fit=crop" alt=""><span class="tag">木造</span></div><h4 class="min">木造住宅の解体</h4><p>写真はイメージ</p></div><div class="card"><div class="ph"><img referrerpolicy="no-referrer" loading="lazy" src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=900&q=75&auto=format&fit=crop" alt=""><span class="tag">鉄骨</span></div><h4 class="min">鉄骨の解体</h4><p>写真はイメージ</p></div><div class="card"><div class="ph"><img referrerpolicy="no-referrer" loading="lazy" src="https://images.unsplash.com/photo-1730033145968-180164c0caae?w=900&q=75&auto=format&fit=crop" alt=""><span class="tag">空き家</span></div><h4 class="min">空き家の解体</h4><p>写真はイメージ</p></div><div class="card"><div class="ph"><img referrerpolicy="no-referrer" loading="lazy" src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=900&q=75&auto=format&fit=crop" alt=""><span class="tag">外まわり</span></div><h4 class="min">ブロック塀の撤去</h4><p>写真はイメージ</p></div><div class="card"><div class="ph"><img referrerpolicy="no-referrer" loading="lazy" src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=900&q=75&auto=format&fit=crop" alt=""><span class="tag">片付け</span></div><h4 class="min">不用品回収・片付け</h4><p>写真はイメージ</p></div></div>
+  <div class="railnav"><span class="en">DRAG</span><div class="bar"><i id="bar"></i></div><span class="en" id="cnt">01 / 05</span></div>
+</section>
+
+<section class="ba wrap">
+  <div class="sh rv"><span class="no en">02 —</span><h3 class="en">Before / After</h3><span class="jp">解体の流れ（イメージ）</span></div>
+  <div class="box rv" id="ba">
+    <img referrerpolicy="no-referrer" loading="lazy" src="https://images.unsplash.com/photo-1730033145968-180164c0caae?w=1600&q=75&auto=format&fit=crop" alt="">
+    <img referrerpolicy="no-referrer" loading="lazy" class="after" id="aft" src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=1600&q=75&auto=format&fit=crop" alt="">
+    <span class="lb l en">BEFORE</span><span class="lb r en">AFTER</span>
+    <div class="knob" id="knob"></div>
+  </div>
+  <div class="cap">
+    <h4 class="min rv">古くなった家を、<br>次の使い道へ。</h4>
+    <dl class="rv"><dt>内容</dt><dd>木造・鉄骨・倉庫・車庫・空き家の解体</dd><dt>写真</dt><dd>見本のイメージです。実際の現場写真に入れかえます</dd><dt>費用</dt><dd>見積もり無料</dd></dl>
+  </div>
+</section>
+
+<section class="craft" id="craft">
+  <div class="wrap">
+    <div class="sh rv"><span class="no en">03 —</span><h3 class="en">Craft</h3><span class="jp">I企画のしごと</span></div>
+    <div class="g">
+      <div><div class="p1 ph rv"><img referrerpolicy="no-referrer" loading="lazy" src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=1200&q=75&auto=format&fit=crop" alt=""></div><div class="p2 ph rv"><img referrerpolicy="no-referrer" loading="lazy" src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=800&q=75&auto=format&fit=crop" alt=""></div></div>
+      <div><div class="tate2 min rv">こんなお悩み、<br>ありませんか。</div><p class="rv">相続した空き家をどうにかしたい。古くなった家を解体したい。土地を売却するために更地にしたい。不用品もまとめて処分したい。そのお悩み、I企画が解決します。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="kuji">
+  <div class="wrap">
+    <span class="en" style="letter-spacing:.3em;color:var(--wood);font-size:13px">04 — OMIKUJI</span>
+    <h3 class="min">どこから手をつける？<br>解体みくじ。</h3>
+    <p class="lead">なにから手をつけたらいいか迷ったら、まずは一回。</p>
+    <div class="stick"><div class="res" id="res"><div class="k en">YOUR NEXT CHECK</div><div class="t min">？？？</div><div class="d">ボタンを押してください</div></div></div>
+    <button class="kbtn" id="kb"><span>みくじを引く</span><span class="en">→</span></button>
+    <small>※ 工事の内容・費用は、現地を見てからお見積もりします。</small>
+  </div>
+</section>
+
+<section class="flow wrap" id="flow">
+  <div class="sh rv"><span class="no en">05 —</span><h3 class="en">Flow</h3><span class="jp">ご相談の流れ</span></div>
+  <ul class="steps"><li class="rv"><span class="n en">01</span><div><h4>ご相談</h4><p>お電話で。小さなご相談からどうぞ。</p></div></li><li class="rv"><span class="n en">02</span><div><h4>現地調査</h4><p>無料で伺います。</p></div></li><li class="rv"><span class="n en">03</span><div><h4>お見積もり</h4><p>無料です。内容をわかりやすくご説明します。</p></div></li><li class="rv"><span class="n en">04</span><div><h4>解体工事</h4><p>重機で、迅速・丁寧に。</p></div></li><li class="rv"><span class="n en">05</span><div><h4>完了</h4><p>片付けまで、きちんと。</p></div></li></ul>
+</section>
+
+<section class="voice wrap"><div class="sh rv"><span class="no en">06 —</span><h3 class="en">Message</h3><span class="jp">インスタの投稿より</span></div><div class="vg"><div class="v rv"><p>小さなご相談からお気軽にお問い合わせください！</p><span>はじめての投稿より</span></div><div class="v rv"><p>解体のことなら I企画 にお任せください！</p><span>はじめての投稿より</span></div></div></section>
+
+<section class="area" id="area">
+  <div class="ph"><img referrerpolicy="no-referrer" loading="lazy" src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=1200&q=75&auto=format&fit=crop" alt=""></div>
+  <div class="tx">
+    <span class="en" style="letter-spacing:.3em;font-size:13px;opacity:.8">07 — AREA &amp; CONTACT</span>
+    <h3 class="min">福岡県内、<br>全域に伺います。</h3>
+    <ul><li>福岡県全域</li><li>現地調査・お見積もり無料</li></ul>
+    <div class="cta"><a class="a1" href="tel:080-2719-7646"><span>電話で相談する</span><small>080-2719-7646</small></a><a class="a2" href="https://www.instagram.com/ikikaku2.2023/"><span>インスタのDMで相談</span><small>写真を送るだけでもOK</small></a><a class="a2" href="#"><span>見積もりフォーム</span><small>見本です</small></a></div>
+  </div>
+</section>
+
+<footer>
+  <div class="big en">Thank you, Fukuoka.</div>
+  <p>I企画 ／ I KIKAKU · FUKUOKA</p>
+</footer>
 <div class="note">SAMPLE ／ 口コミ・マップサポート制作の見本です</div>
-<div class="dock"><a href="tel:080-2719-7646">電話する</a><a href="#visit">見積もり無料</a></div>
+<div class="dock"><a href="tel:080-2719-7646">電話する</a><a href="#area">無料で見積もり</a></div>
+
 <script>
 (function(){
-var R=document.documentElement,vhUnit,Q=function(s,el){return [].slice.call((el||document).querySelectorAll(s))};
-function cl(v){return v<0?0:v>1?1:v}
-function setVh(){vhUnit=innerHeight/100;R.style.setProperty('--vh',vhUnit+'px')}
-setVh();
-var hd=document.getElementById('hd'),bar=document.getElementById('bar'),railEl=document.getElementById('rail'),railname=document.getElementById('railname');
-var rail=Q('#rail span'),scenes=Q('.scene'),menu=document.getElementById('menu'),visit=document.getElementById('visit');
-var menuimg=document.getElementById('menuimg'),visimg=document.getElementById('visimg');
-var names=scenes.map(function(s){return s.dataset.name});if(menu)names.push(menu.dataset.name||'MENU');if(visit)names.push(visit.dataset.name||'VISIT');
-
-/* giant words: fit to the width, never wider than the screen */
-function fitWord(el){var t=(+el.dataset.fit||.92)*(innerWidth>820?.9:1),w=el.parentNode.clientWidth;el.style.fontSize='100px';el.style.display='inline-block';el.style.left='auto';el.style.right='auto';var sw=el.getBoundingClientRect().width;el.style.display='';el.style.left='';el.style.right='';var fs=100*w*t/sw;var cap=innerHeight*(+el.dataset.cap||.40);el.style.fontSize=Math.min(fs,cap)+'px'}
-
-/* layout: place product / cards between the header+word and the text block */
-function layout(){
-  var vw=innerWidth,vh=innerHeight,mob=vw<=820,hdH=hd.offsetHeight;
-  Q('.word').forEach(fitWord);
-  scenes.forEach(function(s){
-    var pane=s.querySelector('.pane'),word=pane.querySelector('.word'),copy=pane.querySelector('.copy');
-    var wt=0,wh=0;
-    if(word&&!s.classList.contains('reveal')){wt=mob?Math.max(hdH+6,vh*(+word.dataset.top||11)/100):vh*(+word.dataset.dtop||12)/100;word.style.top=wt+'px';wh=word.offsetHeight}
-    if(word&&s.classList.contains('reveal')){wt=Math.max(hdH+10,vh*(mob?.2:.16));word.style.top=wt+'px'}
-    var cTop=copy?copy.offsetTop:vh*.9,cRight=copy?copy.offsetLeft+copy.offsetWidth:0;
-    var und=+s.dataset[mob?'underm':'under'];
-    var top=Math.max(hdH+8,wt+wh*(und||(mob?.5:.32)));
-    var tate=pane.querySelector('.tate');if(tate&&!mob){tate.style.fontSize='';tate.style.top=Math.max(vh*.14,wt+wh+24)+'px';for(var g=0;g<8&&tate.offsetTop+tate.offsetHeight>vh-50;g++){tate.style.fontSize=(parseFloat(getComputedStyle(tate).fontSize)*.9)+'px'}}
-    var bottom=mob?cTop-14:vh*.93;
-    var prod=pane.querySelector('.prod');
-    if(prod){
-      var ar=+prod.dataset.ar,mw=(+prod.dataset.mw||(mob?.68:.5))*vw,mh=(+prod.dataset.mh||(mob?.42:.66))*vh,grow=1.08;
-      var avail=(bottom-top)/grow,h=Math.min(avail,mh),w=h*ar;if(w>mw){w=mw;h=w/ar}
-      var x=(vw-w)/2+(+prod.dataset.ox||0)*vw,y=top+(avail*grow-h)*(+prod.dataset.vy||.5);
-      if(!mob&&copy&&x<cRight+16&&y+h*grow>cTop){var rb=vw*.86;if(tate&&tate.offsetWidth)rb=Math.min(rb,tate.offsetLeft-24);var nx=cRight+64,Wr=rb-nx;if(w>Wr){w=Wr;h=w/ar}x=nx+(Wr-w)/2;y=top+(avail*grow-h)*(+prod.dataset.vy||.5)}
-      prod.style.width=w+'px';prod._x=x;prod._y=y;prod._h=h;
-      var fl=pane.querySelector('.floor');if(fl){fl.style.width=w*.8+'px';fl.style.left=(x+w*.1)+'px';fl.style.top=(y+h*.93-30)+'px'}
-    }
-    var cards=Q('.card',pane);
-    if(cards.length){
-      var L=mob?vw*.06:vw*.4,Rr=mob?vw*.94:vw*.9,W=Rr-L,top2=Math.max(hdH+10,wt+wh*(und||.45)),bot2=mob?cTop-18:vh*.88,H=bot2-top2;
-      if(cards.length===1){var c=cards[0],a=+c.dataset.ar,hh=H*.94,ww=hh*a;if(ww>W*.9){ww=W*.9;hh=ww/a}c.style.width=ww+'px';c.style.height=hh+'px';c._x=L+(W-ww)/2;c._y=top2+(H-hh)/2}
-      else{var c1=cards[0],c2=cards[1],a1=+c1.dataset.ar,a2=+c2.dataset.ar;
-        var h1=H*(mob?.74:.86),w1=h1*a1;if(w1>W*.7){w1=W*.7;h1=w1/a1}
-        var h2=H*(mob?.5:.56),w2=h2*a2;if(w2>W*.52){w2=W*.52;h2=w2/a2}
-        c1.style.width=w1+'px';c1.style.height=h1+'px';c1._x=L+W*.02;c1._y=top2;
-        c2.style.width=w2+'px';c2.style.height=h2+'px';c2._x=Rr-w2;c2._y=bot2-h2}
-    }
-  });
-}
-layout();
-if(document.fonts)document.fonts.ready.then(layout);
-addEventListener('load',layout);
-var lastW=innerWidth;addEventListener('resize',function(){if(innerWidth!==lastW||Math.abs(innerHeight-vhUnit*100)>140){lastW=innerWidth;setVh();layout()}});
-
-/* dust (flour, sugar, sawdust, steam ...) */
-var dust=[];Q('.dust').forEach(function(d){var n=+d.dataset.n,s=+d.dataset.s;for(var i=0;i<n;i++){var e=document.createElement('i'),z=Math.random(),sz=(2+z*z*9)*s;e.style.cssText='width:'+sz+'px;height:'+sz+'px;left:'+(Math.random()*100)+'%;top:'+(Math.random()*100)+'%;opacity:'+(.25+z*.6)+';filter:blur('+(z>.75?2.5:z<.2?1:0)+'px)';d.appendChild(e);dust.push({el:e,z:z,sc:d.closest('.scene'),ph:Math.random()*6.28})}});
-
-/* ring */
-var rings=Q('.ring').map(function(r){var s=r.closest('.scene');return{el:r,sc:s,items:[].slice.call(r.children),cap:s.querySelector('.cap'),ix:s.querySelector('.ix'),caps:JSON.parse(r.dataset.caps||'[]'),cur:-1}});
-
-function frame(){
-  var vh=innerHeight,vw=innerWidth,y=scrollY,t=performance.now()/1000,active=0,under=0,mob=vw<=820;
-  scenes.forEach(function(s,k){
-    var r=s.getBoundingClientRect(),H=r.height,last=k===scenes.length-1;
-    var own=Math.max(1,H-2*vh);
-    var p=cl(-r.top/own),e=cl(1-r.top/vh),c=last?0:cl((-r.top-own)/vh);
-    if(last&&menu){var mt=menu.getBoundingClientRect().top;c=cl(mt<vh?1-mt/vh:0)}
-    s.style.setProperty('--p',p.toFixed(4));s.style.setProperty('--e',e.toFixed(4));s.style.setProperty('--c',c.toFixed(4));
-    s._p=p;if(r.top<=vh*.5)active=k;if(r.top<=60)under=k;
-    if(r.bottom<-10||r.top>vh+10)return;
-    var amp=(mob?3:4)*vw/100,word=s.querySelector('.word');
-    if(word){var mv=s.dataset.wm||'slide';word.style.transform=mv==='none'?'':'translate3d('+((.5-p)*2*amp*(k%2?-1:1))+'px,0,0)'}
-    Q('.fl',s).forEach(function(f){f.style.transform='translate3d(0,'+(p*(+f.dataset.d)*vh/100)+'px,0)'});
-    var prod=s.querySelector('.prod');
-    if(prod&&prod._x!=null){var m=prod.dataset.m||'rise',tilt=+(prod.dataset.tilt||(m==='rise'?-3:4)),ty,sc,ro;
-      if(m==='rise'){ty=-p*.035*vh;sc=1+p*.08;ro=tilt-p*7}else if(m==='lift'){ty=(1-e)*.12*vh-p*.05*vh;sc=.96+p*.08;ro=tilt}else{ty=(1-e)*.18*vh;sc=.94+p*.12;ro=tilt-p*6}
-      prod.style.transform='translate3d('+prod._x+'px,'+(prod._y+ty)+'px,0) scale('+sc+') rotate('+ro+'deg)'}
-    var cards=Q('.card',s);
-    if(cards.length===1){var c0=cards[0];c0.style.transform='translate3d('+c0._x+'px,'+(c0._y+(1-e)*.2*vh)+'px,0) rotateY('+(-16+p*26)+'deg) rotateX(6deg) rotateZ('+(-3+p*3)+'deg)'}
-    else if(cards.length>1){var a=cards[0],b=cards[1];
-      a.style.transform='translate3d('+a._x+'px,'+(a._y+(1-e)*.24*vh)+'px,0) rotateY('+(-22+p*36)+'deg) rotateX(8deg) rotateZ(-5deg)';
-      b.style.transform='translate3d('+b._x+'px,'+(b._y+(1-e)*.4*vh-p*.06*vh)+'px,0) rotateY('+(16-p*28)+'deg) rotateZ(6deg)'}
-    if(s.classList.contains('reveal'))s.style.setProperty('--k',cl(p/.55).toFixed(4));
-  });
-  dust.forEach(function(d){var p=d.sc._p||0;d.el.style.transform='translate3d('+(Math.sin(t*.6+d.ph)*8*d.z)+'px,'+(-p*vh*(.1+d.z*.6)+Math.cos(t*.5+d.ph)*6)+'px,0)'});
-  rings.forEach(function(g){
-    if(g.mw==null||g.vw!==vw){g.vw=vw;g.mw=Math.max.apply(null,g.items.map(function(it){return it.offsetWidth}))}
-    var p4=g.sc._p||0,rad=mob?Math.max(vw*.18,Math.min(vw*.40,vh*.24,vw/2-g.mw*.46-6)):Math.min(vh*.36,vw*.26),rot=-p4*300,n=g.items.length,front=0,best=-9;
-    g.items.forEach(function(it,i){
-      var a=(i/n*360+rot)*Math.PI/180,x=Math.sin(a)*rad*(mob?1:1.55),yy=-Math.cos(a)*rad*(mob?.5:.36),depth=(1-Math.cos(a))/2,sc=mob?(.5+depth*.75):(.55+depth*.65);
-      it.style.transform='translate3d(calc(-50% + '+x+'px),calc(-50% + '+yy+'px),0) scale('+sc+') rotate('+(Math.sin(a)*10)+'deg)';
-      it.style.zIndex=Math.round(depth*100);it.style.opacity=(.62+depth*.38).toFixed(2);if(depth>best){best=depth;front=i}});
-    if(front!==g.cur){var first=g.cur<0;g.cur=front;if(g.cap){if(first){g.cap.textContent=g.caps[front]||''}else{g.cap.classList.add('swap');setTimeout(function(){g.cap.textContent=g.caps[g.cur]||'';g.cap.classList.remove('swap')},200)}}if(g.ix)g.ix.textContent=('0'+(front+1)).slice(-2)}
-  });
-  var mr=menu?menu.getBoundingClientRect():{top:9e9,bottom:9e9,height:0},vr=visit?visit.getBoundingClientRect():{top:9e9};
-  if(mr.top<vh*.5)active=scenes.length;if(vr.top<vh*.5)active=scenes.length+(menu?1:0);
-  if(menuimg)menuimg.style.transform='translate3d(0,'+(cl(1-(mr.top+mr.height*.3)/vh)*-60)+'px,0)';
-  if(visimg)visimg.style.transform='translate3d(0,'+(Math.min(0,vr.top)*-.25)+'px,0) scale(1.05)';
-  rail.forEach(function(r,i){r.classList.toggle('on',i===active)});railname.textContent=names[active]||'';
-  /* header colour follows the section under it */
-  var dark=false,solid=false;
-  if(mr.top<60&&mr.bottom>60){dark=true;solid=true}else if(vr.top<60){solid=true}else{dark=!!scenes[under].dataset.dark}
-  hd.classList.toggle('dark',dark);hd.classList.toggle('solid',solid);railEl.classList.toggle('dark',dark);
-  bar.style.width=(y/(R.scrollHeight-vh)*100)+'%';
-}
-function loop(){frame();requestAnimationFrame(loop)}
-requestAnimationFrame(loop);
+var hd=document.getElementById('hd'),hbg=document.getElementById('hbg');
+addEventListener('scroll',function(){var y=scrollY;hd.classList.toggle('solid',y>innerHeight*.75);hbg.style.transform='translateY('+(y*.25)+'px) scale(1.06)'},{passive:true});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+document.querySelectorAll('.rv,.card .ph').forEach(function(el){io.observe(el)});
+var no=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var el=e.target,n=+el.dataset.n,t0=performance.now();(function f(t){var k=Math.min(1,(t-t0)/1400);el.textContent=Math.round(n*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)})(t0);no.unobserve(el)})},{threshold:.6});
+document.querySelectorAll('[data-n]').forEach(function(el){no.observe(el)});
+// rail
+var rail=document.getElementById('rail'),bar=document.getElementById('bar'),cnt=document.getElementById('cnt'),N=rail.children.length;
+rail.addEventListener('scroll',function(){var p=rail.scrollLeft/(rail.scrollWidth-rail.clientWidth||1);bar.style.width=(20+p*80)+'%';cnt.textContent=('0'+Math.min(N,Math.round(p*(N-1))+1)).slice(-2)+' / 0'+N},{passive:true});
+var dn=false,sx,sl;rail.addEventListener('mousedown',function(e){dn=true;sx=e.pageX;sl=rail.scrollLeft;rail.style.scrollSnapType='none'});
+addEventListener('mouseup',function(){dn=false;rail.style.scrollSnapType=''});rail.addEventListener('mousemove',function(e){if(dn){rail.scrollLeft=sl-(e.pageX-sx)}});
+// before/after
+var ba=document.getElementById('ba'),aft=document.getElementById('aft'),kn=document.getElementById('knob'),drag=false;
+function setp(x){var r=ba.getBoundingClientRect(),p=Math.max(0,Math.min(1,(x-r.left)/r.width));aft.style.clipPath='inset(0 0 0 '+(p*100)+'%)';kn.style.left=(p*100)+'%'}
+ba.addEventListener('pointerdown',function(e){drag=true;setp(e.clientX)});addEventListener('pointermove',function(e){if(drag)setp(e.clientX)});addEventListener('pointerup',function(){drag=false});
+// omikuji
+var K=[['空き家', '相続した空き家の解体も。', '見積もり無料', 'I企画が対応'], ['ブロック塀', '古くなった塀の撤去。', '見積もり無料', 'I企画が対応'], ['倉庫・車庫', '使わなくなった倉庫や車庫も。', '見積もり無料', 'I企画が対応'], ['片付け', '不用品回収・片付けも。', '見積もり無料', 'I企画が対応'], ['更地に', '土地の売却の前に。', '見積もり無料', 'I企画が対応']];
+var res=document.getElementById('res'),last=-1;
+document.getElementById('kb').addEventListener('click',function(){var i;do{i=Math.floor(Math.random()*K.length)}while(i===last);last=i;res.classList.add('spin');setTimeout(function(){var k=K[i];res.innerHTML='<div class="k en">YOUR NEXT CHECK</div><div class="t min">'+k[0]+'</div><div class="d">'+k[1]+'</div><div class="m"><span>'+k[2]+'</span><span>'+k[3]+'</span></div>';res.classList.remove('spin')},320)});
 })();
-
-
 </script>
 </body>
 </html>
