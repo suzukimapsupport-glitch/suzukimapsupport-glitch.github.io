@@ -49,7 +49,7 @@ a{color:inherit;text-decoration:none}
 .bar nav a{opacity:.85}.bar nav a:hover{opacity:1;color:var(--turm)}
 
 /* ---------- 1 鍋（ヒーロー） ---------- */
-.pot{position:relative;height:calc(var(--vh,1vh)*230)}
+.pot{position:relative;height:calc(var(--vh,1vh)*100)}
 .pot .stage{position:sticky;top:0;height:calc(var(--vh,1vh)*100);overflow:hidden;background:radial-gradient(ellipse 70% 60% at 38% 78%,#7a3a0e 0%,#3a1a08 45%,#1a0e07 80%)}
 .kanji{position:absolute;right:clamp(10px,3vw,50px);top:50%;transform:translateY(-50%);writing-mode:vertical-rl;font-family:var(--pop);font-size:min(calc(var(--vh,1vh)*38),26vw);line-height:1;letter-spacing:-.02em;white-space:nowrap;color:var(--turm);text-shadow:0 30px 60px rgba(0,0,0,.4);will-change:transform}
 .plate{position:absolute;max-width:none;left:-3vw;bottom:-2vh;width:min(76vw,1250px);filter:drop-shadow(0 46px 40px rgba(0,0,0,.6));will-change:transform;z-index:3}
@@ -64,7 +64,7 @@ a{color:inherit;text-decoration:none}
 .pot .note{left:clamp(16px,4vw,64px);bottom:calc(var(--vh,1vh)*3)}
 
 /* ---------- 2 徒歩10秒 ---------- */
-.ten{position:relative;height:calc(var(--vh,1vh)*280);background:var(--board)}
+.ten{position:relative;height:calc(var(--vh,1vh)*100);background:var(--board)}
 .ten .stage{position:sticky;top:0;height:calc(var(--vh,1vh)*100);overflow:hidden}
 .ten .chalkdust{position:absolute;inset:0;background:radial-gradient(ellipse at 30% 20%,rgba(255,255,255,.07),transparent 60%),radial-gradient(ellipse at 80% 90%,rgba(255,255,255,.05),transparent 55%)}
 .sec{position:absolute;left:clamp(16px,4vw,64px);top:calc(var(--vh,1vh)*19);font-family:var(--num);font-weight:900;font-size:clamp(200px,30vw,470px);line-height:.8;letter-spacing:-.03em;color:var(--chalk)}
@@ -83,19 +83,32 @@ a{color:inherit;text-decoration:none}
 .tl b{font-family:var(--num);font-weight:900;font-size:1.5em;color:var(--turm);margin-right:.5em;letter-spacing:.02em}
 
 /* ---------- 3 中身（番号つき切りかえ） ---------- */
-.three{position:relative;height:calc(var(--vh,1vh)*440)}
-.three .stage{position:sticky;top:0;height:calc(var(--vh,1vh)*100);overflow:hidden}
-.three .bgA,.three .bgB{position:absolute;inset:0}
-.three .bgB{clip-path:inset(0 0 100% 0)}
+.three{position:relative}
+.three .stage{position:relative;height:calc(var(--vh,1vh)*100);overflow:hidden;background:#f0a81c}
+/* 3つの中身は横スワイプの列（ページはたてにふつうに動く） */
+.trow{position:absolute;inset:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;outline:none}
+.trow::-webkit-scrollbar{display:none}
+.trow:focus-visible{box-shadow:inset 0 0 0 4px var(--turm)}
+.tp{position:relative;flex:0 0 100%;height:100%;overflow:hidden;scroll-snap-align:start;scroll-snap-stop:always;background:var(--bg);color:var(--fg)}
+.tp .gw{color:var(--gc)}
 .gw{position:absolute;left:clamp(110px,12vw,200px);top:50%;transform:translateY(-52%);font-family:var(--num);font-weight:900;font-size:clamp(220px,40vw,640px);line-height:.8;letter-spacing:-.04em;white-space:nowrap;z-index:1;transition:color .5s}
 .gw.jp{font-family:var(--pop);font-size:clamp(110px,12.5vw,210px);letter-spacing:-.04em;line-height:1}
-.zoom{position:absolute;right:-13vw;top:43%;width:min(66vw,1080px);transform:translateY(-50%);z-index:2;filter:drop-shadow(0 40px 40px rgba(0,0,0,.5));will-change:transform,opacity}
+.zoom{position:absolute;right:-13vw;top:43%;width:min(66vw,1080px);z-index:2;filter:drop-shadow(0 40px 40px rgba(0,0,0,.5));will-change:transform,opacity;transform-origin:var(--zo,50% 50%);opacity:0;transform:translateY(-50%) scale(calc(var(--zs,1) * .82)) rotate(-3deg);transition:transform 1.8s cubic-bezier(.2,.7,.2,1),opacity .7s}
+.tp.on .zoom{opacity:1;transform:translateY(-50%) scale(var(--zs,1)) rotate(2deg)}
 .zoom img{width:100%;max-width:none}
-.sp{position:absolute;z-index:3;width:min(19vw,260px);filter:drop-shadow(0 26px 26px rgba(0,0,0,.55));will-change:transform,opacity}
+.sp{position:absolute;z-index:3;width:min(19vw,260px);filter:drop-shadow(0 26px 26px rgba(0,0,0,.55));will-change:transform,opacity;opacity:0;transform:translateY(60px) rotate(calc(var(--r) - 40deg)) scale(.6);transition:transform 1.3s cubic-bezier(.3,1.4,.5,1),opacity .6s}
+.tp.on .sp{opacity:1;transform:rotate(var(--r)) scale(1)}
+.sp.s1{left:50%;top:14%;--r:-20deg}.sp.s2{left:66%;top:40%;--r:50deg;transition-delay:.15s}.sp.s3{left:44%;top:58%;--r:40deg;transition-delay:.3s}
 .nums{position:absolute;left:clamp(16px,3vw,48px);top:50%;transform:translateY(-50%);z-index:5;font-family:var(--num);font-weight:900;line-height:1}
-.nums div{font-size:34px;opacity:.3;transition:font-size .35s,opacity .35s;margin:8px 0}
-.nums div.on{font-size:clamp(70px,7vw,110px);opacity:1}
-.ttx{position:absolute;right:clamp(16px,4vw,64px);bottom:calc(var(--vh,1vh)*8);z-index:5;max-width:470px;text-align:right}
+.nums button{all:unset;cursor:pointer;display:block;font-size:34px;opacity:.3;transition:font-size .35s,opacity .35s;margin:8px 0}
+.nums button.on{font-size:clamp(70px,7vw,110px);opacity:1}
+.nums button:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.ttx{position:absolute;right:clamp(16px,4vw,64px);bottom:calc(var(--vh,1vh)*8);z-index:5;max-width:470px;text-align:right;transform:translateY(26px);transition:transform 1s cubic-bezier(.2,.7,.2,1) .1s}
+.tp.on .ttx{transform:none}
+.tarw{position:absolute;left:clamp(16px,3vw,48px);bottom:calc(calc(var(--vh,1vh)*5) + 40px);z-index:6;display:flex;gap:10px}
+.tarw button{width:50px;height:50px;border-radius:50%;border:2px solid currentColor;background:transparent;color:inherit;font:900 20px/1 var(--num);cursor:pointer;transition:transform .2s,opacity .3s}
+.tarw button:hover{transform:scale(1.08)}
+.tarw button[disabled]{opacity:.3;cursor:default;transform:none}
 .ttx h2{text-shadow:0 4px 24px rgba(0,0,0,.35);font-family:var(--pop);font-weight:400;font-size:clamp(32px,3.6vw,56px);line-height:1.25;letter-spacing:.03em;margin-bottom:8px}
 .ttx p{font-size:16px;letter-spacing:.04em}
 .three .note{right:clamp(16px,4vw,64px);top:84px}
@@ -129,7 +142,7 @@ a{color:inherit;text-decoration:none}
 .shelf .src{text-align:center;font-size:11px;opacity:.6;margin-top:28px;letter-spacing:.06em}
 
 /* ---------- 6 テープカット ---------- */
-.cut{position:relative;height:calc(var(--vh,1vh)*220);background:var(--paper);color:var(--ink)}
+.cut{position:relative;height:calc(var(--vh,1vh)*100);background:var(--paper);color:var(--ink)}
 .cut .stage{position:sticky;top:0;height:calc(var(--vh,1vh)*100);overflow:hidden;display:flex;flex-direction:column;justify-content:center;padding:60px clamp(16px,4vw,64px) 0}
 .cut .big{font-family:var(--pop);font-size:clamp(54px,9.6vw,170px);line-height:1.05;letter-spacing:-.02em;position:relative;z-index:2}
 .cut .big span{color:var(--tape)}
@@ -187,8 +200,11 @@ br.m{display:none}
   .zoom{width:130vw;right:-40vw;top:46%}
   .sp{width:30vw}
   .nums{top:84px;transform:none;display:flex;gap:14px;align-items:flex-end}
-  .nums div{font-size:22px;margin:0}
-  .nums div.on{font-size:52px}
+  .nums button{font-size:22px;margin:0}
+  .nums button.on{font-size:52px}
+  .tarw{left:auto;right:14px;bottom:auto;top:84px}
+  .tarw button{width:42px;height:42px;font-size:17px}
+  .sp.s1{left:52%;top:24%}.sp.s2{left:8%;top:42%}.sp.s3{left:60%;top:52%}
   .ttx{left:14px;right:14px;bottom:calc(var(--vh,1vh)*7);text-align:left}
   .ttx h2{font-size:30px}
   .ttx p{font-size:14px}
@@ -255,14 +271,27 @@ br.m{display:none}
 <!-- 3 中身 -->
 <section class="three" id="naka">
   <div class="stage">
-    <div class="bgA" id="bgA"></div><div class="bgB" id="bgB"></div>
-    <div class="gw" id="gw">20</div>
-    <div class="zoom" id="zoom"><img src="curry.webp" alt="カレーライス（イメージ写真）" loading="lazy"></div>
-    <img class="sp" id="sp1" src="spice1.webp" alt="スパイス（イメージ写真）" loading="lazy">
-    <img class="sp" id="sp2" src="spice2.webp" alt="" loading="lazy">
-    <img class="sp" id="sp3" src="spice3.webp" alt="" loading="lazy">
-    <div class="nums" id="nums"><div class="on">01</div><div>02</div><div>03</div></div>
-    <div class="ttx"><h2 id="th">本場スパイス<br>20種類</h2><p id="tp">「本場スパイス20種類使用！」（お店のプロフィールより）</p></div>
+    <div class="trow" id="trow" tabindex="0" role="region" aria-label="カレーの中身（横にスワイプ）">
+      <div class="tp" style="--bg:#f0a81c;--fg:#1a0e07;--gc:#f7c35a">
+        <div class="gw">20</div>
+        <img class="sp s1" src="spice1.webp" alt="スパイス（イメージ写真）" loading="lazy">
+        <img class="sp s2" src="spice2.webp" alt="" loading="lazy">
+        <img class="sp s3" src="spice3.webp" alt="" loading="lazy">
+        <div class="ttx"><h2>本場スパイス<br>20種類</h2><p>「本場スパイス20種類使用！」（お店のプロフィールより）</p></div>
+      </div>
+      <div class="tp" style="--bg:#6b3510;--fg:#fbe7c6;--gc:#9a521d;--zo:30% 75%;--zs:1.25">
+        <div class="gw jp">野菜</div>
+        <div class="zoom"><img src="curry.webp" alt="カレーライス（イメージ写真）" loading="lazy"></div>
+        <div class="ttx"><h2>野菜がたっぷり<br>溶けたルー</h2><p>「野菜がたっぷり溶けたルー！」（お店のプロフィールより）</p></div>
+      </div>
+      <div class="tp" style="--bg:#2c1424;--fg:#f6dbe6;--gc:#57294a;--zo:55% 30%;--zs:1.3">
+        <div class="gw jp">古代米</div>
+        <div class="zoom"><img src="curry.webp" alt="" loading="lazy"></div>
+        <div class="ttx"><h2>古代米入り<br>玄米ごはん</h2><p>「栄養価の高い古代米入り玄米ごはん！」（お店のプロフィールより）</p></div>
+      </div>
+    </div>
+    <div class="nums" id="nums"><button type="button" class="on" aria-label="01 本場スパイス">01</button><button type="button" aria-label="02 野菜">02</button><button type="button" aria-label="03 古代米">03</button></div>
+    <div class="tarw"><button type="button" id="tprev" aria-label="前へ" disabled>←</button><button type="button" id="tnext" aria-label="次へ">→</button></div>
     <p class="sub">美味しくて、身体に良いカレー</p>
     <p class="note">写真はイメージです</p>
   </div>
@@ -331,59 +360,51 @@ br.m{display:none}
 <script>
 const $=s=>document.querySelector(s), clamp=(v,a,b)=>Math.min(b,Math.max(a,v)), lerp=(a,b,t)=>a+(b-a)*t;
 const ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
-const prog=el=>{const r=el.getBoundingClientRect();return clamp(-r.top/(r.height-innerHeight),0,1)};
 
-/* 3 中身の場面 */
-const SC=[
-  {gw:'20',jp:0,h:'本場スパイス<br>20種類',p:'「本場スパイス20種類使用！」（お店のプロフィールより）',bg:'#f0a81c',fg:'#1a0e07',gc:'#f7c35a',z:null},
-  {gw:'野菜',jp:1,h:'野菜がたっぷり<br>溶けたルー',p:'「野菜がたっぷり溶けたルー！」（お店のプロフィールより）',bg:'#6b3510',fg:'#fbe7c6',gc:'#9a521d',z:{o:'30% 75%',s:1.25}},
-  {gw:'古代米',jp:1,h:'古代米入り<br>玄米ごはん',p:'「栄養価の高い古代米入り玄米ごはん！」（お店のプロフィールより）',bg:'#2c1424',fg:'#f6dbe6',gc:'#57294a',z:{o:'55% 30%',s:1.3}}
-];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* 見えたら1回だけ動かす（動きを減らす設定なら最初から最後の形） */
+function once(el,fn,th){ if(RM||!('IntersectionObserver' in window)){fn();return}
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){fn();io.disconnect()}}),{threshold:th||.4}); io.observe(el); }
+const T0=performance.now(); let tTen=0, tCut=0;
+once($('.ten'),()=>{tTen=performance.now()},.45);
+once($('.cut'),()=>{tCut=performance.now()},.45);
+/* 3 中身：横スワイプ */
+const trow=$('#trow'), tps=[...trow.children], nb=[...document.querySelectorAll('#nums button')], tprev=$('#tprev'), tnext=$('#tnext');
 let cur=-1;
-const bgA=$('#bgA'),bgB=$('#bgB'),gw=$('#gw'),zoom=$('#zoom'),nums=[...document.querySelectorAll('#nums div')];
 function setScene(i){
-  if(i===cur)return;const s=SC[i];cur=i;
-  bgB.style.transition='none';bgB.style.background=s.bg;bgB.style.clipPath='inset(0 0 100% 0)';
-  requestAnimationFrame(()=>requestAnimationFrame(()=>{bgB.style.transition='clip-path .8s cubic-bezier(.6,0,.2,1)';bgB.style.clipPath='inset(0 0 0% 0)'}));
-  setTimeout(()=>{if(cur===i)bgA.style.background=s.bg},820);
-  gw.textContent=s.gw;gw.classList.toggle('jp',!!s.jp);gw.style.color=s.gc;
-  $('#th').innerHTML=s.h;$('#tp').textContent=s.p;
-  document.querySelectorAll('.three .ttx,.three #nums,.three .sub,.three .note').forEach(e=>e.style.color=s.fg);
-  nums.forEach((n,j)=>n.classList.toggle('on',j===i));
-  if(s.z)zoom.style.transformOrigin=s.z.o;
+  if(i===cur)return; cur=i;
+  if(seen)tps[i].classList.add('on');
+  nb.forEach((n,j)=>n.classList.toggle('on',j===i));
+  const fg=getComputedStyle(tps[i]).getPropertyValue('--fg');
+  document.querySelectorAll('.three #nums,.three .sub,.three .note,.three .tarw').forEach(e=>e.style.color=fg);
+  tprev.disabled=i===0; tnext.disabled=i===tps.length-1;
 }
-bgA.style.background=SC[0].bg;
-
+let seen=false;
+setScene(0);
+once($('.three'),()=>{seen=true;tps[cur].classList.add('on')},.4);
+trow.addEventListener('scroll',()=>setScene(clamp(Math.round(trow.scrollLeft/Math.max(1,trow.clientWidth)),0,tps.length-1)),{passive:true});
+const go=i=>trow.scrollTo({left:clamp(i,0,tps.length-1)*trow.clientWidth,behavior:RM?'auto':'smooth'});
+nb.forEach((b,i)=>b.addEventListener('click',()=>go(i)));
+tprev.addEventListener('click',()=>go(cur-1)); tnext.addEventListener('click',()=>go(cur+1));
 function frame(){
-  const mob=innerWidth<760;
-  /* 1 hero */
-  const hp=prog($('.pot')),e=ease(clamp(hp*1.2,0,1));
-  $('#plate').style.transform=`translateY(${lerp(16,0,e)}%) scale(${lerp(.95,1.06,e)}) rotate(${lerp(-7,2,e)}deg)`;
-  $('#kanji').style.transform=(mob?'translateX(-50%)':'translateY(-50%)')+` translateY(${lerp(0,-5,e)}vh)`;
-    $('#stamp').style.transform=`rotate(${lerp(-18,-6,e)}deg) scale(${lerp(.7,1,clamp(hp*3,0,1))})`;
-  /* 2 10秒 */
-  const tp=prog($('.ten'));
-  $('#sec').textContent=Math.round(lerp(0,10,clamp(tp*1.25,0,1)));
-  $('#map').style.transform=`scale(${lerp(1,1.8,ease(clamp(tp*1.2,0,1)))})`;
-  const ti=clamp(Math.floor(tp*3.2),0,2);[...$('#tl').children].forEach((d,j)=>d.classList.toggle('on',j<=ti));
-  /* 3 中身 */
-  const np=prog($('.three')),idx=clamp(Math.floor(np*3),0,2);setScene(idx);
-  const loc=np*3-idx;
-  const show1=idx===0;
-  [['#sp1',mob?[52,24]:[50,14],-1],['#sp2',mob?[8,42]:[66,40],1],['#sp3',mob?[60,52]:[44,58],-1]].forEach(([id,[x,y],d],k)=>{
-    const el=$(id);el.style.left=x+'%';el.style.top=y+'%';
-    el.style.opacity=show1?1:0;
-    el.style.transform=`translateY(${lerp(30,-30,loc)*d}px) rotate(${lerp(-20,20,loc)*d+k*30}deg) scale(${show1?1:.6})`;
-  });
-  if(idx===0){zoom.style.opacity=0;zoom.style.transform='translateY(-50%) scale(.6)'}
-  else{const s=SC[idx].z;zoom.style.opacity=1;zoom.style.transform=`translateY(-50%) scale(${lerp(s.s*.82,s.s,ease(loc))}) rotate(${lerp(-3,3,loc)}deg)`}
+  const mob=innerWidth<760, now=performance.now();
+  /* 1 hero：読みこんだら1回お皿が立ち上がる＋ページが動くのに合わせて少し寄る */
+  const k=RM?1:clamp((now-T0-150)/1300,0,1), e=ease(k), pr=$('.pot').getBoundingClientRect(), x=clamp(-pr.top/innerHeight,0,1);
+  $('#plate').style.transform=`translateY(${lerp(16,0,e)-x*6}%) scale(${lerp(.95,1.06,e)+x*.06}) rotate(${lerp(-7,2,e)+x*3}deg)`;
+  $('#kanji').style.transform=(mob?'translateX(-50%)':'translateY(-50%)')+` translateY(${lerp(0,-5,e)-x*8}vh)`;
+  $('#stamp').style.transform=`rotate(${lerp(-18,-6,e)}deg) scale(${lerp(.7,1,clamp(k*3,0,1))})`;
+  /* 2 10秒：見えたら1回 0→10秒 */
+  const tk=RM?1:(tTen?clamp((now-tTen)/1600,0,1):0);
+  $('#sec').textContent=Math.round(lerp(0,10,tk));
+  $('#map').style.transform=`scale(${lerp(1,1.8,ease(tk))})`;
+  const ti=tk>0?clamp(Math.floor(tk*3.2),0,2):-1;[...$('#tl').children].forEach((d,j)=>d.classList.toggle('on',j<=ti));
   /* 4 机 */
   const dr=$('.desk').getBoundingClientRect(),dp=clamp(1-(dr.top+dr.height)/(innerHeight+dr.height),0,1);
   $('#han').style.transform=`translateY(-50%) translateX(${lerp(8,-8,dp)}vw) rotate(${lerp(-6,4,dp)}deg)`;
   $('#deskfig').style.transform=`rotate(${lerp(-5,-1,dp)}deg) translateY(${lerp(mob?14:40,mob?-10:-30,dp)}px)`;
-  /* 6 テープ */
-  const cp=prog($('.cut')),rw=lerp(100,mob?14:6,ease(clamp(cp*1.4,0,1)));
-  const rb=$('#ribbon');rb.style.width=rw+'vw';rb.classList.toggle('snip',cp>.78);
+  /* 6 テープ：見えたら1回 ちぢんで、切れる */
+  const ck=RM?1:(tCut?clamp((now-tCut)/1900,0,1):0);
+  const rb=$('#ribbon');rb.style.width=lerp(100,mob?14:6,ease(ck))+'vw';rb.classList.toggle('snip',ck>.92);
   $('#bar').classList.toggle('on',scrollY>innerHeight*1.5);
   requestAnimationFrame(frame);
 }
