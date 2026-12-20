@@ -57,7 +57,7 @@ button{font:inherit;color:inherit}
 .note{font-size:11px;letter-spacing:.08em;opacity:.7}
 
 /* ---- 1 はじまり ---- */
-.hero{position:relative;height:calc(var(--vh,1vh)*230)}
+.hero{position:relative;height:calc(var(--vh,1vh)*140)}
 .hero .stage{position:sticky;top:0;height:calc(var(--vh,1vh)*100);overflow:hidden;background:radial-gradient(ellipse 70% 60% at 50% 55%,#24503d 0%,#13291f 55%,#0b1812 100%)}
 .w1,.w2{position:absolute;font-family:var(--it);font-style:italic;font-weight:600;line-height:.8;letter-spacing:-.02em;color:#e8d9bd;white-space:nowrap;will-change:transform}
 .w1{left:4vw;top:calc(var(--vh,1vh)*12);font-size:clamp(130px,23vw,400px)}
@@ -73,10 +73,19 @@ button{font:inherit;color:inherit}
 .scrollme{position:absolute;left:50%;bottom:calc(var(--vh,1vh)*3);transform:translateX(-50%);font-family:var(--min);font-weight:800;font-size:13px;letter-spacing:.3em;opacity:.7;z-index:5}
 
 /* ---- 2 できるまで（横に流れる） ---- */
-.build{position:relative;height:calc(var(--vh,1vh)*640)}
-.build .stage{position:sticky;top:0;height:calc(var(--vh,1vh)*100);overflow:hidden}
-.track{display:flex;height:100%;will-change:transform}
-.pane{position:relative;flex:0 0 100vw;height:100%;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:90px var(--pad) 80px;gap:4vw}
+.build{position:relative}
+.build .stage{position:relative;height:calc(var(--vh,1vh)*100);overflow:hidden}
+/* 横スワイプの列（ページは縦にふつうに進む） */
+.track{display:flex;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;outline:none}
+.track::-webkit-scrollbar{display:none}
+.track:focus-visible{box-shadow:inset 0 0 0 3px var(--berry)}
+.swnav{position:absolute;right:var(--pad);bottom:22px;z-index:6;display:flex;align-items:center;gap:12px;font-family:var(--min);font-weight:800;font-size:13px;letter-spacing:.14em}
+.swnav button{all:unset;cursor:pointer;width:54px;height:54px;display:grid;place-items:center;border-radius:50%;background:var(--cream);color:var(--holly);font-family:var(--it);font-weight:700;font-size:26px;box-shadow:4px 4px 0 var(--berry);transition:transform .12s,opacity .3s}
+.swnav button:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--berry)}
+.swnav button:focus-visible{outline:3px solid var(--berry);outline-offset:3px}
+.swnav button[disabled]{opacity:.35;cursor:default}
+.swnav .hint{padding:6px 12px;background:rgba(15,34,25,.75);color:var(--cream)}
+.pane{position:relative;flex:0 0 100%;scroll-snap-align:start;height:100%;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:90px var(--pad) 80px;gap:4vw}
 .pane .date{position:absolute;left:var(--pad);top:70px;font-family:var(--it);font-weight:700;font-size:clamp(140px,20vw,340px);line-height:.85;letter-spacing:-.04em;opacity:.22;pointer-events:none}
 .pane .txt{position:relative;z-index:2}
 .pane .no{font-family:var(--it);font-weight:700;font-size:28px;letter-spacing:.06em}
@@ -147,7 +156,7 @@ button{font:inherit;color:inherit}
 .stol p b{font-family:var(--min);font-weight:800;color:#e0b57c}
 
 /* ---- 5 季節のくだもの ---- */
-.aki{position:relative;height:calc(var(--vh,1vh)*300)}
+.aki{position:relative;height:calc(var(--vh,1vh)*140)}
 .aki .stage{position:sticky;top:0;height:calc(var(--vh,1vh)*100);overflow:hidden;transition:background .8s;background:#b85a22}
 .aki .word{position:absolute;left:0;right:0;top:50%;transform:translateY(-55%);text-align:center;font-family:var(--it);font-style:italic;font-weight:700;font-size:clamp(130px,19vw,330px);line-height:.85;letter-spacing:-.03em;white-space:nowrap;transition:color .8s;pointer-events:none}
 .aki .poire{position:absolute;left:50%;top:50%;width:min(calc(var(--vh,1vh)*52),40vw,560px);transform:translate(-50%,-50%);filter:drop-shadow(0 40px 40px rgba(0,0,0,.4));transition:opacity .6s;will-change:transform}
@@ -212,6 +221,7 @@ br.sp{display:none}
   .p6 .big{font-size:56px}
   .p2 .aa{font-size:110vw;bottom:-20vh}
   .dots{bottom:18px;font-size:16px}
+  .swnav{right:14px;bottom:12px;gap:8px}.swnav button{width:44px;height:44px;font-size:22px}.swnav .hint{font-size:11px;padding:4px 8px}
   .xmas{grid-template-columns:1fr;padding:96px 16px 80px;gap:20px}
   .xmas .cm{font-size:56vw;top:70px}
   .row{grid-template-columns:auto 1fr;row-gap:0}.row .yen{grid-column:1/3;justify-self:end;font-size:52px}.row .n{font-size:30px}.row .nm{font-size:18px}
@@ -272,7 +282,7 @@ br.sp{display:none}
 <!-- 2 できるまで -->
 <section class="build" id="build">
   <div class="stage">
-    <div class="track" id="track">
+    <div class="track" id="track" tabindex="0" role="region" aria-label="できるまで（横にスワイプ）">
       <div class="pane p1">
         <div class="date">10.16</div>
         <div class="txt"><div class="no">01<em>10.16</em></div><h2>立て看板は<br>ぜんぶ手書き</h2><p>道路わきとお店の前に置く立て看板。<q>皆さんに見つけてもらいやすく写真を撮りやすい出来</q>に</p></div>
@@ -305,6 +315,7 @@ br.sp{display:none}
         <div class="pic land"><img class="logoimg" src="logo.webp" alt="Pâtisserie Bois de houx のロゴ（柊の葉の木と女の子）" loading="lazy" width="299" height="482"></div>
       </div>
     </div>
+    <div class="swnav"><span class="hint">← 横にスワイプ →</span><button type="button" id="bprev" aria-label="前へ">←</button><button type="button" id="bnext" aria-label="次へ">→</button></div>
     <div class="dots" id="dots"><span class="on">01</span><span>02</span><span>03</span><span>04</span><span>05</span><span>06</span></div>
   </div>
 </section>
@@ -415,22 +426,27 @@ function frame(){
   $('#w1').style.transform=`translateX(${lerp(0,-4,hp)}vw)`;
   $('#w2').style.transform=`translateX(${lerp(0,3,hp)}vw)`;
   /* できるまで：横に流れる */
-  const bp=prog($('.build')), n=6;
-  const raw=bp*(n-1), i0=Math.min(Math.floor(raw),n-2), f=raw-i0, pos=i0+ease(clamp((f-.5)/.5,0,1));
-  $('#track').style.transform=`translateX(${-pos*100}vw)`;
-  const bi=clamp(Math.round(pos),0,n-1); dots.forEach((d,j)=>d.classList.toggle('on',j===bi));
+  const tr=$('#track'), n=6, raw=tr.scrollLeft/Math.max(1,tr.clientWidth);
+  const bi=clamp(Math.round(raw),0,n-1); dots.forEach((d,j)=>d.classList.toggle('on',j===bi));
+  $('#bprev').disabled=raw<.05; $('#bnext').disabled=raw>n-1.05;
   document.querySelectorAll('.pane .pic img').forEach((im,j)=>{const loc=raw-j;im.style.transform=`translateY(${clamp(loc,-1,1)*-3}vh) rotate(${clamp(loc,-1,1)*-2.5}deg) scale(${1+ (1-Math.min(1,Math.abs(loc)))*.04})`});
   /* シュトーレン：ゆっくり寄る */
   const st=$('.stol').getBoundingClientRect(), sp=clamp(1-(st.top+st.height)/(innerHeight+st.height),0,1);
   $('#stimg').style.transform=`scale(${lerp(1.02,1.16,sp)})`;
   /* 季節：お皿が回る → 栗へ */
   const ap=prog($('.aki')); setAk(ap<.5?0:1);
-  $('#poire').style.transform=`translate(-50%,-50%) rotate(${ap*220}deg) scale(${lerp(.9,1.05,Math.sin(Math.min(ap*2,1)*Math.PI))})`;
+  const ar=$('.aki').getBoundingClientRect(), aw=clamp((innerHeight-ar.top)/(innerHeight+ar.height*.6),0,1);
+  $('#poire').style.transform=`translate(-50%,-50%) rotate(${aw*220}deg) scale(${lerp(.9,1.05,Math.sin(Math.min(aw*2,1)*Math.PI))})`;
   $('#bar').classList.toggle('on',scrollY>innerHeight*1.5);
   const xr=$('#xmas').getBoundingClientRect(); $('.fix').classList.toggle('hide',xr.top<innerHeight*.6&&xr.bottom>innerHeight*.4);
   requestAnimationFrame(frame);
 }
 requestAnimationFrame(frame);
+/* できるまで：矢印ボタン・キーボードで1枚ずつ */
+const trk=$('#track');
+function goPane(d){trk.scrollBy({left:d*trk.clientWidth,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
+$('#bprev').onclick=()=>goPane(-1); $('#bnext').onclick=()=>goPane(1);
+trk.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();goPane(1)}else if(e.key==='ArrowLeft'){e.preventDefault();goPane(-1)}});
 
 /* 遊び：クリスマス期間にすると柊がのる */
 const PR=[[3600,4000],[4000,4500]];
