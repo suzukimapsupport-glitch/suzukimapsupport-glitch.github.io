@@ -49,7 +49,7 @@ a{color:inherit;text-decoration:none}
 .blk b{font-family:var(--kan);font-weight:400;font-size:1.15em}
 
 /* ===== 1 のれんの奥 ===== */
-.hero{position:relative;height:calc(var(--vh,1vh)*230)}
+.hero{position:relative;height:calc(var(--vh,1vh)*100)}
 .hero .st{position:sticky;top:0;height:calc(var(--vh,1vh)*100);overflow:hidden;background:radial-gradient(120% 90% at 70% 60%,#2a1a10 0%,var(--sumi) 60%)}
 .disc{position:absolute;left:62%;top:47%;width:min(calc(var(--vh,1vh)*64),52vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 35%,#d62a2a,#9e0f17 70%);transform:translate(-50%,-50%);will-change:transform}
 .callig{position:absolute;left:clamp(90px,11vw,190px);top:calc(var(--vh,1vh)*9);height:calc(var(--vh,1vh)*84);width:calc(calc(var(--vh,1vh)*84)*318/1835);filter:drop-shadow(0 20px 40px rgba(0,0,0,.5));will-change:transform}
@@ -69,11 +69,23 @@ a{color:inherit;text-decoration:none}
 .hero .photo-note{right:clamp(14px,3vw,40px);top:74px}
 
 /* ===== 2 潜って、浮かぶ（番号つき） ===== */
-.dive{position:relative;height:calc(var(--vh,1vh)*520)}
-.dive .st{position:sticky;top:0;height:calc(var(--vh,1vh)*100);overflow:hidden}
-.dbg{position:absolute;inset:0;transition:background 1s ease}
-.wave{position:absolute;left:-10%;right:-10%;height:calc(var(--vh,1vh)*60);border-radius:50% 50% 0 0;transition:transform 1.1s cubic-bezier(.3,.7,.2,1),background 1s}
-.yr{position:absolute;left:clamp(14px,4vw,70px);top:calc(var(--vh,1vh)*13);font-family:var(--kan);font-size:clamp(150px,25vw,420px);line-height:.85;letter-spacing:-.04em;white-space:nowrap;transition:color 1s;opacity:.95}
+.dive{position:relative;height:calc(var(--vh,1vh)*100);overflow:hidden;color:#f2e5cc}
+.drow{display:flex;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;outline:none}
+.drow::-webkit-scrollbar{display:none}
+.drow:focus-visible{box-shadow:inset 0 0 0 4px var(--gold)}
+.dcard{position:relative;flex:0 0 100%;height:100%;overflow:hidden;scroll-snap-align:start;background:var(--bg)}
+.wave{position:absolute;left:-10%;right:-10%;top:0;height:calc(var(--vh,1vh)*60);border-radius:50% 50% 0 0;background:var(--wave);transform:translateY(calc(var(--vh,1vh)*100));transition:transform 1.4s cubic-bezier(.3,.7,.2,1)}
+.dcard.seen .wave{transform:translateY(calc(var(--vh,1vh)*var(--wy)))}
+.yr{position:absolute;left:clamp(14px,4vw,70px);top:calc(var(--vh,1vh)*13);font-family:var(--kan);font-size:clamp(150px,25vw,420px);line-height:.85;letter-spacing:-.04em;white-space:nowrap;color:var(--yc);opacity:.95;transform:translateY(30px);transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+.dcard.seen .yr{transform:none}
+.dcard .dtext{color:var(--fg)}
+
+.dnav{position:absolute;right:clamp(14px,3vw,40px);bottom:calc(var(--vh,1vh)*6);display:flex;align-items:center;gap:18px;font-family:var(--kan);font-size:18px;z-index:5}
+.dnav .depth{position:static;display:flex;gap:18px}
+.depth button{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;opacity:.35;transition:opacity .3s}
+.depth button.on{opacity:1;border-bottom:3px solid currentColor}
+.dnav .ar{width:48px;height:48px;border-radius:50%;border:2px solid currentColor;background:none;color:inherit;cursor:pointer;font-size:18px;line-height:1;transition:opacity .2s}
+.dnav .ar:disabled{opacity:.3;cursor:default}
 .yr small{display:block;font-size:.26em;letter-spacing:.06em;margin-top:.15em}
 .dive .oko{width:min(52vw,640px);right:-6vw;transition:filter 1s}
 .dtext{position:absolute;left:clamp(14px,4vw,70px);bottom:calc(var(--vh,1vh)*9);width:min(560px,44vw);z-index:4;transition:color 1s}
@@ -103,7 +115,7 @@ a{color:inherit;text-decoration:none}
 .meter b{font-weight:400;font-size:clamp(90px,11vw,170px);line-height:.85;color:var(--gold)}
 .meter span{font-size:22px;letter-spacing:.1em;padding-bottom:12px}
 .msg{font-family:var(--fude);font-size:clamp(22px,2.2vw,32px);margin-top:20px;min-height:2.6em;line-height:1.3}
-.pan{position:relative;aspect-ratio:476/520;width:min(100%,520px);justify-self:center;cursor:pointer;touch-action:none;user-select:none;-webkit-user-select:none}
+.pan{position:relative;aspect-ratio:476/520;width:min(100%,520px);justify-self:center;cursor:pointer;touch-action:pan-y;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 .pan img{width:100%;box-shadow:0 40px 80px rgba(0,0,0,.6);transition:filter .3s}
 .pan .steam{left:0;right:0;top:-20%;height:70%}
 .pan .steam i{animation-duration:3.4s}
@@ -177,7 +189,9 @@ a{color:inherit;text-decoration:none}
   .dtext h2{font-size:30px}
   .dtext p{font-size:14px}
   .dtext q{font-size:16px}
-  .depth{bottom:auto;top:calc(var(--vh,1vh)*13);left:auto;right:16px;font-size:15px;gap:14px}
+  .dnav{bottom:auto;top:calc(var(--vh,1vh)*13);left:auto;right:16px;font-size:15px;gap:10px;flex-direction:column;align-items:flex-end}
+  .dnav .depth{gap:14px}
+  .dnav .ar{width:42px;height:42px}
   .word{min-height:calc(var(--vh,1vh)*100);padding:calc(var(--vh,1vh)*16) 16px calc(var(--vh,1vh)*26)}
   .word .tate{font-size:9.4vw;height:calc(var(--vh,1vh)*62)}
   .word .who{left:16px;right:16px;bottom:calc(var(--vh,1vh)*12)}
@@ -198,7 +212,7 @@ a{color:inherit;text-decoration:none}
   .fixbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:60}
   .fixbar .blk{width:100%;justify-content:center}
 }
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.wave{transform:translateY(calc(var(--vh,1vh)*var(--wy)))}.yr{transform:none}}
 </style>
 </head>
 <body>
@@ -226,19 +240,53 @@ a{color:inherit;text-decoration:none}
 
 <!-- 2 -->
 <section class="dive" id="dive">
-  <div class="st">
-    <div class="dbg" id="dbg"></div>
-    <div class="wave" id="wave"></div>
-    <div class="yr fade" id="yr">2024<small>1月24日</small></div>
-    <img class="oko" id="doko" src="oko.webp" alt="" width="610" height="445">
-    <div class="dtext fade" id="dtext">
-      <div class="no" id="dno">01</div>
-      <h2 id="dh">道後北代で3周年</h2>
-      <p id="dp">2024年1月24日。道後北代のお店で3年目をむかえる</p>
-      <q id="dq" hidden></q>
+    <div class="drow" id="drow" tabindex="0" aria-label="くじらのこれまで（横にスワイプ・左右キーで切りかえ）">
+      <div class="dcard" style="--bg:#0a2030;--wave:#123247;--fg:#f2e5cc;--yc:#1d4866;--wy:70" data-oy="-36" aria-label="01">
+        <div class="wave"></div>
+        <div class="yr">2024<small>1月24日</small></div>
+        <img class="oko" src="oko.webp" alt="" width="610" height="445" style="filter:drop-shadow(0 50px 50px rgba(0,0,0,.55))">
+        <div class="dtext">
+          <div class="no">01</div>
+          <h2>道後北代で3周年</h2>
+          <p>2024年1月24日。道後北代のお店で3年目をむかえる</p>
+        </div>
+      </div>
+      <div class="dcard" style="--bg:#e2ad35;--wave:#c98f1f;--fg:#1b120a;--yc:#c68a1c;--wy:58" data-oy="-44" aria-label="02">
+        <div class="wave"></div>
+        <div class="yr">2024<small>7月</small></div>
+        <img class="oko" src="oko.webp" alt="" width="610" height="445" style="filter:drop-shadow(0 50px 50px rgba(0,0,0,.55)) saturate(1.1)" loading="lazy">
+        <div class="dtext">
+          <div class="no">02</div>
+          <h2>三津浜のまつりにも</h2>
+          <p>みつはまスタンプラリーに参加（2023年）。三津浜花火大会には、今年も出店（2024年）</p>
+        </div>
+      </div>
+      <div class="dcard" style="--bg:#14161a;--wave:#1f2228;--fg:#c9c2b6;--yc:#2b2f36;--wy:90" data-oy="6" aria-label="03">
+        <div class="wave"></div>
+        <div class="yr">2025<small>12月21日</small></div>
+        <img class="oko" src="oko.webp" alt="" width="610" height="445" style="filter:drop-shadow(0 50px 50px rgba(0,0,0,.55)) grayscale(.85) brightness(.6)" loading="lazy">
+        <div class="dtext">
+          <div class="no">03</div>
+          <h2>いったん、<br>のれんを下ろす</h2>
+          <p>約5年やった道後北代店を閉める。移転して、またお店をやる予定</p>
+        </div>
+      </div>
+      <div class="dcard" style="--bg:#b8141c;--wave:#d0262a;--fg:#f2e5cc;--yc:#d63a3c;--wy:40" data-oy="-50" aria-label="04">
+        <div class="wave"></div>
+        <div class="yr">2026<small>12月21日</small></div>
+        <img class="oko" src="oko.webp" alt="" width="610" height="445" style="filter:drop-shadow(0 50px 50px rgba(0,0,0,.55)) saturate(1.15) brightness(1.05)" loading="lazy">
+        <div class="dtext">
+          <div class="no">04</div>
+          <h2>ちょうど1年で、<br>別府町へ</h2>
+          <p>夏のオープン予定が、冬になった。それでも同じ日付に、松山市別府町でOpen</p>
+          <q>変わらず美味しい1枚を 気合い入れて焼いていきます</q>
+        </div>
+      </div>
     </div>
-    <div class="depth" id="depth"><span class="on">01</span><span>02</span><span>03</span><span>04</span></div>
-  </div>
+    <div class="dnav" id="dnav">
+      <div class="depth" id="depth"><button class="on">01</button><button>02</button><button>03</button><button>04</button></div>
+      <button class="ar" id="dprev" aria-label="前へ" disabled>←</button><button class="ar" id="dnext" aria-label="次へ">→</button>
+    </div>
 </section>
 
 <!-- 3 -->
@@ -323,45 +371,32 @@ const prog=el=>{const r=el.getBoundingClientRect();return clamp(-r.top/(r.height
 function steam(el,n){for(let i=0;i<n;i++){const s=document.createElement('i');s.style.left=(Math.random()*85)+'%';s.style.animationDelay=(Math.random()*5)+'s';s.style.setProperty('--dx',(Math.random()*80-40)+'px');el.appendChild(s)}}
 steam($('#hsteam'),9); steam($('#psteam'),7);
 
-/* 2 場面 */
-const SC=[
-  {y:'2024',s:'1月24日',h:'道後北代で3周年',p:'2024年1月24日。道後北代のお店で3年目をむかえる',bg:'#0a2030',wave:'#123247',fg:'#f2e5cc',yc:'#1d4866',wy:70,ok:'none',oy:-36},
-  {y:'2024',s:'7月',h:'三津浜のまつりにも',p:'みつはまスタンプラリーに参加（2023年）。三津浜花火大会には、今年も出店（2024年）',bg:'#e2ad35',wave:'#c98f1f',fg:'#1b120a',yc:'#c68a1c',wy:58,ok:'saturate(1.1)',oy:-44},
-  {y:'2025',s:'12月21日',h:'いったん、\nのれんを下ろす',p:'約5年やった道後北代店を閉める。移転して、またお店をやる予定',bg:'#14161a',wave:'#1f2228',fg:'#c9c2b6',yc:'#2b2f36',wy:90,ok:'grayscale(.85) brightness(.6)',oy:6},
-  {y:'2026',s:'12月21日',h:'ちょうど1年で、\n別府町へ',p:'夏のオープン予定が、冬になった。それでも同じ日付に、松山市別府町でOpen',bg:'#b8141c',wave:'#d0262a',fg:'#f2e5cc',yc:'#d63a3c',wy:40,ok:'saturate(1.15) brightness(1.05)',oy:-50,q:'変わらず美味しい1枚を'}
-];
+/* 2 場面：横にスワイプする4枚 */
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const drow=$('#drow'),dcards=[...document.querySelectorAll('.dcard')],dep=[...document.querySelectorAll('#depth button')];
 let cur=-1;
-const dbg=$('#dbg'),wave=$('#wave'),yr=$('#yr'),dt=$('#dtext'),doko=$('#doko'),dep=[...document.querySelectorAll('#depth span')];
-function setScene(i){
-  if(i===cur)return; cur=i; const s=SC[i];
-  dbg.style.background=s.bg; wave.style.background=s.wave; wave.style.transform=`translateY(${s.wy}vh)`;
-  yr.style.color=s.yc; dt.style.color=s.fg; $('#depth').style.color=s.fg;
-  doko.style.filter=`drop-shadow(0 50px 50px rgba(0,0,0,.55)) ${s.ok==='none'?'':s.ok}`;
-  yr.classList.add('out'); dt.classList.add('out');
-  setTimeout(()=>{ if(cur!==i)return;
-    yr.innerHTML=`${s.y}<small>${s.s}</small>`;
-    $('#dno').textContent=String(i+1).padStart(2,'0'); $('#dh').textContent=s.h; $('#dh').style.whiteSpace='pre-line'; $('#dp').textContent=s.p;
-    const q=$('#dq'); if(s.q){q.hidden=false;q.textContent=s.q+' 気合い入れて焼いていきます'}else q.hidden=true;
-    yr.classList.remove('out'); dt.classList.remove('out');
-  },300);
-  dep.forEach((d,j)=>d.classList.toggle('on',j===i));
+function dmove(){
+  const w=drow.clientWidth||1,x=drow.scrollLeft/w,i=clamp(Math.round(x),0,dcards.length-1);
+  dcards.forEach((c,j)=>{const l=clamp(x-j,-1,1),oy=+c.dataset.oy;let ty=oy+l*-6,rot=l*-4,sc=1;
+    if(j===2){ty=oy+Math.max(0,l)*30;sc=1-Math.abs(l)*.15}
+    c.querySelector('.oko').style.transform=`translateY(${ty}%) translateX(${-l*20}vw) rotate(${rot}deg) scale(${sc})`});
+  if(i!==cur){cur=i;dep.forEach((d,j)=>d.classList.toggle('on',j===i));$('#dnav').style.color=getComputedStyle(dcards[i]).getPropertyValue('--fg');$('#dprev').disabled=i===0;$('#dnext').disabled=i===dcards.length-1}
 }
+const dgo=i=>drow.scrollTo({left:clamp(i,0,dcards.length-1)*drow.clientWidth,behavior:reduce?'auto':'smooth'});
+drow.addEventListener('scroll',()=>requestAnimationFrame(dmove),{passive:true});addEventListener('resize',dmove);
+dep.forEach((d,j)=>d.addEventListener('click',()=>dgo(j)));$('#dprev').addEventListener('click',()=>dgo(cur-1));$('#dnext').addEventListener('click',()=>dgo(cur+1));
+dmove();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');io.unobserve(e.target)}}),{threshold:.4});
+dcards.forEach(c=>io.observe(c));
 
 function frame(){
   const mob=innerWidth<760;
-  /* 1 */
-  const hp=prog($('.hero')), e=ease(clamp(hp*1.2,0,1));
+  /* 1：スクロールで抜けるとき、赤い丸がひろがる */
+  const r=$('.hero').getBoundingClientRect(), hp=clamp(-r.top/innerHeight,0,1), e=ease(hp);
   $('#hoko').style.transform=`translateY(${lerp(-36,-48,e)}%) rotate(${lerp(-4,3,e)}deg) scale(${lerp(1,1.12,e)})`;
-  $('#disc').style.transform=`translate(-50%,-50%) scale(${lerp(1,mob?3.2:2.6,ease(clamp((hp-.35)/.65,0,1)))})`;
+  $('#disc').style.transform=`translate(-50%,-50%) scale(${lerp(1,mob?3.2:2.6,ease(clamp((hp-.2)/.8,0,1)))})`;
   $('#callig').style.transform=`translateY(${lerp(0,-3,e)}vh)`;
-  $('#noren').classList.toggle('up',scrollY>innerHeight*.9);
-  /* 2 */
-  const dp=prog($('.dive')), idx=clamp(Math.floor(dp*4),0,3); setScene(idx);
-  const l=dp*4-idx, s=SC[idx];
-  let ty=s.oy+lerp(4,-4,l), rot=lerp(-3,3,l), sc=1;
-  if(idx===2){ty=s.oy+lerp(0,30,ease(l));sc=lerp(1,.8,l)}
-  if(idx===3){ty=s.oy+lerp(40,0,ease(clamp(l*1.6,0,1)));sc=lerp(.85,1.08,ease(clamp(l*1.6,0,1)))}
-  doko.style.transform=`translateY(${ty}%) rotate(${rot}deg) scale(${sc})`;
+  $('#noren').classList.toggle('up',scrollY>innerHeight*.6);
   requestAnimationFrame(frame);
 }
 requestAnimationFrame(frame);
@@ -385,7 +420,7 @@ function up(){ if(!hold)return; hold=false; cancelAnimationFrame(raf);
   cnt++; $('#cnt').textContent=cnt;
   $('#msg').textContent=k>.9?'大きな潮ふき。焼けたみたい':k>.4?'いい音。もう少し長く押してみる':'まだ火が弱い。長く押してみる';
 }
-pan.addEventListener('pointerdown',down); addEventListener('pointerup',up); addEventListener('pointercancel',up);
+pan.addEventListener('pointerdown',down); pan.addEventListener('contextmenu',e=>e.preventDefault()); addEventListener('pointerup',up); addEventListener('pointercancel',up);
 
 /* 5 12月のならび */
 const W='日月火水木金土', st=$('#strip');
