@@ -48,7 +48,7 @@ a{color:inherit;text-decoration:none}
 .bar nav a:hover{opacity:1}
 
 /* ---------- 1 どんぶり ---------- */
-.hero{position:relative;height:calc(var(--vh,1vh)*250)}
+.hero{position:relative;height:calc(var(--vh,1vh)*140)}
 .hero .stage{position:sticky;top:0;height:calc(var(--vh,1vh)*100);overflow:hidden;background:radial-gradient(ellipse 70% 70% at 72% 70%,#3a2414 0%,#1a120d 45%,var(--ink) 80%)}
 .logo{position:absolute;left:var(--pad);top:calc(var(--vh,1vh)*13);width:min(50vw,900px);will-change:transform,opacity;filter:drop-shadow(0 14px 30px rgba(0,0,0,.5))}
 .bowl{position:absolute;left:75%;top:71%;width:min(48vw,calc(var(--vh,1vh)*82),1000px);transform:translate(-50%,-50%);will-change:transform;filter:drop-shadow(0 50px 60px rgba(0,0,0,.65)) drop-shadow(0 10px 14px rgba(0,0,0,.4));z-index:3}
@@ -87,10 +87,14 @@ a{color:inherit;text-decoration:none}
 .gold .bigdate div span{color:var(--shu)}
 
 /* ---------- 3 開店までの記録（横に流れる） ---------- */
-.log{position:relative;height:calc(var(--vh,1vh)*420)}
-.log .stage{position:sticky;top:0;height:calc(var(--vh,1vh)*100);overflow:hidden;transition:background-color .7s}
-.track{position:absolute;inset:0;display:flex;width:300vw;will-change:transform}
-.fr{position:relative;width:100vw;height:100%;flex:none;overflow:hidden}
+.log{position:relative;height:calc(var(--vh,1vh)*100);overflow:hidden;background:#29333f}
+.log .stage{position:relative;height:100%}
+.track{position:absolute;inset:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;outline:none}
+.track::-webkit-scrollbar{display:none}
+.track:focus-visible{box-shadow:inset 0 0 0 4px var(--soup)}
+.fr{position:relative;flex:0 0 100%;width:100%;height:100%;overflow:hidden;scroll-snap-align:start;background:var(--bg)}
+.logbar button{width:46px;height:46px;border-radius:50%;border:2px solid currentColor;background:none;color:inherit;cursor:pointer;font-size:18px;line-height:1;flex:none;transition:opacity .2s}
+.logbar button:disabled{opacity:.3;cursor:default}
 .fr .date{position:absolute;font-family:var(--fude);line-height:.8;white-space:nowrap;color:rgba(255,255,255,.1);font-size:clamp(200px,33vw,560px);letter-spacing:-.03em}
 .fr .pic{position:absolute;box-shadow:0 40px 80px rgba(0,0,0,.5);will-change:transform}
 .fr .cap{position:absolute;max-width:440px;z-index:2}
@@ -221,7 +225,8 @@ a{color:inherit;text-decoration:none}
   .cap .no{font-size:44px}
   .cap p{font-size:14px}
   .loghead{top:70px}
-  .logbar{bottom:22px;font-size:20px}
+  .logbar{bottom:22px;font-size:20px;gap:12px}
+  .logbar button{width:40px;height:40px;font-size:16px}
   .find .row{grid-template-columns:1fr}
   .find h2{font-size:44px}
   .find .lead{font-size:14px}
@@ -285,23 +290,23 @@ a{color:inherit;text-decoration:none}
 <section class="log" id="log">
   <div class="stage" id="logstage">
     <div class="loghead">開店までの記録</div>
-    <div class="track" id="track">
-      <div class="fr f1">
+    <div class="track" id="track" tabindex="0" aria-label="開店までの記録（横にスワイプ・左右キーで切りかえ）">
+      <div class="fr f1" style="--bg:#29333f">
         <div class="date">11.17</div>
         <img class="pic" src="kanban.webp" alt="看板を取りつけているところ（お店のインスタより）" loading="lazy">
         <div class="cap"><div class="no">01</div><h4>看板が着いた</h4><p>白い看板に、筆の「㐂の星」と「豚骨らぁめん」</p><span class="when">11月17日</span></div>
       </div>
-      <div class="fr f2">
+      <div class="fr f2" style="--bg:#9c5a25">
         <div class="date">12.08</div>
         <img class="pic" src="shisaku.webp" alt="一発目の試作らぁめん（お店のインスタより）" loading="lazy">
         <div class="cap"><div class="no">02</div><h4>一発目の<br>試作らぁめん</h4><p>オープンの日が、12月21日（月）に決まった日</p><span class="when">12月8日</span></div>
       </div>
-      <div class="fr f3">
+      <div class="fr f3" style="--bg:#110d0b">
         <div class="date">12.21<span>月</span></div>
         <div class="cap"><div class="no">03</div><h4>11:00 グランドオープン</h4><p>年内は29日まで、休まず営業</p><span class="when">12月21日（月）</span></div>
       </div>
     </div>
-    <div class="logbar"><span id="lognum">01</span><div class="line"><i id="logline"></i></div><span>03</span></div>
+    <div class="logbar"><span id="lognum">01</span><div class="line"><i id="logline"></i></div><span>03</span><button id="lprev" aria-label="前へ" disabled>←</button><button id="lnext" aria-label="次へ">→</button></div>
   </div>
 </section>
 
@@ -373,32 +378,35 @@ const ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
 const prog=el=>{const r=el.getBoundingClientRect();return clamp(-r.top/(r.height-innerHeight),0,1)};
 
 const bowl=$('#bowl'),logo=$('#logo'),wash=$('#wash'),steam=$('#steam'),openB=$('#open'),hint=$('#hint');
-const LOGC=['#29333f','#9c5a25','#110d0b'];
-const track=$('#track'),logstage=$('#logstage'),logline=$('#logline'),lognum=$('#lognum');
+const track=$('#track'),logline=$('#logline'),lognum=$('#lognum'),frs=[...document.querySelectorAll('.fr')];
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
 let li=-1;
+/* 3 記録：横にスワイプ */
+function logmove(){
+  const w=track.clientWidth||1,x=track.scrollLeft/w,idx=clamp(Math.round(x),0,frs.length-1);
+  logline.style.width=(x/(frs.length-1)*100)+'%';
+  frs.forEach((f,j)=>{const p=f.querySelector('.pic');if(p)p.style.translate=`${(x-j)*-6}vw 0`;f.querySelector('.date').style.translate=`${(x-j)*-14}vw 0`});
+  if(idx!==li){li=idx;lognum.textContent='0'+(idx+1);$('#lprev').disabled=idx===0;$('#lnext').disabled=idx===frs.length-1}
+}
+const lgo=i=>track.scrollTo({left:clamp(i,0,frs.length-1)*track.clientWidth,behavior:reduce?'auto':'smooth'});
+track.addEventListener('scroll',()=>requestAnimationFrame(logmove),{passive:true});addEventListener('resize',logmove);
+$('#lprev').addEventListener('click',()=>lgo(li-1));$('#lnext').addEventListener('click',()=>lgo(li+1));
+logmove();
 
 function frame(){
   const mob=innerWidth<760;
-  /* 1 どんぶり：まわりながら真ん中へ → スープの色で画面がうまる */
-  const hp=prog($('#hero')), e=ease(clamp(hp/.8,0,1));
+  /* 1 どんぶり：まわりながら真ん中へ → スープの色で画面がうまる（止まるのは40vhだけ。あとはページといっしょに上へ） */
+  const r=$('#hero').getBoundingClientRect(), hp=clamp(-r.top/innerHeight,0,1), e=ease(clamp(hp/.45,0,1));
   const sx=mob?58:75, sy=mob?74:71;
   bowl.style.left=lerp(sx,50,e)+'%'; bowl.style.top=lerp(sy,50,e)+'%';
   bowl.style.transform=`translate(-50%,-50%) rotate(${lerp(-8,-150,e)}deg) scale(${lerp(1,mob?1.7:1.9,e)})`;
   steam.style.left=lerp(sx,50,e)+'%'; steam.style.top=lerp(mob?60:50,30,e)+'%'; steam.style.opacity=1-e*1.5;
   logo.style.transform=`translateY(${-e*30}vh) scale(${1-e*.15})`; logo.style.opacity=1-e*1.3;
-  openB.style.opacity=1-e*2.2; hint.style.opacity=.65-hp*4;
-  wash.style.opacity=clamp((hp-.33)/.27,0,1); $('.tate').style.opacity=1-e*1.6;
-  /* 3 記録：横に流れる */
-  const lp=prog($('#log'));
-  const k=ease(clamp((lp-.05)/.9,0,1));
-  track.style.transform=`translateX(${-k*200}vw)`;
-  const idx=clamp(Math.round(k*2),0,2);
-  if(idx!==li){li=idx;logstage.style.backgroundColor=LOGC[idx];lognum.textContent='0'+(idx+1)}
-  logline.style.width=(k*100)+'%';
-  document.querySelectorAll('.fr .pic').forEach((p,j)=>{const d=k*2-j;p.style.translate=`${d*-6}vw 0`});
+  hint.style.opacity=.65-hp*6;
+  wash.style.opacity=clamp((hp-.18)/.22,0,1);
   /* 2 写真がゆっくり */
   const mr=$('#men').getBoundingClientRect(); $('#men').style.translate=`0 ${clamp((mr.top-innerHeight/2)*-.08,-60,60)}px`;
-  $('#bar').classList.toggle('on',scrollY>innerHeight*2);
+  $('#bar').classList.toggle('on',scrollY>innerHeight*1.2);
   requestAnimationFrame(frame);
 }
 requestAnimationFrame(frame);
