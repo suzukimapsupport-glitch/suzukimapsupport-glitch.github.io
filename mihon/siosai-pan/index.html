@@ -406,6 +406,34 @@ html.rm .v-q{opacity:1;transform:none}
 .m-area .ag{animation:pglow 2.6s ease-in-out infinite}
 @media (max-width:860px){.m-grid{grid-template-columns:minmax(0,1fr)}.m-map{order:-1}}
 html.rm .m-area{opacity:1;transform:none}
+/*scrollfix1220*/
+/* 12/20 スクロール直し：長いピン止めをやめた。ふつうにスクロールすると、いつもページが動く */
+.hero .pw,.voice .pw{height:calc(var(--vh,1vh)*100)!important}
+/* num：4つを縦にならべる。見えたら1回だけ、色が丸く広がって写真と文字が出る */
+.num .pw{height:auto!important}
+.num .stage{position:relative;height:auto;overflow:visible}
+.num .n-items{position:relative}
+.num .n-item{position:relative;inset:auto;height:calc(var(--vh,1vh)*100);overflow:hidden}
+.num .n-idx{display:none}
+/* scrub：画面に貼りつかない。見えたら現場のコマが1回だけ流れて、手順が順に光る（全部の手順が読める） */
+.scrub .pw{height:auto!important}
+.scrub .stage{position:relative;height:auto;min-height:calc(var(--vh,1vh)*100);overflow:hidden}
+.scrub .s-text{position:relative;top:auto;bottom:auto;min-height:calc(var(--vh,1vh)*100);padding:110px 0 80px;gap:26px}
+.scrub .s-steps{min-height:0;display:grid;gap:22px}
+.scrub .s-step{position:relative;inset:auto;opacity:.32;transform:none}
+.scrub .s-step.on,.scrub.played .s-step{opacity:1}
+.scrub .s-no{font-size:clamp(46px,5vw,76px)}
+.scrub .s-step h3{margin:6px 0 4px}
+.scrub .s-rail{display:none}
+@media (max-width:760px){
+  .scrub .stage{min-height:0}
+  .scrub .s-frame{position:relative;height:calc(var(--vh,1vh)*62);left:auto;right:auto;width:auto}
+  .scrub .s-text{left:auto;right:auto;top:auto;bottom:auto;min-height:0;padding:0 20px 80px;margin-top:calc(var(--vh,1vh)*-16);gap:22px}
+  .scrub .s-steps{margin-top:0}
+  .scrub .s-no{font-size:52px}
+  .scrub .s-note{top:78px;bottom:auto}
+}
+html.rm .scrub .s-text{margin-top:0}
 </style>
 <script type="application/json" id="km-hours">{"weekly": {"3": null, "4": null}, "dates": {"2026-12-30": null, "2026-12-31": null, "2027-01-01": null, "2027-01-02": null, "2027-01-03": null, "2027-01-04": [["11:00", "16:00"]], "2027-01-05": [["11:00", "16:00"]], "2027-01-06": null, "2027-01-07": null, "2027-01-08": [["11:00", "16:00"]], "2027-01-09": [["11:00", "16:00"]], "2027-01-10": [["11:00", "16:00"]], "2027-01-11": [["11:00", "16:00"]], "2027-01-12": [["11:00", "16:00"]], "2027-01-13": null, "2027-01-14": null, "2027-01-15": [["11:00", "16:00"]], "2027-01-16": [["11:00", "16:00"]], "2027-01-17": [["11:00", "16:00"]], "2027-01-18": [["11:00", "16:00"]], "2027-01-19": [["11:00", "16:00"]], "2027-01-20": null, "2027-01-21": null, "2027-01-22": [["11:00", "16:00"]], "2027-01-23": [["11:00", "16:00"]], "2027-01-24": [["11:00", "16:00"]], "2027-01-25": [["11:00", "16:00"]], "2027-01-26": [["11:00", "16:00"]], "2027-01-27": null, "2027-01-28": null, "2027-01-29": [["11:00", "16:00"]], "2027-01-30": [["11:00", "16:00"]], "2027-01-31": [["11:00", "16:00"]]}, "lo": 0, "from": "2026-12-30", "until": "2027-01-31"}</script>
 </head>
@@ -419,7 +447,7 @@ html.rm .m-area{opacity:1;transform:none}
 </header>
 <main>
 <section class="hero hv-tate" id="top" data-mod="hero" style="--h-bg:radial-gradient(80% 70% at 60% 50%,#3f86b8 0,#1f5a86 40%,#123a5c 75%,#0b2238 100%);--h-word:#f5ecd9;--mh:calc(var(--vh,1vh)*46);--mw:42vw;--mx:44%;--my:50%;--mh-m:calc(var(--vh,1vh)*26);--mw-m:64vw;--mx-m:36%;--my-m:46%;--h-mute:#e6eef6">
-  <div class="pw" style="height:calc(var(--vh,1vh)*170)"><div class="stage">
+  <div class="pw" style="height:calc(var(--vh,1vh)*100)"><div class="stage">
     <div class="h-bg"></div><div class="h-grain"></div>
     <div class="h-wordwrap"><p class="h-word jp fit" data-vert="1" data-fit="1" aria-hidden="true">しおさい</p></div><p class="h-sublat" aria-hidden="true">SIOSAI PAN / NAGAYO</p>
     <figure class="h-main" data-tilt="-4"><img src="ordina.webp" alt="切れ目の入った大きな丸いパン「オルディナ」（お店のインスタより）" fetchpriority="high"></figure>
@@ -434,7 +462,7 @@ html.rm .m-area{opacity:1;transform:none}
   </div></div>
 </section>
 <section class="num nv-right" id="menu" data-mod="num">
-  <div class="pw" style="height:calc(var(--vh,1vh)*400)"><div class="stage">
+  <div class="pw"><div class="stage">
     <div class="n-items"><article class="n-item on" style="--nb:#1f5a86;--nw:#f5ecd9;--rot:-4deg;--cx:70%">
       <div class="n-bg"></div>
       <p class="n-word jp fit" data-fit="0.8" aria-hidden="true">オルディナ</p>
@@ -465,7 +493,7 @@ html.rm .m-area{opacity:1;transform:none}
   </div></div>
 </section>
 <section class="scrub sv-frame" id="make" data-mod="scrub" data-frames="[&quot;f000.webp&quot;, &quot;f001.webp&quot;, &quot;f002.webp&quot;, &quot;f003.webp&quot;, &quot;f004.webp&quot;, &quot;f005.webp&quot;, &quot;f006.webp&quot;, &quot;f007.webp&quot;, &quot;f008.webp&quot;, &quot;f009.webp&quot;, &quot;f010.webp&quot;, &quot;f011.webp&quot;, &quot;f012.webp&quot;, &quot;f013.webp&quot;, &quot;f014.webp&quot;, &quot;f015.webp&quot;, &quot;f016.webp&quot;, &quot;f017.webp&quot;, &quot;f018.webp&quot;, &quot;f019.webp&quot;, &quot;f020.webp&quot;, &quot;f021.webp&quot;, &quot;f022.webp&quot;, &quot;f023.webp&quot;, &quot;f024.webp&quot;, &quot;f025.webp&quot;, &quot;f026.webp&quot;, &quot;f027.webp&quot;, &quot;f028.webp&quot;, &quot;f029.webp&quot;, &quot;f030.webp&quot;, &quot;f031.webp&quot;, &quot;f032.webp&quot;, &quot;f033.webp&quot;, &quot;f034.webp&quot;, &quot;f035.webp&quot;]" data-bgs="[&quot;#16324c&quot;, &quot;#2a1c12&quot;, &quot;#2a1408&quot;, &quot;#1d1208&quot;]">
-  <div class="pw" style="height:calc(var(--vh,1vh)*400)"><div class="stage">
+  <div class="pw"><div class="stage">
     <div class="s-frame"><canvas aria-hidden="true"></canvas><div class="s-shade"></div></div>
     <div class="s-text">
       <h2 class="s-h jp">長与港から、<br>歩いて4分の棚。</h2>
@@ -508,7 +536,7 @@ html.rm .m-area{opacity:1;transform:none}
   </div>
 </section>
 <section class="voice" id="voice" data-mod="voice">
-  <div class="pw" style="height:calc(var(--vh,1vh)*170)"><div class="stage">
+  <div class="pw" style="height:calc(var(--vh,1vh)*100)"><div class="stage">
     <div class="v-img" style="--pos:50% 40%"><img src="room.webp" alt="窓の明るい店内。海の絵とパンの棚（お店のインスタより）"></div>
     <blockquote class="v-q"><p class="jp">「27日目にしてやっとお店の中に辿り着けました」<br>「モチモチでふわふわの食パン」</p><cite>お店のインスタ（11/23の投稿）へのコメントより</cite></blockquote>
   </div></div>
@@ -606,47 +634,39 @@ html.rm .m-area{opacity:1;transform:none}
   });
   KM.mods = KM.mods || {};
 })();
-/* hero：スクロールで 文字は上へ・主役は大きく前へ・浮く物は奥行きの差で動く */
 KM.mods.hero = sec => {
+  /* 12/20：貼りつかない。ページが上へ流れていく間に、文字は少し速く上へ・主役は大きく前へ */
   const pw = KM.$('.pw', sec), w = KM.$$('.h-word', sec), m = KM.$('.h-main', sec), fl = KM.$$('.h-fl', sec), cp = KM.$('.h-copy', sec);
   const tilt = +(m && m.dataset.tilt || -4);
   if (KM.rm) { if (m) m.style.transform = 'translate(-50%,-50%)'; return; }
-  KM.on(pw, p => {
-    const e = KM.ease(p);
-    w.forEach((x, i) => x.style.transform = `translate3d(${(i ? 1 : -1) * e * (sec.classList.contains('hv-split') && innerWidth > 760 ? 6 : 0)}vw,${-e * 9}vh,0)`);
-    if (m) m.style.transform = `translate(-50%,-50%) translate3d(0,${-e * 5}vh,0) rotate(${tilt * (1 - e * 1.6)}deg) scale(${1 + e * .14})`;
+  KM.on(pw, () => {
+    const r = pw.getBoundingClientRect(), p = KM.clamp(-r.top / r.height), e = KM.ease(p);
+    w.forEach((x, i) => x.style.transform = `translate3d(${(i ? 1 : -1) * e * (sec.classList.contains('hv-split') && innerWidth > 760 ? 6 : 0)}vw,${-e * 14}vh,0)`);
+    if (m) m.style.transform = `translate(-50%,-50%) translate3d(0,${-e * 6}vh,0) rotate(${tilt * (1 - e * 1.6)}deg) scale(${1 + e * .14})`;
     fl.forEach(f => { const d = +f.dataset.d || 20; f.style.transform = `translate3d(0,${-e * d}vh,0) rotate(${(+f.dataset.r || 0) + e * 25}deg)`; });
-    if (cp) cp.style.opacity = 1 - KM.clamp(p * 2.2);
+    if (cp) cp.style.transform = `translate3d(0,${-e * 8}vh,0)`;
   });
 };
-/* num：スクロールの進みで 01→02→03 と入れかえる。右下の番号を押すとそこへ飛ぶ */
 KM.mods.num = sec => {
-  const pw = KM.$('.pw', sec), it = KM.$$('.n-item', sec), bt = KM.$$('.n-idx button', sec), h = KM.$('.n-h', sec);
+  /* 12/20：縦にならべて、見えたら1回だけ出す（スクロールで入れかえない） */
+  const it = KM.$$('.n-item', sec), h = KM.$('.n-h', sec);
+  if (h && it[0]) h.style.color = getComputedStyle(it[0]).getPropertyValue('--nw');
   if (KM.rm) return;
-  let cur = -1;
-  const set = a => {
-    if (a === cur) return; cur = a;
-    it.forEach((x, i) => { x.classList.toggle('on', i === a); x.classList.toggle('past', i < a); });
-    bt.forEach((x, i) => x.classList.toggle('on', i === a));
-    if (h) h.style.color = getComputedStyle(it[a]).getPropertyValue('--nw');
-  };
-  set(0);
-  KM.on(pw, p => set(Math.min(it.length - 1, Math.floor(p * it.length * .999))));
-  bt.forEach((b, i) => b.onclick = () => { const r = pw.getBoundingClientRect(); scrollTo({ top: scrollY + r.top + (r.height - innerHeight) * (i + .5) / it.length }); });
+  it.forEach(x => x.classList.remove('on', 'past'));
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -30% 0px' });
+  it.forEach(x => io.observe(x));
 };
-/* scrub：コマ（s-000.webp…）をキャンバスに、スクロールの進みに合わせて描く */
 KM.mods.scrub = sec => {
-  const pw = KM.$('.pw', sec), cv = KM.$('canvas', sec), steps = KM.$$('.s-step', sec), rail = KM.$$('.s-rail li', sec), fill = KM.$('.s-fill', sec), stage = KM.$('.stage', sec);
+  /* 12/20：貼りつかない。見えたら、コマ（f000.webp…）を1回だけ流して、手順を順に光らせる。最後は全部の手順が見える */
+  const cv = KM.$('canvas', sec), steps = KM.$$('.s-step', sec), stage = KM.$('.stage', sec);
   const src = JSON.parse(sec.dataset.frames || '[]'), bgs = JSON.parse(sec.dataset.bgs || '[]');
   if (KM.rm || !cv || !src.length) return;
   const ctx = cv.getContext('2d'), imgs = [];
-  // スマホは1コマおきに読む（軽くする）
   const skip = innerWidth < 760 && src.length > 40 ? 2 : 1;
-  let last = -1;
-  const waits = src.map((s, i) => new Promise(r => { if (i % skip) return r(); const im = new Image(); im.decoding = 'async'; im.onload = im.onerror = () => { r(); if (Math.abs(i - last) < 3) draw(last, true); }; im.src = s; imgs[i] = im; }));
+  let last = -1, cur = 0;
+  const waits = src.map((s, i) => new Promise(r => { if (i % skip) return r(); const im = new Image(); im.decoding = 'async'; im.onload = im.onerror = () => { r(); if (Math.abs(i - cur) < 3) draw(cur, true); }; im.src = s; imgs[i] = im; }));
   (KM.waits = KM.waits || []).push(Promise.all(waits));
-  const size = () => { const r = cv.getBoundingClientRect(), d = Math.min(2, devicePixelRatio || 1); cv.width = r.width * d; cv.height = r.height * d; last = -1; KM.update(); };
-  addEventListener('resize', size); size();
+  const size = () => { const r = cv.getBoundingClientRect(), d = Math.min(2, devicePixelRatio || 1); cv.width = r.width * d; cv.height = r.height * d; draw(cur, true); };
   function draw(i, force) {
     if (i === last && !force) return;
     let k = i; while (k > 0 && !(imgs[k] && imgs[k].complete && imgs[k].naturalWidth)) k--;
@@ -655,14 +675,20 @@ KM.mods.scrub = sec => {
     const W = cv.width, H = cv.height, s = Math.max(W / im.naturalWidth, H / im.naturalHeight), w = im.naturalWidth * s, h = im.naturalHeight * s;
     ctx.drawImage(im, (W - w) / 2, (H - h) / 2, w, h);
   }
-  KM.on(pw, p => {
-    draw(Math.round(p * (src.length - 1)));
-    const n = steps.length, a = Math.min(n - 1, Math.floor(p * n * .999));
-    steps.forEach((s, i) => s.classList.toggle('on', i === a));
-    rail.forEach((s, i) => s.classList.toggle('on', i === a));
-    if (fill) fill.style.width = p * 100 + '%';
-    if (bgs[a]) stage.style.setProperty('--s-bg', bgs[a]);
-  });
+  let lw = innerWidth; addEventListener('resize', () => { if (innerWidth !== lw) { lw = innerWidth; size(); } }); size();
+  const setStep = a => { steps.forEach((s, i) => s.classList.toggle('on', i === a)); if (bgs[a]) stage.style.setProperty('--s-bg', bgs[a]); };
+  const play = () => {
+    const n = steps.length, T = Math.max(3200, src.length * 80), t0 = performance.now();
+    const f = now => {
+      const k = KM.clamp((now - t0) / T);
+      cur = Math.round(KM.ease(k) * (src.length - 1)); draw(cur);
+      setStep(Math.min(n - 1, Math.floor(k * n * .999)));
+      if (k < 1) requestAnimationFrame(f); else sec.classList.add('played');
+    };
+    requestAnimationFrame(f);
+  };
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { io.disconnect(); play(); } }), { rootMargin: '0px 0px -35% 0px' });
+  io.observe(stage);
 };
 /* joke：ボタンを押すたびに data-lines を1行ずつ出す。最後で .done（突っ込みの見出しが出る）。もう一度押すと元にもどる */
 KM.mods.joke = sec => {
@@ -736,14 +762,14 @@ KM.mods.order = sec => {
   };
   render();
 };
-/* voice：スクロールで写真の窓が広がる → 言葉が出る */
 KM.mods.voice = sec => {
+  /* 12/20：貼りつかない。入ってくる間に写真の窓が広がって、言葉が出る（出たら消えない） */
   const pw = KM.$('.pw', sec), v = KM.$('.v-img', sec), q = KM.$('.v-q', sec);
   if (KM.rm) return;
-  KM.on(pw, p => {
-    const e = KM.ease(KM.clamp(p / .6));
+  KM.on(pw, () => {
+    const r = pw.getBoundingClientRect(), e = KM.ease(KM.clamp((innerHeight - r.top) / (innerHeight * .9)));
     v.style.setProperty('--c', (1 - e) * 22 + '%'); v.style.setProperty('--c2', (1 - e) * 30 + '%'); v.style.setProperty('--c2m', (1 - e) * 12 + '%'); v.style.setProperty('--z', 1.15 - e * .15);
-    q.classList.toggle('on', p > .45);
+    if (e > .7) q.classList.add('on');
   });
 };
 /* cal：KM.hours（本物の営業時間）から月のカレンダーを作る。わからない日は うすく「—」 */
