@@ -15,7 +15,7 @@
 :root{--cream:#efe5d3;--milk:#f7f1e6;--ink:#1d1510;--bean:#3b2518;--mute:#8a7663;--red:#a8432a;--line:rgba(29,21,16,.16);
 --serif:"Shippori Mincho B1",serif;--sans:"Zen Kaku Gothic New",sans-serif;--en:"Cormorant Garamond",serif}
 *{box-sizing:border-box;margin:0;padding:0}
-html.lenis{height:auto}.lenis.lenis-smooth{scroll-behavior:auto}
+
 body{background:var(--cream);color:var(--ink);font-family:var(--sans);letter-spacing:.04em;line-height:1.9;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
 ::selection{background:var(--red);color:#fff}
@@ -67,7 +67,7 @@ background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000
 .intro p.big .w{opacity:.12}
 
 /* ---------- ふたつの時間（ピン留め） ---------- */
-.times{position:relative;height:calc(var(--vh,1vh)*300)}
+.times{position:relative;height:calc(var(--vh,1vh)*140)}
 .times .stage{position:sticky;top:0;height:calc(var(--vh,1vh)*100);overflow:hidden;display:grid;place-items:center}
 .times .sky{position:absolute;inset:0;background:linear-gradient(180deg,#f8e9c4,#f3d7a5 55%,#efc58c)}
 .times .sky2{position:absolute;inset:0;background:linear-gradient(180deg,#3b2a4a,#a4513a 55%,#e48a4f);opacity:0}
@@ -90,7 +90,17 @@ background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000
 .menu .head{padding:clamp(100px,12vw,160px) clamp(20px,6vw,90px) 40px;display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
 .menu h2{font-family:var(--serif);font-weight:800;font-size:clamp(40px,6vw,88px);letter-spacing:.2em;line-height:1.2}
 .menu .head p{color:var(--mute);font-size:14px;max-width:22em}
-.track-wrap{overflow:hidden}
+/* 横スワイプの列（パソコンでもページは縦にふつうに進む） */
+.track-wrap{overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-padding-left:clamp(20px,6vw,90px);scrollbar-width:none;overscroll-behavior-x:contain;outline:none}
+.track-wrap::-webkit-scrollbar{display:none}
+.track-wrap:focus-visible{box-shadow:inset 0 0 0 2px var(--red)}
+.dish{scroll-snap-align:start}
+.swnav{display:flex;align-items:center;gap:10px;font-size:12px;color:var(--mute);letter-spacing:.1em}
+.swnav button{width:52px;height:52px;border-radius:50%;border:1px solid var(--ink);background:transparent;color:var(--ink);font-size:20px;cursor:pointer;transition:background .2s,color .2s,opacity .2s}
+.swnav button:hover{background:var(--ink);color:var(--milk)}
+.swnav button:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.swnav button[disabled]{opacity:.3;cursor:default;background:transparent;color:var(--ink)}
+@media(max-width:760px){.swnav{display:none}.track-wrap{overflow:visible}}
 .track{display:flex;gap:clamp(16px,2vw,28px);padding:20px clamp(20px,6vw,90px) clamp(100px,12vw,160px);width:max-content}
 .dish{flex:0 0 clamp(270px,26vw,380px);aspect-ratio:3/4;position:relative;background:var(--cream);border:1px solid var(--line);padding:28px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
 .dish .num{font-family:var(--en);font-style:italic;color:var(--red);font-size:16px}
@@ -182,8 +192,8 @@ footer .f{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;pad
 </section>
 
 <section class="menu" id="menu">
-  <div class="head"><h2>お品書き</h2><p>喫茶店の定番を、ひと皿ずつ。値段はすべて税込です。</p></div>
-  <div class="track-wrap"><div class="track" id="track">
+  <div class="head"><h2>お品書き</h2><p>喫茶店の定番を、ひと皿ずつ。値段はすべて税込です。</p><div class="swnav"><span>横にスクロール</span><button type="button" id="mprev" aria-label="前の料理へ">←</button><button type="button" id="mnext" aria-label="次の料理へ">→</button></div></div>
+  <div class="track-wrap" id="twrap" tabindex="0" role="region" aria-label="お品書き（横にスクロール）"><div class="track" id="track">
     <article class="dish feat"><span class="num">No.01 — Morning</span>
       <svg viewBox="0 0 200 140"><ellipse cx="100" cy="90" rx="90" ry="38"/><circle cx="72" cy="80" r="20"/><circle cx="72" cy="80" r="8"/><rect x="108" y="66" width="56" height="30" rx="6"/><path d="M118 74 h36 M118 84 h36"/></svg>
       <div><div class="nm">モーニングセット</div><div class="pr">500<small>円</small></div><div class="x">スクランブルエッグは、オムレツか目玉焼きにも</div></div></article>
@@ -255,7 +265,6 @@ footer .f{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;pad
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
 <script>
 /* ===== WebGL：かきまぜられるコーヒー ===== */
 (function(){
@@ -337,8 +346,7 @@ window.addEventListener('load',()=>{
   const hasG=window.gsap&&window.ScrollTrigger;
   if(!hasG){document.getElementById('loader').remove();return;}
   gsap.registerPlugin(ScrollTrigger);
-  let lenis=null;
-  if(window.Lenis){lenis=new Lenis({lerp:.09});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);}
+  const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
   // ローディング
   const o={v:0};const tl=gsap.timeline();
   tl.to(o,{v:100,duration:1.6,ease:'power2.inOut',onUpdate(){document.getElementById('lcount').textContent=String(Math.round(o.v)).padStart(2,'0');document.getElementById('lbar').style.transform=`scaleX(${o.v/100})`;}})
@@ -357,22 +365,23 @@ window.addEventListener('load',()=>{
   });
   // ふたつの時間：時計が7:00→18:30、空が朝→夕
   const st={min:420};const setClock=()=>{const mi=st.min,hh=(mi/60)%12,mm=mi%60;document.getElementById('hh').style.transform=`rotate(${hh*30}deg)`;document.getElementById('mm').style.transform=`rotate(${mm*6}deg)`;};setClock();
-  const tt=gsap.timeline({scrollTrigger:{trigger:'#times',start:'top top',end:'bottom bottom',scrub:1}});
+  const t1=document.getElementById('t1');
+  const tt=gsap.timeline({scrollTrigger:{trigger:'#times',start:'top 70%',end:'bottom bottom',scrub:1}});
   tt.to(st,{min:630,ease:'none',onUpdate:setClock,duration:1})
     .to(st,{min:930,ease:'none',onUpdate:setClock,duration:1})
-    .to('#t1',{opacity:0,y:-30,duration:.3},'<')
+    .to('#t1',{y:()=>-(t1.offsetTop-(innerWidth<761?96:110)),scale:.62,transformOrigin:'0 0',color:'#f7f1e6',duration:.4},'<')
     .to('#sky2',{opacity:1,duration:1},'<')
     .to('#sun',{y:'30vh',scale:1.3,duration:1},'<')
     .to('#t2',{opacity:1,y:0,duration:.3},'>-.3')
     .to('#side',{color:'#f7f1e6',duration:.3},'<')
     .to(st,{min:1110,ease:'none',onUpdate:setClock,duration:1});
   // お品書き：横に流れる（パソコン）
-  ScrollTrigger.matchMedia({
-    '(min-width:761px)':function(){
-      const tr=document.getElementById('track');
-      gsap.to(tr,{x:()=>-(tr.scrollWidth-innerWidth),ease:'none',scrollTrigger:{trigger:'.track-wrap',start:'top 12%',end:()=>'+='+(tr.scrollWidth-innerWidth),pin:'.menu',scrub:1,invalidateOnRefresh:true}});
-    }
-  });
+  const tw=document.getElementById('twrap'),mp=document.getElementById('mprev'),mn=document.getElementById('mnext');
+  const stepW=()=>{const d=tw.querySelector('.dish');return d?d.offsetWidth+parseFloat(getComputedStyle(document.getElementById('track')).columnGap||0):300};
+  const goM=d=>tw.scrollBy({left:d*stepW(),behavior:RM?'auto':'smooth'});
+  const navM=()=>{mp.disabled=tw.scrollLeft<4;mn.disabled=tw.scrollLeft>tw.scrollWidth-tw.clientWidth-4};
+  mp.onclick=()=>goM(-1);mn.onclick=()=>goM(1);tw.addEventListener('scroll',navM,{passive:true});navM();
+  tw.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();goM(1)}else if(e.key==='ArrowLeft'){e.preventDefault();goM(-1)}});
   // 料理の線画が描かれる
   document.querySelectorAll('.dish svg').forEach(s=>{
     s.querySelectorAll('path,circle,ellipse,rect').forEach(p=>{const L=p.getTotalLength?p.getTotalLength():400;p.style.strokeDasharray=L;p.style.strokeDashoffset=L;});
@@ -385,10 +394,10 @@ window.addEventListener('load',()=>{
   gsap.utils.toArray('.acc h2,.menu h2,.stay .v').forEach(h=>gsap.from(h,{y:60,opacity:0,duration:1.4,ease:'expo.out',scrollTrigger:{trigger:h,start:'top 85%'}}));
   // フッターの流れる文字（スクロールの速さに合わせる）
   const mq=document.getElementById('mq');let x=0,v=1;
-  if(lenis) lenis.on('scroll',e=>{v=1+Math.min(8,Math.abs(e.velocity)*.5)});
+  let ly=scrollY;addEventListener('scroll',()=>{const d=scrollY-ly;ly=scrollY;v=1+Math.min(8,Math.abs(d)*.25)},{passive:true});
   gsap.ticker.add(()=>{x-=v*.6;v+=(1-v)*.05;const w=mq.scrollWidth/2;if(-x>w)x+=w;mq.style.transform=`translateX(${x}px)`;});
   // アンカーをなめらかに
-  document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=a.getAttribute('href');if(t.length>1&&lenis){e.preventDefault();lenis.scrollTo(t,{duration:1.6});}}));
+  document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=a.getAttribute('href'),el=t.length>1&&document.querySelector(t);if(el){e.preventDefault();el.scrollIntoView({behavior:RM?'auto':'smooth'});}}));
 });
 </script>
 </body>
