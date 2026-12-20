@@ -566,6 +566,41 @@ section[id],footer[id]{scroll-margin-top:var(--hd)}
 @media(max-width:980px){.co .grid{grid-template-columns:1fr}.co dl{grid-template-columns:5.2em 1fr}}
 
 /* ===== contact ===== */
+/* recruit */
+.rec{background:radial-gradient(120% 80% at 85% 20%,#24415c 0%,#13263a 45%,#0c1826 100%);overflow:hidden}
+.rec:before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(240,200,110,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(240,200,110,.07) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(90% 70% at 70% 40%,#000 0%,transparent 75%);mask-image:radial-gradient(90% 70% at 70% 40%,#000 0%,transparent 75%)}
+.recwm{position:absolute;right:-.06em;bottom:-.18em;z-index:-1;font-family:var(--min);font-weight:900;font-size:clamp(160px,24vw,380px);line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(240,200,110,.14);pointer-events:none;user-select:none}
+.recnote{display:inline-block;font-size:16px;font-weight:700;letter-spacing:.06em;color:#dfe7ef;padding:8px 18px;border-radius:999px;box-shadow:inset 0 0 0 1px rgba(223,231,239,.35);margin-bottom:28px}
+.recnote b{color:var(--gold2)}
+.recg{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(40px,6vw,96px);align-items:center}
+.recl{list-style:none;margin:32px 0 0;padding:0;display:grid;gap:12px;max-width:34em}
+.recl li{display:flex;align-items:center;gap:18px;min-height:64px;padding:12px 20px;border-radius:14px;background:rgba(255,255,255,.05);box-shadow:inset 0 0 0 1px rgba(240,200,110,.22);font-size:19px;font-weight:900;line-height:1.6;transition:background .3s,box-shadow .3s,transform .3s var(--ease)}
+.recl li i{font-style:normal;font-family:var(--min);font-size:15px;color:var(--gold2);letter-spacing:.1em;flex:none}
+.recl li.on{background:rgba(240,200,110,.12);box-shadow:inset 0 0 0 1.5px rgba(240,200,110,.6);transform:translateX(6px)}
+.recq{margin-top:24px;font-size:18px;line-height:1.9;color:#dfe7ef}
+.recc{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.recc .btn{flex:1 1 auto}
+.recc .btn[target]{flex:0 1 auto;min-height:52px;font-size:17px}
+.recc .btn.out{color:#f6efe3;--fill:#f6efe3}
+.recc .btn.gold{flex-direction:column;gap:0;line-height:1.2;font-family:var(--min);font-size:24px;letter-spacing:.02em;min-height:68px;padding:8px 28px}
+.recc .btn.gold .rcs{font-family:inherit;font-size:14px;letter-spacing:.08em}
+.recst{position:relative;padding-top:clamp(120px,13vw,190px)}
+.recph{position:relative;z-index:2}
+.recph a{aspect-ratio:4/3;box-shadow:0 30px 60px -24px rgba(0,0,0,.7),0 0 0 1px rgba(240,200,110,.25)}
+.recph figcaption{margin-top:12px;font-size:16px;line-height:1.7;color:#c9d3dd}
+.rgw{right:6%;top:0;width:clamp(150px,15vw,220px);z-index:1}
+.rgw .gp{transform:translate3d(0,var(--rpk,40%),0);transition:transform 1s var(--pop)}
+.rgw.up .gp{--rpk:0%}
+.rgw .say2{white-space:pre-line;text-wrap:nowrap;right:72%;bottom:calc(100% - 14%);--tx:84%;max-width:min(280px,60vw)}
+@media(max-width:980px){
+  .recg{grid-template-columns:1fr}
+  .recl li{font-size:17px;min-height:56px;padding:10px 16px}
+  .recl li.on{transform:none}
+  .recc .btn{flex:1 1 100%}
+  .recst{padding-top:110px;margin-top:8px}
+  .rgw{right:4%;width:128px}
+  .rgw .say2{right:60%;bottom:calc(100% - 26%);font-size:16px;max-width:min(230px,58vw)}
+}
 .ct{background:#0f0c0b;padding-bottom:clamp(150px,14vw,200px)}
 .quick{display:grid;grid-template-columns:1.3fr 1fr;gap:12px;margin-top:32px;max-width:880px}
 .quick a{position:relative;overflow:hidden;isolation:isolate;display:block;border-radius:16px;padding:18px 24px;background:var(--cream);color:var(--ink);transition:transform .25s var(--ease)}
@@ -712,7 +747,7 @@ html:not(.rn) .rv{opacity:1;transform:none}
   <a class="logo" href="#top" aria-label="匠福建設株式会社 トップへ"><img src="../shofuku-kensetsu/img/logo-s.webp" alt="匠福建設株式会社" width="640" height="276"></a>
   <span class="sample">制作見本</span>
   <nav class="nav" aria-label="ページ内メニュー">
-    <a href="#shigoto">六つの仕事</a><a href="#jirei">施工事例</a><a href="#paint">塗ってみる</a><a href="#flow">工事の流れ</a><a href="#company">会社案内</a><a href="#contact">お問い合わせ</a>
+    <a href="#shigoto">六つの仕事</a><a href="#jirei">施工事例</a><a href="#paint">塗ってみる</a><a href="#flow">工事の流れ</a><a href="#company">会社案内</a><a href="#recruit">採用</a><a href="#contact">お問い合わせ</a>
   </nav>
   <a class="btn out lt tel" href="tel:08042810982"><small>無料相談</small><b>080-4281-0982</b></a>
   <button class="mbtn" id="mbtn" type="button" aria-expanded="false" aria-controls="mnav">メニュー</button>
@@ -721,7 +756,7 @@ html:not(.rn) .rv{opacity:1;transform:none}
   <span class="mg" aria-hidden="true"><img src="../shofuku-kensetsu/img/head.webp" alt="" width="300" height="332" loading="lazy"></span>
   <button class="x" id="mx" type="button">とじる</button>
   <nav aria-label="メニュー（スマホ）">
-  <a class="m" href="#shigoto"><i>01</i>六つの仕事</a><a class="m" href="#jirei"><i>02</i>施工事例</a><a class="m" href="#genba"><i>03</i>最近の現場</a><a class="m" href="#paint"><i>04</i>塗ってみる</a><a class="m" href="#flow"><i>05</i>工事の流れ</a><a class="m" href="#why"><i>06</i>選ばれる理由</a><a class="m" href="#company"><i>07</i>会社案内</a><a class="m" href="#contact"><i>08</i>お問い合わせ</a>
+  <a class="m" href="#shigoto"><i>01</i>六つの仕事</a><a class="m" href="#jirei"><i>02</i>施工事例</a><a class="m" href="#genba"><i>03</i>最近の現場</a><a class="m" href="#paint"><i>04</i>塗ってみる</a><a class="m" href="#flow"><i>05</i>工事の流れ</a><a class="m" href="#why"><i>06</i>選ばれる理由</a><a class="m" href="#company"><i>07</i>会社案内</a><a class="m" href="#recruit"><i>08</i>採用情報</a><a class="m" href="#contact"><i>09</i>お問い合わせ</a>
   </nav>
   <div class="mc"><a class="btn solid" href="tel:08042810982">電話する　080-4281-0982</a><a class="btn line" href="https://lin.ee/opCE6raL" target="_blank" rel="noopener">LINEで相談する（新しいタブ）</a></div>
   <p class="mh">受付 8:00〜20:00（日曜定休）</p>
@@ -936,6 +971,39 @@ html:not(.rn) .rv{opacity:1;transform:none}
   </div>
 </section>
 
+<!-- ============ RECRUIT（働きたい方向け） ============ -->
+<section class="sec rec dk" id="recruit" aria-labelledby="recT">
+  <span class="recwm" aria-hidden="true">採用</span>
+  <div class="inner">
+    <p class="recnote rv">ここからは、匠福建設で<b>働きたい方</b>へのご案内です</p>
+    <div class="recg">
+      <div class="rectx">
+        <p class="eyebrow rv">採用情報</p>
+        <h2 class="rv" id="recT">未経験から、<br><em>一生モノの技術</em></h2>
+        <p class="lead rv">「手に職をつけたい」「地元・浦添で長く働きたい」――そんな想いを匠福建設で実現しませんか。外壁塗装・内装リフォーム・バリアフリー工事まで、すべて自社施工。下請けに丸投げしないからこそ、先輩から直接学べる環境があります。道具の名前がわからない方でも大丈夫です。</p>
+        <ul class="recl rv" id="recl">
+          <li data-tool="trowel" data-say="先輩が、そばで教えます"><i>01</i><span>未経験者歓迎・研修制度あり</span></li>
+          <li data-tool="hammer" data-say="浦添が、ホームです"><i>02</i><span>地元・浦添市を中心に働ける</span></li>
+          <li data-tool="roller" data-say="全部、自分たちの手で"><i>03</i><span>自社施工だから技術がしっかり身につく</span></li>
+        </ul>
+        <p class="recq rv">「話を聞いてみたい」だけでも歓迎です。</p>
+        <div class="recc rv">
+          <a class="btn gold" href="tel:08042810982" aria-label="採用について電話する 080-4281-0982"><span class="rcs">採用のお電話</span>080-4281-0982</a>
+          <a class="btn out" href="#contact" data-type="採用について">採用の相談をする（フォーム）<span class="ar"></span></a>
+          <a class="btn out" href="https://lin.ee/opCE6raL" target="_blank" rel="noopener" aria-label="LINEで採用について聞く（新しいタブで開きます）">LINEで聞く</a>
+        </div>
+      </div>
+      <div class="recv rv">
+        <div class="recst">
+          <div class="gw rgw" id="rgw"><p class="say2 t-b" id="rsay">道具の名前、
+わからなくても大丈夫</p></div>
+          <figure class="ph recph"><a href="../shofuku-kensetsu/img/crew.jpg" data-lb data-cap="クロス張りの現場"><img src="../shofuku-kensetsu/img/crew.jpg" alt="クロスを張る匠福建設の職人" width="1000" height="750" loading="lazy" decoding="async"></a><figcaption>クロス張りの現場。すべて自社の職人が施工します</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ CONTACT ============ -->
 <section class="sec ct dk" id="contact" aria-labelledby="ctT">
   <div class="inner">
@@ -996,7 +1064,7 @@ html:not(.rn) .rv{opacity:1;transform:none}
   <div class="inner">
     <div class="cols">
       <div><img src="../shofuku-kensetsu/img/logo-s.webp" alt="匠福建設株式会社" width="640" height="276" loading="lazy" decoding="async"><p style="margin-top:14px"><b>匠福建設株式会社</b><br>〒901-2114<br>沖縄県浦添市安波茶2丁目13-7</p></div>
-      <nav aria-labelledby="ftm"><h2 class="fh" id="ftm">メニュー</h2><ul><li><a href="#shigoto">六つの仕事</a></li><li><a href="#jirei">施工事例</a></li><li><a href="#genba">最近の現場</a></li><li><a href="#paint">塗ってみる</a></li><li><a href="#flow">工事の流れ</a></li><li><a href="#why">選ばれる理由</a></li><li><a href="#company">会社案内</a></li><li><a href="#contact">お問い合わせ</a></li></ul></nav>
+      <nav aria-labelledby="ftm"><h2 class="fh" id="ftm">メニュー</h2><ul><li><a href="#shigoto">六つの仕事</a></li><li><a href="#jirei">施工事例</a></li><li><a href="#genba">最近の現場</a></li><li><a href="#paint">塗ってみる</a></li><li><a href="#flow">工事の流れ</a></li><li><a href="#why">選ばれる理由</a></li><li><a href="#company">会社案内</a></li><li><a href="#recruit">採用情報</a></li><li><a href="#contact">お問い合わせ</a></li></ul></nav>
       <div><h2 class="fh">相談・見積は無料</h2><a class="ftel" href="tel:08042810982">080-4281-0982</a><p>受付 8:00〜20:00（日曜定休）</p><p class="lk"><a href="https://lin.ee/opCE6raL" target="_blank" rel="noopener">LINEで相談</a><a href="https://www.instagram.com/shofukukensetu098" target="_blank" rel="noopener">インスタ</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B2%96%E7%B8%84%E7%9C%8C%E6%B5%A6%E6%B7%BB%E5%B8%82%E5%AE%89%E6%B3%A2%E8%8C%B62%E4%B8%81%E7%9B%AE13-7" target="_blank" rel="noopener">地図で見る</a></p></div>
     </div>
     <div class="cp"><span>© 2026 匠福建設株式会社</span><span>制作見本／口コミ・マップサポート</span><a href="#top">ページの上へ</a></div>
@@ -1053,6 +1121,13 @@ addEventListener('pointermove',function(e){aim(e.clientX,e.clientY)},{passive:tr
 addEventListener('pointerdown',function(e){aim(e.clientX,e.clientY)},{passive:true});
 addEventListener('scroll',function(){if(pX!=null&&!eyeRq)eyeRq=requestAnimationFrame(eyes)},{passive:true});
 
+
+/* ---------- recruit: senior gorilla ---------- */
+(function(){var rg=$('#rgw');if(!rg)return;mount(rg,'trowel',true,true);watch(rg);var rs=$('#rsay'),cur='trowel';
+  function tool(n){if(n===cur)return;cur=n;var h=HANDS[n],im=$('.gn img',rg);im.src='../shofuku-kensetsu/img/v7-g-hand-'+n+'.webp';im.width=h[2];im.height=h[3];im.style.top=h[0]+'%';im.style.width=h[1]+'%'}
+  if('IntersectionObserver' in window)new IntersectionObserver(function(es,o){if(es[0].isIntersecting){o.disconnect();rg.classList.add('up');setTimeout(function(){say(rs);act(rg,'a-wave')},RN?700:0)}},{threshold:.35}).observe($('.recst'));else{rg.classList.add('up');say(rs)}
+  $$('#recl li').forEach(function(li){function on(){$$('#recl li').forEach(function(x){x.classList.toggle('on',x===li)});tool(li.dataset.tool);say(rs,li.dataset.say);act(rg,'a-nod')}li.addEventListener('pointerenter',on);li.addEventListener('click',on)});
+})();
 /* ---------- menu + anchors ---------- */
 var mnav=$('#mnav'),mb=$('#mbtn');
 function menu(on){mnav.classList.toggle('on',on);mnav.setAttribute('aria-hidden',!on);mb.setAttribute('aria-expanded',on);document.body.style.overflow=on?'hidden':'';if(on)$('#mx').focus();else mb.focus({preventScroll:true})}
