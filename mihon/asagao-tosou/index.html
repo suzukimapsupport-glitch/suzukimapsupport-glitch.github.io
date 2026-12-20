@@ -326,6 +326,28 @@ html.rm .jk-wobble.done .j-obj{transform:rotate(-78deg)}
 html.rm .m-area{opacity:1;transform:none}
 </style>
 
+<style>/*scrollfix1220*/
+/* num：横スワイプの列（ページはたてにふつうに動く） */
+html:not(.rm) .num.swipe .n-items{position:absolute;inset:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;outline:none}
+html:not(.rm) .num.swipe .n-items::-webkit-scrollbar{display:none}
+html:not(.rm) .num.swipe .n-items:focus-visible{box-shadow:inset 0 0 0 3px var(--acc)}
+html:not(.rm) .num.swipe .n-item{position:relative;inset:auto;flex:0 0 100%;height:100%;overflow:hidden;scroll-snap-align:start;scroll-snap-stop:always;background:color-mix(in srgb,var(--nb) 62%,#000)}
+html:not(.rm) .num.swipe .n-word{opacity:var(--wo,.95)}
+html:not(.rm) .num.swipe .n-num{opacity:.7}
+html:not(.rm) .num.swipe .n-info{opacity:1}
+.n-arw{position:absolute;right:clamp(16px,3vw,48px);bottom:calc(clamp(40px,calc(var(--vh,1vh)*10),110px) + 150px);z-index:6;display:flex;gap:10px;align-items:center}
+.n-arw button{width:50px;height:50px;border-radius:50%;border:1.5px solid currentColor;background:rgba(0,0,0,.16);color:inherit;font-size:20px;line-height:1;cursor:pointer;transition:transform .2s,opacity .3s}
+.n-arw button:hover{transform:scale(1.08)}
+.n-arw button[disabled]{opacity:.3;cursor:default;transform:none}
+.n-swipe{display:none;position:absolute;right:20px;top:112px;z-index:6;font-size:10px;font-weight:700;letter-spacing:.2em;opacity:.8}
+@media (max-width:760px){.n-arw{display:none}.n-swipe{display:block}}
+html.rm .n-arw,html.rm .n-swipe{display:none}
+/* voice：見えたら1回だけ写真が開く */
+html:not(.rm) .voice .v-img{transition:clip-path 1.6s cubic-bezier(.6,0,.2,1)}
+html:not(.rm) .voice .v-img img{transition:transform 1.8s cubic-bezier(.3,0,.2,1)}
+html:not(.rm) .voice.in .v-img{clip-path:inset(0 0 round 0)}
+html:not(.rm) .voice.in .v-img img{transform:scale(1)}
+</style>
 </head>
 <body>
 <header class="hd" id="hd">
@@ -337,7 +359,7 @@ html.rm .m-area{opacity:1;transform:none}
 </header>
 <main>
 <section class="hero hv-word" id="top" data-mod="hero" style="--h-bg:radial-gradient(40% 34% at 62% 50%,#f6d9c4 0,#b99ad6 40%,rgba(91,84,170,0) 74%),linear-gradient(180deg,#1b1a4d 0,#34357f 45%,#2a2a6a 100%);--h-word:rgba(244,240,255,.9);--mh:calc(var(--vh,1vh)*56);--mw:40vw;--mx:66%;--my:62%;--mh-m:calc(var(--vh,1vh)*34);--mw-m:80vw;--mx-m:52%;--my-m:46%">
-  <div class="pw" style="height:calc(var(--vh,1vh)*170)"><div class="stage">
+  <div class="pw" style="height:calc(var(--vh,1vh)*100)"><div class="stage">
     <div class="h-bg"></div><div class="h-grain"></div>
     <div class="h-wordwrap"><p class="h-word lat fit" data-fit="0.96" aria-hidden="true">ASAGAO</p></div>
     <figure class="h-main" data-tilt="-2"><img src="house.webp" alt="ぬり終わった白い外壁の家（あさがお塗装のインスタより）" fetchpriority="high"></figure>
@@ -352,7 +374,7 @@ html.rm .m-area{opacity:1;transform:none}
   </div></div>
 </section>
 <section class="scrub sv-frame" id="make" data-mod="scrub" data-frames="[&quot;f000.webp&quot;, &quot;f001.webp&quot;, &quot;f002.webp&quot;, &quot;f003.webp&quot;, &quot;f004.webp&quot;, &quot;f005.webp&quot;, &quot;f006.webp&quot;, &quot;f007.webp&quot;, &quot;f008.webp&quot;, &quot;f009.webp&quot;, &quot;f010.webp&quot;, &quot;f011.webp&quot;, &quot;f012.webp&quot;, &quot;f013.webp&quot;, &quot;f014.webp&quot;, &quot;f015.webp&quot;, &quot;f016.webp&quot;, &quot;f017.webp&quot;, &quot;f018.webp&quot;, &quot;f019.webp&quot;, &quot;f020.webp&quot;, &quot;f021.webp&quot;, &quot;f022.webp&quot;, &quot;f023.webp&quot;, &quot;f024.webp&quot;, &quot;f025.webp&quot;, &quot;f026.webp&quot;, &quot;f027.webp&quot;, &quot;f028.webp&quot;, &quot;f029.webp&quot;, &quot;f030.webp&quot;, &quot;f031.webp&quot;, &quot;f032.webp&quot;, &quot;f033.webp&quot;, &quot;f034.webp&quot;, &quot;f035.webp&quot;, &quot;f036.webp&quot;, &quot;f037.webp&quot;, &quot;f038.webp&quot;, &quot;f039.webp&quot;, &quot;f040.webp&quot;, &quot;f041.webp&quot;, &quot;f042.webp&quot;, &quot;f043.webp&quot;]" data-bgs="[&quot;#15163a&quot;, &quot;#1b1d44&quot;, &quot;#1a2238&quot;, &quot;#16263a&quot;]">
-  <div class="pw" style="height:calc(var(--vh,1vh)*400)"><div class="stage">
+  <div class="pw" style="height:calc(var(--vh,1vh)*140)"><div class="stage">
     <div class="s-frame"><canvas aria-hidden="true"></canvas><div class="s-shade"></div><p class="s-note">写真：あさがお塗装のインスタより（いろいろな現場の写真です）</p></div>
     <div class="s-text">
       <h2 class="s-h jp">諏訪の現場から。</h2>
@@ -362,7 +384,7 @@ html.rm .m-area{opacity:1;transform:none}
   </div></div>
 </section>
 <section class="num nv-right" id="work" data-mod="num">
-  <div class="pw" style="height:calc(var(--vh,1vh)*500)"><div class="stage">
+  <div class="pw" style="height:calc(var(--vh,1vh)*100)"><div class="stage">
     <div class="n-items"><article class="n-item on" style="--nb:#3e3f96;--nw:#f1f0fb;--rot:-4deg;--cx:70%;--iw:min(28vw,380px);--iw-m:60vw;--ar:720/899">
       <div class="n-bg"></div>
       <p class="n-word lat fit" data-fit="0.94" aria-hidden="true">WALL</p>
@@ -499,12 +521,11 @@ KM.mods.hero = sec => {
   const pw = KM.$('.pw', sec), w = KM.$$('.h-word', sec), m = KM.$('.h-main', sec), fl = KM.$$('.h-fl', sec), cp = KM.$('.h-copy', sec);
   const tilt = +(m && m.dataset.tilt || -4);
   if (KM.rm) { if (m) m.style.transform = 'translate(-50%,-50%)'; return; }
-  KM.on(pw, p => {
-    const e = KM.ease(p);
+  KM.on(pw, () => {
+    const r = pw.getBoundingClientRect(), p = KM.clamp(-r.top / innerHeight), e = KM.ease(p);
     w.forEach((x, i) => x.style.transform = `translate3d(${(i ? 1 : -1) * e * (sec.classList.contains('hv-split') && innerWidth > 760 ? 6 : 0)}vw,${-e * 9}vh,0)`);
     if (m) m.style.transform = `translate(-50%,-50%) translate3d(0,${-e * 5}vh,0) rotate(${tilt * (1 - e * 1.6)}deg) scale(${1 + e * .14})`;
     fl.forEach(f => { const d = +f.dataset.d || 20; f.style.transform = `translate3d(0,${-e * d}vh,0) rotate(${(+f.dataset.r || 0) + e * 25}deg)`; });
-    if (cp) cp.style.opacity = 1 - KM.clamp(p * 2.2);
   });
 };
 /* scrub：コマ（s-000.webp…）をキャンバスに、スクロールの進みに合わせて描く */
@@ -528,7 +549,9 @@ KM.mods.scrub = sec => {
     const W = cv.width, H = cv.height, s = Math.max(W / im.naturalWidth, H / im.naturalHeight), w = im.naturalWidth * s, h = im.naturalHeight * s;
     ctx.drawImage(im, (W - w) / 2, (H - h) / 2, w, h);
   }
-  KM.on(pw, p => {
+  KM.on(pw, () => {
+    /* 入ってくる途中〜止まる40vh〜出ていく途中で進む */
+    const r = pw.getBoundingClientRect(), vh = innerHeight, p = KM.clamp((vh * .55 - r.top) / (vh * .8 + r.height - vh));
     draw(Math.round(p * (src.length - 1)));
     const n = steps.length, a = Math.min(n - 1, Math.floor(p * n * .999));
     steps.forEach((s, i) => s.classList.toggle('on', i === a));
@@ -536,21 +559,41 @@ KM.mods.scrub = sec => {
     if (fill) fill.style.width = p * 100 + '%';
     if (bgs[a]) stage.style.setProperty('--s-bg', bgs[a]);
   });
+  /* 下の手順の名前を押すと、その手順を出す */
+  rail.forEach((li, i) => { li.style.cursor = 'pointer'; li.tabIndex = 0; li.setAttribute('role', 'button');
+    const show = () => { steps.forEach((s, j) => s.classList.toggle('on', j === i)); rail.forEach((s, j) => s.classList.toggle('on', j === i)); draw(Math.round((i + .5) / steps.length * (src.length - 1))); if (bgs[i]) stage.style.setProperty('--s-bg', bgs[i]); };
+    li.onclick = show; li.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); show(); } }; });
 };
 /* num：スクロールの進みで 01→02→03 と入れかえる。右下の番号を押すとそこへ飛ぶ */
 KM.mods.num = sec => {
-  const pw = KM.$('.pw', sec), it = KM.$$('.n-item', sec), bt = KM.$$('.n-idx button', sec), h = KM.$('.n-h', sec);
-  if (KM.rm) return;
+  const it = KM.$$('.n-item', sec), bt = KM.$$('.n-idx button', sec), h = KM.$('.n-h', sec), row = KM.$('.n-items', sec), stage = KM.$('.stage', sec);
+  if (KM.rm || !row) return;
+  /* 横スワイプの列にする（スクロールの乗っ取りはしない） */
+  sec.classList.add('swipe');
+  row.tabIndex = 0; row.setAttribute('role', 'region'); row.setAttribute('aria-label', (h ? h.textContent : '') + '（横にスワイプ）');
+  const arw = document.createElement('div'); arw.className = 'n-arw';
+  arw.innerHTML = '<button type="button" aria-label="前へ">←</button><button type="button" aria-label="次へ">→</button>';
+  const sw = document.createElement('p'); sw.className = 'n-swipe'; sw.textContent = '← スワイプ →';
+  stage.appendChild(arw); stage.appendChild(sw);
+  const [pv, nx] = KM.$$('button', arw), ix = KM.$('.n-idx', sec);
+  /* 矢印は番号の列のすぐ上に置く */
+  const place = () => { if (ix && innerWidth > 760) arw.style.bottom = (stage.clientHeight - ix.offsetTop + 14) + 'px'; };
+  place(); addEventListener('resize', place); addEventListener('load', place);
   let cur = -1;
   const set = a => {
     if (a === cur) return; cur = a;
-    it.forEach((x, i) => { x.classList.toggle('on', i === a); x.classList.toggle('past', i < a); });
+    it[a].classList.add('on');
     bt.forEach((x, i) => x.classList.toggle('on', i === a));
-    if (h) h.style.color = getComputedStyle(it[a]).getPropertyValue('--nw');
+    const c = getComputedStyle(it[a]).getPropertyValue('--nw');
+    if (h) h.style.color = c; arw.style.color = c; sw.style.color = c;
+    pv.disabled = a === 0; nx.disabled = a === it.length - 1;
   };
+  const idx = () => Math.min(it.length - 1, Math.round(row.scrollLeft / Math.max(1, row.clientWidth)));
   set(0);
-  KM.on(pw, p => set(Math.min(it.length - 1, Math.floor(p * it.length * .999))));
-  bt.forEach((b, i) => b.onclick = () => { const r = pw.getBoundingClientRect(); scrollTo({ top: scrollY + r.top + (r.height - innerHeight) * (i + .5) / it.length }); });
+  row.addEventListener('scroll', () => set(idx()), { passive: true });
+  const go = i => row.scrollTo({ left: Math.max(0, Math.min(it.length - 1, i)) * row.clientWidth, behavior: 'smooth' });
+  bt.forEach((b, i) => b.onclick = () => go(i));
+  pv.onclick = () => go(cur - 1); nx.onclick = () => go(cur + 1);
 };
 /* joke：ボタンを押すたびに data-lines を1行ずつ出す。最後で .done（突っ込みの見出しが出る）。もう一度押すと元にもどる */
 KM.mods.joke = sec => {
