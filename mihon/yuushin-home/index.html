@@ -54,7 +54,7 @@ a{color:inherit;text-decoration:none}
 .btn b{font-family:var(--num);font-weight:400;font-size:20px;letter-spacing:.04em}
 
 /* ---------- 1 hero : 3回塗り ---------- */
-.hero{position:relative;height:calc(var(--vh,1vh)*300)}
+.hero{position:relative;height:calc(var(--vh,1vh)*100)}
 .hero .stage{position:sticky;top:0;height:calc(var(--vh,1vh)*100);overflow:hidden;background:var(--char)}
 .coat{position:absolute;inset:0;clip-path:inset(0 100% 0 0);will-change:clip-path}
 .coat.c1{background:var(--primer)}
@@ -84,10 +84,10 @@ a{color:inherit;text-decoration:none}
 .star span{display:block;font-size:12px;font-weight:700;letter-spacing:.08em}
 
 /* ---------- 2 現場（横に進む） ---------- */
-.works{position:relative;height:calc(var(--vh,1vh)*460)}
-.works .stage{position:sticky;top:0;height:calc(var(--vh,1vh)*100);overflow:hidden}
-.track{display:flex;height:100%;width:400vw;will-change:transform}
-.panel{position:relative;width:100vw;height:100%;flex:none;overflow:hidden;display:grid;grid-template-columns:auto 1fr;gap:4vw;align-items:center;padding:90px var(--pad) 90px}
+.works{position:relative;height:calc(var(--vh,1vh)*100)}
+.works .stage{position:relative;height:calc(var(--vh,1vh)*100);overflow:hidden}
+.track{position:relative;display:flex;height:100%;width:100%}
+.panel{position:relative;width:100%;height:100%;flex:none;overflow:hidden;display:grid;grid-template-columns:auto 1fr;gap:4vw;align-items:center;padding:90px var(--pad) 90px}
 .panel .bign{position:absolute;right:-1vw;bottom:-6vh;font-family:var(--num);font-size:clamp(200px,40vw,640px);line-height:.85;letter-spacing:-.02em;pointer-events:none}
 .panel .pic{position:relative;z-index:2;height:min(calc(var(--vh,1vh)*74),700px);box-shadow:0 34px 70px rgba(0,0,0,.4)}
 .panel .pic img{height:100%;width:auto;max-width:none}
@@ -111,13 +111,14 @@ a{color:inherit;text-decoration:none}
 .flow{display:flex;flex-wrap:wrap;gap:8px 0;margin-bottom:22px;font-weight:900;font-size:clamp(17px,1.5vw,22px)}
 .flow span:not(:last-child):after{content:"→";margin:0 .5em;opacity:.55}
 .wbar{position:absolute;left:var(--pad);right:var(--pad);bottom:28px;z-index:6;display:flex;gap:22px;align-items:center;font-family:var(--num);font-size:20px;transition:color .3s}
+.works .sf-arr{top:96px}.works .sf-arr.prev{right:calc(var(--pad) + 66px)}.works .sf-arr.next{right:var(--pad)}
 .wbar span{opacity:.35;transition:opacity .3s}
 .wbar span.on{opacity:1}
 .wbar i{flex:1;height:4px;background:currentColor;opacity:.25;position:relative}
 .wbar i em{position:absolute;inset:0 auto 0 0;background:currentColor;opacity:1;width:0}
 
 /* ---------- 3 ドットコン ---------- */
-.dot{position:relative;height:calc(var(--vh,1vh)*220);background:var(--moss)}
+.dot{position:relative;height:calc(var(--vh,1vh)*100);background:var(--moss)}
 .dot .stage{position:sticky;top:0;height:calc(var(--vh,1vh)*100);overflow:hidden}
 .dot .back{position:absolute;left:0;right:0;top:calc(var(--vh,1vh)*16);text-align:center;font-family:var(--disp);font-size:clamp(80px,16vw,270px);line-height:1;color:#2d5548;white-space:nowrap}
 .dot .boxes{position:absolute;left:50%;bottom:0;width:min(46vw,725px);transform:translate(-50%,100%);filter:drop-shadow(0 30px 40px rgba(0,0,0,.45));will-change:transform}
@@ -150,7 +151,7 @@ a{color:inherit;text-decoration:none}
 .sw button span{position:absolute;left:0;top:60px;font-size:11px;font-weight:700;white-space:nowrap;opacity:.8}
 .swnote{font-size:12px;opacity:.6;margin-top:26px}
 .again{margin-top:22px}
-.wall{position:relative;height:min(calc(var(--vh,1vh)*70),640px);touch-action:none;user-select:none;-webkit-user-select:none;cursor:none;box-shadow:0 30px 70px rgba(0,0,0,.6);overflow:hidden}
+.wall{position:relative;height:min(calc(var(--vh,1vh)*70),640px);touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:none;box-shadow:0 30px 70px rgba(0,0,0,.6);overflow:hidden}
 .wall canvas{position:absolute;inset:0;width:100%;height:100%}
 .roller{position:absolute;left:0;top:0;width:150px;height:30px;pointer-events:none;transform:translate(-50%,-50%);opacity:0;transition:opacity .2s}
 .roller:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.22) 0 3px,rgba(0,0,0,.12) 3px 6px),var(--rc,#ddd);box-shadow:0 8px 14px rgba(0,0,0,.45),inset 0 -6px 8px rgba(0,0,0,.25),inset 0 5px 6px rgba(255,255,255,.35)}
@@ -234,6 +235,7 @@ br.sp{display:none}
   .p4{grid-template-columns:1fr}
   .hachi{font-size:44vw;text-align:left}
   .flow{font-size:15px;margin-bottom:12px}
+  .works .sf-arr{top:68px}.works .sf-arr.prev{right:66px}.works .sf-arr.next{right:16px}
   .wbar{bottom:18px;left:16px;right:16px;font-size:16px;gap:12px}
   .dot .back{top:90px;font-size:17vw}
   .dot .boxes{width:84vw;bottom:auto;top:calc(90px + 22vw)}
@@ -257,6 +259,18 @@ br.sp{display:none}
   .fix .btn{width:100%;justify-content:center}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/*scrollfix1220: ピン止めをやめた。動きは「画面に入ったら1回再生」、横の流れはスワイプ列*/
+.sf-row{overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.sf-row::-webkit-scrollbar{display:none}
+.sf-row>*{scroll-snap-align:start;scroll-snap-stop:always}
+.sf-row>*:last-child{scroll-snap-align:end}
+.sf-row:focus-visible{outline:3px solid currentColor;outline-offset:-6px}
+.sf-arr{position:absolute;z-index:8;width:54px;height:54px;border-radius:50%;border:2px solid rgba(255,255,255,.85);background:rgba(15,12,10,.55);color:#fff;font:700 22px/1 sans-serif;cursor:pointer;display:grid;place-items:center;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:opacity .3s,transform .15s}
+.sf-arr:hover{transform:scale(1.06)}
+.sf-arr:disabled{opacity:.25;cursor:default;transform:none}
+.sf-swipe{position:absolute;z-index:8;font-size:11px;font-weight:700;letter-spacing:.24em;opacity:.8;pointer-events:none}
+.sf-tap{cursor:pointer}
+@media (max-width:760px){.sf-arr{width:42px;height:42px;font-size:17px}}
 </style>
 </head>
 <body>
@@ -269,7 +283,7 @@ br.sp{display:none}
 </header>
 
 <!-- 1 hero : スクロールで3回塗る -->
-<section class="hero" id="top">
+<section class="hero" id="top" data-sf-delay="350">
   <div class="stage">
     <div class="coat c0" style="clip-path:none"><div class="giant">祐心ホーム</div></div>
     <div class="coat c1" id="c1"><div class="giant">祐心ホーム</div></div>
@@ -298,7 +312,8 @@ br.sp{display:none}
 <!-- 2 現場 -->
 <section class="works" id="works">
   <div class="stage">
-    <div class="track" id="track">
+    <button class="sf-arr prev" id="wprev" aria-label="前の現場へ">←</button><button class="sf-arr next" id="wnext" aria-label="次の現場へ">→</button>
+    <div class="track sf-row" id="track" tabindex="0" aria-label="現場（横にスワイプ）">
       <article class="panel p1">
         <div class="bign" aria-hidden="true">01</div>
         <figure class="pic"><img src="kitchen.webp" alt="戸建て貸家の工事前の台所（お店のインスタより）" width="669" height="1239" loading="lazy"><small>工事前の写真（お店のインスタより）</small></figure>
@@ -441,6 +456,24 @@ br.sp{display:none}
 <div class="fix"><a class="btn" href="tel:0489400724">電話する <b>048-940-0724</b></a></div>
 
 <script>
+/*scrollfix1220*/
+const SF_RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const SF={t:new Map(),v:new Map(),s:new Map(),
+  io:('IntersectionObserver' in window)?new IntersectionObserver(es=>es.forEach(e=>{SF.v.set(e.target,e.intersectionRatio>.2);if(e.intersectionRatio>=.29&&!SF.t.has(e.target))SF.t.set(e.target,performance.now()+(+e.target.dataset.sfDelay||0))}),{threshold:[0,.1,.2,.3,.5]}):null,
+  /* 画面に3割入ったら0→1を1回だけ再生（動きを減らす設定ならすぐ1） */
+  p(el,dur){if(SF_RM||!SF.io)return 1;if(!SF.s.has(el)){SF.s.set(el,1);SF.io.observe(el)}const t=SF.t.get(el);if(t==null)return 0;return Math.max(0,Math.min(1,(performance.now()-t)/dur))},
+  /* 見えている間だけ自動で切りかわる（タップで選べる） */
+  step(el,n,ms){let s=SF.s.get(el);if(!s||s===1){s={acc:0,last:0};SF.s.set(el,s);if(SF.io)SF.io.observe(el)}const now=performance.now();if(SF.v.get(el)&&!SF_RM)s.acc+=Math.min(100,now-(s.last||now));s.last=now;const f=s.acc/ms;return{i:Math.floor(f)%n,f:SF_RM?1:f-Math.floor(f)}},
+  go(el,i,ms){const s=SF.s.get(el);if(s&&s!==1)s.acc=i*ms+1},
+  /* 横スワイプ列（矢印・番号つき） */
+  row(track,o){o=o||{};const kids=[...track.children],n=kids.length,w=()=>track.clientWidth||1,pl=()=>parseFloat(getComputedStyle(track).scrollPaddingLeft)||0;
+    const cur=()=>{let b=0,bd=1e9;kids.forEach((k,i)=>{const d=Math.abs(k.offsetLeft-pl()-track.scrollLeft);if(d<bd){bd=d;b=i}});if(track.scrollLeft>=track.scrollWidth-w()-2)b=n-1;return b};
+    const go=i=>{i=Math.max(0,Math.min(n-1,i));track.scrollTo({left:kids[i].offsetLeft-pl(),behavior:SF_RM?'auto':'smooth'})};
+    if(o.prev)o.prev.addEventListener('click',()=>go(cur()-1));if(o.next)o.next.addEventListener('click',()=>go(cur()+1));
+    (o.dots||[]).forEach((d,i)=>{d.classList.add('sf-tap');d.setAttribute('role','button');d.tabIndex=0;d.addEventListener('click',()=>go(i));d.addEventListener('keydown',e=>{if(e.key==='Enter')go(i)})});
+    const upd=()=>{const i=cur(),f=track.scrollLeft/w();(o.dots||[]).forEach((d,j)=>d.classList.toggle('on',j===i));if(o.prev)o.prev.disabled=track.scrollLeft<=2;if(o.next)o.next.disabled=i>=n-1||track.scrollLeft>=track.scrollWidth-w()-2;if(o.on)o.on(i,f)};
+    track.addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});addEventListener('resize',upd);upd();return{go,cur}}
+};
 const $=s=>document.querySelector(s), clamp=(v,a,b)=>Math.min(b,Math.max(a,v)), lerp=(a,b,t)=>a+(b-a)*t;
 const ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
 const prog=el=>{const r=el.getBoundingClientRect();return clamp(-r.top/(r.height-innerHeight),0,1)};
@@ -450,10 +483,15 @@ const INK=['#f1e8d6','#17181a','#17181a','#17181a'];
 const panels=4, wl=[...document.querySelectorAll('#wbar span')];
 const voices=[...document.querySelectorAll('#voices span')];
 
+/* 現場：横スワイプ */
+let wpos=0;
+SF.row($('#track'),{prev:$('#wprev'),next:$('#wnext'),dots:wl,on:(wi,f)=>{wpos=f;
+  $('#wfill').style.width=(clamp(f/(panels-1),0,1)*100)+'%';
+  $('#wbar').style.color=wi===0||wi===3?'#141414':'#f1e8d6';}});
 function frame(){
   const mob=innerWidth<760;
   /* hero: 3回塗り */
-  const hp=prog($('.hero'));
+  const hp=SF.p($('.hero'),3800);
   let stage=0, edgeX=-1;
   coatsEl.forEach((c,i)=>{
     const t=ease(clamp(hp*3.3-i*1.05,0,1));
@@ -468,17 +506,10 @@ function frame(){
   $('#floor').style.transform=`translateY(${lerp(6,-2,hp)}vh) rotate(${lerp(-3,1.5,hp)}deg) scale(${lerp(.96,1.03,hp)})`;
 
   /* 現場：横に進む */
-  const wp=prog($('.works'));
-  const raw=clamp((wp-.04)/.92,0,1)*(panels-1), si=Math.min(Math.floor(raw),panels-2), sf=raw-si;
-  const hold=(si+ease(clamp((sf-.3)/.4,0,1)))/(panels-1);
-  $('#track').style.transform=`translateX(${-hold*(panels-1)*100}vw)`;
-  const wi=Math.round(hold*(panels-1)); wl.forEach((s,i)=>s.classList.toggle('on',i===wi));
-  $('#wfill').style.width=(hold*100)+'%';
-  $('#wbar').style.color=wi===0||wi===3?'#141414':'#f1e8d6';
-  const h4=clamp(hold*3-2,0,1); $('#hachi').style.transform=`rotate(${Math.sin(performance.now()/180)*h4*4}deg) scale(${lerp(.7,1,h4)})`;
+  const h4=clamp(wpos-2,0,1); $('#hachi').style.transform=`rotate(${Math.sin(performance.now()/180)*h4*4}deg) scale(${lerp(.7,1,h4)})`;
 
   /* ドットコン：箱が届く */
-  const dp=prog($('.dot')), de=ease(clamp(dp*1.6,0,1));
+  const dp=SF.p($('.dot'),2600), de=ease(clamp(dp*1.6,0,1));
   $('#boxes').style.transform=mob?`translate(-50%,${lerp(110,0,de)}vh)`:`translate(-50%,${lerp(100,0,de)}%)`;
   $('#stamp').classList.toggle('on',dp>.66);
 
@@ -538,6 +569,7 @@ let down=false;
 wall.addEventListener('pointerdown',e=>{down=true;wall.setPointerCapture(e.pointerId);last=null;move(e)});
 wall.addEventListener('pointermove',move);
 wall.addEventListener('pointerup',()=>{down=false;last=null});
+wall.addEventListener('pointercancel',()=>{down=false;last=null});
 wall.addEventListener('pointerleave',()=>{roller.style.opacity=0});
 function move(e){
   const [x,y,cx,cy]=pos(e); roller.style.opacity=1; roller.style.left=cx+'px'; roller.style.top=cy+'px';
