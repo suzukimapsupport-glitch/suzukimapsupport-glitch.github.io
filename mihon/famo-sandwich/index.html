@@ -48,7 +48,7 @@ a{color:inherit;text-decoration:none}
 .tab{position:fixed;right:0;top:50%;z-index:60;transform:translateY(-50%);writing-mode:vertical-rl;background:var(--red);color:#fff;box-shadow:0 0 0 3px var(--cream);font-weight:900;font-size:13px;letter-spacing:.3em;padding:16px 7px}
 
 /* ---------- 1 店の前 → 窓の中へ ---------- */
-.mae{position:relative;height:calc(var(--vh,1vh)*235);background:var(--navy)}
+.mae{position:relative;height:calc(var(--vh,1vh)*100);background:var(--navy)}
 .mae .stage{position:sticky;top:0;height:calc(var(--vh,1vh)*100);overflow:hidden}
 .street{position:absolute;left:0;right:0;bottom:0;height:calc(var(--vh,1vh)*16);background:#0c1530}
 .street:before{content:"";position:absolute;left:0;right:0;top:44%;height:6px;background:repeating-linear-gradient(90deg,rgba(244,236,220,.55) 0 90px,transparent 90px 150px)}
@@ -65,12 +65,15 @@ a{color:inherit;text-decoration:none}
 @keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
 
 /* ---------- 2 まんなかに、ホットサンド ---------- */
-.naka{position:relative;height:calc(var(--vh,1vh)*240);background:var(--amber)}
+.naka{position:relative;height:calc(var(--vh,1vh)*100);background:var(--amber)}
 .naka .stage{position:sticky;top:0;height:calc(var(--vh,1vh)*100);overflow:hidden;background:radial-gradient(circle at 50% 52%,#f3b45a 0%,#e08a2c 50%,#b8611c 100%)}
-.half{position:absolute;top:50%;height:min(calc(var(--vh,1vh)*60),560px);width:auto;max-width:none;filter:drop-shadow(0 40px 40px rgba(60,20,0,.45));will-change:transform}
+.half{position:absolute;top:50%;height:min(calc(var(--vh,1vh)*60),560px);width:auto;max-width:none;filter:drop-shadow(0 40px 40px rgba(60,20,0,.45));will-change:transform;transform:translate(0,-50%);transition:transform 1.7s cubic-bezier(.2,.7,.2,1) .25s}
+.naka.open .half.l{transform:translate(-10.5vw,-50%) rotate(-9deg)}
+.naka.open .half.r{transform:translate(10.5vw,-50%) rotate(9deg)}
 .half.l{right:56%;transform-origin:100% 50%}
 .half.r{left:44%;transform-origin:0 50%}
-.tate{position:absolute;left:44%;top:50%;transform:translate(-50%,-50%);writing-mode:vertical-rl;font-family:var(--jp);font-weight:900;font-size:clamp(40px,calc(var(--vh,1vh)*6.4),64px);line-height:1.25;letter-spacing:.12em;color:var(--rye);white-space:nowrap;opacity:0}
+.tate{position:absolute;left:44%;top:50%;transform:translate(-50%,-50%);writing-mode:vertical-rl;font-family:var(--jp);font-weight:900;font-size:clamp(40px,calc(var(--vh,1vh)*6.4),64px);line-height:1.25;letter-spacing:.12em;color:var(--rye);white-space:nowrap;opacity:0;transition:opacity 1s 1.1s}
+.naka.open .tate{opacity:1}
 .tate em{font-style:normal;color:#fff6e6;background:var(--rye);padding:.1em 0}
 .naka .side{position:absolute;right:clamp(30px,4vw,70px);top:50%;transform:translateY(-50%);max-width:250px;text-align:right;color:var(--rye);z-index:3}
 .naka .side b{display:block;font-family:var(--lat);font-weight:900;font-variation-settings:'wdth' 64;font-size:clamp(64px,7vw,116px);line-height:.85;letter-spacing:-.01em}
@@ -79,10 +82,17 @@ a{color:inherit;text-decoration:none}
 .naka .from b{display:block;font-family:var(--lat);font-weight:900;font-variation-settings:'wdth' 100;font-size:clamp(30px,3.2vw,48px);letter-spacing:-.01em;line-height:1}
 
 /* ---------- 3 日常の4コマ（横に流れる） ---------- */
-.hibi{position:relative;height:calc(var(--vh,1vh)*460)}
-.hibi .stage{position:sticky;top:0;height:calc(var(--vh,1vh)*100);overflow:hidden}
-.track{display:flex;height:100%;width:400vw;will-change:transform}
-.koma{position:relative;width:100vw;height:100%;overflow:hidden;flex:none}
+.hibi{position:relative}
+.hibi .stage{position:relative;height:calc(var(--vh,1vh)*100);overflow:hidden}
+.track{display:flex;height:100%;width:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;outline:none}
+.track::-webkit-scrollbar{display:none}
+.track:focus-visible{box-shadow:inset 0 0 0 4px var(--mustard)}
+.koma{position:relative;width:100%;height:100%;overflow:hidden;flex:none;scroll-snap-align:start;scroll-snap-stop:always}
+.hnav{position:absolute;right:clamp(28px,4vw,70px);bottom:calc(calc(var(--vh,1vh)*5) + 64px);z-index:6;display:flex;gap:10px}
+.hnav button{width:52px;height:52px;border-radius:50%;border:0;background:var(--cream);color:var(--navy);font:900 22px/1 var(--lat);cursor:pointer;box-shadow:0 10px 24px rgba(0,0,0,.3);transition:transform .2s,opacity .3s}
+.hnav button:hover{transform:scale(1.08)}
+.hnav button[disabled]{opacity:.35;cursor:default;transform:none}
+.hnav .sw{position:absolute;right:0;bottom:calc(100% + 10px);white-space:nowrap;font-weight:900;font-size:12px;letter-spacing:.3em;color:#fff;mix-blend-mode:difference}
 .koma .num{position:absolute;right:-1vw;bottom:-6vh;font-family:var(--lat);font-weight:900;font-variation-settings:'wdth' 62;font-size:min(calc(var(--vh,1vh)*78),60vw);line-height:.8;letter-spacing:-.03em;opacity:.16;pointer-events:none}
 .koma .it{position:absolute;left:52%;top:52%;width:min(46vw,640px);transform:translate(-50%,-50%);filter:drop-shadow(0 40px 40px rgba(0,0,0,.4));will-change:transform}
 .koma .txt{position:absolute;left:clamp(16px,4vw,70px);top:calc(var(--vh,1vh)*16);max-width:420px;z-index:2}
@@ -102,10 +112,9 @@ a{color:inherit;text-decoration:none}
 .count span{font-size:20px;opacity:.7;margin-left:6px}
 .bar{position:absolute;left:0;bottom:0;height:8px;width:0;background:var(--cream);z-index:5;mix-blend-mode:difference}
 
-/* ---------- 4 祖師谷から九品仏へ ---------- */
-.idou{position:relative;height:calc(var(--vh,1vh)*420);background:var(--deep)}
-.idou .stage{position:sticky;top:0;height:calc(var(--vh,1vh)*100);overflow:hidden}
-.place{position:absolute;left:clamp(16px,4vw,70px);top:calc(var(--vh,1vh)*12);font-family:var(--jp);font-weight:900;font-size:clamp(90px,15vw,250px);line-height:1;letter-spacing:-.02em;color:var(--cream);white-space:nowrap}
+/* ---------- 4 祖師谷から九品仏へ（上から順に読む年表・見えたら1回だけ動く） ---------- */
+.idou{position:relative;background:var(--deep);padding:120px clamp(16px,4vw,70px) 130px;overflow:hidden}
+.place{position:relative;font-family:var(--jp);font-weight:900;font-size:clamp(90px,15vw,250px);line-height:1;letter-spacing:-.02em;color:var(--cream);white-space:nowrap;display:inline-block}
 .place .old,.place .new{display:block;transition:transform .7s cubic-bezier(.2,.7,.2,1),opacity .5s,color .5s}
 .place .new{position:absolute;left:0;top:0;color:var(--mustard);transform:translateY(60%);opacity:0}
 .idou.go .place .old{transform:translateY(-60%);opacity:0}
@@ -113,24 +122,22 @@ a{color:inherit;text-decoration:none}
 .place .strike{position:absolute;left:-2%;top:52%;height:.09em;width:0;background:var(--red);transition:width .6s}
 .idou.cut .place .strike{width:104%}
 .idou.go .place .strike{opacity:0}
-.papers{position:absolute;right:clamp(40px,7vw,130px);top:50%;width:min(30vw,420px);aspect-ratio:3/4;transform:translateY(-46%)}
-.paper{position:absolute;inset:0;opacity:0;transform:translateY(40px) rotate(0deg) scale(.96);transition:transform .7s cubic-bezier(.2,.7,.2,1),opacity .5s;box-shadow:0 30px 50px rgba(0,0,0,.5)}
+.tl{list-style:none;margin-top:clamp(50px,7vw,100px);display:grid;gap:clamp(70px,9vw,140px);max-width:1180px}
+.ev{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,400px);gap:6vw;align-items:center}
+.ev:nth-child(even){grid-template-columns:minmax(240px,400px) minmax(0,1fr)}
+.ev:nth-child(even) .paper{order:-1}
+.paper{position:relative;aspect-ratio:3/4;box-shadow:0 30px 50px rgba(0,0,0,.5);opacity:0;transform:translateY(70px) rotate(0deg) scale(.94);transition:transform 1s cubic-bezier(.2,.7,.2,1),opacity .7s}
 .paper img{width:100%;height:100%;object-fit:cover}
-.paper.on{opacity:1}
-.paper:nth-child(1).on{transform:rotate(-5deg)}
-.paper:nth-child(2).on{transform:rotate(3deg) translate(-4%,2%)}
-.paper:nth-child(3).on{transform:rotate(-2deg) translate(3%,-1%)}
-.paper:nth-child(4).on{transform:rotate(4deg) translate(-2%,1%)}
-.story{position:absolute;left:clamp(16px,4vw,70px);bottom:calc(var(--vh,1vh)*9);max-width:min(560px,48vw)}
-.story .d{font-family:var(--lat);font-weight:900;font-variation-settings:'wdth' 70;font-size:clamp(64px,7.4vw,120px);line-height:.9;color:var(--mustard)}
-.story h2{font-family:var(--jp);font-weight:900;font-size:clamp(26px,2.6vw,40px);line-height:1.3;margin:10px 0 10px}
-.story p{font-size:15px;font-weight:700;opacity:.9}
-.voice{position:absolute;right:calc(min(30vw,420px) + clamp(70px,10vw,190px));top:calc(var(--vh,1vh)*46);font-weight:900;font-size:clamp(16px,1.5vw,22px);line-height:2;text-align:right;opacity:0;transition:opacity .5s;color:#ffd9a6}
-.voice.on{opacity:1}
+.ev.in .paper{opacity:1;transform:rotate(var(--r,-4deg))}
+.ev .txt{opacity:0;transform:translateY(34px);transition:transform .9s cubic-bezier(.2,.7,.2,1) .15s,opacity .7s .15s}
+.ev.in .txt{opacity:1;transform:none}
+.ev .no{font-family:var(--lat);font-weight:900;font-size:15px;letter-spacing:.2em;opacity:.7}
+.ev .d{font-family:var(--lat);font-weight:900;font-variation-settings:'wdth' 70;font-size:clamp(64px,7.4vw,120px);line-height:.9;color:var(--mustard);margin-top:6px}
+.ev h2{font-family:var(--jp);font-weight:900;font-size:clamp(26px,2.6vw,40px);line-height:1.3;margin:10px 0 10px}
+.ev p{font-size:15px;font-weight:700;opacity:.9;max-width:30em}
+.voice{margin-top:26px;font-weight:900;font-size:clamp(16px,1.5vw,22px);line-height:2;color:#ffd9a6;border-left:4px solid var(--red);padding-left:18px}
 .voice small{display:block;font-size:11px;font-weight:700;opacity:.7;letter-spacing:.1em}
-.byeby{position:absolute;right:clamp(40px,7vw,130px);bottom:calc(var(--vh,1vh)*6);font-family:var(--script);font-size:clamp(34px,3.6vw,58px);color:#ff8a6e;opacity:0;transform:rotate(-6deg);transition:opacity .6s}
-.byeby.on{opacity:1}
-.idou .pn{position:absolute;right:clamp(40px,7vw,130px);top:calc(var(--vh,1vh)*9);font-family:var(--lat);font-weight:900;font-size:16px;letter-spacing:.2em;opacity:.7}
+.byeby{margin-top:22px;font-family:var(--script);font-size:clamp(34px,3.6vw,58px);color:#ff8a6e;transform:rotate(-6deg);transform-origin:0 50%;line-height:1.2}
 
 /* ---------- 5 遊び：断面をのぞく ---------- */
 .nozoku{position:relative;background:var(--rye);padding:120px clamp(16px,4vw,70px) 110px;display:grid;grid-template-columns:1fr minmax(320px,560px);gap:5vw;align-items:center;overflow:hidden}
@@ -138,7 +145,7 @@ a{color:inherit;text-decoration:none}
 .nozoku h2 em{font-style:normal;color:var(--mustard)}
 .nozoku .lead{font-weight:700;font-size:16px;margin-top:22px;max-width:26em}
 .nozoku .tip{margin-top:30px;font-family:var(--lat);font-weight:900;font-variation-settings:'wdth' 70;font-size:clamp(70px,9vw,150px);line-height:.85;color:#3d281c;letter-spacing:-.01em}
-.scope{position:relative;aspect-ratio:1080/1152;width:100%;touch-action:none;cursor:none;user-select:none;-webkit-user-select:none;overflow:hidden;box-shadow:0 40px 70px rgba(0,0,0,.55)}
+.scope{position:relative;aspect-ratio:1080/1152;width:100%;touch-action:pan-y;cursor:none;user-select:none;-webkit-user-select:none;overflow:hidden;box-shadow:0 40px 70px rgba(0,0,0,.55)}
 .scope .base{position:absolute;inset:0;background:url(open.webp) center/cover;filter:brightness(.32) saturate(.6) blur(2px);transform:scale(1.03)}
 .lens{position:absolute;left:0;top:0;width:clamp(150px,17vw,240px);aspect-ratio:1;border-radius:50%;background-image:url(open.webp);background-repeat:no-repeat;box-shadow:0 0 0 6px var(--mustard),0 20px 50px rgba(0,0,0,.6);transform:translate(-50%,-50%);pointer-events:none;will-change:left,top,background-position}
 .scope .hint{position:absolute;left:0;right:0;bottom:14px;text-align:center;font-weight:900;font-size:13px;letter-spacing:.24em;color:var(--cream);opacity:.85;pointer-events:none}
@@ -183,6 +190,8 @@ br.sp{display:none}
   .street{height:calc(var(--vh,1vh)*15)}
   .half{height:auto;width:38vw;top:44%}
   .half.l{right:50%}.half.r{left:50%}.tate{left:50%}
+  .naka.open .half.l{transform:translate(-11vw,-50%) rotate(-9deg)}
+  .naka.open .half.r{transform:translate(11vw,-50%) rotate(9deg)}
   .tate{font-size:7.6vw}
   .naka .side{top:auto;transform:none;bottom:calc(var(--vh,1vh)*5);left:16px;right:30px;max-width:none;text-align:left}
   .naka .side b{font-size:15vw}
@@ -197,15 +206,18 @@ br.sp{display:none}
   .koma .q{display:none}
   .koma .num{font-size:110vw;bottom:-4vh}
   .count{font-size:34px;bottom:calc(var(--vh,1vh)*3)}
-  .place{top:80px;font-size:25vw}
-  .papers{right:auto;left:50%;top:44%;width:54vw;transform:translate(-50%,-50%)}
-  .story{bottom:calc(var(--vh,1vh)*4);left:16px;right:30px;max-width:none}
-  .story .d{font-size:13vw}
-  .story h2{font-size:22px;margin:4px 0}
-  .story p{font-size:13px}
-  .voice{right:auto;left:16px;top:auto;bottom:calc(calc(var(--vh,1vh)*4) + 190px);text-align:left;font-size:14px;line-height:1.7;display:none}
-  .byeby{right:auto;left:16px;top:auto;bottom:calc(calc(var(--vh,1vh)*4) + 150px);font-size:30px}
-  .idou .pn{display:none}
+  .idou{padding:96px 16px 90px}
+  .place{font-size:25vw}
+  .tl{gap:64px}
+  .ev,.ev:nth-child(even){grid-template-columns:1fr;gap:26px}
+  .ev .paper,.ev:nth-child(even) .paper{order:-1;width:64vw;justify-self:center}
+  .ev .d{font-size:15vw}
+  .ev h2{font-size:22px;margin:4px 0}
+  .ev p{font-size:13px}
+  .voice{font-size:14px;line-height:1.8}
+  .byeby{font-size:30px}
+  .hnav{bottom:calc(calc(var(--vh,1vh)*3) + 50px)}
+  .hnav button{width:44px;height:44px;font-size:19px}
   .nozoku{grid-template-columns:1fr;padding:96px 16px 80px;gap:30px}
   .nozoku .tip{display:none}
   .lens{width:42vw}
@@ -260,7 +272,7 @@ br.sp{display:none}
 <!-- 3 日常の4コマ -->
 <section class="hibi" id="hibi">
   <div class="stage">
-    <div class="track" id="track">
+    <div class="track" id="track" tabindex="0" role="region" aria-label="日常の4コマ（横にスワイプ）">
       <div class="koma k1">
         <div class="num">01</div>
         <div class="txt"><div class="k">LUNCH</div><h2>お昼に</h2><p>お昼ごはんの<br>サンドイッチ</p></div>
@@ -290,6 +302,7 @@ br.sp{display:none}
         <div class="note">写真：お店のインスタより</div>
       </div>
     </div>
+    <div class="hnav"><span class="sw">SWIPE</span><button type="button" id="hprev" aria-label="前のコマ" disabled>←</button><button type="button" id="hnext" aria-label="次のコマ">→</button></div>
     <div class="count" id="count">01<span>/ 04</span></div>
     <div class="bar" id="hbar"></div>
   </div>
@@ -297,23 +310,19 @@ br.sp{display:none}
 
 <!-- 4 祖師谷から九品仏へ -->
 <section class="idou" id="idou">
-  <div class="stage">
-    <div class="place"><span class="old">祖師谷</span><span class="new">九品仏</span><i class="strike"></i></div>
-    <div class="pn" id="pn">01 / 04</div>
-    <div class="papers">
-      <figure class="paper on"><img src="sign.webp" alt="FAMO SANDWICH の吊り看板（お店のインスタより）" loading="lazy"></figure>
-      <figure class="paper"><img src="lastday.webp" alt="2026年9月の営業カレンダー。23日に LAST DAY（お店のインスタより）" loading="lazy"></figure>
-      <figure class="paper"><img src="soon.webp" alt="See You Soon! FAMO SANDWICH TOKYO のポスター（お店のインスタより）" loading="lazy"></figure>
-      <figure class="paper"><img src="grand.webp" alt="Grand Opening! 12.16 WED のポスター（お店のインスタより）" loading="lazy"></figure>
-    </div>
-    <div class="voice" id="voice">「最後に来れてよかった！」<br>「お疲れさまでした！」<br>「応援してます！」<small>祖師谷の最後の日にもらった言葉（お店のインスタより）</small></div>
-    <div class="byeby" id="byeby">But this is not goodbye.</div>
-    <div class="story">
-      <div class="d" id="sd">SOSHIGAYA</div>
-      <h2 id="sh">はじまりは祖師谷</h2>
-      <p id="sp">同じ世田谷の祖師谷で、ホットサンドイッチのお店をしていました</p>
-    </div>
-  </div>
+  <div class="place"><span class="old">祖師谷</span><span class="new">九品仏</span><i class="strike"></i></div>
+  <ol class="tl">
+    <li class="ev"><div class="txt"><div class="no">01 / 04</div><div class="d">SOSHIGAYA</div><h2>はじまりは祖師谷</h2><p>同じ世田谷の祖師谷で、ホットサンドイッチのお店をしていました</p></div>
+      <figure class="paper" style="--r:-5deg"><img src="sign.webp" alt="FAMO SANDWICH の吊り看板（お店のインスタより）" loading="lazy"></figure></li>
+    <li class="ev"><div class="txt"><div class="no">02 / 04</div><div class="d">9.23</div><h2>祖師谷、最後の日</h2><p>2026年9月23日で、祖師谷での営業はおしまい。たくさんの言葉をもらった日</p>
+      <div class="voice">「最後に来れてよかった！」<br>「お疲れさまでした！」<br>「応援してます！」<small>祖師谷の最後の日にもらった言葉（お店のインスタより）</small></div></div>
+      <figure class="paper" style="--r:3deg"><img src="lastday.webp" alt="2026年9月の営業カレンダー。23日に LAST DAY（お店のインスタより）" loading="lazy"></figure></li>
+    <li class="ev"><div class="txt"><div class="no">03 / 04</div><div class="d">11.14</div><h2>See you soon</h2><p>祖師谷を閉めてから、まもなく2か月。同じ世田谷の九品仏で、新しくお店を始めるお知らせ</p>
+      <div class="byeby">But this is not goodbye.</div></div>
+      <figure class="paper" style="--r:-2deg"><img src="soon.webp" alt="See You Soon! FAMO SANDWICH TOKYO のポスター（お店のインスタより）" loading="lazy"></figure></li>
+    <li class="ev"><div class="txt"><div class="no">04 / 04</div><div class="d">12.16</div><h2>九品仏でグランドオープン</h2><p>FAMO SANDWICH TOKYO として、ホットサンドイッチを中心に、焼き菓子やコーヒーも</p></div>
+      <figure class="paper" style="--r:4deg"><img src="grand.webp" alt="Grand Opening! 12.16 WED のポスター（お店のインスタより）" loading="lazy"></figure></li>
+  </ol>
 </section>
 
 <!-- 5 遊び：断面をのぞく -->
@@ -363,53 +372,34 @@ br.sp{display:none}
 <script>
 const $=s=>document.querySelector(s), clamp=(v,a,b)=>Math.min(b,Math.max(a,v)), lerp=(a,b,t)=>a+(b-a)*t;
 const ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
-const prog=el=>{const r=el.getBoundingClientRect();return clamp(-r.top/(r.height-innerHeight),0,1)};
 
-const STORY=[
-  {d:'SOSHIGAYA',h:'はじまりは祖師谷',p:'同じ世田谷の祖師谷で、ホットサンドイッチのお店をしていました'},
-  {d:'9.23',h:'祖師谷、最後の日',p:'2026年9月23日で、祖師谷での営業はおしまい。たくさんの言葉をもらった日'},
-  {d:'11.14',h:'See you soon',p:'祖師谷を閉めてから、まもなく2か月。同じ世田谷の九品仏で、新しくお店を始めるお知らせ'},
-  {d:'12.16',h:'九品仏でグランドオープン',p:'FAMO SANDWICH TOKYO として、ホットサンドイッチを中心に、焼き菓子やコーヒーも'}
-];
-const papers=[...document.querySelectorAll('.paper')], idou=$('#idou');
-let sCur=0;
-function setStory(i){
-  if(i===sCur)return; sCur=i;
-  papers.forEach((p,j)=>p.classList.toggle('on',j<=i));
-  const s=STORY[i]; $('#sd').textContent=s.d; $('#sh').textContent=s.h; $('#sp').textContent=s.p; $('#pn').textContent='0'+(i+1)+' / 04';
-  idou.classList.toggle('cut',i>=1); idou.classList.toggle('go',i>=3);
-  $('#voice').classList.toggle('on',i===1); $('#byeby').classList.toggle('on',i===2);
-}
+/* 見えたら1回だけ動かす（動きを減らす設定なら最初から最後の形） */
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches, idou=$('#idou');
+function once(el,fn,th){ if(RM||!('IntersectionObserver' in window)){fn();return}
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){fn();io.disconnect()}}),{threshold:th||.35}); io.observe(el); }
+once($('#naka'),()=>$('#naka').classList.add('open'),.45);
+once($('.place'),()=>{idou.classList.add('cut');setTimeout(()=>idou.classList.add('go'),RM?0:1100)},.6);
+document.querySelectorAll('.ev').forEach(ev=>once(ev,()=>ev.classList.add('in'),.25));
 
-const track=$('#track'), count=$('#count'), hbar=$('#hbar'), items=[...document.querySelectorAll('.koma .it')];
+/* 日常の4コマ：横スワイプ（ページは縦にふつうに動く） */
+const track=$('#track'), count=$('#count'), hbar=$('#hbar'), items=[...document.querySelectorAll('.koma .it')], hprev=$('#hprev'), hnext=$('#hnext');
+const step=d=>track.scrollBy({left:d*track.clientWidth,behavior:RM?'auto':'smooth'});
+hprev.addEventListener('click',()=>step(-1)); hnext.addEventListener('click',()=>step(1));
 function frame(){
   const mob=innerWidth<760;
-  /* 1 店の前 → 窓へ寄る */
-  const p1=prog($('.mae')), e1=ease(clamp(p1*1.1,0,1));
-  const sc=lerp(1,mob?3.6:4,Math.pow(e1,1.5));
+  /* 1 店の前：ページが動くのに合わせて窓へ寄る */
+  const r1=$('.mae').getBoundingClientRect(), p1=clamp(-r1.top/innerHeight,0,1), e1=ease(p1);
+  const sc=lerp(1,mob?1.9:2.1,e1);
   $('#front').style.transform=(mob?'translateX(-50%) ':'')+`scale(${sc})`;
-  $('#slogan').style.opacity=1-clamp(p1*2.6,0,1);
-  $('#slogan').style.transform=mob?`translateY(${-p1*30}vh)`:`translate(${-p1*40}vw,-54%)`;
-  $('#glow').style.opacity=clamp((p1-.42)/.36,0,1);
-  $('#scrollme').style.opacity=.8-clamp(p1*5,0,.8);
-  /* 2 サンドイッチが割れる */
-  const p2=prog($('.naka')), e2=ease(clamp(p2*1.25,0,1));
-  const gap=mob?lerp(0,11,e2):lerp(0,10.5,e2);
-  $('#hl').style.transform=`translate(${-gap}vw,-50%) rotate(${lerp(0,-9,e2)}deg)`;
-  $('#hr').style.transform=`translate(${gap}vw,-50%) rotate(${lerp(0,9,e2)}deg)`;
-  $('#tate').style.opacity=clamp((e2-.25)/.4,0,1);
-  /* 3 横に流れる4コマ */
-  const p3=prog($('.hibi')), x=ease(clamp(p3,0,1));
-  // 各コマで少し止まるように
-  const seg=p3*3, base=Math.floor(seg), f=seg-base, st=base+ease(clamp((f-.25)/.5,0,1));
-  const pos=clamp(st,0,3);
-  track.style.transform=`translateX(${-pos*100}vw)`;
+  $('#slogan').style.transform=mob?`translateY(${p1*18}vh)`:`translate(${-p1*14}vw,-54%)`;
+  $('#glow').style.opacity=clamp((p1-.35)/.55,0,1);
+  /* 3 4コマ */
+  const pos=clamp(track.scrollLeft/Math.max(1,track.clientWidth),0,3);
   const idx=Math.round(pos); count.firstChild.nodeValue='0'+(idx+1);
-  hbar.style.width=(p3*100)+'%';
+  hbar.style.width=((pos/3)*100)+'%';
+  hprev.disabled=pos<.05; hnext.disabled=pos>2.95;
   items.forEach((it,j)=>{const d=j-pos; const k4=j===3;
     it.style.transform=`translate(calc(-50% + ${d*-18}vw),-50%) rotate(${(k4?4:0)+d*-14}deg) scale(${1-Math.min(Math.abs(d),1)*.12})`;});
-  /* 4 祖師谷 → 九品仏 */
-  const p4=prog(idou); setStory(clamp(Math.floor(p4*4),0,3));
   requestAnimationFrame(frame);
 }
 requestAnimationFrame(frame);
