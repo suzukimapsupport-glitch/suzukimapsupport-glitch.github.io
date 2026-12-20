@@ -2,7 +2,34 @@
 <html lang="ja">
 <head>
 <script>/*fixvh*/(function(){var d=document.documentElement,w=-1;function m(){var p=document.createElement('div');p.style.cssText='position:absolute;top:0;left:0;width:1px;visibility:hidden;pointer-events:none;height:100lvh';d.appendChild(p);var h=p.offsetHeight;d.removeChild(p);if(!h||h<innerHeight)h=innerHeight;return h}function s(){if(innerWidth!==w){w=innerWidth;d.style.setProperty('--vh',m()/100+'px')}}s();addEventListener('resize',s);addEventListener('orientationchange',function(){w=-1;setTimeout(s,200)})})();</script>
-<style>/*fixvh*/html{overflow-anchor:none}</style>
+<style>/*fixvh*/html{overflow-anchor:none}/*scrollfix1220*/
+/* 止まるスクロールをやめた（12/20）：場面はふつうにスクロールして、画面に入ったときに1回だけ動く */
+html:not(.rm) .num .pw{height:auto!important}
+html:not(.rm) .num .stage{position:relative;height:auto;overflow:visible}
+html:not(.rm) .n-items{position:relative}
+html:not(.rm) .n-item{position:relative;min-height:calc(var(--vh,1vh)*100);overflow:hidden}
+.num .n-idx{display:none}
+html:not(.rm) .scrub .pw{height:auto!important}
+html:not(.rm) .scrub .stage{position:relative;height:auto;overflow:visible}
+.scrub .s-frame{display:none}
+html:not(.rm) .scrub .s-text{position:relative;left:auto;right:auto;top:auto;bottom:auto;width:auto;display:block;padding:0}
+html:not(.rm) .scrub .s-h{padding:clamp(90px,11vw,150px) clamp(20px,5vw,80px) 22px}
+html:not(.rm) .scrub .s-rail{margin:0 clamp(20px,5vw,80px) clamp(40px,6vw,70px);max-width:560px}
+.s-fill{transition:width 2.4s cubic-bezier(.2,.8,.2,1)}
+html:not(.rm) .scrub .s-steps{min-height:0}
+html:not(.rm) .scrub .s-step{position:relative;inset:auto;min-height:calc(var(--vh,1vh)*100);opacity:1;transform:none;display:flex;flex-direction:column;justify-content:center;padding:60px clamp(20px,5vw,80px);overflow:hidden;background:var(--s-bg,var(--bg))}
+html:not(.rm) .scrub .s-step>:not(.s-win){position:relative;z-index:2;max-width:min(40vw,520px);opacity:0;transform:translateY(24px);transition:opacity .7s .25s,transform .8s .25s cubic-bezier(.2,.8,.2,1)}
+html:not(.rm) .scrub .s-step.on>:not(.s-win){opacity:1;transform:none}
+html:not(.rm) .scrub .s-step .s-still{display:none}
+.s-win{position:absolute;top:0;bottom:0;right:0;width:min(50vw,calc(var(--vh,1vh)*80));overflow:hidden;background:#000;z-index:1}
+.s-win canvas{width:100%;height:100%}
+.scrub .s-text .s-note{position:relative;left:auto;right:auto;bottom:auto;display:block;padding:14px clamp(20px,5vw,80px) 30px}
+@media (max-width:760px){
+  .s-win{left:0;width:auto}
+  html:not(.rm) .scrub .s-step{justify-content:flex-end;padding:90px 20px 44px}
+  html:not(.rm) .scrub .s-step>:not(.s-win){max-width:none}
+}
+</style>
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -380,7 +407,7 @@ html.rm .m-area{opacity:1;transform:none}
 </header>
 <main>
 <section class="hero hv-split" id="top" data-mod="hero" style="--h-bg:radial-gradient(80% 70% at 58% 48%,#5a1a12 0,#2e0d09 45%,#140706 100%);--h-word:#f3d9a4;--mh:calc(var(--vh,1vh)*76);--mw:26vw;--mh-m:calc(var(--vh,1vh)*32);--mw-m:36vw;--mx:56%;--my:56%;--my-m:40%;--wy:calc(var(--vh,1vh)*30);--wy-m:calc(var(--vh,1vh)*22);--h-mute:#f3e6d0">
-  <div class="pw" style="height:calc(var(--vh,1vh)*170)"><div class="stage">
+  <div class="pw" style="height:calc(var(--vh,1vh)*140)"><div class="stage">
     <div class="h-bg"></div><div class="h-grain"></div>
     <div class="h-wordwrap"><p class="h-word jp fit" data-fit="0.36" data-fit-m="0.5" aria-hidden="true">中華</p><p class="h-word jp fit" data-fit="0.36" data-fit-m="0.5" aria-hidden="true">えくぼ</p></div>
     <figure class="h-main" data-tilt="-4"><img src="drink.webp" alt="ミントとライムのドリンク（お店のインスタより）" fetchpriority="high"></figure>
@@ -395,13 +422,13 @@ html.rm .m-area{opacity:1;transform:none}
   </div></div>
 </section>
 <section class="voice" id="voice" data-mod="voice">
-  <div class="pw" style="height:calc(var(--vh,1vh)*170)"><div class="stage">
+  <div class="pw" style="height:calc(var(--vh,1vh)*100)"><div class="stage">
     <div class="v-img" style="--pos:50% 60%"><img src="counter.webp" alt="木のカウンターと、奥のキッチン（お店のインスタより）"></div>
     <blockquote class="v-q"><p class="jp">「小皿中華とお酒が楽しめるビストロです。」</p><cite>お店の看板より（インスタ 11/29）</cite></blockquote>
   </div></div>
 </section>
 <section class="num nv-right" id="menu" data-mod="num">
-  <div class="pw" style="height:calc(var(--vh,1vh)*300)"><div class="stage">
+  <div class="pw" style="height:auto"><div class="stage">
     <div class="n-items"><article class="n-item on" style="--nb:#9e2a1c;--nw:#ffd9a0;--rot:-4deg;--cx:70%;--iw:min(34vw,460px);--iw-m:80vw;--ar:253/162">
       <div class="n-bg"></div>
       <p class="n-word lat fit" data-fit="0.94" aria-hidden="true">CHUKA</p>
@@ -426,7 +453,7 @@ html.rm .m-area{opacity:1;transform:none}
   </div></div>
 </section>
 <section class="scrub sv-frame" id="make" data-mod="scrub" data-frames="[&quot;f000.webp&quot;, &quot;f001.webp&quot;, &quot;f002.webp&quot;, &quot;f003.webp&quot;, &quot;f004.webp&quot;, &quot;f005.webp&quot;, &quot;f006.webp&quot;, &quot;f007.webp&quot;, &quot;f008.webp&quot;, &quot;f009.webp&quot;, &quot;f010.webp&quot;, &quot;f011.webp&quot;, &quot;f012.webp&quot;, &quot;f013.webp&quot;, &quot;f014.webp&quot;, &quot;f015.webp&quot;, &quot;f016.webp&quot;, &quot;f017.webp&quot;, &quot;f018.webp&quot;, &quot;f019.webp&quot;, &quot;f020.webp&quot;, &quot;f021.webp&quot;, &quot;f022.webp&quot;, &quot;f023.webp&quot;, &quot;f024.webp&quot;, &quot;f025.webp&quot;, &quot;f026.webp&quot;, &quot;f027.webp&quot;, &quot;f028.webp&quot;, &quot;f029.webp&quot;, &quot;f030.webp&quot;, &quot;f031.webp&quot;, &quot;f032.webp&quot;, &quot;f033.webp&quot;, &quot;f034.webp&quot;, &quot;f035.webp&quot;, &quot;f036.webp&quot;, &quot;f037.webp&quot;, &quot;f038.webp&quot;, &quot;f039.webp&quot;]" data-bgs="[&quot;#140706&quot;, &quot;#1e0f08&quot;, &quot;#160c0a&quot;, &quot;#0e0a14&quot;]">
-  <div class="pw" style="height:calc(var(--vh,1vh)*400)"><div class="stage">
+  <div class="pw" style="height:auto"><div class="stage">
     <div class="s-frame"><canvas aria-hidden="true"></canvas><div class="s-shade"></div></div>
     <div class="s-text">
       <h2 class="s-h jp">オープン<br>までの日々</h2>
@@ -555,63 +582,64 @@ KM.mods.hero = sec => {
     w.forEach((x, i) => x.style.transform = `translate3d(${(i ? 1 : -1) * e * (sec.classList.contains('hv-split') && innerWidth > 760 ? 6 : 0)}vw,${-e * 9}vh,0)`);
     if (m) m.style.transform = `translate(-50%,-50%) translate3d(0,${-e * 5}vh,0) rotate(${tilt * (1 - e * 1.6)}deg) scale(${1 + e * .14})`;
     fl.forEach(f => { const d = +f.dataset.d || 20; f.style.transform = `translate3d(0,${-e * d}vh,0) rotate(${(+f.dataset.r || 0) + e * 25}deg)`; });
-    if (cp) cp.style.opacity = 1 - KM.clamp(p * 2.2);
   });
 };
 /* voice：スクロールで写真の窓が広がる → 言葉が出る */
 KM.mods.voice = sec => {
+  /* 12/20：止めるのをやめた。画面に入ってくる間に写真の窓が広がり、言葉が出る（出たら消えない） */
   const pw = KM.$('.pw', sec), v = KM.$('.v-img', sec), q = KM.$('.v-q', sec);
   if (KM.rm) return;
   KM.on(pw, p => {
-    const e = KM.ease(KM.clamp(p / .6));
+    const e = KM.ease(KM.clamp((p - .08) / .42));
     v.style.setProperty('--c', (1 - e) * 22 + '%'); v.style.setProperty('--c2', (1 - e) * 30 + '%'); v.style.setProperty('--c2m', (1 - e) * 12 + '%'); v.style.setProperty('--z', 1.15 - e * .15);
-    q.classList.toggle('on', p > .45);
-  });
+    if (p > .44) q.classList.add('on');
+  }, true);
 };
 /* num：スクロールの進みで 01→02→03 と入れかえる。右下の番号を押すとそこへ飛ぶ */
 KM.mods.num = sec => {
-  const pw = KM.$('.pw', sec), it = KM.$$('.n-item', sec), bt = KM.$$('.n-idx button', sec), h = KM.$('.n-h', sec);
+  /* 12/20：止めて入れかえるのをやめた。1つずつ縦にならび、画面に入ったときに背景が丸く広がって出てくる（1回だけ） */
+  const it = KM.$$('.n-item', sec), h = KM.$('.n-h', sec);
+  if (h && it[0]) h.style.color = getComputedStyle(it[0]).getPropertyValue('--nw');
   if (KM.rm) return;
-  let cur = -1;
-  const set = a => {
-    if (a === cur) return; cur = a;
-    it.forEach((x, i) => { x.classList.toggle('on', i === a); x.classList.toggle('past', i < a); });
-    bt.forEach((x, i) => x.classList.toggle('on', i === a));
-    if (h) h.style.color = getComputedStyle(it[a]).getPropertyValue('--nw');
-  };
-  set(0);
-  KM.on(pw, p => set(Math.min(it.length - 1, Math.floor(p * it.length * .999))));
-  bt.forEach((b, i) => b.onclick = () => { const r = pw.getBoundingClientRect(); scrollTo({ top: scrollY + r.top + (r.height - innerHeight) * (i + .5) / it.length }); });
+  it.forEach(x => x.classList.remove('on', 'past'));
+  const o = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); o.unobserve(e.target); } }), { threshold: .3 });
+  it.forEach(x => o.observe(x));
 };
 /* scrub：コマ（s-000.webp…）をキャンバスに、スクロールの進みに合わせて描く */
 KM.mods.scrub = sec => {
-  const pw = KM.$('.pw', sec), cv = KM.$('canvas', sec), steps = KM.$$('.s-step', sec), rail = KM.$$('.s-rail li', sec), fill = KM.$('.s-fill', sec), stage = KM.$('.stage', sec);
+  /* 12/20：止めてコマを進めるのをやめた。手順ごとに1画面ずつ縦にならび、画面に入ったときにその手順の映像（コマ）が1回流れる */
+  const steps = KM.$$('.s-step', sec), rail = KM.$$('.s-rail li', sec), fill = KM.$('.s-fill', sec), text = KM.$('.s-text', sec), note = KM.$('.s-note', sec);
   const src = JSON.parse(sec.dataset.frames || '[]'), bgs = JSON.parse(sec.dataset.bgs || '[]');
-  if (KM.rm || !cv || !src.length) return;
-  const ctx = cv.getContext('2d'), imgs = [];
-  // スマホは1コマおきに読む（軽くする）
-  const skip = innerWidth < 760 && src.length > 40 ? 2 : 1;
-  let last = -1;
-  const waits = src.map((s, i) => new Promise(r => { if (i % skip) return r(); const im = new Image(); im.decoding = 'async'; im.onload = im.onerror = () => { r(); if (Math.abs(i - last) < 3) draw(last, true); }; im.src = s; imgs[i] = im; }));
-  (KM.waits = KM.waits || []).push(Promise.all(waits));
-  const size = () => { const r = cv.getBoundingClientRect(), d = Math.min(2, devicePixelRatio || 1); cv.width = r.width * d; cv.height = r.height * d; last = -1; KM.update(); };
-  addEventListener('resize', size); size();
-  function draw(i, force) {
-    if (i === last && !force) return;
-    let k = i; while (k > 0 && !(imgs[k] && imgs[k].complete && imgs[k].naturalWidth)) k--;
-    const im = imgs[k]; if (!im || !im.naturalWidth) return;
-    last = i;
-    const W = cv.width, H = cv.height, s = Math.max(W / im.naturalWidth, H / im.naturalHeight), w = im.naturalWidth * s, h = im.naturalHeight * s;
-    ctx.drawImage(im, (W - w) / 2, (H - h) / 2, w, h);
-  }
-  KM.on(pw, p => {
-    draw(Math.round(p * (src.length - 1)));
-    const n = steps.length, a = Math.min(n - 1, Math.floor(p * n * .999));
-    steps.forEach((s, i) => s.classList.toggle('on', i === a));
-    rail.forEach((s, i) => s.classList.toggle('on', i === a));
-    if (fill) fill.style.width = p * 100 + '%';
-    if (bgs[a]) stage.style.setProperty('--s-bg', bgs[a]);
+  steps.forEach((s, i) => { if (bgs[i]) s.style.setProperty('--s-bg', bgs[i]); });
+  if (note && text) text.appendChild(note);
+  const railOn = () => { rail.forEach(r => r.classList.add('on')); if (fill) fill.style.width = '100%'; };
+  if (KM.rm || !src.length) { steps.forEach(s => s.classList.add('on')); railOn(); return; }
+  const imgs = [], skip = innerWidth < 760 && src.length > 40 ? 2 : 1, n = steps.length, N = src.length;
+  const wins = steps.map((s, i) => {
+    const w = document.createElement('div'); w.className = 's-win'; w.innerHTML = '<canvas aria-hidden="true"></canvas><div class="s-shade"></div>'; s.prepend(w);
+    const cv = w.firstChild, a = Math.round(i * (N - 1) / n);
+    return { s, cv, ctx: cv.getContext('2d'), a, b: Math.round((i + 1) * (N - 1) / n), f: a, last: -1 };
   });
+  const draw = (W, force) => {
+    let k = W.f; while (k > 0 && !(imgs[k] && imgs[k].complete && imgs[k].naturalWidth)) k--;
+    const im = imgs[k]; if (!im || !im.naturalWidth || (k === W.last && !force)) return; W.last = k;
+    const cw = W.cv.width, ch = W.cv.height, sc = Math.max(cw / im.naturalWidth, ch / im.naturalHeight), w = im.naturalWidth * sc, h = im.naturalHeight * sc;
+    W.ctx.drawImage(im, (cw - w) / 2, (ch - h) / 2, w, h);
+  };
+  const waits = src.map((u, i) => new Promise(r => { if (i % skip) return r(); const im = new Image(); im.decoding = 'async'; im.onload = im.onerror = () => { r(); wins.forEach(W => draw(W)); }; im.src = u; imgs[i] = im; }));
+  (KM.waits = KM.waits || []).push(Promise.all(waits));
+  const size = () => wins.forEach(W => { const r = W.cv.getBoundingClientRect(), d = Math.min(2, devicePixelRatio || 1); W.cv.width = r.width * d; W.cv.height = r.height * d; draw(W, true); });
+  addEventListener('resize', size); size();
+  const play = (W, i) => {
+    W.s.classList.add('on'); if (rail[i]) rail[i].classList.add('on');
+    const t0 = performance.now(), D = 2000;
+    const tick = t => { const k = KM.clamp((t - t0) / D); W.f = Math.round(KM.lerp(W.a, W.b, 1 - Math.pow(1 - k, 2))); draw(W); if (k < 1) requestAnimationFrame(tick); };
+    requestAnimationFrame(tick);
+  };
+  const o = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { const i = steps.indexOf(e.target); play(wins[i], i); o.unobserve(e.target); } }), { threshold: .35 });
+  steps.forEach(s => o.observe(s));
+  const rl = KM.$('.s-rail', sec);
+  if (rl && fill) { const fo = new IntersectionObserver(es => { if (es[0].isIntersecting) { fill.style.width = '100%'; fo.disconnect(); } }, { threshold: .5 }); fo.observe(rl); }
 };
 /* order：押す→トレーに落ちる→伝票に行が出る。店内／持ち帰りで「店内のみ」の物は押せなくなる */
 KM.mods.order = sec => {
