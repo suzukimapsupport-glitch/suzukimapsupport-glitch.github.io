@@ -320,6 +320,32 @@ html.rm .v-q{opacity:1;transform:none}
 .m-area .ag{animation:pglow 2.6s ease-in-out infinite}
 @media (max-width:860px){.m-grid{grid-template-columns:minmax(0,1fr)}.m-map{order:-1}}
 html.rm .m-area{opacity:1;transform:none}
+
+/* 12/20 スクロールでページが止まらないように：ピン止めをやめて、画面に入ったら1回動く */
+.num.flow .stage{position:relative;height:auto;overflow:visible}
+.num.flow .n-items{position:relative}
+.num.flow .n-item{position:relative;height:calc(var(--vh,1vh)*100);overflow:hidden}
+.num.flow .n-idx{display:none}
+.scrub.flow .stage{position:relative;height:auto;min-height:calc(var(--vh,1vh)*100);overflow:hidden}
+.scrub.flow .s-frame{height:100%}
+.scrub.flow .s-text{position:relative;top:auto;bottom:auto;padding:110px 0 90px;min-height:calc(var(--vh,1vh)*100);gap:22px}
+.scrub.flow .s-steps{display:grid;gap:14px;min-height:0}
+.scrub.flow .s-step{position:relative;inset:auto;opacity:.32;transform:none;transition:opacity .5s}
+.scrub.flow .s-step.on,.scrub.flow.done .s-step{opacity:1}
+.scrub.flow .s-step .s-no{font-size:clamp(34px,3.4vw,48px)}
+.scrub.flow .s-step h3{font-size:clamp(19px,1.8vw,24px);margin:4px 0 2px}
+.scrub.flow .s-step p{font-size:13px}
+@media (max-width:760px){
+  .scrub.flow .s-frame{position:relative;height:calc(var(--vh,1vh)*62)}
+  .scrub.flow .s-shade{background:linear-gradient(180deg,rgba(0,0,0,.55) 0,transparent 30%),linear-gradient(0deg,var(--s-bg,var(--bg)) 0,transparent 30%)}
+  .scrub.flow .s-text{position:relative;left:auto;right:auto;top:auto;bottom:auto;padding:0 20px 70px;min-height:0;margin-top:calc(var(--vh,1vh)*-62)}
+  .scrub.flow .s-h{min-height:calc(var(--vh,1vh)*56);padding-top:78px}
+  .scrub.flow .s-steps{margin-top:0}
+}
+html.rm .scrub.flow .s-text{margin-top:0;min-height:0}
+html.rm .scrub.flow .s-h{min-height:0;padding-top:0}
+html.rm .scrub.flow .s-step{opacity:1}
+html.rm .num.flow .n-item{height:auto;min-height:calc(var(--vh,1vh)*100)}
 </style>
 
 </head>
@@ -333,7 +359,7 @@ html.rm .m-area{opacity:1;transform:none}
 </header>
 <main>
 <section class="hero hv-split" id="top" data-mod="hero" style="--h-bg:radial-gradient(70% 65% at 50% 55%,#6b3a1c 0,#3a2213 42%,#1a120d 80%,#120c08 100%);--h-word:#f4e9da;--mh:calc(var(--vh,1vh)*68);--mw:34vw;--mh-m:calc(var(--vh,1vh)*34);--mw-m:60vw;--mx:50%;--my:56%;--my-m:44%">
-  <div class="pw" style="height:calc(var(--vh,1vh)*170)"><div class="stage">
+  <div class="pw" style="height:calc(var(--vh,1vh)*140)"><div class="stage">
     <div class="h-bg"></div><div class="h-grain"></div>
     <div class="h-wordwrap"><p class="h-word jp fit" data-fit="0.36" data-fit-m="0.9" aria-hidden="true">薪窯</p><p class="h-word jp fit" data-fit="0.36" data-fit-m="0.9" aria-hidden="true">珈琲</p></div>
     <figure class="h-main" data-tilt="-3"><img src="oven.webp" alt="白い薪窯と黒い煙突（お店のインスタより）" fetchpriority="high"></figure>
@@ -347,8 +373,8 @@ html.rm .m-area{opacity:1;transform:none}
     <p class="h-hint"><span></span>スクロール</p>
   </div></div>
 </section>
-<section class="num nv-right" id="menu" data-mod="num">
-  <div class="pw" style="height:calc(var(--vh,1vh)*300)"><div class="stage">
+<section class="num nv-right flow" id="menu" data-mod="num">
+  <div class="pw"><div class="stage">
     <div class="n-items"><article class="n-item on" style="--nb:#c4581f;--nw:#fff2e2;--rot:-3deg;--cx:70%">
       <div class="n-bg"></div>
       <p class="n-word lat fit" data-fit="0.94" aria-hidden="true">PIZZA</p>
@@ -372,8 +398,8 @@ html.rm .m-area{opacity:1;transform:none}
     <ol class="n-idx"><li><button class=on><span>薪窯</span><b>01</b></button></li><li><button><span>珈琲</span><b>02</b></button></li><li><button><span>パーラ</span><b>03</b></button></li></ol>
   </div></div>
 </section>
-<section class="scrub sv-frame" id="make" data-mod="scrub" data-frames="[&quot;f000.webp&quot;, &quot;f001.webp&quot;, &quot;f002.webp&quot;, &quot;f003.webp&quot;, &quot;f004.webp&quot;, &quot;f005.webp&quot;, &quot;f006.webp&quot;, &quot;f007.webp&quot;, &quot;f008.webp&quot;, &quot;f009.webp&quot;, &quot;f010.webp&quot;, &quot;f011.webp&quot;, &quot;f012.webp&quot;, &quot;f013.webp&quot;, &quot;f014.webp&quot;, &quot;f015.webp&quot;, &quot;f016.webp&quot;, &quot;f017.webp&quot;, &quot;f018.webp&quot;, &quot;f019.webp&quot;, &quot;f020.webp&quot;, &quot;f021.webp&quot;, &quot;f022.webp&quot;, &quot;f023.webp&quot;, &quot;f024.webp&quot;, &quot;f025.webp&quot;, &quot;f026.webp&quot;, &quot;f027.webp&quot;, &quot;f028.webp&quot;, &quot;f029.webp&quot;, &quot;f030.webp&quot;, &quot;f031.webp&quot;, &quot;f032.webp&quot;, &quot;f033.webp&quot;, &quot;f034.webp&quot;, &quot;f035.webp&quot;, &quot;f036.webp&quot;, &quot;f037.webp&quot;, &quot;f038.webp&quot;, &quot;f039.webp&quot;, &quot;f040.webp&quot;, &quot;f041.webp&quot;, &quot;f042.webp&quot;, &quot;f043.webp&quot;, &quot;f044.webp&quot;, &quot;f045.webp&quot;, &quot;f046.webp&quot;, &quot;f047.webp&quot;, &quot;f048.webp&quot;, &quot;f049.webp&quot;]" data-bgs="[&quot;#2a211c&quot;, &quot;#2b1d12&quot;, &quot;#1d2014&quot;, &quot;#24201b&quot;, &quot;#122033&quot;]">
-  <div class="pw" style="height:calc(var(--vh,1vh)*490)"><div class="stage">
+<section class="scrub sv-frame flow" id="make" data-mod="scrub" data-frames="[&quot;f000.webp&quot;, &quot;f001.webp&quot;, &quot;f002.webp&quot;, &quot;f003.webp&quot;, &quot;f004.webp&quot;, &quot;f005.webp&quot;, &quot;f006.webp&quot;, &quot;f007.webp&quot;, &quot;f008.webp&quot;, &quot;f009.webp&quot;, &quot;f010.webp&quot;, &quot;f011.webp&quot;, &quot;f012.webp&quot;, &quot;f013.webp&quot;, &quot;f014.webp&quot;, &quot;f015.webp&quot;, &quot;f016.webp&quot;, &quot;f017.webp&quot;, &quot;f018.webp&quot;, &quot;f019.webp&quot;, &quot;f020.webp&quot;, &quot;f021.webp&quot;, &quot;f022.webp&quot;, &quot;f023.webp&quot;, &quot;f024.webp&quot;, &quot;f025.webp&quot;, &quot;f026.webp&quot;, &quot;f027.webp&quot;, &quot;f028.webp&quot;, &quot;f029.webp&quot;, &quot;f030.webp&quot;, &quot;f031.webp&quot;, &quot;f032.webp&quot;, &quot;f033.webp&quot;, &quot;f034.webp&quot;, &quot;f035.webp&quot;, &quot;f036.webp&quot;, &quot;f037.webp&quot;, &quot;f038.webp&quot;, &quot;f039.webp&quot;, &quot;f040.webp&quot;, &quot;f041.webp&quot;, &quot;f042.webp&quot;, &quot;f043.webp&quot;, &quot;f044.webp&quot;, &quot;f045.webp&quot;, &quot;f046.webp&quot;, &quot;f047.webp&quot;, &quot;f048.webp&quot;, &quot;f049.webp&quot;]" data-bgs="[&quot;#2a211c&quot;, &quot;#2b1d12&quot;, &quot;#1d2014&quot;, &quot;#24201b&quot;, &quot;#122033&quot;]">
+  <div class="pw"><div class="stage">
     <div class="s-frame"><canvas aria-hidden="true"></canvas><div class="s-shade"></div></div>
     <div class="s-text">
       <h2 class="s-h jp">Cafe onn が<br>できるまで</h2>
@@ -395,7 +421,7 @@ html.rm .m-area{opacity:1;transform:none}
   </div>
 </section>
 <section class="voice" id="voice" data-mod="voice">
-  <div class="pw" style="height:calc(var(--vh,1vh)*170)"><div class="stage">
+  <div class="pw" style="height:calc(var(--vh,1vh)*100)"><div class="stage">
     <div class="v-img" style="--pos:40% 55%"><img src="plate.webp" alt="壁のランプに照らされた Cafe onn のサインプレート（お店のインスタより）"></div>
     <blockquote class="v-q"><p class="jp">「薪の爆ぜる音 コーヒーを淹れる音を楽しみながら ゆっくり」</p><cite>お店のインスタ（12/16 オープンの投稿）より</cite></blockquote>
   </div></div>
@@ -494,6 +520,12 @@ KM.mods.hero = sec => {
 KM.mods.num = sec => {
   const pw = KM.$('.pw', sec), it = KM.$$('.n-item', sec), bt = KM.$$('.n-idx button', sec), h = KM.$('.n-h', sec);
   if (KM.rm) return;
+  if (sec.classList.contains('flow')) {
+    it.forEach((x, i) => { if (i) x.classList.toggle('on', false); });
+    const o = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); o.unobserve(e.target); } }), { threshold: .35 });
+    it.forEach(x => o.observe(x));
+    return;
+  }
   let cur = -1;
   const set = a => {
     if (a === cur) return; cur = a;
@@ -526,14 +558,25 @@ KM.mods.scrub = sec => {
     const W = cv.width, H = cv.height, s = Math.max(W / im.naturalWidth, H / im.naturalHeight), w = im.naturalWidth * s, h = im.naturalHeight * s;
     ctx.drawImage(im, (W - w) / 2, (H - h) / 2, w, h);
   }
-  KM.on(pw, p => {
+  const show = p => {
     draw(Math.round(p * (src.length - 1)));
     const n = steps.length, a = Math.min(n - 1, Math.floor(p * n * .999));
     steps.forEach((s, i) => s.classList.toggle('on', i === a));
     rail.forEach((s, i) => s.classList.toggle('on', i === a));
     if (fill) fill.style.width = p * 100 + '%';
     if (bgs[a]) stage.style.setProperty('--s-bg', bgs[a]);
-  });
+  };
+  if (sec.classList.contains('flow')) {
+    // 画面に入ったら、コマを1回だけ再生（最後は全部の文字を見せる）
+    show(0);
+    let played = false;
+    const play = () => { if (played) return; played = true; const t0 = performance.now(), D = 7500; sec.classList.toggle('done', false);
+      (function f(now) { const k = KM.clamp((now - t0) / D); show(k); if (k < 1) requestAnimationFrame(f); else sec.classList.add('done'); })(t0); };
+    const o = new IntersectionObserver(es => { if (es[0].isIntersecting) { play(); o.disconnect(); } }, { threshold: .35 });
+    o.observe(KM.$('.s-frame', sec));
+    return;
+  }
+  KM.on(pw, show);
 };
 /* joke：ボタンを押すたびに data-lines を1行ずつ出す。最後で .done（突っ込みの見出しが出る）。もう一度押すと元にもどる */
 KM.mods.joke = sec => {
@@ -565,10 +608,11 @@ KM.mods.voice = sec => {
   const pw = KM.$('.pw', sec), v = KM.$('.v-img', sec), q = KM.$('.v-q', sec);
   if (KM.rm) return;
   KM.on(pw, p => {
-    const e = KM.ease(KM.clamp(p / .6));
+    // 入ってくる間に窓が広がる（ピン止めなし）
+    const e = KM.ease(KM.clamp((p - .08) / .4));
     v.style.setProperty('--c', (1 - e) * 22 + '%'); v.style.setProperty('--c2', (1 - e) * 30 + '%'); v.style.setProperty('--c2m', (1 - e) * 12 + '%'); v.style.setProperty('--z', 1.15 - e * .15);
-    q.classList.toggle('on', p > .45);
-  });
+    if (p > .4) q.classList.add('on');
+  }, true);
 };
 /* acc：見えている間のスクロールで、道（#route）が伸びて点が歩く／エリア（.m-area）が順に光る */
 KM.mods.acc = sec => {
