@@ -58,7 +58,7 @@ a{color:inherit;text-decoration:none}
 .go b{font-family:var(--num);font-size:1.3em;letter-spacing:.03em}
 
 /* ---------- 1 ヒーロー ---------- */
-.hero{position:relative;height:calc(var(--vh,1vh)*185)}
+.hero{position:relative;height:calc(var(--vh,1vh)*100)}
 .hero .stage{position:sticky;top:0;height:calc(var(--vh,1vh)*100);overflow:hidden;background:radial-gradient(120% 90% at 70% 30%,#1d2d5c 0%,var(--navy) 55%,#080c18 100%)}
 .hword{position:absolute;left:50%;top:27%;transform:translate(-50%,-50%);font-family:var(--brush);font-size:clamp(150px,23vw,400px);line-height:1;color:var(--greige2);white-space:nowrap;letter-spacing:.02em;will-change:transform}
 .hword span{display:inline-block;clip-path:inset(0 100% 0 0);animation:stroke 1s cubic-bezier(.7,0,.2,1) forwards}
@@ -77,9 +77,12 @@ a{color:inherit;text-decoration:none}
 @keyframes cue{to{top:60px}}
 
 /* ---------- 2 包む ---------- */
-.wrap{position:relative;height:calc(var(--vh,1vh)*260);background:#0a0c0b}
+.wrap{position:relative;height:calc(var(--vh,1vh)*100);background:#0a0c0b}
 .wrap .stage{position:sticky;top:0;height:calc(var(--vh,1vh)*100);overflow:hidden}
-.net{position:absolute;inset:0;background:url(ashiba.webp) center 40%/cover no-repeat;clip-path:inset(var(--t,22%) var(--s,30%) var(--t,22%) var(--s,30%));will-change:clip-path}
+.net{position:absolute;inset:0;background:url(ashiba.webp) center 40%/cover no-repeat;clip-path:inset(22% 30% 22% 30%);transform:scale(1.08);transition:clip-path 1.7s cubic-bezier(.7,0,.2,1),transform 2.4s cubic-bezier(.2,.7,.2,1);will-change:clip-path}
+.wrap.in .net{clip-path:inset(0 0 0 0);transform:none}
+.wtitle .k,.wtitle h2,.wtitle p,.wnote{opacity:0;transform:translateY(28px);transition:opacity .8s,transform 1s cubic-bezier(.2,.7,.2,1)}
+.wrap.in .wtitle .k{opacity:1;transform:none;transition-delay:.5s}.wrap.in .wtitle h2{opacity:1;transform:none;transition-delay:.7s}.wrap.in .wtitle p,.wrap.in .wnote{opacity:1;transform:none;transition-delay:.9s}
 .net:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,10,9,.86) 0%,rgba(8,10,9,.5) 40%,rgba(8,10,9,0) 70%)}
 .wtitle{position:absolute;left:clamp(18px,4vw,64px);top:50%;transform:translateY(-50%);z-index:3;max-width:640px}
 .wtitle .k{font-family:var(--brush);font-size:clamp(110px,14vw,230px);line-height:.95;color:var(--green);display:block}
@@ -87,24 +90,25 @@ a{color:inherit;text-decoration:none}
 .wtitle p{font-size:16px;letter-spacing:.05em;max-width:440px;color:#dfe6da}
 .wnote{position:absolute;right:clamp(18px,4vw,64px);bottom:calc(var(--vh,1vh)*5);z-index:3;font-size:13px;font-weight:700;letter-spacing:.1em;color:#cfd8c8}
 
-/* ---------- 3 色の切りかえ ---------- */
-.works{position:relative;height:calc(var(--vh,1vh)*430)}
-.works .stage{position:sticky;top:0;height:calc(var(--vh,1vh)*100);overflow:hidden;background:var(--greige);transition:background-color .7s ease,color .7s ease;color:var(--ink)}
-.works[data-i="1"] .stage{background:var(--char);color:var(--paper)}
-.works[data-i="2"] .stage{background:var(--grey);color:#fff}
+/* ---------- 3 色の切りかえ（横にスワイプ） ---------- */
+.works{position:relative;overflow:hidden;background:var(--greige);color:var(--ink);transition:background-color .7s ease,color .7s ease;padding:calc(var(--vh,1vh)*13) 0 calc(var(--vh,1vh)*8)}
+.works[data-i="1"]{background:var(--char);color:var(--paper)}
+.works[data-i="2"]{background:var(--grey);color:#fff}
 .gword{position:absolute;right:2vw;top:50%;transform:translateY(-50%);font-family:var(--brush);font-size:clamp(150px,21vw,380px);line-height:1;white-space:nowrap;opacity:.2;pointer-events:none}
 .gword span{position:absolute;right:0;top:50%;transform:translateY(-40%);opacity:0;transition:opacity .6s,transform .8s cubic-bezier(.2,.7,.2,1)}
 .gword span.on{opacity:1;transform:translateY(-50%)}
-.shots{position:absolute;left:38%;top:50%;width:min(720px,50vw);aspect-ratio:4/3;transform:translateY(-50%)}
-.shot{position:absolute;inset:0;clip-path:inset(0 100% 0 0);transition:clip-path .9s cubic-bezier(.7,0,.2,1);box-shadow:0 50px 90px rgba(0,0,0,.45)}
+.wrow{position:relative;z-index:2;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;outline:none}
+.wrow::-webkit-scrollbar{display:none}
+.wrow:focus-visible{box-shadow:inset 0 0 0 3px var(--green)}
+.wcard{flex:0 0 100%;scroll-snap-align:start;display:grid;grid-template-columns:minmax(0,38fr) minmax(0,62fr);gap:40px;align-items:center;padding:0 clamp(18px,4vw,64px)}
+.shot{position:relative;width:100%;max-width:720px;aspect-ratio:4/3;clip-path:inset(0 100% 0 0);transition:clip-path .9s cubic-bezier(.7,0,.2,1);box-shadow:0 50px 90px rgba(0,0,0,.45)}
 .shot img{width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
-.shot.on{clip-path:inset(0 0 0 0);z-index:2}
-.shot.on img{transform:scale(1)}
-.shot.was{clip-path:inset(0 0 0 0);z-index:1}
+.wcard.seen .shot{clip-path:inset(0 0 0 0)}
+.wcard.seen .shot img{transform:scale(1)}
 .roll{position:absolute;top:-4%;bottom:-4%;width:26px;left:0;background:linear-gradient(90deg,rgba(255,255,255,.0),rgba(255,255,255,.55),rgba(255,255,255,0));z-index:3;opacity:0;pointer-events:none}
-.roll.go2{animation:rollx .9s cubic-bezier(.7,0,.2,1)}
+.wcard.seen .roll{animation:rollx .9s cubic-bezier(.7,0,.2,1)}
 @keyframes rollx{0%{left:0;opacity:1}90%{opacity:1}100%{left:100%;opacity:0}}
-.wtext{position:absolute;left:clamp(18px,4vw,64px);top:50%;transform:translateY(-50%);width:calc(38% - clamp(18px,4vw,64px) - 40px);z-index:4}
+.wtext{position:relative;z-index:4}
 .wtext .no{font-family:var(--num);font-weight:900;font-size:clamp(90px,9vw,150px);line-height:.85;letter-spacing:-.01em}
 .wtext .no small{font-size:.32em;opacity:.55;margin-left:.2em}
 .swatch{display:flex;align-items:center;gap:12px;margin:18px 0 6px;font-weight:900;font-size:15px;letter-spacing:.12em}
@@ -112,12 +116,19 @@ a{color:inherit;text-decoration:none}
 .wtext h2{font-family:var(--head);font-weight:400;font-size:clamp(28px,2.7vw,42px);line-height:1.3;letter-spacing:.05em;margin-bottom:12px}
 .wtext p{font-size:15px;letter-spacing:.04em;line-height:1.9}
 .wtext .where{display:inline-block;font-weight:900;font-size:14px;letter-spacing:.14em;margin-bottom:4px;opacity:.75}
-.wpane{position:absolute;inset:0;opacity:0;transform:translateY(24px);transition:opacity .5s,transform .6s}
-.wpane.on{position:relative;opacity:1;transform:none}
-.wbox{position:relative}
-.bars{position:absolute;right:clamp(18px,3vw,44px);bottom:calc(var(--vh,1vh)*6);display:flex;gap:6px;z-index:4}
-.bars i{width:46px;height:8px;background:currentColor;opacity:.25;transition:opacity .3s,width .3s}
-.bars i.on{opacity:1;width:90px}
+.wpane{transform:translateX(40px);transition:transform .9s .2s cubic-bezier(.2,.7,.2,1)}
+.wcard.seen .wpane{transform:none}
+.wctl{position:relative;z-index:4;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:34px clamp(18px,4vw,64px) 0}
+.bars{display:flex;gap:6px}
+.bars button{appearance:none;border:0;padding:10px 0;background:none;cursor:pointer;color:inherit}
+.bars button i{display:block;width:46px;height:8px;background:currentColor;opacity:.25;transition:opacity .3s,width .3s}
+.bars button.on i{opacity:1;width:90px}
+.arrows{display:flex;align-items:center;gap:10px;font-weight:900;font-size:13px;letter-spacing:.14em}
+.arrows button{appearance:none;cursor:pointer;width:54px;height:54px;border-radius:50%;border:2px solid currentColor;background:none;color:inherit;font-size:22px;line-height:1;transition:background .25s,color .25s,opacity .25s}
+.arrows button:hover{background:currentColor}
+.arrows button:hover span{filter:invert(1)}
+.arrows button:disabled{opacity:.25;cursor:default}
+.arrows em{font-style:normal;margin-right:8px;opacity:.75}
 
 /* ---------- 4 艶 ---------- */
 .tsuya{position:relative;min-height:calc(var(--vh,1vh)*100);background:var(--deep);padding:calc(var(--vh,1vh)*14) clamp(18px,4vw,64px) calc(var(--vh,1vh)*12);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:5vw;align-items:center;overflow:hidden}
@@ -153,7 +164,7 @@ a{color:inherit;text-decoration:none}
 .done{font-family:var(--head);font-size:clamp(22px,2vw,30px);line-height:1.5;letter-spacing:.05em;opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}
 .done.on{opacity:1;transform:none}
 .done small{display:block;font-family:var(--body);font-weight:700;font-size:14px;letter-spacing:.1em;margin-top:6px}
-.canvasbox{position:relative;z-index:2;width:min(470px,36vw);aspect-ratio:3/4;box-shadow:0 50px 90px rgba(10,30,0,.45);touch-action:none;cursor:none;overflow:hidden;background:#222 url(shoubou.webp) center/cover}
+.canvasbox{position:relative;z-index:2;width:min(470px,36vw);aspect-ratio:3/4;box-shadow:0 50px 90px rgba(10,30,0,.45);touch-action:pan-y;cursor:none;overflow:hidden;background:#222 url(shoubou.webp) center/cover}
 .canvasbox canvas{position:absolute;inset:0;width:100%;height:100%}
 .rcur{position:absolute;z-index:5;left:0;top:0;width:120px;height:120px;pointer-events:none;transform:translate(-200px,-200px)}
 .rcur:before{content:"";position:absolute;left:0;top:0;width:120px;height:26px;background:linear-gradient(180deg,#f4efe6,#cfc6b6);border-radius:13px;box-shadow:0 8px 20px rgba(0,0,0,.35)}
@@ -190,7 +201,6 @@ a{color:inherit;text-decoration:none}
   .bar nav{display:none}
   .logo{font-size:17px}
   .tel{margin-left:auto;font-size:18px;padding:3px 10px}
-  .hero{height:calc(var(--vh,1vh)*170)}
   .hword{top:74px;transform:translateX(-50%)!important;font-size:23vw}
   .hword br{display:none}
   .bld{right:-4vw;bottom:calc(var(--vh,1vh)*34);width:96vw}
@@ -202,23 +212,23 @@ a{color:inherit;text-decoration:none}
   .go{padding:13px 16px;font-size:14px}
   .hcap b{font-size:17px}
   .scrollcue{display:none}
-  .wrap{height:calc(var(--vh,1vh)*230)}
   .net:after{background:linear-gradient(0deg,rgba(8,10,9,.92) 0%,rgba(8,10,9,.55) 45%,rgba(8,10,9,0) 75%)}
   .wtitle{top:auto;bottom:calc(var(--vh,1vh)*8);transform:none;right:18px}
   .wtitle .k{font-size:110px}
   .wtitle h2{font-size:28px}
   .wtitle p{font-size:15px}
   .wnote{top:70px;bottom:auto;font-size:12px}
-  .works{height:calc(var(--vh,1vh)*400)}
+  .works{padding:84px 0 calc(var(--vh,1vh)*7)}
   .gword{top:24%;font-size:62vw;right:-4vw}
-  .shots{left:18px;right:18px;width:auto;top:82px;transform:none}
-  .wtext{left:18px;right:18px;width:auto;top:auto;bottom:calc(var(--vh,1vh)*6);transform:none}
+  .wcard{grid-template-columns:1fr;gap:18px;padding:0 18px;align-items:start}
+  .wcard .shot{order:-1}
+  .wctl{padding-top:22px}
+  .arrows button{width:46px;height:46px;font-size:19px}
   .wtext .no{font-size:72px}
   .swatch{margin:8px 0 4px}
   .wtext h2{font-size:25px;margin-bottom:8px}
   .wtext p{font-size:14px;line-height:1.8}
-  .bars{top:calc(82px + (100vw - 36px)*.75 + 12px);bottom:auto;right:18px}
-  .bars i{width:26px}.bars i.on{width:54px}
+  .bars button i{width:26px}.bars button.on i{width:54px}
   .tsuya{grid-template-columns:1fr;padding:calc(var(--vh,1vh)*12) 18px calc(var(--vh,1vh)*10);gap:30px}
   .tsuya .q{font-size:28px}
   .colors button{font-size:12px;letter-spacing:.04em}
@@ -234,7 +244,7 @@ a{color:inherit;text-decoration:none}
   .endword{font-size:21vw}
   .tags{font-size:15px;gap:10px 18px}
 }
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.hword span{clip-path:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.hword span{clip-path:none}.net{clip-path:none;transform:none}.wtitle .k,.wtitle h2,.wtitle p,.wnote,.wpane{opacity:1;transform:none}.shot{clip-path:none}.shot img{transform:none}}
 </style>
 </head>
 <body>
@@ -275,40 +285,42 @@ a{color:inherit;text-decoration:none}
 
 <!-- 3 色の切りかえ -->
 <section class="works" id="works" data-i="0">
-  <div class="stage">
-    <div class="gword" id="gword"><span class="on">艶消し</span><span>深色</span><span>雨樋</span></div>
-    <div class="shots">
-      <div class="shot on"><img src="cocoro.webp" alt="グレージュに塗った美容室の外壁" width="720" height="720"></div>
-      <div class="shot"><img src="awa.webp" alt="深い色に塗りかえた屋根（阿波市阿波町）" width="720" height="540"></div>
-      <div class="shot"><img src="yane.webp" alt="グレー系に塗った屋根と黒い雨樋（石井町）" width="720" height="540"></div>
-      <div class="roll" id="roll"></div>
-    </div>
-    <div class="wtext">
-      <div class="wbox">
-        <div class="wpane on">
+  <div class="gword" id="gword"><span class="on">艶消し</span><span>深色</span><span>雨樋</span></div>
+  <div class="wrow" id="wrow" tabindex="0" aria-label="施工の写真（横にスワイプ・左右キーで切りかえ）">
+    <article class="wcard" aria-label="施工 1 / 3">
+      <div class="wtext"><div class="wpane">
           <div class="no">01<small>/03</small></div>
           <div class="swatch" style="--c:#8f8677"><i></i>グレージュ × 艶消しマット</div>
           <span class="where">美容室の外壁</span>
           <h2>雨筋に、汚れにくい塗料</h2>
           <p>軒のない建物で雨筋の汚れが出ていたので、低汚染タイプの塗料に。ブラックとグリーンをアクセントに。晴れの日と曇りの日で表情が変わる。</p>
-        </div>
-        <div class="wpane">
+      </div></div>
+      <div class="shot"><img src="cocoro.webp" alt="グレージュに塗った美容室の外壁" width="720" height="720"><div class="roll"></div></div>
+    </article>
+    <article class="wcard" aria-label="施工 2 / 3">
+      <div class="wtext"><div class="wpane">
           <div class="no">02<small>/03</small></div>
           <div class="swatch" style="--c:#3b3f45"><i></i>明るい外壁 × ダークカラー</div>
           <span class="where">阿波市阿波町</span>
           <h2>色あせた屋根を、<br>深い色に</h2>
           <p>明るい外壁に、深みのあるダークカラーの屋根。ひび割れていた外壁の目地も補修。</p>
-        </div>
-        <div class="wpane">
+      </div></div>
+      <div class="shot"><img src="awa.webp" alt="深い色に塗りかえた屋根（阿波市阿波町）" width="720" height="540"><div class="roll"></div></div>
+    </article>
+    <article class="wcard" aria-label="施工 3 / 3">
+      <div class="wtext"><div class="wpane">
           <div class="no">03<small>/03</small></div>
           <div class="swatch" style="--c:#1b1b1b"><i style="box-shadow:inset 0 0 0 100px #1b1b1b,0 0 0 3px #9aa1a8"></i>グレー系の屋根 × 黒い雨樋</div>
           <span class="where">石井町の住宅</span>
           <h2>雨樋は、新しく黒に</h2>
           <p>元のイメージを大きく変えず、ツートンを活かした塗り替え。屋根はグレー系、雨樋は新しく交換。ベランダの床や壁ぎわも整えた。</p>
-        </div>
-      </div>
-    </div>
-    <div class="bars" id="bars"><i class="on"></i><i></i><i></i></div>
+      </div></div>
+      <div class="shot"><img src="yane.webp" alt="グレー系に塗った屋根と黒い雨樋（石井町）" width="720" height="540"><div class="roll"></div></div>
+    </article>
+  </div>
+  <div class="wctl">
+    <div class="bars" id="bars"><button class="on" aria-label="施工 1"><i></i></button><button aria-label="施工 2"><i></i></button><button aria-label="施工 3"><i></i></button></div>
+    <div class="arrows"><em>SWIPE</em><button id="wprev" aria-label="前の施工"><span>←</span></button><button id="wnext" aria-label="次の施工"><span>→</span></button></div>
   </div>
 </section>
 
@@ -391,25 +403,30 @@ var hero=$('#top'),bld=$('#bld'),hw=$('#hword');
 /* 2 包む */
 var wrap=$('#wrap'),net=$('#net');
 /* 3 切りかえ */
-var works=$('#works'),shots=$$('.shot'),panes=$$('.wpane'),gw=$$('#gword span'),bars=$$('#bars i'),roll=$('#roll'),cur=0;
+var works=$('#works'),wrow=$('#wrow'),cards=$$('.wcard'),gw=$$('#gword span'),bars=$$('#bars button'),cur=0;
 function setWork(i){
-  if(i===cur)return;
-  shots.forEach(function(s,k){s.classList.toggle('was',k===cur);s.classList.toggle('on',k===i)});
-  panes.forEach(function(p,k){p.classList.toggle('on',k===i)});
+  if(i===cur)return;cur=i;
   gw.forEach(function(p,k){p.classList.toggle('on',k===i)});
   bars.forEach(function(p,k){p.classList.toggle('on',k===i)});
-  roll.classList.remove('go2');void roll.offsetWidth;roll.classList.add('go2');
-  works.setAttribute('data-i',i);cur=i;
+  works.setAttribute('data-i',i);$('#wprev').disabled=i===0;$('#wnext').disabled=i===cards.length-1;
 }
+function goWork(i){i=Math.max(0,Math.min(cards.length-1,i));wrow.scrollTo({left:cards[i].offsetLeft-wrow.offsetLeft*0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
+wrow.addEventListener('scroll',function(){setWork(Math.round(wrow.scrollLeft/wrow.clientWidth))},{passive:true});
+bars.forEach(function(b,k){b.addEventListener('click',function(){goWork(k)})});
+$('#wprev').addEventListener('click',function(){goWork(cur-1)});$('#wnext').addEventListener('click',function(){goWork(cur+1)});
+$('#wprev').disabled=true;
+/* 入ってきたら1回だけ動く */
+if('IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add(e.target.classList.contains('wcard')?'seen':'in');io.unobserve(e.target)}})},{threshold:.35});
+  io.observe(wrap);
+  var io2=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&e.intersectionRatio>.5&&e.boundingClientRect.top<innerHeight*.9){e.target.classList.add('seen');io2.unobserve(e.target)}})},{threshold:[.3,.55]});
+  cards.forEach(function(c){io2.observe(c)});
+}else{wrap.classList.add('in');cards.forEach(function(c){c.classList.add('seen')})}
 function tick(){
   var y=scrollY;bar.classList.toggle('on',y>40);
-  var p=prog(hero);
+  var r=hero.getBoundingClientRect(),p=Math.min(1,Math.max(0,-r.top/innerHeight));
   bld.style.transform='translateY('+(p*-6)+'vh) scale('+(1+p*.12)+')';
   hw.style.transform='translate(-50%,-50%) translateX('+(p*-8)+'vw) scale('+(1+p*.05)+')';
-  var q=prog(wrap),e=Math.min(1,q*1.6);
-  net.style.setProperty('--t',(22*(1-e))+'%');net.style.setProperty('--s',(30*(1-e))+'%');
-  net.style.backgroundSize=(100+ (1-e)*0)+'% auto';
-  var w=prog(works);setWork(Math.min(2,Math.floor(w*3)));
 }
 var ticking=false;addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(function(){ticking=false;tick()})}},{passive:true});
 addEventListener('resize',tick);tick();
@@ -461,6 +478,7 @@ cb.addEventListener('pointerdown',function(e){down=true;last=null;cb.setPointerC
 cb.addEventListener('pointermove',function(e){var p=pos(e);rc.style.transform='translate('+(p.cx-60)+'px,'+(p.cy-13)+'px)';if(down||e.pointerType==='mouse'&&e.buttons===0&&false){}
   if(down||e.pointerType==='mouse'){rollTo(p.x*W,p.y*H);if(++cnt%6===0)measure()}});
 cb.addEventListener('pointerup',function(){down=false;last=null;measure()});
+cb.addEventListener('pointercancel',function(){down=false;last=null;measure()});
 cb.addEventListener('pointerleave',function(){last=null;rc.style.transform='translate(-200px,-200px)';measure()});
 function autoPaint(full){
   if(autoOn)return;autoOn=true;var cols=full?5:2,i=0,steps=40;
