@@ -826,14 +826,19 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
 /* 12/21 高江洲さん希望：切りかえボタンを「できること」の見出しの下へ＋押してみて */
 .cx .six .wbar{position:relative!important;left:auto!important;right:auto!important;bottom:auto!important;padding:0 var(--side) 18px!important;flex-wrap:wrap;gap:14px 22px}
-.cx .six .pushme{flex-basis:100%;margin:0;font-weight:900;font-size:clamp(15px,1.4vw,18px);color:var(--y);letter-spacing:.06em;animation:pushme 1.6s ease-in-out infinite}
-.cx .six .pushme span{margin-left:.8em;font-size:.85em;color:rgba(246,239,227,.75);font-weight:700}
+.cx .six .pushme{flex-basis:100%;display:flex;align-items:flex-end;gap:10px;margin:0 0 2px}
+.cx .six .pm-g{width:clamp(58px,5.4vw,74px);height:auto;transform-origin:50% 90%;animation:pmNod 2.4s ease-in-out infinite;filter:drop-shadow(0 4px 10px rgba(0,0,0,.45))}
+.cx .six .pm-b{position:relative;margin:0 0 14px;padding:10px 16px;background:#fbf2e2;color:#1a120c;border-radius:16px;font-weight:900;font-size:clamp(15px,1.35vw,18px);letter-spacing:.04em;line-height:1.4;box-shadow:0 6px 18px rgba(0,0,0,.35);transition:transform .25s}
+.cx .six .pm-b:after{content:"";position:absolute;left:-7px;bottom:12px;border:8px solid transparent;border-right-color:#fbf2e2;border-left:0}
+.cx .six .pm-b span{margin-left:.6em;font-size:.82em;font-weight:700;color:#7a5a2a}
+.cx .six .pm-b.pop{animation:pmPop .45s var(--ease)}
+@keyframes pmNod{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(5deg) translateY(-3px)}}
+@keyframes pmPop{0%{transform:scale(.85)}60%{transform:scale(1.06)}100%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.cx .six .pm-g,.cx .six .pm-b.pop{animation:none}}
 .cx .six .swhint{display:none!important}
 .cx .six>.top,.cx .six>.imgnote{position:relative!important;top:auto!important;left:auto!important;right:auto!important;bottom:auto!important;transform:none!important;padding-left:var(--side);padding-right:var(--side)}
 .cx .six>.top{padding-top:clamp(80px,9vw,110px);margin:0}
 .cx .six>.imgnote{margin:6px 0 14px}
-@keyframes pushme{0%,100%{transform:translateY(0)}50%{transform:translateY(3px)}}
-@media (prefers-reduced-motion:reduce){.cx .six .pushme{animation:none}}
 </style>
 </head>
 <body>
@@ -926,7 +931,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   <div class="top"><h2>できること</h2></div>
   <p class="imgnote">映像はイメージです。実際の施工事例は、この下でご覧いただけます</p>
   <div class="wbar">
-    <p class="pushme">押してみてください！<span>どの工事を見る？</span></p>
+    <div class="pushme" aria-hidden="true"><img class="pm-g" src="../shofuku-kensetsu/img/head.webp" alt="" width="300" height="332" decoding="async"><p class="pm-b" id="pmB">押してみて！<span>どの工事を見る？</span></p></div>
     <ul class="thumbs" id="thumbs" aria-label="仕事をえらぶ"></ul>
     <div class="count" aria-live="polite"><span class="sr">いま表示中：</span><span id="cNo">01</span><i id="cBar"></i><span class="t"><span class="sr">全</span>06</span></div>
     <div class="arrows"><button class="p" id="wPrev" type="button" aria-label="前の仕事"><span class="ar"></span></button><button class="n" id="wNext" type="button" aria-label="次の仕事"><span class="ar"></span></button></div>
@@ -1582,6 +1587,12 @@ function update(){
 addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(update)}},{passive:true});
 update();
 })();
+</script>
+<script>
+(function(){var b=document.getElementById('pmB');if(!b)return;var N=['外壁塗装','内装リフォーム','水まわり','バリアフリー','店舗・事務所','屋根・防水'],S=['ひび割れも、まかせて！','クロスと床、きれいにするよ！','キッチンもお風呂も！','段差、なくしましょう！','お店の改装も！','雨もり、止めます！'],c=document.getElementById('cNo');
+function up(){var n=parseInt(c&&c.textContent,10)-1;if(!(n>=0&&n<6))return;b.innerHTML=N[n]+'<span>'+S[n]+'</span>';b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop')}
+var t=0;['thumbs','wPrev','wNext'].forEach(function(id){var e=document.getElementById(id);e&&e.addEventListener('click',function(){t=1;setTimeout(up,60)})});
+if(c&&window.MutationObserver)new MutationObserver(function(){if(t)up()}).observe(c,{childList:true,characterData:true,subtree:true});})();
 </script>
 </body>
 </html>
