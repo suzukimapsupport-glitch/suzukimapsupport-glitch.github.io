@@ -1,0 +1,41 @@
+匠福建設 HP見本 v8 — 素材の出どころ（12/21）
+
+■ v8 で新しく使った動画（すべて Mixkit・無料・商用利用OK・クレジット表記不要）
+ライセンス：Mixkit Stock Video Free License（https://mixkit.co/license/#videoFree）
+※動画はすべて「六つの仕事」の雰囲気づくり用のイメージ映像です。匠福建設の施工実績ではありません。
+  ページ上にも「映像はイメージです。実際の施工事例は、この下でご覧いただけます」と書いています。
+※ffmpeg で 720p・約7秒にカットし、つなぎ目が見えないループにして、色を暖色の一つのトーンにそろえています（各1.5MB以下）。
+※音は入れていません。
+
+img/v8-nuri.mp4（外壁塗装）  黄色いペンキをローラーで塗る       https://mixkit.co/free-stock-video/covering-a-yellow-paint-roller-39483/
+img/v8-yuka.mp4（内装）      大工さんがカンナで板をけずる        https://mixkit.co/free-stock-video/hand-of-a-carpenter-leveling-a-wooden-board-39684/
+img/v8-mizu.mp4（水まわり）  蛇口から落ちる水                    https://mixkit.co/free-stock-video/dripping-water-from-a-tap-22521/
+img/v8-te.mp4（バリアフリー）祖父と孫の木工                      https://mixkit.co/free-stock-video/grandson-helping-his-grandfather-with-carpentry-23754/
+img/v8-mise.mp4（店舗）      照明のきれいな空のレストラン        https://mixkit.co/free-stock-video/empty-restaurant-with-nice-lighting-29050/
+img/v8-ame.mp4（屋根・防水） 雨の日の瓦屋根                      https://mixkit.co/free-stock-video/cabin-on-rainy-day-2738/
+img/v8-intro.mp4（オープニング）夕日とヤシの木の海辺             https://mixkit.co/free-stock-video/sunset-on-a-beach-with-a-palm-tree-44499/
+img/v8-<名前>.webp / -s.webp   上の動画の1コマ（ポスター画像・PC用 1280×720／スマホ用 640×360）
+img/v8-th-<名前>.webp          上の動画の1コマ（丸いサムネイル 160px）
+
+■ v8 で新しく作ったもの（自作・無料ツールのみ：Python/PIL/NumPy/ffmpeg）
+img/v8-mask-edge.webp / v8-mask-edgeR.webp / v8-mask-band.webp / v8-mask-roll.webp
+                         ハケ・ローラーで塗ったようなふちの形（切り替えのワイプ用）。ノイズから自作。
+img/v8-logo.webp         匠福建設のロゴ（logo-s.webp を小さくしただけ）
+img/v8-head-s.webp       ゴリラの顔（head.webp を小さくしただけ）
+img/v8-palms-s.webp / v8-house-s.webp / v8-p-hibiscus.webp
+                         v6 の写真（下に記載）をスマホ用に小さくしただけ
+
+■ ゴリラ
+v7 と同じ。匠福建設さまの本物のロゴを切り分けた部品（img/v7-g-*）。描き直し・AI生成はしていません。
+
+■ 匠福建設の実際の写真
+施工事例（ba1〜ba7）・塗ってみる・選ばれる理由・会社案内・採用の写真は、v7 と同じ匠福建設の実際の写真です。
+
+■ v6・v7 から引きついだ写真（サーバーでは ../shofuku-kensetsu/img/ に置いてあるものを共有）
+Unsplash License（https://unsplash.com/license・商用利用OK・クレジット表記不要）
+img/v6-hero-sky.webp / v6-hero-sky-s.webp / v6-hero-palms.webp   夕焼けとヤシ並木（Sebastian Banasiewcz）photo-1580629844914-374f3b707fe5
+img/v6-house-day.webp     赤瓦の屋根とシーサー（SLNC）photo-1657989686054-39b5e61717f8
+img/v6-palm-sil.webp      ヤシの葉のシルエット（Aryan Dhiman）photo-1615895963378-661e55f802d1
+img/v6-p-hibiscus.webp    ハイビスカス（Robert Thiemann）photo-1567990989224-6441e1483ac8
+img/v6-p-bougain1/2.webp  ブーゲンビリア（Trương Tuyết Ly）photo-1775049618716-b6edef32daff
+ゴリラの道具（v7-g-hand-*）の道具写真の出どころは v7 の credits.txt のとおり。
