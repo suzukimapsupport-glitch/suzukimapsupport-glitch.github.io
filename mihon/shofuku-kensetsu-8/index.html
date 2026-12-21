@@ -822,7 +822,15 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .intro:not(.introdone) .dock{transform:translateY(130%);opacity:0}
 
 /* 12/21 ユーザー指示：大きい見出しを消す（読み上げ・検索用には残す） */
-.cx .hero h1,#wkT,.world .wtx h3{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important;margin:0!important;padding:0!important}
+.cx .hero h1,.world .wtx h3{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important;margin:0!important;padding:0!important}
+
+/* 12/21 高江洲さん希望：切りかえボタンを「できること」の見出しの下へ＋押してみて */
+.cx .six .wbar{position:relative!important;left:auto!important;right:auto!important;bottom:auto!important;padding:0 var(--side) 18px!important;flex-wrap:wrap;gap:14px 22px}
+.cx .six .pushme{flex-basis:100%;margin:0;font-weight:900;font-size:clamp(15px,1.4vw,18px);color:var(--y);letter-spacing:.06em;animation:pushme 1.6s ease-in-out infinite}
+.cx .six .pushme span{margin-left:.8em;font-size:.85em;color:rgba(246,239,227,.75);font-weight:700}
+.cx .six .swhint{display:none!important}
+@keyframes pushme{0%,100%{transform:translateY(0)}50%{transform:translateY(3px)}}
+@media (prefers-reduced-motion:reduce){.cx .six .pushme{animation:none}}
 </style>
 </head>
 <body>
@@ -914,13 +922,14 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 <section class="six" id="shigoto" aria-roledescription="カルーセル" aria-label="できること" tabindex="-1">
   <div class="top"><h2>できること</h2></div>
   <p class="imgnote">映像はイメージです。実際の施工事例は、この下でご覧いただけます</p>
-  <div class="stagebox" id="stagebox"></div>
-  <p class="swhint" aria-hidden="true">左右にスワイプで切りかわります</p>
   <div class="wbar">
+    <p class="pushme">押してみてください！<span>どの工事を見る？</span></p>
     <ul class="thumbs" id="thumbs" aria-label="仕事をえらぶ"></ul>
     <div class="count" aria-live="polite"><span class="sr">いま表示中：</span><span id="cNo">01</span><i id="cBar"></i><span class="t"><span class="sr">全</span>06</span></div>
     <div class="arrows"><button class="p" id="wPrev" type="button" aria-label="前の仕事"><span class="ar"></span></button><button class="n" id="wNext" type="button" aria-label="次の仕事"><span class="ar"></span></button></div>
   </div>
+  <div class="stagebox" id="stagebox"></div>
+  <p class="swhint" aria-hidden="true">左右にスワイプで切りかわります</p>
 </section>
 
 </div>
