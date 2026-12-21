@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<script>/*fixvh*/(function(){var d=document.documentElement,w=-1;function m(){var p=document.createElement('div');p.style.cssText='position:absolute;top:0;left:0;width:1px;visibility:hidden;pointer-events:none;height:100lvh';d.appendChild(p);var h=p.offsetHeight;d.removeChild(p);if(!h||h<innerHeight)h=innerHeight;return h}function s(){if(innerWidth!==w){w=innerWidth;d.style.setProperty('--vh',m()/100+'px')}}s();addEventListener('resize',s);addEventListener('orientationchange',function(){w=-1;setTimeout(s,200)})})();</script>
+<style>/*fixvh*/html{overflow-anchor:none}</style>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>YOLO（ヨーロー）｜長沼町のカフェ＆居酒屋【制作見本】</title>
+<meta name="description" content="北海道長沼町 銀座南1丁目のカフェ＆居酒屋 YOLO。人生は一度きり。11:30〜22:00（制作見本）">
+<!--
+  制作見本（口コミ・マップサポート）。事実はお店のインスタ @yolo_naganuma だけ（12/21確認）：
+  プロフィール：長沼町でカフェ＆居酒屋をオープン・「人生は一度きり後悔しないよう今を楽しむ」・料理はワンオペなので提供まで時間がかかる場合あり・住所 長沼町銀座南1丁目2番8号・定休日 毎週月曜日／隔週日曜日・お支払いは現金のみ
+  DgfZdpxkyXG（壁を塗り終えて主役達）：写真はサイフォン・コーヒーカップ・豆のびん「やっとサイフォン登場！」→ 1番上のサイフォンの切り抜き（siphon.webp）
+  DgBk_f6EyEd：赤いレンガの建物とシャッター「借りちゃいました！」→ 記録01（building.webp・文字の所は切った）
+  DgPy_9ATYSi（開店準備）：はしごと塗りかけの壁「今日は壁ぬりました！まだまだ終わってないけど」→ 記録02（wall.webp・文字の所は切った）
+  DgjqFJkkfBM（床張り完了）：投稿文「朝から雪。床張りも終わってきれいに」→ 記録03（文字だけ。1枚目の写真は町のコンサートで店の写真ではないので使っていない）
+  DgKuDW6zkgk：トイレの写真「トイレ完成！」→ 記録04（toilet.webp・文字の所は切った）
+  DgoqMQlv0N-（ビールサーバ到着）：投稿文「これでいつでも生ビール（オープンまではお預け）」→ 記録05と夜の場面（写真は取れなかった）
+  DgwMsvCxjOU（オープンのお知らせ）：プレオープン12月16日(水)〜・通常営業12月18日(金)・営業時間 11:30〜22:00（L.O. 21:30）・「楽しい時間をお過ごし下さい」→ 記録07（open.webp）と営業時間
+  DhFUs8vEcLF（開店御礼）：夜の入口と看板「本日より通常営業開始」「カフェタイム」「居酒屋タイム」→ 行き方の写真（entrance.webp）。看板のメニューは読めないので書いていない
+  Pexels：ビールジョッキ（https://www.pexels.com/photo/1672304/）を切り抜き（beer.webp）＝「昼から夜まで」の場面だけで使用・イメージ表示。お店のビールではない。
+  メニュー・値段・電話は出ていないので書いていない。Googleマップはまだ出てこない（12/21）。
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Shippori+Mincho+B1:wght@700;800&family=M+PLUS+1p:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --brick:#8a2e20; --brick2:#6e2218; --cream:#f6e6cc; --gold:#e9b44c; --night:#10162b; --char:#26221e; --moss:#1d3a2f; --paint:#d99a2b; --ink:#1a120c;
+  --serif:'DM Serif Display',serif; --min:'Shippori Mincho B1',serif; --got:'M PLUS 1p',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--brick);color:var(--cream);font-family:var(--got);font-weight:500;line-height:1.8;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+
+/* top */
+.top{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;gap:14px;padding:16px clamp(16px,3vw,40px);transition:background .4s}
+.top.on{background:rgba(16,22,43,.8);backdrop-filter:blur(8px)}
+.top .lg{font-family:var(--serif);font-size:26px;line-height:1;letter-spacing:.04em}
+.top .lg small{font-family:var(--min);font-size:12px;letter-spacing:.2em;margin-left:10px;vertical-align:4px}
+.mihon{display:inline-block;font-size:11px;font-weight:800;background:var(--gold);color:var(--ink);padding:3px 9px;letter-spacing:.12em}
+.top nav{margin-left:auto;display:flex;gap:28px;font-family:var(--min);font-weight:800;font-size:14px;letter-spacing:.12em}
+
+/* ボタン（四角・押すと沈む） */
+.btn{display:inline-flex;align-items:center;gap:.7em;font-family:var(--min);font-weight:800;font-size:16px;letter-spacing:.1em;padding:16px 26px;background:var(--gold);color:var(--ink);border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink);transition:transform .12s,box-shadow .12s;cursor:pointer}
+.btn:hover,.btn:active{transform:translate(3px,3px);box-shadow:3px 3px 0 var(--ink)}
+.btn.c{background:var(--cream)}
+
+/* 1 hero：レンガの前のサイフォン */
+.hero{position:relative;height:calc(var(--vh,1vh)*140)}
+.hero .stage{position:sticky;top:0;height:calc(var(--vh,1vh)*100);overflow:hidden;background:
+  radial-gradient(ellipse 70% 55% at 50% 62%,#b0432c 0%,rgba(138,46,32,0) 70%),
+  repeating-linear-gradient(0deg,rgba(0,0,0,.10) 0 2px,transparent 2px 46px),
+  linear-gradient(180deg,#7a281c,#8a2e20 50%,#5c1c13)}
+.yolo{position:absolute;left:0;right:0;top:50%;transform:translateY(-58%);text-align:center;font-family:var(--serif);font-size:clamp(150px,36vw,620px);line-height:.8;letter-spacing:-.01em;color:var(--cream);white-space:nowrap;will-change:transform,letter-spacing}
+.siphon{position:absolute;left:50%;bottom:-2vh;height:min(calc(var(--vh,1vh)*92),820px);width:auto;max-width:none;transform:translate(-46%,18%);filter:drop-shadow(0 40px 40px rgba(30,6,2,.55)) drop-shadow(0 0 1px rgba(0,0,0,.4));will-change:transform}
+.hcopy{position:absolute;left:clamp(16px,4vw,60px);bottom:calc(var(--vh,1vh)*6);z-index:3;max-width:520px}
+.hcopy small{display:block;font-family:var(--min);font-weight:800;font-size:15px;letter-spacing:.3em;color:var(--gold);margin-bottom:8px}
+.hcopy h1{font-family:var(--min);font-weight:800;font-size:clamp(34px,3.6vw,56px);line-height:1.25;letter-spacing:.06em;text-shadow:0 4px 30px rgba(0,0,0,.35)}
+.hside{position:absolute;right:clamp(16px,4vw,60px);bottom:calc(var(--vh,1vh)*6);z-index:3;text-align:right;font-size:14px;line-height:1.9;letter-spacing:.06em}
+.hside b{display:block;font-family:var(--serif);font-size:44px;line-height:1;letter-spacing:.01em;color:var(--gold)}
+.ylive{position:absolute;left:0;right:0;top:calc(var(--vh,1vh)*15);text-align:center;font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.4vw,40px);letter-spacing:.06em;color:var(--gold);opacity:0;z-index:2}
+
+/* 2 YOLO の4文字 */
+.once{background:var(--night);padding:140px clamp(16px,4vw,60px) 120px;position:relative;overflow:hidden}
+.once .ln{display:flex;align-items:baseline;gap:clamp(12px,2vw,30px);font-family:var(--serif);line-height:.86;white-space:nowrap}
+.once .ln b{font-weight:400;font-size:clamp(120px,19vw,320px);color:var(--gold);letter-spacing:-.02em}
+.once .ln span{font-size:clamp(40px,7vw,120px);color:#2f3a63;letter-spacing:.01em}
+.once .ln em{font-style:normal;font-family:var(--min);font-weight:800;font-size:clamp(18px,1.7vw,26px);color:var(--cream);letter-spacing:.14em;margin-left:auto;align-self:center;opacity:.9}
+.once .q{position:absolute;right:clamp(16px,6vw,110px);top:140px;writing-mode:vertical-rl;font-family:var(--min);font-weight:800;font-size:clamp(28px,4.6vw,76px);line-height:1.5;letter-spacing:.16em;color:var(--cream)}
+.once .q small{display:block;font-family:var(--got);font-weight:500;font-size:13px;letter-spacing:.14em;color:#8e97c4;margin-top:1em}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.x{transform:translateX(-80px)}
+.rv.in{opacity:1;transform:none}
+
+/* 3 手づくりの記録（指でめくる） */
+.diary{background:var(--char);padding:120px 0 100px;position:relative}
+.diary .hd{display:flex;align-items:flex-end;gap:4vw;flex-wrap:wrap;padding:0 clamp(16px,4vw,60px);margin-bottom:46px}
+.diary h2{font-family:var(--min);font-weight:800;font-size:clamp(40px,5.6vw,92px);line-height:1.15;letter-spacing:.06em}
+.diary .hd p{font-size:15px;max-width:380px;opacity:.88}
+.diary .arrows{margin-left:auto;display:flex;gap:14px}
+.arw{width:64px;height:64px;display:grid;place-items:center;background:var(--gold);color:var(--ink);border:3px solid var(--ink);box-shadow:5px 5px 0 #000;font-family:var(--serif);font-size:30px;cursor:pointer;transition:transform .12s,box-shadow .12s}
+.arw:active{transform:translate(3px,3px);box-shadow:2px 2px 0 #000}
+.strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:clamp(16px,4vw,60px);padding:0 clamp(16px,4vw,60px) 30px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.strip::-webkit-scrollbar{display:none}
+.pg{flex:0 0 clamp(300px,31vw,500px);height:min(calc(var(--vh,1vh)*76),640px);scroll-snap-align:start;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:28px}
+.pg .n{position:absolute;left:18px;top:-10px;font-family:var(--serif);font-size:150px;line-height:1;opacity:.9;z-index:2;text-shadow:0 10px 30px rgba(0,0,0,.35)}
+.pg h3{position:relative;z-index:2;font-family:var(--min);font-weight:800;font-size:clamp(30px,2.6vw,42px);line-height:1.25;letter-spacing:.06em}
+.pg p{position:relative;z-index:2;font-size:14px;margin-top:8px;letter-spacing:.04em}
+.pg .ph{position:absolute;inset:0;background-size:cover;background-position:center}
+.pg .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,.72) 100%)}
+.pg.b1 .ph{background-image:url(building.webp);background-position:center 30%}
+.pg.b2 .ph{background-image:url(wall.webp)}
+.pg.b4 .ph{background-image:url(toilet.webp);background-position:center 40%}
+.pg.b3{background:#cfd8de;color:var(--ink)}
+.pg.b3 .snow{position:absolute;inset:0;background-image:radial-gradient(circle,#fff 0 2px,transparent 3px),radial-gradient(circle,#fff 0 3px,transparent 4px);background-size:60px 60px,110px 110px;background-position:0 0,30px 50px;animation:snow 9s linear infinite;opacity:.9}
+@keyframes snow{to{background-position:0 600px,30px 1150px}}
+.pg.b3 .big{position:absolute;left:24px;top:170px;font-family:var(--min);font-weight:800;font-size:clamp(70px,6vw,104px);line-height:1.05;color:#5f7280;letter-spacing:.04em;z-index:1}
+.pg.b5{background:var(--night)}
+.pg.b5 .big{position:absolute;right:-4%;top:40px;font-family:var(--min);font-weight:800;font-size:clamp(260px,24vw,400px);line-height:1;color:var(--gold);opacity:.95}
+.pg.b6{background:var(--brick)}
+.pg.b6 .big{position:absolute;left:24px;right:24px;top:170px;font-family:var(--serif);font-size:clamp(90px,8vw,140px);line-height:.85;color:#b4503a}
+.pg.b7{background:var(--gold);color:var(--ink)}
+.pg.b7 img{position:absolute;left:50%;top:44%;width:76%;transform:translate(-50%,-50%) rotate(-4deg);box-shadow:16px 20px 0 rgba(0,0,0,.25)}
+.pg .note{position:absolute;right:14px;top:14px;z-index:3;font-size:11px;letter-spacing:.1em;background:rgba(0,0,0,.55);color:#fff;padding:2px 8px}
+.diary .swipe{padding:0 clamp(16px,4vw,60px);font-size:13px;letter-spacing:.14em;opacity:.7;font-weight:700}
+
+/* 4 遊び：壁をぬる */
+.paint{background:var(--moss);padding:120px clamp(16px,4vw,60px) 110px;display:grid;grid-template-columns:minmax(280px,.8fr) 1.2fr;gap:5vw;align-items:center}
+.paint h2{font-family:var(--min);font-weight:800;font-size:clamp(44px,5.4vw,90px);line-height:1.15;letter-spacing:.06em}
+.paint .lead{margin:18px 0 26px;font-size:15px;opacity:.9;max-width:420px}
+.paint .pct{font-family:var(--serif);font-size:clamp(90px,10vw,170px);line-height:.9;color:var(--paint)}
+.paint .pct small{font-size:.4em}
+.paint .row{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}
+.wallbox{position:relative;aspect-ratio:4/3;width:100%;overflow:hidden;box-shadow:20px 24px 0 rgba(0,0,0,.3)}
+.under{position:absolute;inset:0;background:radial-gradient(ellipse at 30% 30%,#e6ad42,#c9861d 80%);color:var(--ink);display:flex;flex-direction:column;justify-content:center;padding:6% 8%}
+.under b{font-family:var(--serif);font-weight:400;font-size:clamp(90px,11vw,200px);line-height:.85;letter-spacing:-.01em;color:#8a2e20}
+.under span{font-family:var(--min);font-weight:800;font-size:clamp(20px,2.2vw,34px);line-height:1.5;letter-spacing:.1em;margin-top:14px}
+.under small{font-size:12px;letter-spacing:.08em;opacity:.75;margin-top:6px}
+#wall{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair;transition:opacity .8s}
+#wall.done{opacity:0;pointer-events:none}
+.wallbox .tip{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);font-size:12px;font-weight:800;letter-spacing:.2em;color:#4a453f;pointer-events:none;transition:opacity .4s;white-space:nowrap}
+
+/* 5 昼から夜まで */
+.day{position:relative;padding:130px clamp(16px,4vw,60px) 120px;overflow:hidden;background:#e29a3b;color:var(--ink)}
+.day .t1,.day .t2{font-family:var(--serif);font-size:clamp(120px,17vw,290px);line-height:.85;letter-spacing:-.02em}
+.day .t2{text-align:right}
+.day .t2 small{display:block;font-family:var(--got);font-weight:800;font-size:15px;letter-spacing:.14em;margin-top:12px}
+.day .mid{display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:center;margin:40px 0}
+.day h3{font-family:var(--min);font-weight:800;font-size:clamp(30px,3.4vw,54px);line-height:1.2;letter-spacing:.08em}
+.day h3 i{font-style:normal;display:block;font-family:var(--got);font-size:14px;letter-spacing:.2em;margin-bottom:6px}
+.day p{font-size:15px;margin-top:10px;max-width:420px}
+.day .beer{position:relative;justify-self:center;width:min(30vw,380px)}
+.day .beer img{width:100%;filter:drop-shadow(0 40px 40px rgba(0,0,0,.55));will-change:transform}
+.day .beer .note{position:absolute;right:0;bottom:-24px;font-size:11px;letter-spacing:.1em;opacity:.75}
+.day .off{display:flex;gap:4vw;flex-wrap:wrap;margin-top:56px;font-family:var(--min);font-weight:800;font-size:clamp(20px,2vw,30px);letter-spacing:.08em}
+.day .off span b{font-family:var(--got);font-size:13px;letter-spacing:.2em;display:block;opacity:.8}
+
+/* 6 行き方 */
+.visit{background:#0b0b0e;display:grid;grid-template-columns:1fr 1fr;min-height:calc(var(--vh,1vh)*100)}
+.visit .pic{position:relative;background:url(entrance.webp) center 30%/cover;min-height:calc(var(--vh,1vh)*70)}
+.visit .pic span{position:absolute;left:16px;bottom:14px;font-size:11px;letter-spacing:.1em;background:rgba(0,0,0,.55);padding:2px 8px}
+.visit .txt{padding:120px clamp(16px,4vw,60px) 90px;display:flex;flex-direction:column;justify-content:center}
+.visit .town{font-family:var(--min);font-weight:800;font-size:clamp(46px,5.6vw,96px);line-height:1.1;letter-spacing:.06em}
+.visit .town small{display:block;font-size:.3em;letter-spacing:.3em;color:var(--gold);margin-bottom:10px}
+.visit dl{margin:40px 0 36px;display:grid;grid-template-columns:auto 1fr;gap:16px 28px;font-size:16px}
+.visit dt{font-family:var(--min);font-weight:800;color:var(--gold);letter-spacing:.14em;white-space:nowrap}
+.visit .row{display:flex;gap:16px;flex-wrap:wrap}
+
+/* 7 end */
+.end{background:var(--brick);padding:110px clamp(16px,4vw,60px) 36px;overflow:hidden}
+.end .giant{font-family:var(--serif);font-size:clamp(170px,40vw,700px);line-height:.78;letter-spacing:-.02em;color:#a8412d;margin-left:-.03em}
+.end .bye{font-family:var(--min);font-weight:800;font-size:clamp(24px,3vw,44px);letter-spacing:.14em;margin:16px 0 60px}
+.credits{font-size:12px;line-height:1.9;letter-spacing:.05em;opacity:.85;padding-top:18px;border-top:2px solid rgba(246,230,204,.25)}
+
+br.sp{display:none}
+@media (max-width:760px){
+  .top{padding:12px 14px}.top nav{display:none}.top .lg{font-size:22px}.top .lg small{display:none}
+  .yolo{font-size:40vw;top:40%}
+  .siphon{height:min(calc(var(--vh,1vh)*56),480px);bottom:calc(var(--vh,1vh)*22)}
+  .ylive{top:calc(var(--vh,1vh)*25);font-size:20px}
+  .hcopy{left:16px;right:16px;bottom:calc(var(--vh,1vh)*4)}.hcopy h1{font-size:32px}.hcopy small{font-size:12px}
+  .hside{display:none}
+  .once{padding:110px 16px 100px}
+  .once .ln b{font-size:30vw}.once .ln span{font-size:11vw}
+  .once .ln em{display:none}
+  .once .q{position:static;writing-mode:horizontal-tb;font-size:28px;margin-top:40px;letter-spacing:.1em}
+  .diary{padding:100px 0 80px}.diary .arrows{display:none}
+  .pg{flex-basis:82vw;height:118vw;max-height:560px}
+  .pg .n{font-size:110px}
+  .pg.b3 .big,.pg.b6 .big{top:130px}
+  .paint{grid-template-columns:1fr;padding:100px 16px 90px}
+  .wallbox{width:88%;margin:0 auto}
+  .day{padding:100px 16px 90px}
+  .day .mid{grid-template-columns:1fr}
+  .day .beer{width:64vw}
+  .visit{grid-template-columns:1fr}
+  .visit .txt{padding:70px 16px 80px}
+  .visit dl{grid-template-columns:1fr;gap:4px}.visit dd{margin-bottom:12px}
+  .end{padding:90px 16px 30px}
+  br.sp{display:inline}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .rv{opacity:1;transform:none}
+  .ylive{opacity:1}
+}
+</style>
+</head>
+<body>
+
+<header class="top" id="top">
+  <a href="#hero" class="lg">YOLO<small>カフェ＆居酒屋</small></a>
+  <span class="mihon">制作見本</span>
+  <nav><a href="#diary">店ができるまで</a><a href="#paint">壁をぬる</a><a href="#day">営業時間</a><a href="#visit">行き方</a></nav>
+</header>
+
+<!-- 1 -->
+<section class="hero" id="hero">
+  <div class="stage">
+    <div class="yolo" id="yolo">YOLO</div>
+    <div class="ylive" id="ylive">You Only Live Once</div>
+    <img class="siphon" id="siphon" src="siphon.webp" alt="お店のサイフォンとコーヒーカップ（お店のインスタより）" width="466" height="803">
+    <div class="hcopy">
+      <small>長沼町のカフェ＆居酒屋</small>
+      <h1>人生は、<br>一度きり</h1>
+    </div>
+    <div class="hside"><b>11:30–22:00</b>L.O. 21:30<br>月曜・隔週日曜 お休み</div>
+  </div>
+</section>
+
+<!-- 2 -->
+<section class="once" id="once">
+  <div class="ln rv x"><b>Y</b><span>ou</span></div>
+  <div class="ln rv x"><b>O</b><span>nly</span></div>
+  <div class="ln rv x"><b>L</b><span>ive</span></div>
+  <div class="ln rv x"><b>O</b><span>nce</span><em>店の名前の意味</em></div>
+  <p class="q rv">後悔しないよう<br>今を楽しむ<small>お店のインスタのことば</small></p>
+</section>
+
+<!-- 3 -->
+<section class="diary" id="diary">
+  <div class="hd">
+    <h2>毎日少しずつ<br>店をつくった</h2>
+    <p>借りた建物の壁をぬって、床を張って。オープンまでの記録をお店のインスタから</p>
+    <div class="arrows"><button class="arw" id="prev" aria-label="前へ">←</button><button class="arw" id="next" aria-label="次へ">→</button></div>
+  </div>
+  <div class="strip" id="strip">
+    <article class="pg b1"><div class="ph" role="img" aria-label="赤いレンガの建物（お店のインスタより）"></div><span class="n">01</span><h3>借りた</h3><p>「借りちゃいました！」赤いレンガの建物から始まり</p></article>
+    <article class="pg b2"><div class="ph" role="img" aria-label="はしごと塗りかけの壁（お店のインスタより）"></div><span class="n">02</span><h3>壁をぬる</h3><p>「今日は壁ぬりました！まだまだ終わってないけど」</p></article>
+    <article class="pg b3"><div class="snow"></div><span class="big">雪の<br>朝</span><span class="n" style="color:#33424d;text-shadow:none">03</span><h3>床を張る</h3><p>朝から雪。床張りも終わって、きれいに</p></article>
+    <article class="pg b4"><div class="ph" role="img" aria-label="完成したトイレ（お店のインスタより）"></div><span class="n">04</span><h3>トイレ完成</h3><p>「これでトイレの心配なく開業に向けて準備出来る」</p></article>
+    <article class="pg b5"><span class="big">生</span><span class="n">05</span><h3>ビールサーバ<br>到着</h3><p>これでいつでも生ビール。オープンまではお預け</p></article>
+    <article class="pg b6"><span class="big">主役達</span><span class="n">06</span><h3>主役達、登場</h3><p>やっと壁を塗り終えて、主役達を登場させることができた</p></article>
+    <article class="pg b7"><img src="open.webp" alt="グランドオープンのお知らせ（お店のインスタより）" loading="lazy"><span class="n">07</span><h3>12.18 オープン</h3><p>12月16日(水)プレオープン、18日(金)から通常営業</p></article>
+  </div>
+  <p class="swipe">← 指でめくる →</p>
+</section>
+
+<!-- 4 遊び -->
+<section class="paint" id="paint">
+  <div>
+    <h2>壁、<br>ぬってみる</h2>
+    <p class="lead">YOLOの壁は、お店の人が自分でぬりました。灰色の壁を、ゆびやマウスでなぞってみてください</p>
+    <div class="pct"><span id="pct">0</span><small>%</small></div>
+    <div class="row"><button class="btn" id="roll">ローラーでぬる</button><button class="btn c" id="again">もう一回</button></div>
+  </div>
+  <div class="wallbox" id="wallbox">
+    <div class="under"><b>YOLO</b><span>ぬり終わり<br>主役達の出番</span><small>長沼町のカフェ＆居酒屋</small></div>
+    <canvas id="wall" aria-label="なぞると色がぬれる壁"></canvas>
+    <span class="tip" id="tip">ここをなぞる</span>
+  </div>
+</section>
+
+<!-- 5 -->
+<section class="day" id="day">
+  <div class="t1 rv">11:30</div>
+  <div class="mid">
+    <div class="rv">
+      <h3><i>昼</i>カフェタイム</h3>
+      <p>お昼から開いています。サイフォンも登場</p>
+      <h3 style="margin-top:40px"><i>夜</i>居酒屋タイム</h3>
+      <p>ビールサーバが来て、いつでも生ビール</p>
+    </div>
+    <div class="beer"><img id="beer" src="beer.webp" alt="生ビールのジョッキ（イメージ写真）" loading="lazy"><span class="note">イメージ</span></div>
+  </div>
+  <div class="t2 rv">22:00<small>ラストオーダー 21:30</small></div>
+  <div class="off rv">
+    <span><b>お休み</b>毎週月曜日・隔週日曜日</span>
+    <span><b>お支払い</b>現金のみ</span>
+  </div>
+</section>
+
+<!-- 6 -->
+<section class="visit" id="visit">
+  <div class="pic" role="img" aria-label="夜の入口と「本日より通常営業開始」の看板（お店のインスタより）"><span>写真：お店のインスタより</span></div>
+  <div class="txt">
+    <div class="town rv"><small>北海道 夕張郡</small>長沼町<br>銀座南</div>
+    <dl class="rv">
+      <dt>住所</dt><dd>長沼町銀座南1丁目2番8号</dd>
+      <dt>営業</dt><dd>11:30〜22:00（L.O. 21:30）</dd>
+      <dt>お休み</dt><dd>毎週月曜日・隔週日曜日</dd>
+      <dt>お支払い</dt><dd>現金のみ</dd>
+      <dt>ひとこと</dt><dd>料理はひとりで作っています。お出しするまで少しお時間をいただくことがあります</dd>
+    </dl>
+    <div class="row">
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=%E5%8C%97%E6%B5%B7%E9%81%93%E5%A4%95%E5%BC%B5%E9%83%A1%E9%95%B7%E6%B2%BC%E7%94%BA%E9%8A%80%E5%BA%A7%E5%8D%971%E4%B8%81%E7%9B%AE2%E7%95%AA8%E5%8F%B7" target="_blank" rel="noopener">地図で見る →</a>
+      <a class="btn c" href="https://www.instagram.com/yolo_naganuma/" target="_blank" rel="noopener">インスタを見る</a>
+    </div>
+  </div>
+</section>
+
+<footer class="end">
+  <div class="giant">YOLO</div>
+  <p class="bye">楽しい時間を、長沼町で</p>
+  <div class="credits">
+    <p>YOLO（ヨーロー）カフェ＆居酒屋　北海道夕張郡長沼町銀座南1丁目2番8号　<span class="mihon">制作見本</span></p>
+    <p>このページは口コミ・マップサポートが作った制作見本です。写真・情報はお店のインスタグラム（とGoogleマップ）から。ビールの写真は Pexels のイメージ写真です。</p>
+  </div>
+</footer>
+
+<script>
+const $=s=>document.querySelector(s), clamp=(v,a,b)=>Math.min(b,Math.max(a,v)), lerp=(a,b,t)=>a+(b-a)*t;
+const ease=t=>1-Math.pow(1-t,3);
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* 出てくる文字（一度出たら消えない） */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -10% 0px'});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(el.closest('.once')?(i%5)*90:0)+'ms';io.observe(el)});
+
+/* スクロールに合わせた動き（ページは止めない） */
+const hero=$('#hero'), yolo=$('#yolo'), siphon=$('#siphon'), ylive=$('#ylive'), topbar=$('#top');
+const day=$('#day'), beer=$('#beer'), rvs=[...document.querySelectorAll('.rv')];
+const c1=[226,154,59], c2=[16,22,43];
+function frame(){
+  const vh=innerHeight, mob=innerWidth<760;
+  /* hero：サイフォンがせり上がり、YOLOの字が開く */
+  const r=hero.getBoundingClientRect(); const p=clamp(-r.top/(r.height-vh),0,1), e=ease(p);
+  siphon.style.transform=`translate(-46%,${lerp(18,mob?-2:4,e)}%) scale(${lerp(.92,1.04,e)}) rotate(${lerp(3,-2,e)}deg)`;
+  yolo.style.letterSpacing=(mob?lerp(-.03,-.01,e):lerp(-.01,.06,e))+'em';
+  yolo.style.transform=`translateY(${lerp(-58,-64,e)}%)`;
+  ylive.style.opacity=RM?1:clamp(p*2.2-.2,0,1);
+  topbar.classList.toggle('on',scrollY>vh*.35);
+  for(const el of rvs){if(!el.classList.contains('in')&&el.getBoundingClientRect().top<vh*.92)el.classList.add('in')}
+  /* 昼→夜：通り過ぎる間に背景が夕方から夜へ */
+  const d=day.getBoundingClientRect(); const q=clamp((vh*.6-d.top)/(d.height),0,1);
+  const col=c1.map((v,i)=>Math.round(lerp(v,c2[i],clamp(q*1.4-.1,0,1))));
+  day.style.background=`rgb(${col})`; day.style.color=q>.38?'#f6e6cc':'#1a120c';
+  beer.style.transform=`translateY(${lerp(80,-20,ease(q))}px) rotate(${lerp(-10,4,q)}deg)`;
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+
+/* 記録：矢印でめくる（PC） */
+const strip=$('#strip'); const step=()=>strip.querySelector('.pg').offsetWidth;
+$('#next').onclick=()=>strip.scrollBy({left:step(),behavior:'smooth'});
+$('#prev').onclick=()=>strip.scrollBy({left:-step(),behavior:'smooth'});
+
+/* 遊び：壁をぬる */
+const cv=$('#wall'), box=$('#wallbox'), ctx=cv.getContext('2d'), pctEl=$('#pct'), tip=$('#tip');
+let W=0,H=0,DPR=1,down=false,last=null,moves=0,finished=false;
+function plaster(){
+  const bw=box.clientWidth; if(!bw)return;
+  DPR=Math.min(devicePixelRatio||1,2); W=bw; H=box.clientHeight;
+  cv.width=W*DPR; cv.height=H*DPR; ctx.setTransform(DPR,0,0,DPR,0,0);
+  ctx.globalCompositeOperation='source-over';
+  const g=ctx.createLinearGradient(0,0,W,H); g.addColorStop(0,'#a9a39a'); g.addColorStop(1,'#8f8a82');
+  ctx.fillStyle=g; ctx.fillRect(0,0,W,H);
+  for(let i=0;i<W*H/60;i++){ctx.fillStyle=`rgba(${Math.random()<.5?'255,255,255':'40,36,32'},${Math.random()*.12})`;ctx.fillRect(Math.random()*W,Math.random()*H,1.6,1.6)}
+  ctx.fillStyle='rgba(60,55,50,.25)'; ctx.fillRect(0,H-6,W,6);
+  finished=false; cv.classList.remove('done'); tip.style.opacity=1; pctEl.textContent='0';
+}
+function stroke(a,b){
+  ctx.globalCompositeOperation='destination-out';
+  ctx.lineCap='round'; ctx.lineJoin='round'; ctx.lineWidth=Math.max(W*.11,40);
+  ctx.beginPath(); ctx.moveTo(a.x,a.y); ctx.lineTo(b.x,b.y); ctx.stroke();
+}
+function measure(){
+  const d=ctx.getImageData(0,0,cv.width,cv.height).data; let n=0,t=0;
+  for(let i=3;i<d.length;i+=4*40){t++; if(d[i]<128)n++}
+  const v=Math.round(n/t*100); pctEl.textContent=Math.min(v,100);
+  if(v>=60&&!finished){finished=true;pctEl.textContent='100';cv.classList.add('done')}
+}
+const pos=ev=>{const r=cv.getBoundingClientRect();return{x:ev.clientX-r.left,y:ev.clientY-r.top}};
+cv.addEventListener('pointerdown',e=>{down=true;cv.setPointerCapture(e.pointerId);last=pos(e);stroke(last,last);tip.style.opacity=0});
+cv.addEventListener('pointermove',e=>{if(!down)return;const p=pos(e);stroke(last,p);last=p;if(++moves%12===0)measure()});
+const up=()=>{if(down){down=false;measure()}};
+cv.addEventListener('pointerup',up); cv.addEventListener('pointercancel',up);
+$('#roll').onclick=()=>{
+  if(finished)return; tip.style.opacity=0; const rows=6; let k=0;
+  const pts=[];for(let r=0;r<=rows;r++){const y=H*(r+.5)/(rows+1);pts.push(r%2?{x:W*1.05,y}:{x:-W*.05,y});pts.push(r%2?{x:-W*.05,y}:{x:W*1.05,y})}
+  (function go(){if(k>=pts.length-1){measure();return}const a=pts[k],b=pts[k+1];let t=0;
+    (function seg(){t+=RM?1:.12;const p={x:lerp(a.x,b.x,Math.min(t,1)),y:lerp(a.y,b.y,Math.min(t,1))};stroke(k? pts[k]:a,p);pts[k]=p;
+      if(t<1)requestAnimationFrame(seg);else{k++;pctEl.textContent=Math.round(k/(pts.length-1)*100);go()}})()})();
+};
+$('#again').onclick=plaster;
+let lastW=0; const ro=new ResizeObserver(()=>{if(box.clientWidth!==lastW){lastW=box.clientWidth;plaster()}}); ro.observe(box);
+</script>
+</body>
+</html>
