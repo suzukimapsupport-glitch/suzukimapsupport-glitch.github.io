@@ -797,6 +797,7 @@ html:not(.rn) .rv{opacity:1;transform:none}
 .edg{right:max(-30px,-2vw);top:clamp(40px,6vw,110px);width:clamp(150px,17vw,260px);z-index:1}
 .edg .gp{-webkit-mask:linear-gradient(#000 70%,transparent 96%);mask:linear-gradient(#000 70%,transparent 96%)}
 .edg .say2{right:64%;bottom:auto;top:6%;--tx:86%}
+@media(min-width:981px){.ed .inner{padding-right:clamp(170px,19vw,290px)}}
 @media(max-width:980px){.edg{right:-8px;top:14px;width:118px}.edg .say2{top:22%;bottom:auto;right:84%;font-size:15px;max-width:min(200px,52vw)}.edg .say2:after{left:auto;right:-6px;bottom:auto;top:40%;margin:-7px 0 0}.ed .inner{padding-top:110px}}
 .works{background:var(--film);--lx:10%;--ly:20%}
 .ba{background:#21170f;box-shadow:0 0 0 1px rgba(240,200,110,.22),0 40px 80px -30px rgba(0,0,0,.9)}
@@ -887,7 +888,7 @@ html:not(.rn) .rv{opacity:1;transform:none}
   <a class="logo" href="#top" aria-label="匠福建設株式会社 トップへ"><img src="img/v8-logo.webp" alt="匠福建設株式会社" width="400" height="172"></a>
   <span class="sample">制作見本</span>
   <nav class="nav" aria-label="ページ内メニュー">
-    <a href="#shigoto">六つの仕事</a><a href="#jirei">施工事例</a><a href="#paint">塗ってみる</a><a href="#flow">工事の流れ</a><a href="#company">会社案内</a><a href="#recruit">採用</a><a href="#contact">お問い合わせ</a>
+    <a href="#shigoto">できること</a><a href="#jirei">施工事例</a><a href="#paint">塗ってみる</a><a href="#flow">工事の流れ</a><a href="#company">会社案内</a><a href="#recruit">採用</a><a href="#contact">お問い合わせ</a>
   </nav>
   <a class="btn out lt tel" href="tel:08042810982"><small>無料相談</small><b>080-4281-0982</b></a>
   <button class="mbtn" id="mbtn" type="button" aria-expanded="false" aria-controls="mnav">メニュー</button>
@@ -896,7 +897,7 @@ html:not(.rn) .rv{opacity:1;transform:none}
   <span class="mg" aria-hidden="true"><img src="img/v8-head-s.webp" alt="" width="160" height="177" loading="lazy"></span>
   <button class="x" id="mx" type="button">とじる</button>
   <nav aria-label="メニュー（スマホ）">
-  <a class="m" href="#shigoto"><i>01</i>六つの仕事</a><a class="m" href="#jirei"><i>02</i>施工事例</a><a class="m" href="#genba"><i>03</i>最近の現場</a><a class="m" href="#paint"><i>04</i>塗ってみる</a><a class="m" href="#flow"><i>05</i>工事の流れ</a><a class="m" href="#why"><i>06</i>選ばれる理由</a><a class="m" href="#company"><i>07</i>会社案内</a><a class="m" href="#recruit"><i>08</i>採用情報</a><a class="m" href="#contact"><i>09</i>お問い合わせ</a>
+  <a class="m" href="#shigoto"><i>01</i>できること</a><a class="m" href="#jirei"><i>02</i>施工事例</a><a class="m" href="#genba"><i>03</i>最近の現場</a><a class="m" href="#paint"><i>04</i>塗ってみる</a><a class="m" href="#flow"><i>05</i>工事の流れ</a><a class="m" href="#why"><i>06</i>選ばれる理由</a><a class="m" href="#company"><i>07</i>会社案内</a><a class="m" href="#recruit"><i>08</i>採用情報</a><a class="m" href="#contact"><i>09</i>お問い合わせ</a>
   </nav>
   <div class="mc"><a class="btn solid" href="tel:08042810982">電話する　080-4281-0982</a><a class="btn line" href="https://lin.ee/opCE6raL" target="_blank" rel="noopener">LINEで相談する（新しいタブ）</a></div>
   <p class="mh">受付 8:00〜20:00（日曜定休）</p>
@@ -926,7 +927,7 @@ html:not(.rn) .rv{opacity:1;transform:none}
       </div>
       <button class="gtap" id="gtap" type="button" aria-label="匠福建設のゴリラ（押すとひとこと話します）" aria-describedby="hsay"></button>
       <p class="say2 t-r" id="hsay" role="status" aria-live="polite"></p>
-      <a class="cue" href="#shigoto" aria-label="六つの仕事へすすむ"><span aria-hidden="true">SCROLL</span><i></i></a>
+      <a class="cue" href="#shigoto" aria-label="できることへすすむ"><span aria-hidden="true">SCROLL</span><i></i></a>
     </div>
   </div>
   <div class="hcopy">
@@ -944,8 +945,8 @@ html:not(.rn) .rv{opacity:1;transform:none}
 <script>(function(){var s=document.querySelector('.scene'),b=document.getElementById('skybox');if(!s||!b)return;var w=s.offsetWidth,h=s.offsetHeight,r=1.6,sw,sh;if(matchMedia('(max-width:980px)').matches){sw=Math.max(w*2.1,h*.8*r);sh=sw/r}else if(w/h>r){sw=w;sh=w/r}else{sh=h;sw=h*r}b.style.setProperty('--sw',sw+'px');b.style.setProperty('--sh',sh+'px')})()</script>
 
 <!-- ============ SIX WORLDS ============ -->
-<section class="six" id="shigoto" aria-roledescription="カルーセル" aria-label="六つの仕事" tabindex="-1">
-  <div class="top"><p class="eyebrow">できること</p><h2>六つの仕事</h2></div>
+<section class="six" id="shigoto" aria-roledescription="カルーセル" aria-label="できること" tabindex="-1">
+  <div class="top"><h2>できること</h2></div>
   <p class="imgnote">映像はイメージです。実際の施工事例は、この下でご覧いただけます</p>
   <div class="stagebox" id="stagebox"></div>
   <p class="swhint" aria-hidden="true">左右にスワイプで切りかわります</p>
@@ -1209,7 +1210,7 @@ html:not(.rn) .rv{opacity:1;transform:none}
   <div class="inner">
     <div class="cols">
       <div><img src="img/v8-logo.webp" alt="匠福建設株式会社" width="400" height="172" loading="lazy" decoding="async"><p style="margin-top:14px"><b>匠福建設株式会社</b><br>〒901-2114<br>沖縄県浦添市安波茶2丁目13-7</p></div>
-      <nav aria-labelledby="ftm"><h2 class="fh" id="ftm">メニュー</h2><ul><li><a href="#shigoto">六つの仕事</a></li><li><a href="#jirei">施工事例</a></li><li><a href="#genba">最近の現場</a></li><li><a href="#paint">塗ってみる</a></li><li><a href="#flow">工事の流れ</a></li><li><a href="#why">選ばれる理由</a></li><li><a href="#company">会社案内</a></li><li><a href="#recruit">採用情報</a></li><li><a href="#contact">お問い合わせ</a></li></ul></nav>
+      <nav aria-labelledby="ftm"><h2 class="fh" id="ftm">メニュー</h2><ul><li><a href="#shigoto">できること</a></li><li><a href="#jirei">施工事例</a></li><li><a href="#genba">最近の現場</a></li><li><a href="#paint">塗ってみる</a></li><li><a href="#flow">工事の流れ</a></li><li><a href="#why">選ばれる理由</a></li><li><a href="#company">会社案内</a></li><li><a href="#recruit">採用情報</a></li><li><a href="#contact">お問い合わせ</a></li></ul></nav>
       <div><h2 class="fh">相談・見積は無料</h2><a class="ftel" href="tel:08042810982">080-4281-0982</a><p>受付 8:00〜20:00（日曜定休）</p><p class="lk"><a href="https://lin.ee/opCE6raL" target="_blank" rel="noopener">LINEで相談</a><a href="https://www.instagram.com/shofukukensetu098" target="_blank" rel="noopener">インスタ</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B2%96%E7%B8%84%E7%9C%8C%E6%B5%A6%E6%B7%BB%E5%B8%82%E5%AE%89%E6%B3%A2%E8%8C%B62%E4%B8%81%E7%9B%AE13-7" target="_blank" rel="noopener">地図で見る</a></p></div>
     </div>
     <div class="cp"><span>© 2026 匠福建設株式会社</span><span>制作見本／口コミ・マップサポート</span><a href="#top">ページの上へ</a></div>
