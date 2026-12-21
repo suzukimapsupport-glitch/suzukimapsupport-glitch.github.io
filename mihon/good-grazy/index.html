@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<script>/*fixvh*/(function(){var d=document.documentElement,w=-1;function m(){var p=document.createElement('div');p.style.cssText='position:absolute;top:0;left:0;width:1px;visibility:hidden;pointer-events:none;height:100lvh';d.appendChild(p);var h=p.offsetHeight;d.removeChild(p);if(!h||h<innerHeight)h=innerHeight;return h}function s(){if(innerWidth!==w){w=innerWidth;d.style.setProperty('--vh',m()/100+'px')}}s();addEventListener('resize',s);addEventListener('orientationchange',function(){w=-1;setTimeout(s,200)})})();</script>
+<style>/*fixvh*/html{overflow-anchor:none}</style>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>GOOD GRAZY DONUTS（グッドグレイジードーナツ）｜行徳のふわふわドーナツ屋【制作見本】</title>
+<meta name="description" content="千葉県市川市・行徳駅前に12月21日オープン。雲のようにふわふわで軽いドーナツのお店。（制作見本）">
+<!--
+  制作見本（口コミ・マップサポート）。事実はお店のインスタ @goodgrazydonuts と Googleマップ（12/21確認）だけ：
+  DhFqLDpTaW9（名前の由来の投稿）：GRAZY = Glaze＋Crazy（夢中になりすぎた情熱）の造語。写真＝網の上のグレーズのドーナツ → まん中の1個を切り抜いて「glaze.webp」（ファーストビューの主役・遊びの1個）／写真のまま「rack.webp」（03 グレーズ）
+  DhKlOP-zAoq（So many donuts, so little time!）：色とりどり・シンプルで懐かしいものから遊び心のあるものまで。写真＝ショーケースに並ぶドーナツ（ピンク＋カラフルなつぶ・こげ茶・白いココナッツ ほか）
+      → 「case.webp」（02 カラフル）／こげ茶の1個を切り抜き「choco.webp」（01）／ピンクの1個を切り抜き「pink.webp」（遊びの1個）
+      ※ 味の名前・値段は写真で読めない（札は「COCO…／ココナ…」だけ）ので書いていない
+  DhHw-YqzAj_（Fluffy as a cloud.）：雲のようにふわふわで軽い口当たり・口の中ですっとほどける口溶け・何度も試作を重ねた理想のドーナツ。写真＝ピンクの背景で手でちぎったドーナツ →「fluffy.webp」
+  DhFNvngzFzP（Something good is coming）：千葉県・行徳に新しいドーナツショップ・アメリカの小さな街にあるような、どこか懐かしく親しみのあるドーナツ屋さん・ふわふわで軽くて何個でも。ロゴの「FLUFFY・GRAZED・GOOD TIME」も（写真は使っていない）
+  DhG3sABSmQW（STAY TUNED）：小さな仲間「AIRY（エアリー）」・雲のようにふわふわのドーナツがモチーフ。写真＝歩くAIRYが3人 → まん中を切り取って「airy.webp」（描き直していない・写真のまま）
+  DhHylohzxuj（GRAND OPENING）：HELLO, GYOTOKU!・OPEN 12月21日（月）・11:00〜なくなり次第終了・千葉県市川市行徳駅前1-2-10（写真は使っていない）
+  Googleマップ：GOOD GRAZY DONUTS・千葉県市川市行徳駅前1-2-10・電話 047-318-2515
+  Pexels は使っていない。
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Shrikhand&family=Mochiy+Pop+One&family=Zen+Kaku+Gothic+Antique:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#c03423; --red2:#a92a1b; --cream:#fae8d2; --navy:#1f2a3a; --pink:#f8bdc3; --choco:#3a1d12; --mustard:#f0b43c; --sky:#9fd0ec;
+  --fat:'Bagel Fat One',sans-serif; --script:'Shrikhand',cursive; --pop:'Mochiy Pop One',sans-serif; --goth:'Zen Kaku Gothic Antique',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--red);color:var(--cream);font-family:var(--goth);font-weight:500;line-height:1.8;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+section,footer{position:relative;overflow:hidden}
+
+/* ---- 上のバー ---- */
+.bar{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;gap:14px;padding:16px clamp(16px,3vw,40px);transition:background .35s}
+.bar.on{background:rgba(31,42,58,.88);backdrop-filter:blur(8px)}
+.logo{font-family:var(--fat);font-size:22px;line-height:1;letter-spacing:.01em;color:var(--cream)}
+.logo small{font-size:13px;margin-left:4px}
+.mihon{font-family:var(--goth);font-weight:900;font-size:12px;letter-spacing:.12em;background:var(--cream);color:var(--red);padding:4px 9px;transform:rotate(-3deg);display:inline-block}
+.bar nav{margin-left:auto;display:flex;gap:24px;font-weight:700;font-size:14px;letter-spacing:.08em}
+.bar nav a{opacity:.85}.bar nav a:hover{opacity:1}
+
+/* 看板みたいな斜めボタン */
+.sign{display:inline-flex;align-items:center;gap:.5em;font-family:var(--pop);font-size:17px;padding:16px 28px 15px;background:var(--cream);color:var(--red);transform:skewX(-8deg);box-shadow:0 7px 0 var(--navy);transition:transform .12s,box-shadow .12s;cursor:pointer;border:0}
+.sign>span{display:inline-block;transform:skewX(8deg)}
+.sign:hover,.sign:active{transform:skewX(-8deg) translateY(5px);box-shadow:0 2px 0 var(--navy)}
+.sign.navy{background:var(--navy);color:var(--cream);box-shadow:0 7px 0 #0d131c}
+.sign.red{background:var(--red);color:var(--cream)}
+
+/* ---- 1 ファーストビュー ---- */
+.hero{height:calc(var(--vh,1vh)*140);overflow:visible}
+.hero .stage{position:sticky;top:0;height:calc(var(--vh,1vh)*100);overflow:hidden;background:radial-gradient(120% 90% at 60% 55%,#d2442f 0%,var(--red) 55%,var(--red2) 100%)}
+.gw{position:absolute;left:0;right:0;font-family:var(--fat);color:var(--cream);line-height:.8;white-space:nowrap;letter-spacing:-.01em;will-change:transform}
+.gw.g1{top:calc(var(--vh,1vh)*15);left:3vw;font-size:min(23vw,calc(var(--vh,1vh)*40))}
+.gw.g2{top:calc(calc(var(--vh,1vh)*15) + min(19vw,calc(var(--vh,1vh)*33)));left:auto;right:2vw;text-align:right;font-size:min(25vw,calc(var(--vh,1vh)*43))}
+.gw span{display:inline-block;transform:rotate(-5deg)}
+.donut{position:absolute;left:62%;top:76%;width:min(44vw,740px,calc(var(--vh,1vh)*74));transform:translate(-50%,-50%);will-change:transform;z-index:3}
+.donut img{width:100%;filter:drop-shadow(0 46px 40px rgba(60,8,0,.55)) drop-shadow(0 10px 10px rgba(60,8,0,.35));animation:bob 5s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-14px) rotate(1.5deg)}}
+.hcopy{position:absolute;left:clamp(16px,3.4vw,56px);bottom:calc(var(--vh,1vh)*6);z-index:5}
+.hcopy h1{font-family:var(--pop);font-weight:400;font-size:clamp(24px,2.6vw,40px);line-height:1.35;letter-spacing:.02em;text-shadow:0 3px 0 rgba(90,15,5,.35)}
+.hcopy p{margin-top:8px;font-weight:700;font-size:15px;letter-spacing:.06em}
+.hcopy p b{font-family:var(--fat);font-weight:400;font-size:26px;letter-spacing:.02em;margin-right:6px}
+.hside{position:absolute;right:clamp(16px,3.4vw,56px);bottom:calc(var(--vh,1vh)*6);z-index:5;text-align:right;font-weight:700;font-size:14px;letter-spacing:.06em;line-height:1.7}
+.hside b{display:block;font-family:var(--pop);font-weight:400;font-size:20px}
+
+/* ---- 2 名前 ---- */
+.name{background:var(--cream);color:var(--navy);padding:150px clamp(16px,4vw,64px) 130px}
+.name .eq{font-family:var(--fat);line-height:.86;letter-spacing:-.01em}
+.name .row{display:flex;align-items:baseline;gap:.25em;font-size:clamp(70px,11vw,170px)}
+.name .op{font-family:var(--fat);color:var(--red);font-size:.6em;width:.9em;text-align:center}
+.name .w i{font-style:normal;display:inline-block;transition:opacity .6s,transform .6s,color .6s}
+.name .ans{white-space:nowrap;font-size:clamp(110px,22vw,360px);color:var(--red);margin-top:.06em}
+.name .ans i{font-style:normal;display:inline-block;opacity:0;transform:translateY(.5em) rotate(8deg);transition:opacity .5s,transform .7s cubic-bezier(.2,1.6,.4,1)}
+.name.in .ans i{opacity:1;transform:none}
+.name.in .w i.drop{opacity:.28;transform:translateY(.12em) rotate(-6deg)}
+.name.in .w i.keep{color:var(--red)}
+.name .ans i:nth-child(2){transition-delay:.12s}.name .ans i:nth-child(3){transition-delay:.24s}.name .ans i:nth-child(4){transition-delay:.36s}.name .ans i:nth-child(5){transition-delay:.48s}
+.name .side{position:absolute;right:clamp(16px,4vw,64px);top:150px;max-width:440px}
+.name h2{font-family:var(--pop);font-weight:400;font-size:clamp(30px,3.4vw,52px);line-height:1.3;color:var(--red);margin-bottom:16px}
+.name .side p{font-size:16px;font-weight:700;line-height:1.9}
+.name .side p em{font-style:normal;background:linear-gradient(transparent 62%,#f6c7a0 62%)}
+.src{display:block;margin-top:12px;font-size:12px;font-weight:700;letter-spacing:.06em;opacity:.65}
+
+/* ---- 3 ふわふわ ---- */
+.fluffy{background:var(--pink);color:var(--navy);min-height:calc(var(--vh,1vh)*110);display:flex;align-items:center;padding:120px clamp(16px,4vw,64px)}
+.fluffy .bigw{position:absolute;left:0;top:calc(var(--vh,1vh)*8);font-family:var(--script);font-size:clamp(110px,17vw,280px);line-height:1;color:#fbd3d7;white-space:nowrap;will-change:transform}
+.fluffy .bigw.b2{top:auto;bottom:calc(var(--vh,1vh)*6);color:#f3a9b1}
+.fluffy .ph{position:absolute;right:2vw;top:50%;width:min(52vw,760px,calc(var(--vh,1vh)*90));transform:translateY(-50%);will-change:transform}
+.fluffy .ph img{width:100%;-webkit-mask-image:radial-gradient(closest-side at 50% 46%,#000 72%,transparent 100%);mask-image:radial-gradient(closest-side at 50% 46%,#000 72%,transparent 100%)}
+.fluffy .txt{position:relative;z-index:2;max-width:520px}
+.fluffy h2{font-family:var(--pop);font-weight:400;font-size:clamp(38px,4.6vw,72px);line-height:1.25;color:var(--red);margin-bottom:22px}
+.fluffy .q{font-size:18px;font-weight:700;line-height:2}
+.fluffy .q span{display:block}
+
+/* ---- 4 番号つき ---- */
+.menu{min-height:calc(var(--vh,1vh)*100);padding:120px clamp(16px,4vw,64px) 90px;transition:background-color .6s,color .6s;touch-action:pan-y}
+.menu .wipe{position:absolute;inset:0;clip-path:circle(0% at 50% 50%);pointer-events:none}
+.menu .wipe.go{transition:clip-path .8s cubic-bezier(.6,0,.2,1)}
+.menu .num{position:absolute;right:-2vw;top:50%;transform:translateY(-50%);font-family:var(--fat);font-size:clamp(260px,46vw,760px);line-height:.8;opacity:.16;letter-spacing:-.04em;z-index:1;transition:color .6s}
+.menu{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);grid-template-rows:auto 1fr auto;column-gap:4vw;align-items:start}
+.menu h2{grid-column:1;position:relative;z-index:3;font-family:var(--fat);font-weight:400;font-size:clamp(40px,4.6vw,76px);line-height:.95}
+.menu h2 small{display:block;font-family:var(--goth);font-weight:700;font-size:14px;letter-spacing:.08em;margin-top:14px;opacity:.85}
+.menu .item{display:contents}
+.menu .pic{position:relative;z-index:2;grid-column:2;grid-row:1/4;align-self:center;display:flex;justify-content:center;align-items:center;min-height:calc(var(--vh,1vh)*70)}
+.menu .pic img{width:auto;filter:drop-shadow(0 36px 30px rgba(0,0,0,.45));transition:transform .8s cubic-bezier(.2,1.4,.4,1),opacity .4s}
+.menu .pic img.photo{transform:rotate(3deg);box-shadow:22px 26px 0 rgba(0,0,0,.28);filter:none;max-height:calc(var(--vh,1vh)*72)}
+.menu .pic img.cut{zoom:1.25}
+.menu .pic img.photo.tl{transform:rotate(-3deg)}
+.menu .pic img.out{opacity:0;transform:translateX(30%) rotate(18deg) scale(.8)}
+.menu .info{position:relative;z-index:3;grid-column:1;grid-row:2;align-self:end;margin-top:40px}
+.menu .info .no{font-family:var(--fat);font-size:76px;line-height:1}
+.menu .info h3{font-family:var(--pop);font-weight:400;font-size:clamp(34px,3.8vw,58px);line-height:1.25;margin:4px 0 12px}
+.menu .info p{font-size:16px;font-weight:700;max-width:420px}
+.menu .info .src{opacity:.7}
+.picks{grid-column:1;grid-row:3;position:relative;z-index:3;display:flex;align-items:center;gap:clamp(14px,2.4vw,34px);margin-top:26px}
+.picks button{all:unset;cursor:pointer;font-family:var(--fat);font-size:clamp(30px,3vw,44px);line-height:1;opacity:.4;padding-bottom:6px;border-bottom:5px solid transparent;transition:opacity .25s}
+.picks button.on{opacity:1;border-color:currentColor}
+.picks .arw{margin-left:28px;display:flex;gap:10px}
+.picks .arw button{opacity:1;font-family:var(--pop);font-size:26px;width:58px;height:58px;display:flex;align-items:center;justify-content:center;background:currentColor;border:0;padding:0}
+.picks .arw button span{color:var(--bgc,#000)}
+
+/* ---- 5 遊び ---- */
+.play{background:var(--mustard);color:var(--navy);padding:120px clamp(16px,4vw,64px) 90px;display:grid;grid-template-columns:1fr 1.1fr;gap:4vw;align-items:center;min-height:calc(var(--vh,1vh)*100)}
+.play h2{font-family:var(--pop);font-weight:400;font-size:clamp(46px,6vw,96px);line-height:1.15;color:var(--red)}
+.play .lead{font-size:17px;font-weight:700;margin:14px 0 26px}
+.play .lead b{font-weight:900;background:var(--cream);padding:0 .3em}
+.count{display:flex;align-items:flex-end;gap:12px;margin-bottom:6px}
+.count b{font-family:var(--fat);font-weight:400;font-size:clamp(110px,13vw,200px);line-height:.8;color:var(--navy)}
+.count span{font-family:var(--pop);font-size:clamp(26px,2.6vw,40px);line-height:1.1;padding-bottom:6px}
+.msg{font-family:var(--pop);font-size:clamp(20px,2vw,28px);min-height:1.6em;margin-bottom:24px}
+.play .btns{display:flex;gap:16px;flex-wrap:wrap}
+.tray{position:relative;height:min(calc(var(--vh,1vh)*74),640px);cursor:pointer;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+.tray .floor{position:absolute;left:8%;right:8%;bottom:2%;height:9%;border-radius:50%;background:rgba(31,42,58,.22);filter:blur(6px)}
+.tray .tap{position:absolute;left:50%;top:auto;bottom:-2%;z-index:20;transform:translateX(-50%);font-family:var(--pop);font-size:22px;color:var(--navy);opacity:.75;white-space:nowrap;transition:opacity .3s}
+.tray.has .tap{opacity:.45}
+.tray.done .tap{opacity:0;visibility:hidden}
+.tray .d{position:absolute;left:50%;width:min(19vw,250px);transform:translateX(-50%);filter:drop-shadow(0 12px 10px rgba(31,42,58,.35))}
+.tray .d img{width:100%;animation:drop .55s cubic-bezier(.3,.0,.5,1.0) both}
+@keyframes drop{0%{transform:translateY(-75vh) rotate(var(--r0))}78%{transform:translateY(0) rotate(var(--r1)) scale(1.04,.94)}100%{transform:translateY(0) rotate(var(--r1))}}
+.tray .full{position:absolute;left:0;right:0;top:4%;text-align:center;font-family:var(--fat);font-size:clamp(34px,3.8vw,58px);line-height:1;color:var(--red);opacity:0;transform:scale(.6);transition:opacity .3s,transform .5s cubic-bezier(.2,1.6,.4,1)}
+.tray.done .full{opacity:1;transform:none}
+
+/* ---- 6 街のドーナツ屋とAIRY ---- */
+.band{background:var(--red);color:var(--cream);padding:22px 0;overflow:hidden;white-space:nowrap}
+.band div{display:inline-block;font-family:var(--fat);font-size:clamp(46px,6vw,92px);line-height:1;animation:run 26s linear infinite}
+.band div span{color:var(--mustard);margin:0 .35em}
+@keyframes run{to{transform:translateX(-50%)}}
+.town{background:var(--cream);color:var(--navy);padding:130px clamp(16px,4vw,64px) 120px}
+.town h2{font-family:var(--pop);font-weight:400;font-size:clamp(38px,5.2vw,84px);line-height:1.25;color:var(--red);max-width:1100px}
+.nw{display:inline-block}
+.town .lead{font-size:18px;font-weight:700;max-width:640px;margin-top:22px;line-height:1.95}
+.walkline{position:relative;margin:70px calc(-1*clamp(16px,4vw,64px)) 0;height:min(38vw,420px)}
+.walkline img{position:absolute;left:0;bottom:0;width:min(78vw,950px);will-change:transform}
+.airy{display:grid;grid-template-columns:auto 1fr;gap:3vw;align-items:end;margin-top:24px}
+.airy b{font-family:var(--fat);font-weight:400;font-size:clamp(80px,11vw,180px);line-height:.8;color:var(--navy)}
+.airy p{font-size:16px;font-weight:700;max-width:520px;padding-bottom:10px}
+
+/* ---- 7 オープン ---- */
+.open{background:var(--red);color:var(--cream);padding:130px clamp(16px,4vw,64px) 110px}
+.open .hello{font-family:var(--fat);font-size:clamp(70px,12.4vw,210px);line-height:.88;letter-spacing:-.01em}
+.open .hello span{display:block;color:var(--mustard)}
+.open .grid{display:grid;grid-template-columns:1fr 1fr;gap:5vw;margin-top:60px;align-items:end}
+.date{display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.date b{font-family:var(--fat);font-weight:400;font-size:clamp(110px,15vw,250px);line-height:.8}
+.date span{font-family:var(--pop);font-size:clamp(24px,2.6vw,40px);line-height:1.2;padding-bottom:8px}
+.open .time{font-family:var(--pop);font-size:clamp(22px,2.2vw,32px);margin-top:18px}
+.open dl{display:grid;grid-template-columns:auto 1fr;gap:12px 22px;font-size:17px;font-weight:700}
+.open dt{font-family:var(--pop);font-weight:400;color:var(--mustard)}
+.open dd a{border-bottom:3px solid var(--mustard)}
+.open .btns{display:flex;gap:18px;flex-wrap:wrap;margin-top:34px}
+
+/* ---- footer ---- */
+.end{background:var(--navy);color:var(--cream);padding:90px clamp(16px,4vw,64px) 40px}
+.end .giant{font-family:var(--fat);font-size:clamp(120px,27vw,470px);line-height:.78;letter-spacing:-.02em;color:var(--red);margin-left:-.03em;white-space:nowrap}
+.end .tag{font-family:var(--fat);font-size:clamp(22px,2.6vw,40px);margin:18px 0 50px;color:var(--mustard)}
+.credits{font-size:12px;letter-spacing:.04em;line-height:1.9;opacity:.8;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:18px;border-top:2px solid rgba(250,232,210,.18)}
+
+/* 出てくる動き（最後は必ず見える） */
+.rv{opacity:0;transform:translateY(40px);transition:opacity .7s,transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.fix{display:none}
+br.sp{display:none}
+
+/* ---- スマホ ---- */
+@media (max-width:760px){
+  .bar{padding:12px 14px;gap:10px}
+  .bar nav{display:none}
+  .logo{font-size:18px}.logo small{display:none}
+  .gw.g1{top:calc(var(--vh,1vh)*13);left:4vw;font-size:31vw}
+  .gw.g2{top:calc(calc(var(--vh,1vh)*13) + 26vw);right:3vw;font-size:31vw}
+  .donut{left:50%;top:50%;width:92vw}
+  .hcopy{bottom:calc(var(--vh,1vh)*12);left:16px;right:16px}
+  .hcopy h1{font-size:26px}
+  .hside{display:none}
+  br.sp{display:inline}
+  .name{padding:110px 16px 90px}
+  .name .side{position:relative;right:auto;top:auto;margin-bottom:34px}
+  .name .row{font-size:17vw}
+  .name .ans{font-size:23vw;white-space:nowrap}
+  .fluffy{display:block;min-height:0;padding:100px 16px 70px}
+  .fluffy .ph{position:relative;right:auto;top:auto;transform:none;width:108%;margin:0 -4% 10px}
+  .fluffy .bigw{top:60px;font-size:30vw}
+  .fluffy .bigw.b2{display:none}
+  .fluffy h2{font-size:34px}
+  .fluffy .q{font-size:16px}
+  .menu{padding:100px 16px 80px;display:block}
+  .menu h2{font-size:40px}
+  .menu .item{display:block;min-height:0;margin-top:20px}
+  .menu .pic{min-height:calc(var(--vh,1vh)*44);margin-top:10px}
+  .menu .info{margin-top:10px}
+  .menu .pic img{max-width:92%}
+  .menu .pic img.cut{zoom:1}
+  .menu .pic img.photo{max-height:calc(var(--vh,1vh)*46);max-width:78%}
+  .menu .info .no{font-size:54px}
+  .menu .info h3{font-size:32px}
+  .menu .num{font-size:90vw;top:56%}
+  .picks .arw{display:none}
+  .play{display:block;padding:100px 16px 80px}
+  .play h2{font-size:48px}
+  .count b{font-size:120px}
+  .tray{height:calc(var(--vh,1vh)*62);margin-top:24px}
+  .tray .d{width:42vw}
+  #add{display:none}
+  .town{padding:100px 16px 90px}
+  .town h2{font-size:34px}
+  .nw{display:inline-block}
+.town .lead{font-size:16px}
+  .walkline{height:52vw;margin-top:40px}
+  .walkline img{width:130vw}
+  .airy{display:block}
+  .airy b{font-size:26vw;display:block;margin-bottom:10px}
+  .open{padding:100px 16px 90px}
+  .open .grid{grid-template-columns:1fr;gap:40px}
+  .open dl{font-size:15px;gap:10px 16px}
+  .end{padding:70px 16px 110px}
+  .end .giant{font-size:24vw}
+  .fix{display:flex;position:fixed;left:14px;right:14px;bottom:14px;z-index:60}
+  .fix .sign{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .rv,.name .ans i{opacity:1!important;transform:none!important}
+}
+</style>
+</head>
+<body>
+
+<header class="bar" id="bar">
+  <a href="#top" class="logo">GOOD GRAZY<small>DONUTS</small></a>
+  <span class="mihon">制作見本</span>
+  <nav><a href="#name">名前</a><a href="#fluffy">ふわふわ</a><a href="#menu">ドーナツ</a><a href="#play">何個いける？</a><a href="#open">オープン</a></nav>
+</header>
+
+<!-- 1 ファーストビュー：GRAZYの前にグレーズのドーナツ -->
+<section class="hero" id="top">
+  <div class="stage">
+    <div class="gw g1" id="g1" aria-hidden="true"><span>GOOD</span></div>
+    <div class="gw g2" id="g2" aria-hidden="true"><span>GRAZY</span></div>
+    <div class="donut" id="hdonut"><img src="glaze.webp" alt="グレーズのかかったドーナツ（お店のインスタの写真より）" width="838" height="615"></div>
+    <div class="hcopy">
+      <h1>行徳に、<br class="sp">ふわふわのドーナツ屋</h1>
+      <p><b>12.21</b>（月）11:00 オープン<br class="sp">　なくなり次第終了</p>
+    </div>
+    <div class="hside"><b>GOOD GRAZY DONUTS</b>千葉県市川市行徳駅前1-2-10</div>
+  </div>
+</section>
+
+<!-- 2 名前の由来：GLAZE＋CRAZY＝GRAZY -->
+<section class="name" id="name">
+  <div class="side rv">
+    <h2>グレーズに<br>夢中になりすぎて</h2>
+    <p>「GRAZY」は、<em>Glaze（グレーズ）</em>と<em>Crazy（夢中になりすぎた情熱）</em>をあわせた、お店の名前のための言葉</p>
+    <span class="src">お店のインスタの投稿より</span>
+  </div>
+  <div class="eq" aria-label="GLAZE と CRAZY で GRAZY">
+    <div class="row"><span class="w"><i class="keep">G</i><i class="drop">L</i><i class="drop">A</i><i class="drop">Z</i><i class="drop">E</i></span></div>
+    <div class="row"><span class="op">+</span><span class="w"><i class="drop">C</i><i class="keep">R</i><i class="keep">A</i><i class="keep">Z</i><i class="keep">Y</i></span></div>
+    <div class="ans" id="ans"><i>G</i><i>R</i><i>A</i><i>Z</i><i>Y</i></div>
+  </div>
+</section>
+
+<!-- 3 ふわふわ -->
+<section class="fluffy" id="fluffy">
+  <div class="bigw" id="fw1" aria-hidden="true">Fluffy as a cloud.</div>
+  <div class="bigw b2" id="fw2" aria-hidden="true">Fluffy as a cloud.</div>
+  <div class="ph" id="fph"><img src="fluffy.webp" alt="手でふたつにちぎったドーナツ。中はふんわり（お店のインスタの写真より）" width="1080" height="1339" loading="lazy"></div>
+  <div class="txt rv">
+    <h2>口の中で<br>すっとほどける</h2>
+    <p class="q"><span>雲のようにふわふわで、軽い口当たり</span><span>何度も試作を重ねた、理想のドーナツ</span></p>
+    <span class="src">お店のインスタの投稿より</span>
+  </div>
+</section>
+
+<!-- 4 番号つき切りかえ -->
+<section class="menu" id="menu">
+  <div class="wipe" id="wipe"></div>
+  <div class="num" id="mnum" aria-hidden="true">01</div>
+  <h2>So many donuts,<br>so little time!<small>お店のインスタの言葉より。シンプルで懐かしいものから、遊び心のあるものまで</small></h2>
+  <div class="item" id="item">
+    <div class="pic" id="mpic"><img id="mimg" class="cut" src="choco.webp" alt="こげ茶のコーティングのドーナツ（お店のインスタの写真より）" width="435" height="292"></div>
+    <div class="info">
+      <div class="no" id="mno">01</div>
+      <h3 id="mh">つやつや</h3>
+      <p id="mp">こげ茶のコーティングが、つやっと光る1個</p>
+      <span class="src">写真：お店のインスタより</span>
+    </div>
+  </div>
+  <div class="picks" id="picks">
+    <button class="on" data-i="0">01</button><button data-i="1">02</button><button data-i="2">03</button>
+    <div class="arw"><button id="prev" aria-label="前へ"><span>←</span></button><button id="next" aria-label="次へ"><span>→</span></button></div>
+  </div>
+</section>
+
+<!-- 5 遊び：何個いける？ -->
+<section class="play" id="play">
+  <div>
+    <h2>何個<br>いける？</h2>
+    <p class="lead">お店いわく<b>「ふわふわで軽くて何個でも」</b>。お皿をタップして、ドーナツをのせてみてください</p>
+    <div class="count"><b id="cnt">0</b><span>個</span></div>
+    <p class="msg" id="msg">まだ0個</p>
+    <div class="btns"><button class="sign navy" id="add"><span>ドーナツをのせる</span></button><button class="sign" id="reset"><span>もう一回</span></button></div>
+  </div>
+  <div class="tray" id="tray" aria-label="タップするとドーナツが積み上がります">
+    <div class="floor"></div>
+    <p class="tap">ここをタップ</p>
+    <p class="full" aria-hidden="true">GRAZY!</p>
+  </div>
+</section>
+
+<!-- 6 街のドーナツ屋とAIRY -->
+<div class="band" aria-hidden="true"><div>FLUFFY<span>·</span>GRAZED<span>·</span>GOOD TIME<span>·</span>FLUFFY<span>·</span>GRAZED<span>·</span>GOOD TIME<span>·</span></div></div>
+<section class="town" id="town">
+  <h2 class="rv"><span class="nw">アメリカの小さな街に</span><span class="nw">あるような</span><br><span class="nw">ドーナツ屋さん</span></h2>
+  <p class="lead rv">どこか懐かしくて、親しみのあるお店。千葉県・行徳の駅前にできた、新しいドーナツショップです</p>
+  <div class="walkline"><img id="airyimg" src="airy.webp" alt="お店のキャラクター AIRY（エアリー）が歩いている絵（お店のインスタの画像をそのまま使用）" width="950" height="364" loading="lazy"></div>
+  <div class="airy rv">
+    <b>AIRY</b>
+    <p>お店の小さな仲間「AIRY（エアリー）」。雲のようにふわふわのドーナツがモチーフです<span class="src">お店のインスタの投稿より</span></p>
+  </div>
+</section>
+
+<!-- 7 オープン -->
+<section class="open" id="open">
+  <div class="hello rv">HELLO,<span>GYOTOKU!</span></div>
+  <div class="grid">
+    <div class="rv">
+      <div class="date"><b>12.21</b><span>月曜日<br>オープン</span></div>
+      <p class="time">11:00〜　なくなり次第終了</p>
+    </div>
+    <div class="rv">
+      <dl>
+        <dt>住所</dt><dd>千葉県市川市行徳駅前1-2-10</dd>
+        <dt>電話</dt><dd><a href="tel:0473182515">047-318-2515</a></dd>
+        <dt>営業</dt><dd>11:00〜 なくなり次第終了</dd>
+      </dl>
+      <div class="btns">
+        <a class="sign" href="https://www.google.com/maps/search/?api=1&query=GOOD%20GRAZY%20DONUTS%20%E8%A1%8C%E5%BE%B3" target="_blank" rel="noopener"><span>地図で見る →</span></a>
+        <a class="sign navy" href="https://www.instagram.com/goodgrazydonuts/" target="_blank" rel="noopener"><span>インスタを見る</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="end">
+  <div class="giant" aria-hidden="true">GRAZY</div>
+  <p class="tag">FLUFFY · GRAZED · GOOD TIME</p>
+  <div class="credits">
+    <span>GOOD GRAZY DONUTS（グッドグレイジードーナツ）　千葉県市川市行徳駅前1-2-10　<span class="mihon">制作見本</span></span>
+    <span>このページは口コミ・マップサポートが作った制作見本です。写真・情報はお店のインスタグラム（とGoogleマップ）から。</span>
+  </div>
+</footer>
+
+<div class="fix"><a class="sign red" href="#open"><span>オープン情報を見る</span></a></div>
+
+<script>
+const $=s=>document.querySelector(s), clamp=(v,a,b)=>Math.min(b,Math.max(a,v)), lerp=(a,b,t)=>a+(b-a)*t;
+const ease=t=>1-Math.pow(1-t,3);
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* 出てくる動き */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2});
+document.querySelectorAll('.rv,.name').forEach(el=>RM?el.classList.add('in'):io.observe(el));
+
+/* スクロールに合わせた動き（ページは止めない） */
+const hero=$('.hero'), g1=$('#g1'), g2=$('#g2'), hd=$('#hdonut'), fl=$('#fluffy'), fw1=$('#fw1'), fw2=$('#fw2'), fph=$('#fph'), town=$('#town'), airy=$('#airyimg'), bar=$('#bar');
+function frame(){
+  const vh=innerHeight, mob=innerWidth<760;
+  if(!RM){
+    const r=hero.getBoundingClientRect(), p=clamp(-r.top/(r.height-vh*.4),0,1), e=ease(p);
+    hd.style.transform=`translate(-50%,calc(-50% + ${lerp(mob?4:8,mob?-8:-10,e)}vh)) rotate(${lerp(-10,4,e)}deg) scale(${lerp(.86,1.06,e)})`;
+    g1.style.transform=`translateX(${lerp(0,-14,e)}vw)`;
+    g2.style.transform=`translateX(${lerp(0,12,e)}vw)`;
+    const f=fl.getBoundingClientRect(), q=clamp((vh-f.top)/(vh+f.height),0,1);
+    fw1.style.transform=`translateX(${lerp(8,-38,q)}%)`;
+    fw2.style.transform=`translateX(${lerp(-40,6,q)}%)`;
+    if(!mob)fph.style.transform=`translateY(calc(-50% + ${lerp(8,-8,q)}vh)) rotate(${lerp(-4,3,q)}deg)`;
+    else fph.style.transform=`rotate(${lerp(-4,3,q)}deg)`;
+    const t=town.getBoundingClientRect(), u=clamp((vh-t.top)/(vh+t.height),0,1);
+    airy.style.transform=`translateX(${lerp(-30,mob?-5:45,u)}vw)`;
+  }
+  bar.classList.toggle('on',scrollY>innerHeight*1.2);
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+
+/* 番号つき切りかえ */
+const ITEMS=[
+  {img:'choco.webp',w:435,h:292,alt:'こげ茶のコーティングのドーナツ（お店のインスタの写真より）',h3:'つやつや',p:'こげ茶のコーティングが、つやっと光る1個。シンプルで懐かしい顔',bg:'#3a1d12',fg:'#f0b43c'},
+  {img:'case.webp',w:1080,h:1435,alt:'ショーケースに並ぶ色とりどりのドーナツ（お店のインスタの写真より）',h3:'カラフル',p:'ピンクに色とりどりのつぶ、白いトッピング。遊び心のあるものまで、ずらり',bg:'#f8bdc3',fg:'#c03423',photo:1},
+  {img:'rack.webp',w:1080,h:1212,alt:'網の上に並ぶグレーズのドーナツ（お店のインスタの写真より）',h3:'グレーズ',p:'網の上で、グレーズがとろり。お店の名前にも入っている「Glaze」',bg:'#1f2a3a',fg:'#fae8d2',photo:1,tilt:1}
+];
+let mi=0, timer=null, inView=false;
+const menu=$('#menu'), wipe=$('#wipe'), mimg=$('#mimg'), btns=[...document.querySelectorAll('#picks>button')];
+function paint(i,from){
+  const s=ITEMS[i];
+  wipe.classList.remove('go'); wipe.style.background=s.bg;
+  const x=from?from.x:50, y=from?from.y:50; wipe.style.clipPath=`circle(0% at ${x}% ${y}%)`;
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{wipe.classList.add('go');wipe.style.clipPath=`circle(150% at ${x}% ${y}%)`}));
+  setTimeout(()=>{menu.style.backgroundColor=s.bg},RM?0:800);
+  menu.style.color=s.fg; menu.style.setProperty('--bgc',s.bg);
+  $('#mnum').textContent=$('#mno').textContent='0'+(i+1);
+  $('#mh').textContent=s.h3; $('#mp').textContent=s.p;
+  mimg.classList.add('out');
+  setTimeout(()=>{mimg.src=s.img;mimg.width=s.w;mimg.height=s.h;mimg.alt=s.alt;mimg.classList.toggle('photo',!!s.photo);mimg.classList.toggle('cut',!s.photo);mimg.classList.toggle('tl',!!s.tilt);requestAnimationFrame(()=>mimg.classList.remove('out'))},RM?0:300);
+  btns.forEach((b,j)=>b.classList.toggle('on',j===i));
+}
+function go(i,from){mi=(i+ITEMS.length)%ITEMS.length;paint(mi,from)}
+btns.forEach(b=>b.addEventListener('click',e=>{const r=menu.getBoundingClientRect();go(+b.dataset.i,{x:(e.clientX-r.left)/r.width*100,y:(e.clientY-r.top)/r.height*100});stopAuto()}));
+$('#prev').onclick=()=>{go(mi-1);stopAuto()}; $('#next').onclick=()=>{go(mi+1);stopAuto()};
+let sx=null,sy=null;
+menu.addEventListener('pointerdown',e=>{sx=e.clientX;sy=e.clientY});
+menu.addEventListener('pointerup',e=>{if(sx===null)return;const dx=e.clientX-sx,dy=e.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.5){go(mi+(dx<0?1:-1));stopAuto()}sx=null});
+function stopAuto(){clearInterval(timer);timer=null}
+new IntersectionObserver(es=>{inView=es[0].isIntersecting;if(inView&&!timer&&!RM&&!menu.dataset.stop){timer=setInterval(()=>go(mi+1),4200)}else if(!inView){stopAuto()}},{threshold:.4}).observe(menu);
+['click','pointerup'].forEach(ev=>menu.addEventListener(ev,()=>{if(!timer)menu.dataset.stop=1}));
+menu.style.backgroundColor=ITEMS[0].bg; menu.style.color=ITEMS[0].fg; menu.style.setProperty('--bgc',ITEMS[0].bg);
+
+/* 遊び：何個いける？ */
+const tray=$('#tray'), cnt=$('#cnt'), msg=$('#msg');
+const POOL=[['glaze.webp',838,615],['choco.webp',435,292],['pink.webp',378,248]];
+const MSG={1:'まずは1個',2:'軽いから、もう1個',3:'まだまだいける',4:'ふわふわだから',5:'まだ軽い',6:'グレーズに夢中',7:'あと1個だけ',8:'GRAZY（夢中）になりすぎ'};
+const MAX=8; let n=0;
+function add(){
+  if(n>=MAX){tray.classList.add('done');return}
+  n++; const [src,w,h]=POOL[(n-1)%3];
+  const d=document.createElement('div'); d.className='d';
+  const step=tray.clientHeight*(innerWidth<760?.075:.072);
+  d.style.bottom=(tray.clientHeight*.04+step*(n-1))+'px';
+  d.style.marginLeft=((Math.random()*2-1)*(innerWidth<760?10:16))+'px';
+  d.style.zIndex=n;
+  const r1=(Math.random()*2-1)*7;
+  d.innerHTML=`<img src="${src}" width="${w}" height="${h}" alt="" style="--r0:${r1*3}deg;--r1:${r1}deg">`;
+  tray.appendChild(d); tray.classList.add('has');
+  cnt.textContent=n; msg.textContent=MSG[n];
+  if(n>=MAX)setTimeout(()=>{tray.classList.add('done');msg.textContent='GRAZY（夢中）になりすぎ　続きはお店で'},500);
+}
+tray.addEventListener('click',add);
+new IntersectionObserver((es,o)=>{if(es[0].isIntersecting&&n===0){setTimeout(add,350);o.disconnect()}},{threshold:.5}).observe(tray); $('#add').addEventListener('click',add);
+$('#reset').addEventListener('click',()=>{tray.querySelectorAll('.d').forEach(x=>x.remove());n=0;cnt.textContent=0;msg.textContent='まだ0個';tray.classList.remove('has','done')});
+</script>
+</body>
+</html>
