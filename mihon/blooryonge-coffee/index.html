@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<script>/*fixvh*/(function(){var d=document.documentElement,w=-1;function m(){var p=document.createElement('div');p.style.cssText='position:absolute;top:0;left:0;width:1px;visibility:hidden;pointer-events:none;height:100lvh';d.appendChild(p);var h=p.offsetHeight;d.removeChild(p);if(!h||h<innerHeight)h=innerHeight;return h}function s(){if(innerWidth!==w){w=innerWidth;d.style.setProperty('--vh',m()/100+'px')}}s();addEventListener('resize',s);addEventListener('orientationchange',function(){w=-1;setTimeout(s,200)})})();</script>
+<style>/*fixvh*/html{overflow-anchor:none}</style>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>BLOOR YONGE COFFEE（ブロアヤングコーヒー）｜箱崎の週末だけのシナモンロール【制作見本】</title>
+<meta name="description" content="福岡市東区箱崎、箱崎駅西口から歩いて1分。土日10:00〜16:00だけのシナモンロールとコーヒーのテイクアウト。（制作見本）">
+<!--
+  制作見本（口コミ・マップサポート）。事実はお店のインスタ @blooryongecoffee のプロフィールと投稿だけ（12/22確認）。
+  プロフィール：週末限定 AM10:00-PM4:00・福岡市東区箱崎1-9-16 コンドミニアム箱崎LENNON（LENNONさんのお店前での営業）
+  使った投稿と使い道：
+  Dge_6TtNRrz（メニューと値段）：シナモンロール6種とドリンク4種の値段・テイクアウトのみ／1枚目の写真（2段に重ねたシナモンロール）→ stack.webp（一番上の主役）
+  DgxL2sjEla1（CINNAMON ROLL）：シナモンロール1個の写真 → roll.webp（駅の場面・あたためる遊び）
+  Df7S7c3S1OH（ロータスビスケット）：説明文＋写真 → lotus.webp（メニュー06）
+  Df7RhGYyuby（ピーナッツバター）：説明文＋写真 → pb.webp（メニュー05）
+  DhFgXtUkjsk（エスプレッソ）：オリオン珈琲焙煎所の豆・砂糖/シナモン/ココアパウダー／写真 → coffee.webp
+  DgpVEMHkpNd（2個入りボックス）：好きな2つ・1つ用もある・ギフトにも／写真 → box.webp
+  DhH_h_3SMPL（クリスマス版トッピング）：写真（ロゴ部分を切った）→ xmas.webp
+  Dg-Hsu7Etbu（プレオープンのお礼）：お店の台の写真 → stand.webp
+  DfwzexOyclt：並んだシナモンロールの写真（ロゴ部分を切った）→ tray.webp
+  DhCFEd-yRjU（温める・冷たいまま、店主はクリームが溶けて垂れるくらい温めるのが好き）：文だけ
+  Dgm4spdNq3t（12月カレンダー）：土日10:00-16:00・無くなり次第終了・駅西口から徒歩1分・駐車・現金/PayPay・レンジ30〜40秒：文だけ
+  DhNlD5cyw1Y（オープンのお礼）：12/20オープン：文だけ
+  Pexels は使っていない。電話番号は出ていないので書いていない。
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#e3354b; --cream:#f5eedf; --cin:#3a1a10; --tun:#121014; --yel:#f6c315; --mint:#20a57c; --ink:#1b0e08;
+  --lat:'Big Shoulders Display',sans-serif; --dela:'Dela Gothic One',sans-serif; --goth:'Zen Kaku Gothic New',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--cin);color:var(--cream);font-family:var(--goth);font-weight:500;line-height:1.8;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+
+/* 上のバー */
+.bar{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;gap:16px;padding:14px clamp(16px,3vw,40px);transition:background .35s}
+.bar.on{background:rgba(18,16,20,.82);backdrop-filter:blur(8px)}
+.logo{font-family:var(--lat);font-weight:900;font-size:22px;line-height:.86;letter-spacing:.02em;text-transform:uppercase}
+.mihon{font-family:var(--goth);font-weight:900;font-size:12px;background:var(--yel);color:var(--ink);padding:4px 9px;letter-spacing:.08em}
+.bar nav{margin-left:auto;display:flex;gap:28px;font-weight:900;font-size:14px;letter-spacing:.1em}
+
+/* 四角い押しボタン */
+.go{display:inline-flex;align-items:center;gap:.7em;font-family:var(--dela);font-size:17px;letter-spacing:.04em;padding:16px 26px;background:var(--yel);color:var(--ink);box-shadow:0 6px 0 var(--ink);transition:transform .12s,box-shadow .12s;cursor:pointer;border:0}
+.go:hover,.go:active{transform:translateY(4px);box-shadow:0 2px 0 var(--ink)}
+.go.b{background:var(--cream)}
+
+/* 出てくる文字 */
+.rv{opacity:0;transform:translateY(40px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+/* ===== 1 ブロア・ヤング（赤） ===== */
+.hero{position:relative;min-height:calc(var(--vh,1vh)*100);background:var(--red);overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end}
+.hero .huge{position:absolute;left:0;right:0;top:calc(var(--vh,1vh)*9);text-align:center;font-family:var(--lat);font-weight:900;color:var(--cream);font-size:clamp(150px,25vw,440px);line-height:.8;letter-spacing:-.01em;text-transform:uppercase;will-change:transform}
+.hero .huge span{display:block}
+.hero .stack{position:absolute;left:50%;top:50%;width:min(44vw,560px);transform:translate(-50%,-50%);filter:drop-shadow(0 50px 50px rgba(60,0,10,.55));will-change:transform;z-index:2}
+.sign{position:absolute;left:clamp(16px,3vw,40px);top:96px;z-index:3;background:var(--tun);color:#fff;padding:12px 20px 12px 16px;display:flex;align-items:center;gap:14px;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.sign i{display:block;width:12px;height:52px;background:linear-gradient(var(--yel) 50%,var(--mint) 50%)}
+.sign b{font-family:var(--dela);font-weight:400;font-size:26px;letter-spacing:.06em;line-height:1.1}
+.sign small{display:block;font-size:12px;font-weight:700;letter-spacing:.14em;opacity:.8}
+.hbot{position:relative;z-index:3;display:flex;justify-content:space-between;align-items:flex-end;gap:30px;padding:0 clamp(16px,3vw,40px) calc(var(--vh,1vh)*6)}
+.hbot h1{font-family:var(--dela);font-weight:400;font-size:clamp(30px,3.4vw,54px);line-height:1.25;letter-spacing:.03em;text-shadow:0 4px 24px rgba(90,0,15,.35)}
+.hbot .when{text-align:right;font-weight:900;font-size:15px;line-height:1.7;letter-spacing:.06em}
+.hbot .when b{display:block;font-family:var(--lat);font-size:clamp(54px,5.6vw,92px);line-height:.9;letter-spacing:0}
+
+/* ===== 2 駅の名前（トンネル・1か所だけ止まる） ===== */
+.line{position:relative;height:calc(var(--vh,1vh)*140);background:var(--tun)}
+.line .stage{position:sticky;top:0;height:calc(var(--vh,1vh)*100);overflow:hidden}
+.line .rail{position:absolute;left:0;right:0;top:50%;height:22px;background:#2a2630}
+.line .fill{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--yel)}
+.line .st{position:absolute;top:calc(50% + 11px);transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:var(--tun);border:9px solid #2a2630;transition:border-color .3s}
+.line .st.on{border-color:var(--yel)}
+.line .stn{position:absolute;top:calc(50% + 52px);transform:translateX(-50%);font-family:var(--dela);font-size:clamp(20px,2vw,30px);white-space:nowrap;opacity:.35;transition:opacity .3s}
+.line .stn.on{opacity:1}
+.line .wheel{position:absolute;top:50%;left:0;width:min(26vw,330px);transform:translate(-50%,-92%);filter:drop-shadow(0 30px 30px rgba(0,0,0,.6));will-change:transform}
+.line .say{position:absolute;left:clamp(16px,4vw,64px);bottom:calc(var(--vh,1vh)*9);max-width:min(980px,92vw)}
+.line .say h2{font-family:var(--dela);font-weight:400;font-size:clamp(32px,4.2vw,68px);line-height:1.25;letter-spacing:.02em}
+.line .say h2 em{font-style:normal;color:var(--yel)}
+.line .say p{margin-top:14px;font-size:16px;max-width:560px;opacity:.85}
+
+/* ===== 3 シナモン線 6駅（番号で切りかえ） ===== */
+.menu{position:relative;min-height:calc(var(--vh,1vh)*100);padding:96px clamp(16px,4vw,64px) 80px;display:grid;grid-template-columns:minmax(260px,330px) 1fr;gap:4vw;align-items:center;overflow:hidden;transition:background .6s,color .6s}
+.menu .head{grid-column:1/3;display:flex;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.menu .head h2{font-family:var(--dela);font-weight:400;font-size:clamp(38px,5vw,84px);line-height:1.1}
+.menu .head p{font-size:15px;max-width:440px;opacity:.9;padding-bottom:10px}
+.stops{position:relative;align-self:center;padding-left:34px}
+.stops:before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:10px;background:currentColor;opacity:.25}
+.stops button{all:unset;cursor:pointer;position:relative;display:flex;align-items:baseline;gap:14px;padding:9px 0;opacity:.45;transition:opacity .25s,transform .25s}
+.stops button:before{content:"";position:absolute;left:-34px;top:50%;width:32px;height:32px;margin-top:-16px;border-radius:50%;background:currentColor;transform:scale(.55);transition:transform .25s}
+.stops button.on{opacity:1;transform:translateX(10px)}
+.stops button.on:before{transform:scale(1)}
+.stops b{font-family:var(--lat);font-weight:900;font-size:30px;line-height:1;min-width:38px}
+.stops span{font-family:var(--dela);font-size:21px;line-height:1.2}
+.stops small{font-family:var(--lat);font-weight:800;font-size:22px;margin-left:auto;padding-left:16px}
+.show{position:relative;height:min(calc(var(--vh,1vh)*68),640px)}
+.show .word{position:absolute;left:0;right:-6vw;top:46%;transform:translateY(-50%);font-family:var(--lat);font-weight:900;font-size:clamp(130px,17vw,320px);line-height:.8;text-transform:uppercase;letter-spacing:-.01em;opacity:.2;white-space:nowrap;overflow:hidden}
+.show .pic{position:absolute;right:6%;top:50%;width:min(36vw,500px);transform:translateY(-50%) rotate(-4deg);filter:drop-shadow(0 40px 40px rgba(0,0,0,.45));transition:opacity .4s,transform .7s cubic-bezier(.2,.7,.2,1)}
+.show .pic.out{opacity:0;transform:translateY(-40%) rotate(8deg) scale(.9)}
+.show .txt{position:absolute;left:0;bottom:0;max-width:520px;z-index:2}
+.show .no{font-family:var(--lat);font-weight:900;font-size:clamp(90px,10vw,170px);line-height:.85}
+.show h3{font-family:var(--dela);font-weight:400;font-size:clamp(36px,4.4vw,70px);line-height:1.15;margin:8px 0 6px}
+.show .yen{font-family:var(--lat);font-weight:900;font-size:clamp(44px,4.6vw,78px);line-height:1}
+.show .yen small{font-family:var(--goth);font-size:.34em;font-weight:900;margin-left:4px}
+.show p.d{margin-top:10px;font-size:16px;max-width:430px}
+.menu .note{grid-column:1/3;font-size:13px;opacity:.8}
+
+/* ===== ドリンク ===== */
+.cup{position:relative;background:#e8dcc4;color:var(--ink);display:grid;grid-template-columns:1fr 1.05fr;min-height:calc(var(--vh,1vh)*100);overflow:hidden}
+.cup .ph{position:relative;overflow:hidden}
+.cup .ph img{width:100%;height:100%;object-fit:cover;object-position:30% 60%;transform:scale(1.1);will-change:transform}
+.cup .tx{padding:110px clamp(18px,4vw,64px) 80px;display:flex;flex-direction:column;justify-content:center}
+.cup .orion{font-family:var(--dela);font-weight:400;font-size:clamp(34px,4vw,64px);line-height:1.2;margin-bottom:18px}
+.cup .orion small{display:block;font-size:.5em;margin-bottom:6px}
+.cup .orion em{font-style:normal;color:var(--red)}
+.cup .tx>p{font-size:16px;max-width:520px}
+.drinks{margin-top:34px;display:grid;grid-template-columns:1fr 1fr;gap:26px 30px;max-width:560px}
+.drinks div{border-top:6px solid var(--ink);padding-top:10px}
+.drinks span{display:block;font-family:var(--dela);font-size:20px}
+.drinks b{font-family:var(--lat);font-weight:900;font-size:58px;line-height:1}
+.drinks b small{font-family:var(--goth);font-size:16px;margin-left:3px}
+.cup .tri{margin-top:30px;font-weight:900;font-size:15px}
+.cup .tri b{background:var(--ink);color:var(--cream);padding:2px 8px;margin-right:6px}
+
+/* ===== 4 あたためる遊び ===== */
+.heat{position:relative;min-height:calc(var(--vh,1vh)*100);padding:110px clamp(16px,4vw,64px) 70px;overflow:hidden;color:#eef3f8;--h:0;background:rgb(calc(40 + 200*var(--h)),calc(52 + 80*var(--h)),calc(66 - 40*var(--h)))}
+.heat .sec{position:absolute;right:-1vw;top:50%;transform:translateY(-52%);font-family:var(--lat);font-weight:900;font-size:clamp(220px,40vw,700px);line-height:.8;letter-spacing:-.03em;color:rgba(255,255,255,.1);white-space:nowrap}
+.heat .sec small{font-size:.3em;margin-left:.06em}
+.heat .grid{position:relative;display:grid;grid-template-columns:.9fr 1.1fr;gap:3vw;align-items:center;min-height:calc(calc(var(--vh,1vh)*100) - 180px)}
+.heat h2{font-family:var(--dela);font-weight:400;font-size:clamp(40px,5.4vw,90px);line-height:1.12}
+.heat .lead{margin-top:14px;font-size:16px;max-width:460px}
+.heat .ctrl{margin-top:30px;display:flex;gap:16px;flex-wrap:wrap}
+.heat .ctrl .go.b{background:#dfe8ef}
+.heat .say{margin-top:26px;font-family:var(--dela);font-size:clamp(22px,2.2vw,32px);line-height:1.4;min-height:2.8em}
+.heat .src{margin-top:8px;font-size:13px;opacity:.8;max-width:470px}
+.oven{position:relative;height:min(calc(var(--vh,1vh)*60),560px)}
+.oven .r{position:absolute;left:50%;top:56%;width:min(42vw,620px);transform:translate(-50%,-50%) scale(calc(1 + .06*var(--h)));filter:drop-shadow(0 40px 40px rgba(0,0,0,.45)) saturate(calc(.85 + .45*var(--h))) brightness(calc(.92 + .16*var(--h)));transition:transform .2s}
+.oven .glow{position:absolute;left:50%;top:58%;width:80%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(closest-side,rgba(255,200,90,.9),rgba(255,140,40,0));opacity:calc(var(--h)*.85)}
+.steam{position:absolute;left:50%;top:30%;width:60%;height:50%;transform:translateX(-50%);opacity:calc(var(--h) * 1.4 - .3);pointer-events:none}
+.steam span{position:absolute;bottom:0;width:26px;height:80%;border-radius:50%;background:rgba(255,255,255,.55);filter:blur(14px);animation:up 2.6s infinite ease-in}
+.steam span:nth-child(1){left:20%;animation-delay:0s}.steam span:nth-child(2){left:45%;animation-delay:.9s}.steam span:nth-child(3){left:70%;animation-delay:1.6s}
+@keyframes up{0%{transform:translateY(30%) scaleY(.5);opacity:0}35%{opacity:.9}100%{transform:translateY(-60%) scaleY(1.2);opacity:0}}
+.ding{position:absolute;left:50%;top:6%;white-space:nowrap;transform:translateX(-50%) scale(.3) rotate(-8deg);font-family:var(--dela);font-size:clamp(60px,8vw,130px);color:var(--yel);text-shadow:0 8px 0 var(--ink);opacity:0;transition:opacity .2s,transform .35s cubic-bezier(.3,1.6,.5,1)}
+.ding.on{opacity:1;transform:translateX(-50%) scale(1) rotate(-8deg)}
+
+/* ===== 5 2個入りボックス ===== */
+.box{position:relative;background:var(--cream);color:var(--ink);padding:120px clamp(16px,4vw,64px) 110px;overflow:hidden}
+.box .two{position:absolute;left:-2vw;bottom:-14vw;font-family:var(--lat);font-weight:900;font-size:clamp(300px,52vw,900px);line-height:.8;color:var(--red);opacity:.92}
+.box .bx{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:center}
+.box figure img{width:100%;transform:rotate(3deg);box-shadow:26px 30px 0 var(--ink)}
+.box .t{position:relative;z-index:2;justify-self:end;width:100%;max-width:560px;background:var(--cream);padding:30px 0 30px 30px}
+.box h2{font-family:var(--dela);font-weight:400;font-size:clamp(38px,4.6vw,76px);line-height:1.15;margin-bottom:18px}
+.box p{font-size:17px}
+.box .one{margin-top:20px;font-family:var(--dela);font-size:22px;color:var(--red)}
+
+/* ===== 6 クリスマス ===== */
+.xmas{position:relative;background:#0e4632;display:grid;grid-template-columns:1.1fr .9fr;min-height:calc(var(--vh,1vh)*100);overflow:hidden}
+.xmas .ph{position:relative;overflow:hidden}
+.xmas .ph img{width:100%;height:100%;object-fit:cover;transform:scale(1.25);will-change:transform}
+.xmas .t{padding:110px clamp(16px,4vw,64px) 80px;display:flex;flex-direction:column;justify-content:center}
+.xmas .big{font-family:var(--lat);font-weight:900;font-size:clamp(90px,11vw,200px);line-height:.82;color:#ff5a6e;text-transform:uppercase}
+.xmas h2{font-family:var(--dela);font-weight:400;font-size:clamp(30px,3.4vw,54px);line-height:1.25;margin:22px 0 12px}
+.xmas p{font-size:16px;max-width:460px;opacity:.92}
+
+/* ===== 7 土日だけ（黄） ===== */
+.wk{position:relative;background:var(--yel);color:var(--ink);padding:120px clamp(16px,4vw,64px) 100px;overflow:hidden}
+.wk .top{display:grid;grid-template-columns:auto 1fr;gap:4vw;align-items:end}
+.wk .dd{font-family:var(--dela);font-size:clamp(150px,22vw,380px);line-height:.9;letter-spacing:-.04em}
+.wk .hh{font-family:var(--lat);font-weight:900;font-size:clamp(70px,9vw,170px);line-height:.85}
+.wk .hh small{display:block;font-family:var(--dela);font-size:clamp(20px,2vw,30px);margin-top:14px;line-height:1.4}
+.wk .mid{margin-top:70px;display:grid;grid-template-columns:.85fr 1.15fr;gap:5vw;align-items:start}
+.wk .mid img{width:100%;box-shadow:-22px 22px 0 var(--ink)}
+.wk .mid figcaption{font-size:12px;margin-top:30px;font-weight:700}
+.wk h2{font-family:var(--dela);font-weight:400;font-size:clamp(34px,4vw,62px);line-height:1.2;margin-bottom:24px}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:16px 26px;font-size:16px;line-height:1.6}
+.facts dt{font-family:var(--dela);font-size:17px;white-space:nowrap;padding-top:1px}
+.facts dd b{font-weight:900}
+.wk .row{display:flex;gap:16px;flex-wrap:wrap;margin-top:36px}
+.wk .go{background:var(--ink);color:var(--yel);box-shadow:0 6px 0 #7a5a00}
+.wk .go.b{background:var(--cream);color:var(--ink)}
+
+/* ===== 8 おわり ===== */
+.end{position:relative;background:var(--tun);padding:100px clamp(16px,4vw,64px) 40px;overflow:hidden}
+.end .tray{width:100%;height:clamp(160px,22vw,320px);object-fit:cover;margin-bottom:60px;opacity:.9}
+.end .giant{font-family:var(--lat);font-weight:900;font-size:clamp(110px,21vw,380px);line-height:.8;color:var(--red);text-transform:uppercase;letter-spacing:-.01em}
+.end .bye{font-family:var(--dela);font-size:clamp(22px,2.4vw,34px);margin:22px 0 40px}
+.credits{font-size:12px;letter-spacing:.04em;opacity:.75;line-height:1.9;border-top:2px solid rgba(245,238,223,.2);padding-top:18px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.credits .mihon{display:inline-block;margin-left:6px}
+
+br.sp{display:none}
+
+@media (max-width:760px){
+  .bar{padding:12px 14px}
+  .bar nav{display:none}
+  .logo{font-size:18px}
+  .hero .huge{top:calc(var(--vh,1vh)*13);font-size:30vw}
+  .hero .stack{width:76vw;top:47%}
+  .sign{top:74px;left:14px;padding:8px 14px 8px 10px;gap:10px}
+  .sign i{height:40px;width:9px}
+  .sign b{font-size:19px}
+  .hbot{flex-direction:column;align-items:flex-start;gap:12px;padding:0 16px calc(var(--vh,1vh)*5)}
+  .hbot h1{font-size:27px}
+  .hbot .when{text-align:left;font-size:13px}
+  .hbot .when b{font-size:46px}
+  br.sp{display:inline}
+  .line .say{bottom:calc(var(--vh,1vh)*8);left:16px;right:16px}
+  .line .say h2{font-size:24px}
+  .line .say p{font-size:14px}
+  .line .wheel{width:42vw}
+  .line .st{width:36px;height:36px;border-width:7px}
+  .line .stn{font-size:15px}
+  .menu{display:block;padding:96px 16px 70px}
+  .menu .head h2{font-size:38px}
+  .menu .head p{font-size:14px}
+  .stops{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:22px;padding:22px 4px 10px;margin:18px -16px 0;padding-left:16px;-webkit-overflow-scrolling:touch}
+  .stops:before{left:16px;right:0;top:30px;bottom:auto;height:8px;width:auto}
+  .stops button{flex:0 0 auto;scroll-snap-align:start;flex-direction:column;gap:2px;padding:24px 0 0}
+  .stops button:before{left:0;top:9px;width:24px;height:24px;margin-top:-12px}
+  .stops button.on{transform:none}
+  .stops b{font-size:22px}.stops span{font-size:15px}.stops small{margin:0;padding:0;font-size:17px}
+  .show{height:auto;min-height:118vw;margin-top:16px}
+  .show .word{font-size:34vw;top:30%}
+  .show .pic{width:66vw;right:-2vw;top:30%}
+  .show .txt{position:absolute;bottom:0}
+  .show .no{font-size:64px}
+  .show h3{font-size:32px}
+  .show .yen{font-size:46px}
+  .show p.d{font-size:14px}
+  .menu .note{margin-top:20px}
+  .cup{display:block}
+  .cup .ph{height:92vw}
+  .cup .tx{padding:50px 16px 70px}
+  .cup .orion{font-size:30px}
+  .drinks b{font-size:46px}
+  .heat{padding:96px 16px 70px}
+  .heat .grid{display:block;min-height:0}
+  .heat h2{font-size:40px}
+  .heat .sec{top:auto;bottom:calc(var(--vh,1vh)*4);transform:none;font-size:60vw}
+  .oven{height:76vw;margin-top:10px}
+  .oven .r{width:84vw}
+  .heat .ctrl .go{flex:1;justify-content:center;padding:15px 10px}
+  .box{padding:96px 16px 140px}
+  .box .bx{grid-template-columns:1fr}
+  .box .t{justify-self:start;padding:22px 0 0}
+  .box h2{font-size:36px}
+  .box .two{font-size:90vw;bottom:-22vw;left:auto;right:-8vw}
+  .xmas{display:block}
+  .xmas .ph{height:110vw}
+  .xmas .t{padding:46px 16px 70px}
+  .xmas .big{font-size:24vw}
+  .wk{padding:96px 16px 80px}
+  .wk .top{grid-template-columns:1fr;gap:10px}
+  .wk .dd{font-size:46vw}
+  .wk .hh{font-size:19vw}
+  .wk .mid{grid-template-columns:1fr;margin-top:40px}
+  .wk .mid img{box-shadow:-12px 12px 0 var(--ink);margin-left:12px;width:calc(100% - 12px)}
+  .wk h2{font-size:32px}
+  .facts{grid-template-columns:1fr;gap:4px 0;font-size:15px}
+  .facts dt{margin-top:12px}
+  .wk .go{flex:1;justify-content:center;font-size:15px;padding:15px 10px}
+  .end{padding:70px 16px 40px}
+  .end .giant{font-size:24vw}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header class="bar" id="bar">
+  <a href="#top" class="logo">Bloor<br>Yonge</a>
+  <span class="mihon">制作見本</span>
+  <nav><a href="#menu">メニュー</a><a href="#heat">あたためる</a><a href="#wk">場所と時間</a></nav>
+</header>
+
+<!-- 1 -->
+<section class="hero" id="top">
+  <div class="huge" id="huge" aria-hidden="true"><span>Bloor</span><span>Yonge</span></div>
+  <img class="stack" id="stack" src="stack.webp" alt="2つ重ねたシナモンロール（お店のインスタより）" width="673" height="703">
+  <div class="sign"><i></i><div><b>ブロア・ヤング</b><small>コーヒーとシナモンロール</small></div></div>
+  <div class="hbot">
+    <h1>箱崎の、<br class="sp">週末だけの<br>シナモンロール</h1>
+    <div class="when"><b>SAT SUN</b>土・日　10:00〜16:00<br>箱崎駅西口から歩いて1分</div>
+  </div>
+</section>
+
+<!-- 2 止まるのはここだけ（140vh） -->
+<section class="line" id="line">
+  <div class="stage">
+    <div class="say">
+      <h2><em>BLOOR YONGE</em>は<br>トロントの地下鉄の駅の名前</h2>
+      <p>その名前のシナモンロール屋が、福岡・箱崎で土日だけ開きます</p>
+    </div>
+    <div class="rail"><div class="fill" id="fill"></div></div>
+    <div class="st" style="left:12%"></div><div class="stn" style="left:12%">トロント</div>
+    <div class="st" style="left:50%"></div><div class="stn" style="left:50%">シナモン線</div>
+    <div class="st" style="left:88%"></div><div class="stn" style="left:88%">箱崎</div>
+    <img class="wheel" id="wheel" src="roll.webp" alt="" width="802" height="594">
+  </div>
+</section>
+
+<!-- 3 メニュー -->
+<section class="menu" id="menu">
+  <div class="head">
+    <h2>シナモン線<br>6つの駅</h2>
+    <p>番号を押すと、味が切りかわります。温めても、冷たいままでも、好みで</p>
+  </div>
+  <div class="stops" id="stops"></div>
+  <div class="show">
+    <div class="word" id="mword" aria-hidden="true">Classic</div>
+    <img class="pic out" id="mpic" src="lotus.webp" alt="">
+    <div class="txt">
+      <div class="no" id="mno">01</div>
+      <h3 id="mname">クラシック</h3>
+      <div class="yen" id="myen">360<small>円</small></div>
+      <p class="d" id="mdesc"></p>
+    </div>
+  </div>
+  <p class="note">値段はお店のインスタのメニューより。シナモンロールは無くなり次第おしまい</p>
+</section>
+
+<!-- ドリンク -->
+<section class="cup" id="cup">
+  <div class="ph"><img id="cupimg" src="coffee.webp" alt="BLOOR YONGE COFFEE のロゴのカップ（お店のインスタより）" loading="lazy" width="1000" height="1333"></div>
+  <div class="tx">
+    <h2 class="orion rv"><small>豆は箱崎の</small><em>オリオン<br>珈琲焙煎所</em>さん</h2>
+    <p class="rv">シナモンロールと相性のいい、少し甘さのあるエスプレッソ</p>
+    <div class="drinks rv">
+      <div><span>ホットコーヒー</span><b>300<small>円</small></b></div>
+      <div><span>アイスコーヒー</span><b>300<small>円</small></b></div>
+      <div><span>ホットラテ</span><b>400<small>円</small></b></div>
+      <div><span>アイスラテ</span><b>400<small>円</small></b></div>
+    </div>
+    <p class="tri rv"><b>砂糖</b><b>シナモン</b><b>ココアパウダー</b>も置いてあります</p>
+  </div>
+</section>
+
+<!-- 4 遊び -->
+<section class="heat" id="heat">
+  <div class="sec" aria-hidden="true"><span id="secbig">0</span><small>秒</small></div>
+  <div class="grid">
+    <div>
+      <h2>温める？<br>そのまま？</h2>
+      <p class="lead">お家のレンジで30〜40秒。ボタンを押して、温めてみてください</p>
+      <div class="ctrl">
+        <button class="go" id="warm" type="button">温める</button>
+        <button class="go b" id="cold" type="button">そのまま</button>
+      </div>
+      <p class="say" id="hsay">冷たいままでも、おいしく</p>
+      <p class="src">店主は、どの味もクリームが溶けて垂れるくらい温めるのが好き（お店のインスタより）</p>
+    </div>
+    <div class="oven">
+      <div class="glow"></div>
+      <div class="steam"><span></span><span></span><span></span></div>
+      <img class="r" src="roll.webp" alt="シナモンロール（お店のインスタより）" width="802" height="594" loading="lazy">
+      <div class="ding" id="ding" aria-hidden="true">ふわっ</div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 ボックス -->
+<section class="box" id="box">
+  <div class="two" aria-hidden="true">2</div>
+  <div class="bx">
+    <figure class="rv"><img src="box.webp" alt="白い箱に入った2つのシナモンロール（お店のインスタより）" loading="lazy" width="1080" height="1037"></figure>
+    <div class="t rv">
+      <h2>好きな2つを<br>箱に入れて</h2>
+      <p>6つの味から、好きなシナモンロールを2つ。ギフトにも</p>
+      <p class="one">1つ用の箱もあり</p>
+    </div>
+  </div>
+</section>
+
+<!-- 6 クリスマス -->
+<section class="xmas" id="xmas">
+  <div class="ph"><img id="xmasimg" src="xmas.webp" alt="クリスマス版トッピングのシナモンロール（お店のインスタより）" loading="lazy" width="756" height="909"></div>
+  <div class="t">
+    <div class="big rv">Xmas</div>
+    <h2 class="rv">クリスマス版の<br>トッピングも</h2>
+    <p class="rv">12月20日オープン（お店のインスタより）</p>
+  </div>
+</section>
+
+<!-- 7 土日 -->
+<section class="wk" id="wk">
+  <div class="top">
+    <div class="dd rv">土日</div>
+    <div class="hh rv">10:00<br>—16:00<small>シナモンロールは<br class="sp">無くなり次第おしまい<br>午前中で売り切れることも</small></div>
+  </div>
+  <div class="mid">
+    <figure class="rv"><img src="stand.webp" alt="緑のドアの前のお店の台。カップやメニューの黒板が並ぶ（お店のインスタより）" loading="lazy" width="1080" height="1440"><figcaption>お店の台（お店のインスタより）</figcaption></figure>
+    <div class="rv">
+      <h2>箱崎駅西口から<br>歩いて1分</h2>
+      <dl class="facts">
+        <dt>場所</dt><dd>福岡市東区箱崎1-9-16<br>コンドミニアム箱崎 LENNON（LENNONさんのお店の前）</dd>
+        <dt>地図で探す</dt><dd>「<b>コンドミニアム箱崎 LENNON</b>」で検索</dd>
+        <dt>車</dt><dd>近くにコインパーク。箱崎駅西口のロータリーに20分無料の駐車場</dd>
+        <dt>お会計</dt><dd>現金・PayPay</dd>
+        <dt>買い方</dt><dd>テイクアウトのみ</dd>
+      </dl>
+      <div class="row">
+        <a class="go" href="https://www.google.com/maps/search/?api=1&query=%E3%82%B3%E3%83%B3%E3%83%89%E3%83%9F%E3%83%8B%E3%82%A2%E3%83%A0%E7%AE%B1%E5%B4%8E%20LENNON" target="_blank" rel="noopener">地図をひらく</a>
+        <a class="go b" href="https://www.instagram.com/blooryongecoffee/" target="_blank" rel="noopener">インスタを見る</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8 -->
+<footer class="end">
+  <img class="tray" src="tray.webp" alt="並んだシナモンロール（お店のインスタより）" loading="lazy" width="1080" height="572">
+  <div class="giant">Bloor<br>Yonge</div>
+  <p class="bye">箱崎の、週末だけのシナモンロール</p>
+  <div class="credits">
+    <span>BLOOR YONGE COFFEE（ブロアヤングコーヒー）　福岡市東区箱崎1-9-16　土・日 10:00〜16:00</span>
+    <span>このページは口コミ・マップサポートが作った制作見本です。写真・情報はお店のインスタグラム（とGoogleマップ）から。<span class="mihon">制作見本</span></span>
+  </div>
+</footer>
+
+<script>
+const $=s=>document.querySelector(s),clamp=(v,a,b)=>Math.min(b,Math.max(a,v)),lerp=(a,b,t)=>a+(b-a)*t;
+const ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* 出てくる文字 */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>RM?el.classList.add('in'):io.observe(el));
+
+/* メニュー（番号で切りかえ） */
+const M=[
+  {n:'クラシック',w:'Classic',y:360,bg:'#b8642e',fg:'#fff1dc'},
+  {n:'チョコレート',w:'Chocolate',y:380,bg:'#2c1712',fg:'#f3d9b8'},
+  {n:'クランベリー',w:'Cranberry',y:380,bg:'#a51d38',fg:'#ffe6e9'},
+  {n:'ピスタチオ',w:'Pistachio',y:380,bg:'#5d7a2e',fg:'#f4f7dc'},
+  {n:'ピーナツバター',w:'Peanut',y:400,bg:'#e0a245',fg:'#2b1408',img:'pb.webp',alt:'ピーナッツバターのシナモンロール（お店のインスタより）',d:'シナモンシュガーを、ピーナッツバターでひきしめた味'},
+  {n:'ロータス',w:'Lotus',y:400,bg:'#7a3f1c',fg:'#ffe9cf',img:'lotus.webp',alt:'ロータスビスケットののったシナモンロール（お店のインスタより）',d:'ふわふわの生地に、ざくざくのカラメルビスケット'}
+];
+const stops=$('#stops'),menu=$('#menu'),pic=$('#mpic');
+M.forEach((m,i)=>{const b=document.createElement('button');b.type='button';b.innerHTML=`<b>0${i+1}</b><span>${m.n}</span><small>${m.y}</small>`;b.onclick=()=>setM(i);stops.appendChild(b)});
+let mi=-1;
+function setM(i){
+  if(i===mi)return;mi=i;const m=M[i];
+  menu.style.background=m.bg;menu.style.color=m.fg;
+  [...stops.children].forEach((b,j)=>b.classList.toggle('on',j===i));
+  $('#mno').textContent='0'+(i+1);$('#mname').textContent=m.n;$('#myen').innerHTML=m.y+'<small>円</small>';
+  $('#mword').textContent=m.w;$('#mdesc').textContent=m.d||'写真はお店のインスタグラムで';
+  pic.classList.add('out');
+  if(m.img){setTimeout(()=>{if(mi!==i)return;pic.src=m.img;pic.alt=m.alt;requestAnimationFrame(()=>pic.classList.remove('out'))},250)}
+}
+setM(0);
+
+/* 温める遊び */
+const heat=$('#heat'),secbig=$('#secbig'),hsay=$('#hsay'),ding=$('#ding');
+let sec=0,goal=0,last=0;
+function tick(t){
+  const dt=last?Math.min(.05,(t-last)/1000):0;last=t;
+  if(sec<goal)sec=Math.min(goal,sec+dt*11);else if(sec>goal)sec=Math.max(goal,sec-dt*30);
+  const h=sec/40;heat.style.setProperty('--h',h.toFixed(3));
+  secbig.textContent=Math.round(sec);
+  hsay.textContent=sec>=39.5?'クリームがとろっと':sec>=30?'30秒、ふわふわに':sec>0.5?'あたため中…':'冷たいままでも、おいしく';
+  ding.classList.toggle('on',sec>=39.5);
+  if(sec!==goal)requestAnimationFrame(tick);else last=0;
+}
+$('#warm').onclick=()=>{goal=40;if(RM){sec=40}last=0;requestAnimationFrame(tick)};
+$('#cold').onclick=()=>{goal=0;if(RM){sec=0}last=0;requestAnimationFrame(tick)};
+
+/* スクロールに合わせた動き（ページは止めない） */
+const hero=$('#top'),line=$('#line'),cup=$('#cupimg'),xm=$('#xmasimg'),bar=$('#bar');
+const sts=[...document.querySelectorAll('.line .st')],stn=[...document.querySelectorAll('.line .stn')];
+function frame(){
+  const H=innerHeight,y=scrollY,mob=innerWidth<760;
+  /* 1 主役が浮いて回る */
+  const hp=clamp(y/H,0,1);
+  $('#stack').style.transform=`translate(-50%,calc(-50% + ${lerp(0,-14,hp)}vh)) rotate(${lerp(-3,10,hp)}deg) scale(${lerp(1,1.1,hp)})`;
+  $('#huge').style.transform=`translateY(${lerp(0,16,hp)}vh)`;
+  /* 2 線路をころがる */
+  const r=line.getBoundingClientRect(),lp=clamp(-r.top/(r.height-H),0,1),lp2=clamp((H-r.top)/(r.height),0,1);
+  const p=ease(clamp(lp*.7+lp2*.3,0,1)),x=lerp(12,88,p);
+  $('#fill').style.width=x+'%';
+  $('#wheel').style.left=x+'%';$('#wheel').style.transform=`translate(-50%,-92%) rotate(${p*360}deg)`;
+  sts.forEach((s,i)=>{const on=x>=[12,50,88][i]-1;s.classList.toggle('on',on);stn[i].classList.toggle('on',on)});
+  /* ドリンク・クリスマスの写真がゆっくり寄る */
+  const c=cup.getBoundingClientRect();cup.style.transform=`scale(${lerp(1.18,1.02,clamp(1-(c.top+c.height)/(H+c.height),0,1))})`;
+  const xr=xm.getBoundingClientRect();xm.style.transform=`scale(${lerp(1.3,1.05,clamp(1-(xr.top+xr.height)/(H+xr.height),0,1))})`;
+  bar.classList.toggle('on',y>H*.7);
+  requestAnimationFrame(frame);
+}
+if(RM){$('#fill').style.width='88%';$('#wheel').style.left='88%';sts.forEach(s=>s.classList.add('on'));stn.forEach(s=>s.classList.add('on'))}
+else requestAnimationFrame(frame);
+</script>
+</body>
+</html>
