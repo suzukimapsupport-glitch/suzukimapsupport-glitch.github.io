@@ -9,9 +9,8 @@
 <meta name="theme-color" content="#140d08">
 <!--
   制作見本 v4（口コミ・マップサポート）。事実は HP見本/panapana/index.html にあるものだけ（お店のインスタ @panapana_focaccia・Googleマップ、12/22確認）。
-  写真はすべてお店のインスタのもの。切り抜き：sand / morning（前からの切り抜き）、
-  carrot（スープの写真のにんじん1粒）、（生地のかけらは使っていない）。
-  どの写真も元の大きさより大きく表示しない。ふだんのメニューの値段・電話・定休日・口コミ文は出ていないので書いていない。
+  見せ場の写真3枚は Pexels のイメージ写真（credits.txt）。店先の写真 front.webp とにんじん carrot.webp はお店のインスタから。
+  ふだんのメニューの値段・電話・定休日・口コミ文は出ていないので書いていない。
 -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,6 +26,8 @@
 html{-webkit-text-size-adjust:100%;overflow-x:clip}
 body{background:var(--bg);color:var(--cream);font-family:var(--sans);font-weight:500;line-height:1.9;letter-spacing:.04em;overflow-x:hidden}
 img{display:block;max-width:100%;height:auto}
+/* 日本語の改行：ことばの途中で切らない（<wbr> の位置だけで折り返す） */
+body{word-break:keep-all;overflow-wrap:anywhere;line-break:strict}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
@@ -101,27 +102,29 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 #tap1{white-space:nowrap}
 .tap.on{opacity:1;transform:none}
 
-/* 写真の本当の大きさを守る（3倍のスマホでも引きのばさない） */
-.s1 .prod img{max-width:158px;max-height:none}
-.s2 .prod img{width:min(100%,292px);max-height:none}
-.spot{position:absolute;left:50%;top:50%;width:min(86vw,340px);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;pointer-events:none;z-index:0;
-  background:radial-gradient(circle at 50% 42%,rgba(255,214,140,.55),rgba(242,182,50,.22) 34%,rgba(242,182,50,.06) 56%,transparent 70%)}
-.spot::before{content:"";position:absolute;left:50%;bottom:50%;width:62%;height:160%;transform:translateX(-50%);background:linear-gradient(to top,rgba(255,226,170,.16),transparent 80%);clip-path:polygon(32% 0,68% 0,100% 100%,0 100%);filter:blur(10px)}
-.spot::after{content:"";position:absolute;left:50%;top:50%;width:52%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;border:1px solid rgba(255,220,160,.22);box-shadow:0 0 40px rgba(255,200,120,.18),inset 0 0 30px rgba(255,200,120,.12)}
-.s1 .tap{top:calc(50% - 128px);right:auto;left:calc(50% - 30px)}
-.s1 .shadow{width:150px;bottom:calc(50% - 120px);height:18px}
-.s2 .spot{width:min(110vw,520px)}
-.s2 .spot::after{width:70%}
-.s2 .shadow{width:76%;bottom:calc(50% - 110px)}
-.s2 .num{font-size:clamp(150px,44vw,440px)}
+/* 写真の大きさ（どれも元の写真が大きいので、3倍の画面でもくっきり） */
+.s1 .prod img{width:min(70vw,290px);max-height:none}
+.s2 .prod img{width:min(94vw,420px);max-height:none}
+.s3 .prod img{width:min(96vw,420px);max-height:none}
+.spot{position:absolute;left:50%;top:50%;width:min(100vw,420px);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;pointer-events:none;z-index:0;
+  background:radial-gradient(circle at 50% 46%,rgba(255,214,140,.42),rgba(242,182,50,.16) 36%,rgba(242,182,50,.05) 58%,transparent 70%)}
+.spot::before{content:"";position:absolute;left:50%;bottom:50%;width:62%;height:150%;transform:translateX(-50%);background:linear-gradient(to top,rgba(255,226,170,.12),transparent 80%);clip-path:polygon(32% 0,68% 0,100% 100%,0 100%);filter:blur(10px)}
+.s1 .tap{top:calc(50% - 200px);right:auto;left:calc(50% - 20px)}
+.s1 .shadow{width:70%;bottom:calc(50% - 190px);height:22px}
+.s2 .shadow{width:86%;bottom:calc(50% - 90px)}
+.s3 .shadow{display:none}
+.s3 .prod img{filter:drop-shadow(0 40px 50px rgba(0,0,0,.6))}
+.num.t{font-size:clamp(150px,44vw,440px)}
+.bot p.note{font-size:10.5px;opacity:.5;letter-spacing:.06em}
 .fade{will-change:opacity,transform}
 
 /* 生地の話：読むと文字に火がつく */
 .story{position:relative;padding:6vh var(--pad) 14vh;max-width:1100px;margin:0 auto}
 .story .k{font-size:12px;letter-spacing:.3em;color:var(--yolk)}
-.story p{font-family:var(--serif);font-weight:700;font-size:clamp(23px,4.2vw,46px);line-height:1.75;letter-spacing:.06em;margin-top:22px}
-.story p span{opacity:.16;transition:opacity .35s}
-.story p span.on{opacity:1}
+.story p{font-family:var(--serif);font-weight:700;font-size:clamp(22px,4.2vw,46px);line-height:1.7;letter-spacing:.06em;margin-top:22px}
+.story p .l{display:block;opacity:.16;transition:opacity .5s}
+.story p .l.on{opacity:1}
+.story p .gap{margin-top:.7em}
 .story p em{font-style:normal;color:var(--yolk)}
 
 /* 最後：お店のこと（ここだけ情報をまとめる） */
@@ -155,14 +158,16 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   .top{position:absolute;left:var(--pad);top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;max-width:34vw}
   .mid{position:absolute;left:0;right:0;top:13vh;bottom:9vh;margin:0 auto;width:min(40vw,580px)}
   .bot{position:absolute;right:var(--pad);bottom:10vh;max-width:300px}
-  .s1 .prod img{max-width:320px}
-  .s1 .spot{width:560px}
-  .s1 .tap{top:calc(50% - 230px);left:calc(50% + 40px)}
-  .s1 .shadow{width:260px;bottom:calc(50% - 190px)}
-  .s2 .prod img{width:583px}
-  .s2 .mid{width:min(50vw,680px)}
-  .s2 .spot{width:820px}
-  .s2 .shadow{bottom:calc(50% - 200px)}
+  .mid{width:min(48vw,720px)}
+  .s1 .prod img{width:auto;height:min(66vh,580px)}
+  .s1 .spot{width:760px}
+  .s1 .tap{top:calc(50% - 300px);left:calc(50% + 120px)}
+  .s1 .shadow{width:380px;bottom:calc(50% - 300px)}
+  .s2 .prod img{width:min(48vw,720px)}
+  .s2 .spot{width:860px}
+  .s2 .shadow{bottom:calc(50% - 140px)}
+  .s3 .prod img{width:min(44vw,660px)}
+  .s3 .spot{width:900px}
   .h{font-size:clamp(34px,3vw,46px);margin-top:20px;white-space:nowrap}
   .bot p{font-size:14px}
   .big{font-size:40px}
@@ -172,7 +177,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
-  .intro{display:none}.rv{opacity:1;transform:none}.story p span{opacity:1}
+  .intro{display:none}.rv{opacity:1;transform:none}.story p .l{opacity:1}
 }
 </style>
 </head>
@@ -193,57 +198,84 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 </header>
 
 <main>
-<!-- 01 サンド（いちばん最初の画面） -->
+<!-- 01 野菜のフォカッチャ（いちばん最初の画面） -->
 <section class="sc s1" id="top" data-glow="#e0a02a" data-glow2="#7a3d12">
   <div class="stage">
     <div class="num" aria-hidden="true">01</div>
     <div class="top fade">
-      <div class="step"><b>01</b><i></i><span>フォカッチャサンド</span></div>
+      <div class="step"><b>01</b><i></i><span>フォカッチャ</span></div>
       <h1 class="h">野菜を練り込む<br><em>フォカッチャ</em></h1>
     </div>
     <div class="mid">
       <div class="spot" aria-hidden="true"></div>
-      <div class="ing" data-d="1.2" style="right:16%;top:22%"><img src="carrot.webp" width="30" height="28" alt="" style="transform:rotate(25deg)"></div>
-      <div class="ing blur" data-d="1.8" style="left:12%;bottom:24%"><img src="carrot.webp" width="36" height="34" alt="" style="transform:rotate(-40deg) scaleX(-1)"></div>
-      <div class="ing back" data-d="0.6" style="left:22%;top:18%"><img src="carrot.webp" width="22" height="20" alt="" style="transform:rotate(80deg)"></div>
-      <div class="prod"><div class="in" data-lines="注文を受けてから、生地を温めてはさみます|里いもの生地と、にんじんの生地があります|すぐ持って帰れる、包装済みのサンドもあります|切り口が黄色いのは、野菜の色">
+      <div class="ing" data-d="1.2" style="right:6%;top:14%"><img src="carrot.webp" width="30" height="28" alt="" style="transform:rotate(25deg)"></div>
+      <div class="ing blur" data-d="1.8" style="left:4%;bottom:18%"><img src="carrot.webp" width="36" height="34" alt="" style="transform:rotate(-40deg) scaleX(-1)"></div>
+      <div class="ing back" data-d="0.6" style="left:10%;top:10%"><img src="carrot.webp" width="22" height="20" alt="" style="transform:rotate(80deg)"></div>
+      <div class="prod"><div class="in" data-lines="切り口が黄色いのは、野菜の色|生地は麹でゆっくり発酵|焼きたては朝7:30から">
         <div class="shadow"></div>
-        <img src="sand.webp" width="473" height="492" alt="レタスと具をたっぷりはさんだ、PanaPanaのフォカッチャサンド">
+        <img src="focaccia.webp" width="1100" height="1362" alt="トマトとハーブをのせた、焼きたてのフォカッチャ（イメージ）">
       </div></div>
       <div class="tap" id="tap1">パンにさわってみてください</div>
     </div>
     <div class="bot fade">
-      <p>三島・本町バス停の前にある、テイクアウト専門のフォカッチャ店。朝7:30から開いています。</p>
-      <div class="list"><span>里いもフォカッチャ</span><span>にんじんフォカッチャ</span></div>
+      <p>三島・本町バス停の前にある、<wbr>テイクアウト専門の<wbr>フォカッチャ店。<wbr>朝7:30から<wbr>開いています。</p>
       <div class="cta">
         <a class="go" href="#info">場所と時間<i></i></a>
         <a class="tx" href="https://www.instagram.com/panapana_focaccia/" target="_blank" rel="noopener">インスタを見る</a>
       </div>
+      <p class="note">写真はイメージです<wbr>（実際に作るときは、<wbr>お店の写真に<wbr>差しかえます）</p>
     </div>
   </div>
 </section>
 
-<!-- 02 モーニング（いちばんの見せ場） -->
-<section class="sc s2" data-glow="#f4a861" data-glow2="#3b4a72">
+<!-- 02 サンド -->
+<section class="sc s2" data-glow="#d9662a" data-glow2="#5a2410">
   <div class="stage">
-    <div class="num" aria-hidden="true">7:30</div>
+    <div class="num" aria-hidden="true">02</div>
     <div class="top fade">
-      <div class="step"><b>02</b><i></i><span>モーニングセット</span></div>
+      <div class="step"><b>02</b><i></i><span>フォカッチャサンド</span></div>
+      <h2 class="h">温めた生地で<br><em>野菜をはさむ</em></h2>
+    </div>
+    <div class="mid">
+      <div class="spot" aria-hidden="true"></div>
+      <div class="ing" data-d="1.4" style="left:6%;top:22%"><img src="carrot.webp" width="32" height="30" alt="" style="transform:rotate(70deg)"></div>
+      <div class="ing blur" data-d="2" style="right:6%;bottom:22%"><img src="carrot.webp" width="40" height="37" alt="" style="transform:rotate(-15deg)"></div>
+      <div class="prod"><div class="in" data-lines="注文を受けてから、生地を温めてはさみます|すぐ持って帰れる、包装済みのサンドもあります|里いもの生地と、にんじんの生地">
+        <div class="shadow"></div>
+        <img src="sandwich.webp" width="1400" height="450" alt="トマトとレタスをはさんだサンド（イメージ）">
+      </div></div>
+    </div>
+    <div class="bot fade">
+      <div class="list"><span>里いもフォカッチャ</span></div>
+      <p>レタス・<wbr>ハム・<wbr>ルッコラ・<wbr>バジルソース</p>
+      <div class="list"><span>にんじんフォカッチャ</span></div>
+      <p>サニーレタス・<wbr>水菜・<wbr>ローストクミンにんじん</p>
+      <p class="note">写真はイメージです<wbr>（実際に作るときは、<wbr>お店の写真に<wbr>差しかえます）</p>
+    </div>
+  </div>
+</section>
+
+<!-- 03 モーニング（いちばんの見せ場） -->
+<section class="sc s3" data-glow="#f4a861" data-glow2="#3b4a72">
+  <div class="stage">
+    <div class="num t" aria-hidden="true">7:30</div>
+    <div class="top fade">
+      <div class="step"><b>03</b><i></i><span>モーニングセット</span></div>
       <h2 class="h">朝7:30<br><em>バス停の前で</em><br>朝ごはん</h2>
     </div>
     <div class="mid">
       <div class="spot" aria-hidden="true"></div>
-      <div class="ing" data-d="1.4" style="left:4%;top:24%"><img src="carrot.webp" width="32" height="30" alt="" style="transform:rotate(70deg)"></div>
-      <div class="ing blur" data-d="2" style="right:4%;bottom:22%"><img src="carrot.webp" width="40" height="37" alt="" style="transform:rotate(-15deg)"></div>
-      <div class="ing back" data-d="0.7" style="right:16%;top:16%"><img src="carrot.webp" width="24" height="22" alt="" style="transform:rotate(140deg)"></div>
+      <div class="ing" data-d="1.4" style="left:2%;top:16%"><img src="carrot.webp" width="32" height="30" alt="" style="transform:rotate(70deg)"></div>
+      <div class="ing blur" data-d="2" style="right:4%;bottom:12%"><img src="carrot.webp" width="40" height="37" alt="" style="transform:rotate(-15deg)"></div>
       <div class="prod"><div class="in" data-lines="サンドは里いもの生地|スープ付き|数量限定です|三島のゲストハウス giwa の朝ごはんにも">
         <div class="shadow"></div>
-        <img src="morning.webp" width="583" height="337" alt="紙に包んだフォカッチャサンドとスープのモーニングセット">
+        <img src="soup.webp" width="1300" height="1106" alt="トマトのスープと焼いたパン（イメージ）">
       </div></div>
     </div>
     <div class="bot fade">
       <div class="big">7:30〜11:00<small>モーニング</small></div>
-      <p>里いも生地のフォカッチャサンドと、スープのセット。数量限定。三島市内のゲストハウス giwa の、宿泊者のモーニングにも。</p>
+      <p>里いも生地の<wbr>フォカッチャサンドと、<wbr>スープのセット。<wbr>数量限定。<wbr>三島市内の<wbr>ゲストハウス giwa の、<wbr>宿泊者の<wbr>モーニングにも。</p>
+      <p class="note">写真はイメージです<wbr>（実際に作るときは、<wbr>お店の写真に<wbr>差しかえます）</p>
     </div>
   </div>
 </section>
@@ -251,22 +283,32 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 <!-- 生地の話 -->
 <section class="story" id="story">
   <div class="k">生地のこと</div>
-  <p id="storyText">切り口が黄色いのは、<em>野菜を練り込んだ</em>から。発酵には静岡県清水町、板倉麹製造所の麹。お米は御殿場のフジハーベスト、水は富士山の伏流水。ゆっくり時間をかけて発酵させます。添加物も防腐剤も使わないので、<em>日持ちはしません</em></p>
+  <p id="storyText">
+    <span class="l">切り口が黄色いのは</span>
+    <span class="l"><em>野菜を練り込んだ</em>から</span>
+    <span class="l gap">発酵には、<wbr>静岡県清水町</span>
+    <span class="l">板倉麹製造所の麹</span>
+    <span class="l gap">お米は御殿場の<wbr>フジハーベスト</span>
+    <span class="l">水は富士山の伏流水</span>
+    <span class="l">ゆっくり時間をかけて発酵</span>
+    <span class="l gap">添加物も防腐剤も<wbr>使わないので</span>
+    <span class="l"><em>日持ちはしません</em></span>
+  </p>
 </section>
 
 <!-- お店のこと -->
 <section class="info" id="info">
   <div class="grid">
     <div class="rv">
-      <h2><em>本町バス停</em>の<br>すぐ前にあります</h2>
-      <p class="lead">はばないすでぃの中、1.7坪の小さな工房。2026年12月9日にオープンしました。</p>
+      <h2><em>本町バス停</em>の<br>すぐ前</h2>
+      <p class="lead">はばないすでぃの中、<wbr>1.7坪の<wbr>小さな工房。<wbr>2026年12月9日に<wbr>オープンしました。</p>
       <dl class="rows">
-        <div><dt>場所</dt><dd>静岡県三島市本町13-4　はばないすでぃ内<small>本町バス停留所の前</small></dd></div>
-        <div><dt>営業</dt><dd>7:30〜14:00<small>12月15日から。お休みはお店のインスタで</small></dd></div>
+        <div><dt>場所</dt><dd>静岡県三島市本町13-4<wbr>　はばないすでぃ内<small>本町バス停留所の前</small></dd></div>
+        <div><dt>営業</dt><dd>7:30〜14:00<small>12月15日から。<wbr>お休みは<wbr>お店のインスタで</small></dd></div>
         <div><dt>モーニング</dt><dd>7:30〜11:00<small>数量限定</small></dd></div>
-        <div><dt>メニュー</dt><dd>里いもフォカッチャ・にんじんフォカッチャのサンド<small>スープ：野菜たっぷりスープ（トマト）・野菜チャウダー（丹那牛乳）　のみもの：コーヒー・紅茶</small></dd></div>
+        <div><dt>メニュー</dt><dd>里いもフォカッチャ・<wbr>にんじんフォカッチャの<wbr>サンド<small>スープ：<wbr>野菜たっぷりスープ<wbr>（トマト）・<wbr>野菜チャウダー<wbr>（丹那牛乳）<br>のみもの：<wbr>コーヒー・<wbr>紅茶</small></dd></div>
         <div><dt>お店</dt><dd>テイクアウト専門<small>包装済みのサンドもあります</small></dd></div>
-        <div><dt>お支払い</dt><dd>現金・クレジットカード・電子マネー<small>交通系は使えません</small></dd></div>
+        <div><dt>お支払い</dt><dd>現金・<wbr>クレジットカード・<wbr>電子マネー<small>交通系は使えません</small></dd></div>
       </dl>
       <div class="cta">
         <a class="go" href="https://www.google.com/maps/search/?api=1&query=Pana%20Pana%20%E4%B8%89%E5%B3%B6%E5%B8%82%E6%9C%AC%E7%94%BA13-4" target="_blank" rel="noopener">地図で見る<i></i></a>
@@ -281,8 +323,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   </div>
   <footer class="ft">
     <div class="logo">PanaPana</div>
-    <div>静岡県三島市本町13-4 はばないすでぃ内（本町バス停留所前）<br>その日のメニューとお知らせは、お店のインスタで</div>
-    <div><span class="mihon">制作見本</span><br>このページは口コミ・マップサポートが作った制作見本です。<br>写真・情報はお店のインスタグラム（とGoogleマップ）から。</div>
+    <div>静岡県三島市本町13-4<wbr> はばないすでぃ内<wbr>（本町バス停留所前）<br>その日のメニューと<wbr>お知らせは、<wbr>お店のインスタで</div>
+    <div><span class="mihon">制作見本</span><br>このページは<wbr>口コミ・マップサポートが<wbr>作った<wbr>制作見本です。<br>情報は<wbr>お店のインスタグラム<wbr>（とGoogleマップ）から。<wbr>見せ場の写真は<wbr>イメージです。</div>
   </footer>
 </section>
 </main>
@@ -299,15 +341,8 @@ if(!reduce){$$('.intro .lg span').forEach((s,i)=>s.style.animationDelay=(.1+i*.0
 else intro.remove();
 let t0=performance.now()+(reduce?0:1700);   /* オープニングのあと、1枚目が回りながら入ってくる */
 
-/* 生地の話：1文字ずつ */
-const st=$('#storyText');
-(function split(node){
-  [...node.childNodes].forEach(n=>{
-    if(n.nodeType===3){const f=document.createDocumentFragment();[...n.textContent].forEach(ch=>{const s=document.createElement('span');s.textContent=ch;f.appendChild(s)});n.replaceWith(f)}
-    else split(n);
-  });
-})(st);
-const chars=$$('#storyText span');
+/* 生地の話：1行ずつ明るく */
+const chars=$$('#storyText .l');
 
 /* 見せ場の動き（スクロールの量だけで決まる。ページは必ずふつうに動く） */
 const scs=$$('.sc').map(s=>({el:s,prod:s.querySelector('.prod'),num:s.querySelector('.num'),fades:[...s.querySelectorAll('.fade')],ings:[...s.querySelectorAll('.ing')].map(e=>({e,d:+e.dataset.d})),bar:s.querySelector('.step i'),g:s.dataset.glow,g2:s.dataset.glow2}));
@@ -325,7 +360,7 @@ function frame(now){
     const ex=cl((-top-pin)/(vh*.55));                     /* 出ていく */
     const e=i===0?io3(en):ease(en);
     if(!reduce){
-      const rot=(1-e)*-28+hold*6+ex*22, sc=.62+.38*e-ex*.18, ty=(i===0?(1-e)*40:-Math.max(top,0)*.78)+ex*vh*.32-hold*14;
+      const rot=(1-e)*-28+hold*6+ex*22, sc=.62+.38*e-ex*.18, ty=(i===0?(1-e)*40:-Math.max(top,0)*.5)+ex*vh*.32-hold*14;
       s.prod.style.transform=`translate3d(0,${ty}px,0) rotate(${rot}deg) scale(${sc})`;
       s.prod.style.opacity=Math.min(cl(e*1.4),1-ex);
       s.num.style.transform=`translate(-50%,calc(-50% + ${(1-e)*80-hold*60-ex*120}px))`;
@@ -335,7 +370,7 @@ function frame(now){
         el.style.transform=`translate3d(${x}px,${y}px,0) rotate(${(T/1000*8*d+d*40)%360*.15}deg)`;
         el.style.opacity=Math.min(cl(e*1.5),1-ex*1.2);
       });
-      s.fades.forEach((f,k)=>{const a=cl((e-.35-k*.1)/.5);f.style.opacity=Math.min(a,1-cl(ex*1.8));f.style.transform=`translate3d(0,${(1-a)*24-ex*30}px,0)`});
+      s.fades.forEach((f,k)=>{const a=i===0?cl((e-.35-k*.1)/.5):cl(1-top/(vh*.3)-k*.15);f.style.opacity=Math.min(a,1-cl(ex*1.8));f.style.transform=`translate3d(0,${(1-a)*24-ex*30}px,0)`});
     }
     s.bar.style.setProperty('--s',hold);
     if(top<vh*.5&&top>-H+vh*.5&&cur!==i){cur=i;sky.style.setProperty('--glow',s.g);sky.style.setProperty('--glow2',s.g2)}
@@ -345,7 +380,7 @@ function frame(now){
   if(sr.top<vh*.5&&cur!==9){cur=9;sky.style.setProperty('--glow','#8a5a1c');sky.style.setProperty('--glow2','#2a1608')}
   /* 生地の話：読む位置まで来た文字から明るく */
   const p=cl((vh*.82-sr.top)/(sr.height*.8));
-  const n=Math.floor(p*chars.length);
+  const n=Math.min(chars.length,Math.floor(p*chars.length+.6));
   chars.forEach((c,k)=>c.classList.toggle('on',reduce||k<n));
   /* お店の写真：少しだけゆっくり */
   const r=shopImg.parentElement.getBoundingClientRect(),extra=shopImg.offsetHeight-r.height;

@@ -1,0 +1,24 @@
+PanaPana 制作見本 v4 写真の出どころ（12/22）
+
+■ 見せ場のイメージ写真（Pexels・ライセンス：Pexels License「Free」＝無料・商用OK・クレジット不要）
+  ページ内に「写真はイメージです（実際に作るときは、お店の写真に差しかえます）」と表示。
+  どれも各写真のページで「License: Free」と、AI生成の表示がないことを確認した。
+
+1. focaccia.webp … 01 フォカッチャ
+   「Food on Plate」 撮影：Marina Leonova（@marina-zasorina）
+   https://www.pexels.com/photo/food-on-plate-9433002/
+   加工：トレイごと切り抜き（macOSの被写体切り抜き）・縮小
+
+2. sandwich.webp … 02 フォカッチャサンド
+   「Italian Caprese Sandwich」 撮影：Andres Alaniz（@andres-alaniz-461433202）
+   https://www.pexels.com/photo/italian-caprese-sandwich-23996600/
+   加工：サンドだけ切り抜き・うしろに写っていた火と木を消した・縮小
+
+3. soup.webp … 03 モーニングセット
+   「Tomato Soup with Garlic Bread」 撮影：bahar zahedi（@bahar）
+   https://www.pexels.com/photo/tomato-soup-with-garlic-bread-5649527/
+   加工：まな板ごと切り抜き・縮小（まな板の上の撮影者の小さな署名はそのまま残している）
+
+■ お店の写真（お店のインスタ @panapana_focaccia より）
+  front.webp … オープンの日の店先（お店のこと）
+  carrot.webp … スープの写真から取ったにんじん1粒（浮かぶ野菜）
