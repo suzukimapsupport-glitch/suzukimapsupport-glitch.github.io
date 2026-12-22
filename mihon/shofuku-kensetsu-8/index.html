@@ -1359,14 +1359,15 @@ W6.forEach(function(w,i){var el=document.createElement('article');el.className='
   el.innerHTML='<div class="wscene"><div class="wbg" aria-hidden="true"><video class="wv" muted loop playsinline preload="none" disablepictureinpicture tabindex="-1"></video><span class="wtint"></span><span class="wsh"></span><span class="leak"></span>'+(w.beam?'<span class="beam"></span>':'')+'<span class="kj">'+w.k+'</span></div><div class="gw wg"><p class="say2 t-b">'+w.say+'</p></div></div>'+
    '<div class="wtx"><p class="no">'+w.no+' — '+w.name+'</p><h3>'+w.t+'</h3><p class="tg">'+w.tg+'</p><p class="d">'+w.d+'</p><div class="acts"><a class="btn ylw" href="#contact" data-type="'+w.type+'">この工事を相談する<span class="ar"></span></a><a class="btn out" href="#works">施工事例を見る</a></div></div>';
   sb.appendChild(el);worlds.push(el);
-  var li=document.createElement('li');li.innerHTML='<button type="button" aria-label="'+w.no+' '+w.name+'" aria-current="'+(i===0)+'" style="--ac:'+w.a+'"><img src="../shofuku-kensetsu-7/img/v8-th-'+w.vid+'.webp" alt="" width="160" height="160" loading="lazy" decoding="async"><span aria-hidden="true">'+w.k+'</span></button><span class="lb2" aria-hidden="true">'+w.name+'</span>';
+  var li=document.createElement('li');li.innerHTML='<button type="button" aria-label="'+w.no+' '+w.name+'" aria-current="'+(i===0)+'" style="--ac:'+w.a+'"><img src="'+VB(w.vid,'th-')+'.webp" alt="" width="160" height="160" loading="lazy" decoding="async"><span aria-hidden="true">'+w.k+'</span></button><span class="lb2" aria-hidden="true">'+w.name+'</span>';
   li.firstChild.onclick=function(){show(i)};thumbs.appendChild(li)});
 var wpaint=document.createElement('div');wpaint.className='wpaint';wpaint.setAttribute('aria-hidden','true');wpaint.innerHTML='<i></i>';sb.appendChild(wpaint);
 watch(six);
 /* video: only the shown world plays, only while visible */
 var sixVis=false,sixNear=false;
 function vOf(i){return $('.wv',worlds[i])}
-function arm(i){var v=vOf(i),w=W6[i];if(!v.getAttribute('poster'))v.setAttribute('poster','../shofuku-kensetsu-7/img/v8-'+w.vid+(MOB.matches?'-s':'')+'.webp');if(VOK&&!v.getAttribute('src')){v.setAttribute('src','../shofuku-kensetsu-7/img/v8-'+w.vid+'.mp4')}}
+function VB(k,p){return /^(nuri|mizu|te|mise)$/.test(k)?'img/v9-'+p+k:'../shofuku-kensetsu-7/img/v8-'+p+k}
+function arm(i){var v=vOf(i),w=W6[i];if(!v.getAttribute('poster'))v.setAttribute('poster',VB(w.vid,'')+(MOB.matches?'-s':'')+'.webp');if(VOK&&!v.getAttribute('src')){v.setAttribute('src',VB(w.vid,'')+'.mp4')}}
 function vSync(){worlds.forEach(function(w,j){var v=vOf(j);if(j===wi&&sixVis&&VOK&&!document.hidden){arm(j);if(v.paused){var p=v.play();if(p&&p.catch)p.catch(function(){})}}else if(!v.paused&&!(busy&&w.classList.contains('on')))v.pause()})}
 document.addEventListener('visibilitychange',function(){vSync();fxRun()});
 /* particles: one canvas, lives in the shown world */
