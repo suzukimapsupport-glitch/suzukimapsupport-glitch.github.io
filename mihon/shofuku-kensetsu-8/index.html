@@ -1366,7 +1366,7 @@ watch(six);
 /* video: only the shown world plays, only while visible */
 var sixVis=false,sixNear=false;
 function vOf(i){return $('.wv',worlds[i])}
-function VB(k,p){return /^(nuri|mizu|te|mise)$/.test(k)?'img/v9-'+p+k:'../shofuku-kensetsu-7/img/v8-'+p+k}
+function VB(k,p){return /^(nuri|mizu|mise)$/.test(k)?'img/v10-'+p+k:k==='te'?'img/v9-'+p+k:'../shofuku-kensetsu-7/img/v8-'+p+k}
 function arm(i){var v=vOf(i),w=W6[i];if(!v.getAttribute('poster'))v.setAttribute('poster',VB(w.vid,'')+(MOB.matches?'-s':'')+'.webp');if(VOK&&!v.getAttribute('src')){v.setAttribute('src',VB(w.vid,'')+'.mp4')}}
 function vSync(){worlds.forEach(function(w,j){var v=vOf(j);if(j===wi&&sixVis&&VOK&&!document.hidden){arm(j);if(v.paused){var p=v.play();if(p&&p.catch)p.catch(function(){})}}else if(!v.paused&&!(busy&&w.classList.contains('on')))v.pause()})}
 document.addEventListener('visibilitychange',function(){vSync();fxRun()});
