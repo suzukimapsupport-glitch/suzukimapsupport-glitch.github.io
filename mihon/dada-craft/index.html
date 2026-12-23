@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<script>/*fixvh*/(function(){var d=document.documentElement,w=-1;function m(){var p=document.createElement('div');p.style.cssText='position:absolute;top:0;left:0;width:1px;visibility:hidden;pointer-events:none;height:100lvh';d.appendChild(p);var h=p.offsetHeight;d.removeChild(p);if(!h||h<innerHeight)h=innerHeight;return h}function s(){if(innerWidth!==w){w=innerWidth;d.style.setProperty('--vh',m()/100+'px')}}s();addEventListener('resize',s);addEventListener('orientationchange',function(){w=-1;setTimeout(s,200)})})();</script>
+<style>/*fixvh*/html{overflow-anchor:none}</style>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>DADA CRAFT｜貼りの専門店・内装リフォーム職人直営（千葉・東京・関東）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#121314;--ink2:#1b1d20;--ink3:#26292d;--paper:#efece6;--brass:#c9a15a;--brass2:#e6c98f;--mute:#9a968e;--line:rgba(239,236,230,.14)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--paper);font-family:"Zen Kaku Gothic New",sans-serif;font-size:15px;line-height:1.9;letter-spacing:.04em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+.os{font-family:"Oswald",sans-serif;letter-spacing:.06em}
+.kp{word-break:keep-all;overflow-wrap:anywhere}
+.wrap{max-width:1200px;margin:0 auto;padding:0 6vw}
+
+header{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:16px 4vw;transition:background .4s}
+header.solid{background:rgba(18,19,20,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.14em;font-size:14px}
+.logo .mk{width:36px;height:36px;border:1.5px solid var(--brass);display:grid;place-items:center;font-family:Oswald;color:var(--brass);font-size:15px;letter-spacing:0}
+.logo small{display:block;font-size:10px;letter-spacing:.2em;color:var(--mute);font-weight:500}
+nav{display:flex;gap:28px;font-size:13px}
+nav a{opacity:.8}
+nav a:hover{opacity:1;color:var(--brass2)}
+.hbtn{background:var(--brass);color:var(--ink);padding:9px 18px;font-size:12px;font-weight:700;letter-spacing:.12em}
+@media(max-width:820px){nav{display:none}.hbtn{padding:8px 12px;font-size:11px}.logo{font-size:13px}}
+
+/* hero */
+.hero{position:relative;min-height:calc(var(--vh,1vh)*100);display:grid;grid-template-columns:1.05fr .95fr;overflow:hidden}
+.hero .tx{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:center;padding:120px 4vw 80px 6vw}
+.hero .eye{display:flex;align-items:center;gap:12px;font-size:12px;letter-spacing:.24em;color:var(--brass2)}
+.hero .eye:before{content:"";width:36px;height:1px;background:var(--brass)}
+.hero h1 .ln{display:block;white-space:nowrap}
+.hero h1{font-size:clamp(40px,5.4vw,84px);line-height:1.18;font-weight:900;margin:22px 0 26px;letter-spacing:.02em}
+.hero h1 em{font-style:normal;color:var(--brass2)}
+.hero h1 s{text-decoration:none;position:relative;color:var(--mute)}
+.hero h1 s:after{content:"";position:absolute;left:-2%;right:-2%;top:54%;height:.09em;background:var(--brass);transform:scaleX(0);transform-origin:left;animation:strike .9s 1s cubic-bezier(.7,0,.2,1) forwards}
+@keyframes strike{to{transform:scaleX(1)}}
+.hero .lead{max-width:30em;color:#cfcac0;font-size:15px}
+.hero .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.hero .chips span{border:1px solid var(--line);padding:6px 14px;font-size:12px;letter-spacing:.1em}
+.hero .ph{position:relative;overflow:hidden}
+.hero .ph img{transform:scale(1.08);animation:zo 8s ease-out forwards}
+@keyframes zo{to{transform:scale(1)}}
+.hero .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--ink) 0%,rgba(18,19,20,0) 30%)}
+.hero .badge{position:absolute;right:4vw;bottom:calc(var(--vh,1vh)*6);z-index:3;background:rgba(18,19,20,.78);backdrop-filter:blur(6px);border:1px solid var(--line);padding:14px 18px;font-size:12px;line-height:1.7}
+.hero .badge b{display:block;font-family:Oswald;font-size:34px;color:var(--brass2);line-height:1;font-weight:500}
+.cap{font-size:11px;color:var(--mute);letter-spacing:.08em}
+@media(max-width:820px){.hero{grid-template-columns:1fr;min-height:auto}.hero .ph{order:-1;height:calc(var(--vh,1vh)*62);min-height:380px}.hero .ph:after{background:linear-gradient(0deg,var(--ink) 0%,rgba(18,19,20,0) 45%)}.hero .tx{padding:0 6vw 70px;margin-top:-90px}.hero h1{font-size:clamp(36px,10.4vw,56px)}.hero .badge{top:84px;bottom:auto;right:4vw;padding:10px 14px}.hero .badge b{font-size:26px}}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats div{padding:30px 22px;border-right:1px solid var(--line)}
+.stats div:last-child{border-right:none}
+.stats b{display:block;font-size:clamp(26px,3vw,40px);font-weight:900;line-height:1.2;color:var(--paper)}
+.stats b small{font-size:.5em;margin-left:4px;color:var(--brass2)}
+.stats span{font-size:12px;color:var(--mute);letter-spacing:.1em}
+@media(max-width:820px){.stats{grid-template-columns:1fr 1fr}.stats div:nth-child(2){border-right:none}.stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}.stats div{padding:22px 18px}}
+
+.sh{margin-bottom:44px}
+.sh .no{font-family:Oswald;color:var(--brass);font-size:14px;letter-spacing:.3em}
+.sh h2{font-size:clamp(30px,4.2vw,56px);font-weight:900;line-height:1.3;margin-top:10px}
+.sh p{color:#bdb8ae;margin-top:14px;max-width:36em}
+
+/* where */
+.where{padding-top:130px;padding-bottom:90px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:30px}
+.tabs button{background:none;border:1px solid var(--line);color:var(--paper);font-family:inherit;font-size:14px;padding:10px 18px;cursor:pointer;letter-spacing:.08em;transition:.25s}
+.tabs button.on{background:var(--paper);color:var(--ink);border-color:var(--paper);font-weight:700}
+.panel{display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--ink2);min-height:480px}
+.panel .pp{position:relative;overflow:hidden;min-height:340px}
+.panel .pp img{position:absolute;inset:0;transition:opacity .5s}
+.panel .pt{padding:52px 46px;display:flex;flex-direction:column;justify-content:center}
+.panel .pt .k{font-family:Oswald;color:var(--brass);letter-spacing:.3em;font-size:13px}
+.panel .pt h3{font-size:clamp(24px,2.6vw,34px);line-height:1.5;margin:12px 0 16px;font-weight:900}
+.panel .pt p{color:#cfcac0;font-size:14px}
+.panel .pt ul{list-style:none;margin-top:20px;display:grid;gap:8px;font-size:13px}
+.panel .pt li:before{content:"―";color:var(--brass);margin-right:10px}
+.panel .pt .src{margin-top:22px}
+.glass{position:absolute;inset:0;background:linear-gradient(135deg,#2c3640,#1a2026)}
+.glass i{position:absolute;inset:12% 14%;border:10px solid #3c464f;background:linear-gradient(115deg,rgba(255,255,255,.18) 0 18%,rgba(255,255,255,.04) 18% 34%,rgba(255,255,255,.12) 34% 38%,rgba(255,255,255,.03) 38%);}
+.glass i:after{content:"";position:absolute;left:0;right:0;top:0;height:58%;background:repeating-linear-gradient(0deg,rgba(255,255,255,.55) 0 3px,rgba(255,255,255,.3) 3px 7px);animation:film 3.2s ease-in-out infinite alternate}
+@keyframes film{from{height:0}to{height:58%}}
+@media(max-width:820px){.panel{grid-template-columns:1fr}.panel .pp{min-height:0;aspect-ratio:4/5}.panel .pt{padding:34px 24px 40px}.tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}.tabs button{flex:0 0 auto}}
+
+/* works */
+.works{padding:90px 0 60px}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:6vw;padding:0 6vw 26px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.card{flex:0 0 min(340px,74vw);scroll-snap-align:start}
+.card .ph{aspect-ratio:3/4;overflow:hidden;position:relative;background:var(--ink2)}
+.card .ph img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.card:hover .ph img{transform:scale(1.05)}
+.card .tag{position:absolute;right:12px;top:12px;background:var(--brass);color:var(--ink);font-size:11px;font-weight:700;padding:3px 10px;letter-spacing:.1em}
+.card h4{font-size:16px;margin-top:14px;line-height:1.6}
+.card p{font-size:12px;color:var(--mute)}
+.railnav{display:flex;align-items:center;gap:18px;padding:0 6vw;font-size:12px;color:var(--mute)}
+.railnav .bar{flex:1;height:1px;background:var(--line);position:relative}
+.railnav .bar i{position:absolute;left:0;top:-1px;height:3px;background:var(--brass);width:20%}
+.railnav button{background:none;border:1px solid var(--line);color:var(--paper);width:42px;height:42px;cursor:pointer;font-size:16px}
+
+/* simulator */
+.sim{padding:120px 0;background:var(--paper);color:var(--ink)}
+.sim .sh p{color:#5b574f}
+.sim .sh .no{color:#9a7630}
+.simg{display:grid;grid-template-columns:1fr 1.05fr;gap:6vw;align-items:center}
+.stage{position:relative;aspect-ratio:4/5;background:#d9d4ca;overflow:hidden;user-select:none;touch-action:pan-y;cursor:ew-resize}
+.stage .wall{position:absolute;inset:0;background:repeating-linear-gradient(90deg,#ddd8ce 0 2px,#d6d1c6 2px 60px)}
+.stage .floor{position:absolute;left:0;right:0;bottom:0;height:12%;background:#8c7a62}
+.door{position:absolute;left:27%;width:46%;top:10%;bottom:12%;box-shadow:0 0 0 10px #f1eee8,0 20px 40px rgba(0,0,0,.18)}
+.door .lay{position:absolute;inset:0}
+.door .old{background:#5f9c97;background-image:radial-gradient(circle at 30% 40%,rgba(255,255,255,.25) 0 6px,transparent 7px),radial-gradient(circle at 62% 70%,rgba(255,255,255,.2) 0 9px,transparent 10px),radial-gradient(circle at 48% 22%,rgba(0,0,0,.12) 0 4px,transparent 5px),linear-gradient(180deg,rgba(255,255,255,.12),rgba(0,0,0,.12))}
+.door .new{clip-path:inset(0 100% 0 0)}
+.door .knob{position:absolute;right:9%;top:52%;width:9%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff,#9d9d9d 60%,#555);z-index:3}
+.door .pane{position:absolute;left:14%;right:14%;top:8%;height:30%;border:3px solid rgba(0,0,0,.12);z-index:2}
+.sq{position:absolute;top:6%;bottom:9%;left:0;width:0;z-index:4;pointer-events:none}
+.sq:before{content:"";position:absolute;left:-2px;top:0;bottom:0;width:4px;background:var(--brass)}
+.sq span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:var(--ink);color:var(--paper);font-size:11px;padding:8px 10px;white-space:nowrap;letter-spacing:.1em}
+.stlab{position:absolute;left:14px;top:14px;z-index:5;font-size:11px;background:rgba(18,19,20,.8);color:#fff;padding:4px 10px;letter-spacing:.12em}
+.fin{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:26px 0 20px}
+.fin button{border:2px solid transparent;cursor:pointer;aspect-ratio:1;position:relative;outline:none}
+.fin button.on{border-color:var(--ink)}
+.fin button span{position:absolute;left:50%;transform:translateX(-50%);bottom:-24px;font-size:11px;white-space:nowrap;color:var(--ink);font-family:inherit;letter-spacing:.04em}
+.t-wood{background:repeating-linear-gradient(92deg,#7a4e2b 0 3px,#8d5c35 3px 9px,#6f4425 9px 11px,#93653d 11px 19px),#7a4e2b}
+.t-oak{background:repeating-linear-gradient(91deg,#c9a77c 0 4px,#d6b88f 4px 12px,#bf9c70 12px 14px,#dcc29b 14px 24px)}
+.t-white{background:linear-gradient(160deg,#fbfaf7,#e9e6df)}
+.t-metal{background:linear-gradient(115deg,#8c9196 0%,#d9dde0 22%,#9aa0a5 40%,#e7eaec 58%,#8a8f94 80%,#c3c7ca 100%)}
+.t-stone{background:radial-gradient(circle at 20% 30%,#5d5d5d 0 2px,transparent 3px) 0 0/22px 22px,radial-gradient(circle at 70% 60%,#9b9b9b 0 1.5px,transparent 2.5px) 0 0/17px 17px,#2b2c2e}
+.simtx h3{font-size:clamp(22px,2.4vw,30px);line-height:1.6;font-weight:900}
+.simtx p{color:#5b574f;font-size:14px;margin-top:10px}
+.simbtn{display:flex;gap:10px;margin-top:40px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--ink);color:var(--paper);border:none;padding:15px 26px;font-family:inherit;font-size:14px;letter-spacing:.12em;cursor:pointer}
+.btn.o{background:none;color:var(--ink);border:1px solid var(--ink)}
+.simnote{font-size:11px;color:#7a766d;margin-top:16px}
+@media(max-width:820px){.simg{grid-template-columns:1fr;gap:30px}.sim{padding:90px 0}.fin{gap:8px}.fin button span{font-size:10px;letter-spacing:0}}
+
+/* flow */
+.flow{padding-top:130px;padding-bottom:130px}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;counter-reset:s}
+.steps li{list-style:none;padding:28px 20px 0 0;border-top:1px solid var(--line);position:relative}
+.steps li:before{content:"";position:absolute;left:0;top:-4px;width:8px;height:8px;background:var(--brass)}
+.steps .n{font-family:Oswald;font-size:42px;color:var(--brass);line-height:1}
+.steps h4{font-size:16px;margin:12px 0 6px}
+.steps p{font-size:13px;color:#bdb8ae;line-height:1.8}
+@media(max-width:820px){.steps{grid-template-columns:1fr}.steps li{display:grid;grid-template-columns:60px 1fr;padding:20px 0}.steps li:before{top:-4px}}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1fr;background:var(--ink2)}
+.contact .l{padding:100px 6vw;position:relative;overflow:hidden}
+.contact .l h2{font-size:clamp(28px,3.6vw,46px);font-weight:900;line-height:1.4;margin:12px 0 18px}
+.area{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 34px}
+.area span{border:1px solid var(--brass);color:var(--brass2);padding:6px 16px;font-size:14px}
+.cta{display:grid;gap:10px;max-width:420px}
+.cta a,.cta button{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;font-size:15px;letter-spacing:.1em;font-family:inherit;cursor:pointer;border:none;text-align:left}
+.cta .c1{background:var(--brass);color:var(--ink);font-weight:700}
+.cta .c2{background:none;color:var(--paper);border:1px solid var(--line)}
+.cta small{font-size:12px;opacity:.8;font-weight:500}
+.info{margin-top:34px;display:grid;grid-template-columns:auto 1fr;gap:6px 22px;font-size:13px;color:#cfcac0}
+.info dt{color:var(--mute)}
+.contact .r{padding:100px 6vw;background:var(--ink3)}
+form{display:grid;gap:14px}
+form label{font-size:12px;color:var(--mute);letter-spacing:.1em;display:grid;gap:6px}
+form input,form select,form textarea{background:var(--ink);border:1px solid var(--line);color:var(--paper);font-family:inherit;font-size:15px;padding:13px 14px;width:100%}
+form textarea{min-height:120px;resize:vertical}
+form .btn{background:var(--paper);color:var(--ink);font-weight:700;margin-top:6px}
+.sent{display:none;border:1px solid var(--brass);padding:14px;font-size:13px;color:var(--brass2)}
+@media(max-width:820px){.contact{grid-template-columns:1fr}.contact .l,.contact .r{padding:80px 6vw}}
+
+@media(min-width:560px) and (max-width:820px){.panel .pp{aspect-ratio:4/3}.stage{max-width:480px;width:100%;margin:0 auto}}
+footer{padding:80px 6vw 130px;text-align:center}
+footer .big{font-family:Oswald;font-size:clamp(48px,10vw,140px);line-height:1;color:var(--ink3);letter-spacing:.04em}
+footer p{font-size:12px;color:var(--mute);margin-top:18px}
+.note{position:fixed;left:12px;bottom:12px;z-index:60;font-size:10px;background:rgba(201,161,90,.95);color:var(--ink);padding:6px 12px;letter-spacing:.06em;font-weight:700}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:55;display:none;grid-template-columns:1fr 1fr}
+.dock a{text-align:center;padding:15px 0;font-size:14px;letter-spacing:.12em;font-weight:700}
+.dock a:first-child{background:var(--paper);color:var(--ink)}
+.dock a+a{background:var(--brass);color:var(--ink)}
+@media(max-width:820px){.dock{display:grid}.note{bottom:60px}footer{padding-bottom:150px}}
+
+.rv{opacity:0;transform:translateY(30px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.hero .ph img{animation:none;transform:none}.hero h1 s:after{animation:none;transform:scaleX(1)}}
+</style>
+</head>
+<body>
+<header id="hd">
+  <a class="logo" href="#"><span class="mk">DC</span><span>DADA CRAFT<small>貼りの専門店｜内装リフォーム</small></span></a>
+  <nav><a href="#where">直したい場所</a><a href="#works">施工事例</a><a href="#sim">貼りかえ体験</a><a href="#flow">ご相談の流れ</a><a href="#contact">対応地域</a></nav>
+  <a class="hbtn" href="#contact">見積もりを相談</a>
+</header>
+
+<section class="hero">
+  <div class="tx">
+    <div class="eye">千葉・東京・関東｜職人直営</div>
+    <h1><span class="ln"><s>交換</s>しないで、</span><span class="ln"><em>貼って</em>新しく</span></h1>
+    <p class="lead kp">色あせたドア、黄ばんだお風呂のタイル、古くなった棚。<wbr>まるごと取りかえる前に、化粧シートで仕上げ直すという方法があります。<wbr>職人歴13年の貼り専門の職人が、<wbr>ご相談から施工まで直接うかがいます。</p>
+    <div class="chips"><span>化粧シート</span><span>ガラスフィルム</span><span>インクジェット</span><span>クロス</span><span>床</span></div>
+  </div>
+  <div class="ph"><img src="DgSQbUqI5YF.webp" alt="木目の化粧シートでラッピングした自動販売機"></div>
+  <div class="badge"><b>13<small style="font-size:.5em">年目</small></b>貼り専門の職人歴</div>
+</section>
+
+<div class="wrap">
+  <div class="stats rv">
+    <div><b>職人<small>直営</small></b><span>相談から施工まで同じ職人</span></div>
+    <div><b>5<small>種類</small></b><span>シート・フィルム・サイン・クロス・床</span></div>
+    <div><b>関東<small>一円</small></b><span>千葉・東京・関東へ</span></div>
+    <div><b>8:00<small>〜18:00</small></b><span>千葉市花見川区瑞穂</span></div>
+  </div>
+</div>
+
+<section class="where wrap" id="where">
+  <div class="sh rv"><span class="no">01 — WHERE</span><h2 class="kp">どこを<wbr>直したいか<wbr>選ぶだけ</h2><p class="kp">気になっている場所を押してください。<wbr>それぞれ、実際にDADA&nbsp;CRAFTが施工した写真です。</p></div>
+  <div class="tabs rv" id="tabs"></div>
+  <div class="panel rv">
+    <div class="pp" id="pp"></div>
+    <div class="pt"><span class="k os" id="pk"></span><h3 class="kp" id="ph"></h3><p class="kp" id="pd"></p><ul id="pl"></ul><span class="cap src" id="ps"></span></div>
+  </div>
+</section>
+
+<section class="works" id="works">
+  <div class="wrap"><div class="sh rv"><span class="no">02 — WORKS</span><h2 class="kp">最近の<wbr>施工事例</h2><p class="kp">インスタに載せている現場から。<wbr>横にめくって見られます。</p></div></div>
+  <div class="rail" id="rail">
+    <div class="card"><div class="ph"><img src="DhR7RDTkfWi.webp" alt="" loading="lazy"><span class="tag">浴室</span></div><h4 class="kp">お風呂タイルシート貼り<wbr>（ネオシリーズ）</h4><p>黄ばんだタイルを白に</p></div>
+    <div class="card"><div class="ph"><img src="DhMHtiLGRcx.webp" alt="" loading="lazy"><span class="tag">玄関ドア</span></div><h4 class="kp">色あせた玄関ドアに<wbr>化粧シート</h4><p>ドア交換より手軽に</p></div>
+    <div class="card"><div class="ph"><img src="DdRQI7hIsDq.webp" alt="" loading="lazy"><span class="tag">内装</span></div><h4 class="kp">ダイノック・クロス・CFを<wbr>ひとりで</h4><p>巾木までつけて仕上げ</p></div>
+    <div class="card"><div class="ph"><img src="DeIhT44AURH.webp" alt="" loading="lazy"><span class="tag">メタリック</span></div><h4 class="kp">メタリックの<wbr>ダイノックシート</h4><p>気をつかいながら慎重に</p></div>
+    <div class="card"><div class="ph"><img src="DdbBCIfEXZ2.webp" alt="" loading="lazy"><span class="tag">インクジェット</span></div><h4 class="kp">ドア一面に<wbr>インクジェットシート</h4><p>趣味の部屋に。高画質で</p></div>
+    <div class="card"><div class="ph"><img src="DdT5TNJoJnD.webp" alt="" loading="lazy"><span class="tag">ラッピング</span></div><h4 class="kp">真っ赤な<wbr>自販機ラッピング</h4><p>インクジェットで</p></div>
+    <div class="card"><div class="ph"><img src="Det5Hc9mfEW.webp" alt="" loading="lazy"><span class="tag">ラッピング</span></div><h4 class="kp">黒の<wbr>自販機ラッピング</h4><p>毎日ラッピングの現場</p></div>
+    <div class="card"><div class="ph"><img src="Dc-Rl4px8BS.webp" alt="" loading="lazy"><span class="tag">ラッピング</span></div><h4 class="kp">ジムの<wbr>自販機ラッピング</h4><p>ロゴ入りのグレー</p></div>
+  </div>
+  <div class="railnav"><button id="pv" aria-label="前へ">←</button><div class="bar"><i id="bar"></i></div><span class="os" id="cnt">01 / 08</span><button id="nx" aria-label="次へ">→</button></div>
+</section>
+
+<section class="sim" id="sim">
+  <div class="wrap">
+    <div class="sh rv"><span class="no">03 — TRY</span><h2 class="kp">古いドアに<wbr>シートを<wbr>貼ってみる</h2><p class="kp">色を選んで、ドアの上を左から右へなぞってください。<wbr>貼りかえると、ここまで変わります。</p></div>
+    <div class="simg">
+      <div class="stage rv" id="stage">
+        <div class="wall"></div><div class="floor"></div>
+        <div class="door" id="door"><div class="lay old"></div><div class="lay new t-wood" id="nw"></div><div class="pane"></div><div class="knob"></div></div>
+        <div class="sq" id="sq"><span>なぞって貼る →</span></div>
+        <div class="stlab">貼りかえ体験（イメージ）</div>
+      </div>
+      <div class="simtx rv">
+        <h3 class="kp" id="fname">濃い木目に</h3>
+        <p class="kp" id="fdesc">落ち着いた濃い木目。玄関や店舗の入口が、ぐっと重厚に見えます。</p>
+        <div class="fin" id="fin">
+          <button class="t-wood on" data-i="0"><span>濃い木目</span></button>
+          <button class="t-oak" data-i="1"><span>明るい木目</span></button>
+          <button class="t-white" data-i="2"><span>ホワイト</span></button>
+          <button class="t-metal" data-i="3"><span>メタリック</span></button>
+          <button class="t-stone" data-i="4"><span>石目</span></button>
+        </div>
+        <div class="simbtn"><button class="btn" id="auto">自動で貼る</button><button class="btn o" id="reset">はがす</button></div>
+        <p class="simnote kp">※ 色や柄は見本のイメージです。実際はダイノック・リアテック・ベルビアンなどの見本帳から選べます。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="flow wrap" id="flow">
+  <div class="sh rv"><span class="no">04 — FLOW</span><h2 class="kp">ご相談から<wbr>完成まで</h2></div>
+  <ul class="steps">
+    <li class="rv"><span class="n">01</span><div><h4>DM・電話で相談</h4><p class="kp">インスタのDMかお電話で。<wbr>「ここを何とかしたい」だけで大丈夫です。</p></div></li>
+    <li class="rv"><span class="n">02</span><div><h4>写真を送る</h4><p class="kp">気になる場所の写真があると、<wbr>話が早く進みます。</p></div></li>
+    <li class="rv"><span class="n">03</span><div><h4>現地で確認・お見積り</h4><p class="kp">大きさや傷みを見て、<wbr>貼れるかどうか・費用をお伝えします。</p></div></li>
+    <li class="rv"><span class="n">04</span><div><h4>施工</h4><p class="kp">職人が直接、<wbr>ていねいに貼っていきます。</p></div></li>
+    <li class="rv"><span class="n">05</span><div><h4>完成</h4><p class="kp">仕上がりを一緒に確かめて、<wbr>お引き渡しです。</p></div></li>
+  </ul>
+</section>
+
+<section class="contact" id="contact">
+  <div class="l">
+    <span class="no os" style="color:var(--brass);letter-spacing:.3em;font-size:14px">05 — AREA &amp; CONTACT</span>
+    <h2 class="kp">千葉から、<wbr>東京・関東まで<wbr>うかがいます</h2>
+    <div class="area"><span>千葉</span><span>東京</span><span>関東</span></div>
+    <div class="cta">
+      <a class="c1" href="tel:090-5761-1522"><span>電話で相談する</span><small>090-5761-1522</small></a>
+      <a class="c2" href="https://www.instagram.com/dada_199504/" target="_blank" rel="noopener"><span>インスタのDMで相談</span><small>写真を送るだけでOK</small></a>
+      <button class="c2" type="button" id="line"><span>LINEで相談</span><small>見本のため準備中</small></button>
+    </div>
+    <dl class="info"><dt>屋号</dt><dd>DADA CRAFT（ダダクラフト）</dd><dt>場所</dt><dd>千葉県千葉市花見川区瑞穂</dd><dt>受付</dt><dd>8:00〜18:00</dd><dt>施工</dt><dd class="kp">化粧シート（ダイノック・リアテック・ベルビアン他）／ガラスフィルム（目隠し・遮熱・飛散防止）／インクジェット（自販機ラッピング・各種サイン）／クロス・床（CF・フロアタイル）</dd></dl>
+  </div>
+  <div class="r">
+    <span class="no os" style="color:var(--brass);letter-spacing:.3em;font-size:14px">FORM</span>
+    <h3 style="font-size:24px;font-weight:900;margin:10px 0 26px" class="kp">お見積りの相談フォーム</h3>
+    <form id="fm" onsubmit="return false">
+      <label>お名前<input type="text" placeholder="例）山田 花子"></label>
+      <label>電話番号<input type="tel" placeholder="例）090-0000-0000"></label>
+      <label>直したい場所<select><option>ドア・玄関ドア</option><option>お風呂のタイル</option><option>キッチン・棚</option><option>窓ガラス（フィルム）</option><option>自販機・機械・サイン</option><option>クロス・床</option><option>店舗・オフィス</option><option>そのほか</option></select></label>
+      <label>ご相談の内容<textarea placeholder="例）玄関ドアの色あせが気になります"></textarea></label>
+      <button class="btn" type="button" id="send">この内容で相談する</button>
+      <div class="sent" id="sent">これはホームページの見本です。送信はされません（実際に作るときは、DADA CRAFTさんに届くようにします）</div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="big">DADA CRAFT</div>
+  <p>貼りの専門店｜内装リフォーム職人直営｜千葉・東京・関東</p>
+</footer>
+<div class="note">【制作見本】口コミ・マップサポートが作った見本です</div>
+<div class="dock"><a href="tel:090-5761-1522">電話する</a><a href="#contact">見積もり相談</a></div>
+
+<script>
+(function(){
+var hd=document.getElementById('hd');
+addEventListener('scroll',function(){hd.classList.toggle('solid',scrollY>60)},{passive:true});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+
+// where tabs
+var W=[
+ {t:'ドア',k:'DOOR',img:'DhPvc1kkdHu.webp',h:'傷や色あせたドアを、<wbr>交換せずに仕上げ直す',d:'青緑の両開きドアを、化粧シートで白く仕上げた現場。ドアごと取りかえなくても、貼りかえでここまできれいになります。',l:['室内ドア・両開きドア','玄関ドア（色あせ・サビの目立つドア）','ドア枠・巾木まわり'],s:'写真：青緑の両開きドアの施工'},
+ {t:'お風呂',k:'BATH',img:'DhR7RDTkfWi.webp',h:'黄ばんだタイルを、<wbr>貼るだけで白に',d:'お風呂のタイルシート貼り（ネオシリーズ）。ユニットバスの交換よりも手軽に、見た目が一気に明るくなります。',l:['浴室の壁タイル','洗面・トイレまわり'],s:'写真：お風呂タイルシート貼り（完成）'},
+ {t:'キッチン・棚',k:'KITCHEN',img:'DfE4lmqGWQp.webp',h:'古くなった吊り棚や扉を、<wbr>新しい色に',d:'キッチンの吊り棚にダイノックシートを貼った現場。扉や棚の表面だけを新しくできます。',l:['吊り棚・キッチン扉','カウンター・収納の扉'],s:'写真：吊り棚のダイノックシート施工'},
+ {t:'窓ガラス',k:'GLASS FILM',img:'',h:'目隠し・遮熱・<wbr>飛散防止のフィルム',d:'窓や間仕切りのガラスにフィルムを貼って、外からの視線や夏の日差し、割れたときの飛び散りに備えます。',l:['目隠しフィルム','遮熱フィルム','飛散防止フィルム'],s:'図：ガラスフィルムのイメージ（施工写真に入れかえます）'},
+ {t:'自販機・サイン',k:'WRAPPING',img:'DfHW75uGSkd.webp',h:'自販機や機械を、<wbr>ラッピングで別物に',d:'インクジェットで印刷したシートや木目のダイノックで、自動販売機・両替機・プリ機などを包みます。お店の看板やサインも作れます。',l:['自動販売機のラッピング','インクジェット制作・各種サイン','店舗・オフィスの内装'],s:'写真：木目のダイノックで包んだ自販機'},
+ {t:'クロス・床',k:'WALL & FLOOR',img:'DdRQI7hIsDq.webp',h:'壁紙も床も、<wbr>同じ職人がまとめて',d:'ダイノックシート・クロス・CF（クッションフロア）を一人で仕上げた部屋。巾木までつけると、部屋が一気に締まります。',l:['クロスの張りかえ','CF・フロアタイル'],s:'写真：クロスとCFの施工'}
+];
+var tabs=document.getElementById('tabs'),pp=document.getElementById('pp');
+W.forEach(function(w,i){var b=document.createElement('button');b.textContent=w.t;b.onclick=function(){show(i)};tabs.appendChild(b)});
+function show(i){var w=W[i];[].forEach.call(tabs.children,function(b,j){b.classList.toggle('on',i===j)});
+ pp.innerHTML=w.img?'<img src="'+w.img+'" alt="">':'<div class="glass"><i></i></div>';
+ document.getElementById('pk').textContent=w.k;document.getElementById('ph').innerHTML=w.h;document.getElementById('pd').textContent=w.d;
+ document.getElementById('pl').innerHTML=w.l.map(function(x){return '<li>'+x+'</li>'}).join('');document.getElementById('ps').textContent=w.s}
+show(0);
+
+// rail
+var rail=document.getElementById('rail'),bar=document.getElementById('bar'),cnt=document.getElementById('cnt'),N=rail.children.length;
+function upd(){var p=rail.scrollLeft/(rail.scrollWidth-rail.clientWidth||1);bar.style.width=(12+p*88)+'%';cnt.textContent=('0'+Math.min(N,Math.round(p*(N-1))+1)).slice(-2)+' / 0'+N}
+rail.addEventListener('scroll',upd,{passive:true});
+function step(d){var c=rail.children[0].getBoundingClientRect().width+18;rail.scrollBy({left:d*c,behavior:'smooth'})}
+document.getElementById('pv').onclick=function(){step(-1)};document.getElementById('nx').onclick=function(){step(1)};
+var dn=false,sx,sl;rail.addEventListener('mousedown',function(e){dn=true;sx=e.pageX;sl=rail.scrollLeft;rail.style.scrollSnapType='none'});
+addEventListener('mouseup',function(){if(dn){dn=false;rail.style.scrollSnapType=''}});rail.addEventListener('mousemove',function(e){if(dn){rail.scrollLeft=sl-(e.pageX-sx)}});
+
+// simulator
+var F=[['t-wood','濃い木目に','落ち着いた濃い木目。玄関や店舗の入口が、ぐっと重厚に見えます。'],['t-oak','明るい木目に','やさしい明るい木目。部屋のドアや収納の扉が、ナチュラルな雰囲気になります。'],['t-white','ホワイトに','すっきりした白。古くなった色をリセットして、部屋が広く明るく見えます。'],['t-metal','メタリックに','金属のような光沢。気をつかう素材ですが、きれいに貼ると一気に高級感が出ます。'],['t-stone','石目に','黒い石のような柄。お店の入口やカウンターまわりにも合います。']];
+var stage=document.getElementById('stage'),door=document.getElementById('door'),nw=document.getElementById('nw'),sq=document.getElementById('sq'),p=0,drag=false,anim=null;
+function setP(v){p=Math.max(0,Math.min(1,v));nw.style.clipPath='inset(0 '+((1-p)*100)+'% 0 0)';var r=door.getBoundingClientRect(),s=stage.getBoundingClientRect();sq.style.left=(r.left-s.left+r.width*p)+'px';sq.querySelector('span').textContent=p>=.98?'貼りおわり':'なぞって貼る →'}
+function fromX(x){var r=door.getBoundingClientRect();setP((x-r.left)/r.width)}
+stage.addEventListener('pointerdown',function(e){drag=true;cancelAnimationFrame(anim);fromX(e.clientX)});
+addEventListener('pointermove',function(e){if(drag)fromX(e.clientX)});addEventListener('pointerup',function(){drag=false});
+document.querySelectorAll('#fin button').forEach(function(b){b.onclick=function(){var f=F[+b.dataset.i];document.querySelectorAll('#fin button').forEach(function(x){x.classList.toggle('on',x===b)});nw.className='lay new '+f[0];document.getElementById('fname').textContent=f[1];document.getElementById('fdesc').textContent=f[2];setP(0);go()}});
+function go(){cancelAnimationFrame(anim);var t0=performance.now(),s=p;(function f(t){var k=Math.min(1,(t-t0)/1300);setP(s+(1-s)*(1-Math.pow(1-k,3)));if(k<1)anim=requestAnimationFrame(f)})(t0)}
+document.getElementById('auto').onclick=function(){setP(0);go()};document.getElementById('reset').onclick=function(){cancelAnimationFrame(anim);setP(0)};
+setP(0);addEventListener('resize',function(){setP(p)});
+var so=new IntersectionObserver(function(es){if(es[0].isIntersecting){setTimeout(function(){if(p===0)go()},500);so.disconnect()}},{threshold:.5});so.observe(stage);
+
+// form
+document.getElementById('send').onclick=function(){document.getElementById('sent').style.display='block'};
+document.getElementById('line').onclick=function(){alert('これはホームページの見本です。実際に作るときは、DADA CRAFTさんのLINEにつなげます')};
+})();
+</script>
+</body>
+</html>
