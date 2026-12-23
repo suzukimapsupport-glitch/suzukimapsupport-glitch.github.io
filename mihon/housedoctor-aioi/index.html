@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<script>/*fixvh*/(function(){var d=document.documentElement,w=-1;function m(){var p=document.createElement('div');p.style.cssText='position:absolute;top:0;left:0;width:1px;visibility:hidden;pointer-events:none;height:100lvh';d.appendChild(p);var h=p.offsetHeight;d.removeChild(p);if(!h||h<innerHeight)h=innerHeight;return h}function s(){if(innerWidth!==w){w=innerWidth;d.style.setProperty('--vh',m()/100+'px')}}s();addEventListener('resize',s);addEventListener('orientationchange',function(){w=-1;setTimeout(s,200)})})();</script>
+<style>/*fixvh*/html{overflow-anchor:none}</style>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ハウスドクター｜住まいの総合病院（相生・姫路・加古川・たつの・赤穂のリフォーム）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f3ec;--card:#fff;--ink:#1d3a32;--green:#1f5a48;--mint:#dcebe3;--coral:#e8674a;--mute:#6c7a74;--line:rgba(29,58,50,.13)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Zen Maru Gothic",sans-serif;font-size:15.5px;line-height:1.9;letter-spacing:.03em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+.of{font-family:"Outfit",sans-serif}
+.kp{word-break:keep-all;overflow-wrap:anywhere;line-break:strict}
+.wrap{max-width:1200px;margin:0 auto;padding:0 6vw}
+
+header{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:12px 4vw;transition:background .35s,box-shadow .35s}
+header.solid{background:rgba(246,243,236,.95);backdrop-filter:blur(8px);box-shadow:0 1px 0 var(--line)}
+.logo{display:flex;align-items:center;gap:10px}
+.logo .mk{width:42px;height:42px;border-radius:50%;background:var(--green);display:grid;place-items:center}
+.logo .mk svg{width:24px;height:24px}
+.logo b{display:block;font-size:18px;font-weight:900;letter-spacing:.08em;line-height:1.2}
+.logo small{display:block;font-size:10.5px;color:var(--mute);letter-spacing:.08em}
+nav{display:flex;gap:24px;font-size:14px;font-weight:700}
+.hbtn{background:var(--coral);color:#fff;padding:10px 18px;border-radius:99px;font-size:13px;font-weight:700}
+@media(max-width:880px){nav{display:none}.hbtn{padding:9px 14px;font-size:12px}}
+
+/* hero */
+.hero{padding:120px 0 70px;position:relative}
+.hg{display:grid;grid-template-columns:1fr 1.05fr;gap:4vw;align-items:center;max-width:1300px;margin:0 auto;padding:0 6vw}
+.badge{display:inline-flex;align-items:center;gap:8px;background:var(--mint);color:var(--green);font-weight:700;font-size:13px;padding:6px 14px;border-radius:99px}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--green);animation:bl 1.6s infinite}
+@keyframes bl{50%{opacity:.25}}
+.hero h1{font-size:clamp(44px,6.4vw,96px);line-height:1.12;font-weight:900;margin:20px 0 20px;letter-spacing:.02em}
+.hero h1 .ln{display:block;white-space:nowrap}
+.hero h1 em{font-style:normal;color:var(--green);position:relative}
+.hero h1 em:after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.16em;background:var(--coral);border-radius:9px;opacity:.85;transform:scaleX(0);transform-origin:left;animation:ul .8s .6s cubic-bezier(.7,0,.2,1) forwards}
+@keyframes ul{to{transform:scaleX(1)}}
+.hero .lead{font-size:16px;color:#3c5249;max-width:28em}
+.hero .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 26px;border-radius:99px;font-size:15px;font-weight:700;border:none;cursor:pointer;font-family:inherit}
+.btn.g{background:var(--green);color:#fff}
+.btn.c{background:var(--coral);color:#fff}
+.btn.o{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.col{position:relative;display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:1fr 1fr;gap:12px;aspect-ratio:1.05/1}
+.col div{border-radius:22px;overflow:hidden;position:relative}
+.col div:first-child{grid-row:1/3}
+.col span{position:absolute;left:10px;bottom:10px;background:rgba(255,255,255,.92);font-size:12px;font-weight:700;padding:4px 10px;border-radius:99px}
+.chart{position:absolute;right:-10px;top:-24px;background:#fff;border-radius:18px;padding:14px 18px;box-shadow:0 14px 34px rgba(29,58,50,.16);font-size:12px;line-height:1.6;transform:rotate(3deg)}
+.chart b{display:block;font-family:Outfit;font-size:34px;color:var(--coral);line-height:1}
+@media(max-width:880px){.hero{padding-top:96px}.hg{grid-template-columns:1fr;gap:36px}.hero h1{font-size:clamp(40px,12vw,64px)}.chart{right:8px;top:-18px}}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:10px}
+.stats div{background:var(--card);border-radius:20px;padding:24px 26px}
+.stats b{display:block;font-size:clamp(26px,3vw,38px);font-weight:900;line-height:1.25;color:var(--green)}
+.stats b small{font-size:.5em;color:var(--ink);margin-left:4px}
+.stats span{font-size:13px;color:var(--mute)}
+@media(max-width:560px){.stats{grid-template-columns:1fr}}
+
+.sh{margin-bottom:36px}
+.sh .no{display:inline-block;font-family:Outfit;font-weight:800;color:var(--coral);font-size:14px;letter-spacing:.16em}
+.sh h2{font-size:clamp(30px,4vw,52px);font-weight:900;line-height:1.35;margin-top:8px}
+.sh p{color:#3c5249;margin-top:10px;max-width:36em}
+
+/* depts */
+.dept{padding-top:120px;padding-bottom:80px}
+.dtabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.dtabs button{border:none;background:#fff;color:var(--ink);font-family:inherit;font-size:15px;font-weight:700;padding:11px 20px;border-radius:99px;cursor:pointer;transition:.2s}
+.dtabs button.on{background:var(--green);color:#fff}
+.dbox{display:grid;grid-template-columns:1.1fr 1fr;gap:0;background:#fff;border-radius:28px;overflow:hidden;min-height:440px}
+.dbox .ph{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:6px}
+.dbox .ph div{border-radius:22px;overflow:hidden;min-height:200px}
+.dbox .tx{padding:44px 42px;display:flex;flex-direction:column;justify-content:center}
+.dbox .k{font-size:13px;color:var(--coral);font-weight:700;letter-spacing:.1em}
+.dbox h3{font-size:clamp(24px,2.6vw,34px);font-weight:900;line-height:1.45;margin:8px 0 14px}
+.dbox p{color:#3c5249;font-size:14.5px}
+.dbox ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.dbox li{background:var(--mint);color:var(--green);font-size:13px;font-weight:700;padding:5px 12px;border-radius:99px}
+@media(max-width:880px){.dbox{grid-template-columns:1fr}.dbox .ph div{min-height:0;aspect-ratio:1}.dbox .tx{padding:28px 24px 32px}.dtabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.dtabs::-webkit-scrollbar{display:none}.dtabs button{flex:0 0 auto}}
+
+/* monshin */
+.mon{padding:110px 0;background:var(--green);color:#f2f6f3}
+.mon .sh p{color:#c8dbd1}
+.mon .sh .no{color:#ffb39f}
+.mg{display:grid;grid-template-columns:1fr 1.1fr;gap:4vw;align-items:start}
+.sheet{background:#fbfaf6;color:var(--ink);border-radius:24px;padding:28px 26px;position:relative}
+.sheet:before{content:"";position:absolute;top:-12px;left:50%;width:90px;height:24px;margin-left:-45px;background:#c9d8cf;border-radius:8px}
+.sheet h3{font-size:18px;font-weight:900;border-bottom:2px dashed var(--line);padding-bottom:10px;margin-bottom:14px}
+.sym{display:grid;gap:8px}
+.sym button{display:flex;align-items:center;gap:12px;text-align:left;background:#fff;border:2px solid var(--line);border-radius:14px;padding:12px 14px;font-family:inherit;font-size:15px;color:var(--ink);cursor:pointer;transition:.2s}
+.sym button i{flex:0 0 22px;height:22px;border-radius:50%;border:2px solid var(--green);position:relative}
+.sym button.on{border-color:var(--coral);background:#fff3ef}
+.sym button.on i{background:var(--coral);border-color:var(--coral)}
+.sym button.on i:after{content:"";position:absolute;left:6px;top:2px;width:5px;height:10px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.karte{background:#fff;color:var(--ink);border-radius:24px;overflow:hidden;display:grid;grid-template-columns:1fr 1.2fr}
+.karte .ph{min-height:320px}
+.karte .tx{padding:26px 26px 28px}
+.karte .hd{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--mute);border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:12px}
+.karte .hd b{color:var(--coral);font-family:Outfit;letter-spacing:.1em}
+.karte .dp{display:inline-block;background:var(--green);color:#fff;font-size:13px;font-weight:700;border-radius:99px;padding:3px 12px}
+.karte h4{font-size:21px;font-weight:900;line-height:1.5;margin:10px 0 8px}
+.karte p{font-size:14px;color:#3c5249}
+.karte .rx{margin-top:14px;background:var(--mint);border-radius:12px;padding:10px 12px;font-size:13px}
+.karte .rx b{color:var(--green)}
+.karte.flash{animation:fl .5s}
+@keyframes fl{from{opacity:.2;transform:translateY(8px)}to{opacity:1;transform:none}}
+.mnote{font-size:12px;color:#c8dbd1;margin-top:14px}
+@media(max-width:880px){.mg{grid-template-columns:1fr}}@media(max-width:560px){.karte{grid-template-columns:1fr}.karte .ph{min-height:0;aspect-ratio:4/3}}
+
+/* story */
+.story{padding-top:120px;padding-bottom:110px}
+.tl{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;position:relative}
+.tl:before{content:"";position:absolute;left:0;right:0;top:-18px;height:4px;background:repeating-linear-gradient(90deg,var(--green) 0 14px,transparent 14px 24px);border-radius:4px}
+.st .ph{aspect-ratio:1;border-radius:24px;overflow:hidden;position:relative}
+.st .dt{position:absolute;left:12px;top:12px;background:#fff;border-radius:99px;font-size:12px;font-weight:700;padding:4px 12px}
+.st h4{font-size:18px;font-weight:900;margin:14px 0 4px}
+.st p{font-size:14px;color:#3c5249}
+.st .tag{display:inline-block;font-family:Outfit;font-weight:800;color:var(--coral);font-size:13px;letter-spacing:.1em}
+@media(max-width:560px){.tl{grid-template-columns:1fr;gap:30px}.tl:before{display:none}}@media(max-width:880px){.st h4{font-size:16px}.st p{font-size:13px}}
+
+/* flow */
+.flow{padding-bottom:110px}
+.fl{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.fl li{list-style:none;background:#fff;border-radius:20px;padding:22px 18px}
+.fl .n{font-family:Outfit;font-weight:800;font-size:30px;color:var(--coral);line-height:1}
+.fl h4{font-size:16px;margin:10px 0 4px}
+.fl p{font-size:13px;color:var(--mute);line-height:1.8}
+@media(max-width:880px){.fl{grid-template-columns:1fr}.fl li{display:grid;grid-template-columns:54px 1fr;align-items:start}}
+
+/* contact */
+.contact{background:var(--mint);padding:110px 0}
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:5vw}
+.cg h2{font-size:clamp(28px,3.4vw,46px);font-weight:900;line-height:1.4;margin:8px 0 16px}
+.area{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 26px}
+.area span{background:#fff;border-radius:99px;padding:6px 16px;font-weight:700;font-size:15px}
+.area span.m{background:var(--green);color:#fff}
+.cta{display:grid;gap:10px;max-width:440px}
+.cta a,.cta button{display:flex;justify-content:space-between;align-items:center;padding:18px 24px;border-radius:18px;font-family:inherit;font-size:16px;font-weight:700;border:none;cursor:pointer;text-align:left}
+.cta .c1{background:var(--coral);color:#fff}
+.cta .c2{background:#fff;color:var(--ink)}
+.cta .c3{background:#06c755;color:#fff}
+.cta small{font-size:12.5px;font-weight:500;opacity:.85}
+.info{margin-top:26px;display:grid;grid-template-columns:auto 1fr;gap:6px 18px;font-size:14px}
+.info dt{color:var(--mute)}
+form{background:#fff;border-radius:28px;padding:34px 30px;display:grid;gap:14px}
+form h3{font-size:22px;font-weight:900}
+form label{display:grid;gap:6px;font-size:13px;font-weight:700;color:var(--mute)}
+form input,form select,form textarea{border:2px solid var(--line);border-radius:12px;background:#fbfaf6;font-family:inherit;font-size:15px;padding:12px 14px;width:100%;color:var(--ink)}
+form textarea{min-height:110px;resize:vertical}
+.sent{display:none;background:#fff3ef;color:#b3442b;border-radius:12px;padding:12px 14px;font-size:13px}
+@media(max-width:880px){.cg{grid-template-columns:1fr}form{padding:26px 20px}}
+
+footer{padding:60px 6vw 130px;text-align:center;font-size:13px;color:var(--mute)}
+footer b{display:block;font-size:clamp(28px,5vw,48px);color:var(--green);font-weight:900;margin-bottom:6px}
+.note{position:fixed;left:12px;bottom:12px;z-index:60;font-size:10px;background:#1d3a32;color:#fff;padding:6px 12px;border-radius:99px;font-weight:700}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:55;display:none;grid-template-columns:1fr 1fr}
+.dock a{text-align:center;padding:15px 0;font-size:15px;font-weight:700}
+.dock a:first-child{background:var(--green);color:#fff}
+.dock a+a{background:var(--coral);color:#fff}
+@media(max-width:880px){.dock{display:grid}.note{bottom:62px}}
+
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.hero h1 em:after{animation:none;transform:scaleX(1)}}
+</style>
+</head>
+<body>
+<header id="hd">
+  <a class="logo" href="#"><span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M9.5 15h5M12 12.5v5"/></svg></span><span><b>ハウスドクター</b><small>住まいの総合病院｜相生市</small></span></a>
+  <nav><a href="#dept">診療科目</a><a href="#mon">問診票</a><a href="#story">改修の記録</a><a href="#flow">ご相談の流れ</a><a href="#contact">対応地域</a></nav>
+  <a class="hbtn" href="#contact">無料で相談</a>
+</header>
+
+<section class="hero">
+  <div class="hg">
+    <div>
+      <span class="badge"><i></i>姫路・加古川・相生・たつの・赤穂で55年</span>
+      <h1><span class="ln">住まいの</span><span class="ln"><em>総合病院</em></span></h1>
+      <p class="lead">雨もり、水まわり、玄関、和室の改装、エアコンの洗浄まで。<wbr>家のことなら何でもおまかせいただける、<wbr>相生市のリフォーム屋さんです。</p>
+      <div class="row"><a class="btn c" href="#mon">問診票でみてもらう</a><a class="btn o" href="tel:0120-296-115">0120-296-115</a></div>
+    </div>
+    <div class="col rv">
+      <div><img src="DhPqw2nEu2j.webp" alt="相生市の雨漏り補修。瓦を葺き替えた屋根"><span>雨もり補修（相生市）</span></div>
+      <div><img src="DgpEMGiEk4-.webp" alt="交換した便器"><span>便器交換</span></div>
+      <div><img src="DgW8Z2oEidP.webp" alt="交換した玄関引き戸"><span>玄関引き戸</span></div>
+      <div class="chart"><b>55<small style="font-size:.45em">年</small></b>リフォームの実績</div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="stats rv">
+    <div><b>55<small>年</small></b><span>姫路・加古川・相生・たつの・赤穂で</span></div>
+    <div><b>何でも<small>おまかせ</small></b><span>屋根から水まわり・設備・フェンスまで</span></div>
+    <div><b>すぐ<small>かけつけ</small></b><span>割れた駐車場の桝も、その場で手配</span></div>
+  </div>
+</div>
+
+<section class="dept wrap" id="dept">
+  <div class="sh rv"><span class="no">01 — 診療科目</span><h2 class="kp">どこが<wbr>気になりますか</h2><p>家の「科」を選ぶと、ハウスドクターが実際に直した現場が出ます。</p></div>
+  <div class="dtabs rv" id="dtabs"></div>
+  <div class="dbox rv"><div class="ph" id="dph"></div><div class="tx"><span class="k" id="dk"></span><h3 class="kp" id="dh"></h3><p id="dp"></p><ul id="dl"></ul></div></div>
+</section>
+
+<section class="mon" id="mon">
+  <div class="wrap">
+    <div class="sh rv"><span class="no">02 — 問診票</span><h2 class="kp">症状を選ぶと、<wbr>カルテが出る</h2><p>いま気になっていることを一つ選んでください。<wbr>同じような症状を、ハウスドクターが直した記録をお見せします。</p></div>
+    <div class="mg">
+      <div class="sheet rv">
+        <h3>ハウスドクター 問診票</h3>
+        <div class="sym" id="sym"></div>
+      </div>
+      <div>
+        <div class="karte rv" id="karte">
+          <div class="ph"><img id="kimg" src="Df1dqFVklSx.webp" alt=""></div>
+          <div class="tx">
+            <div class="hd"><span>KARTE</span><b id="kno">No.01</b></div>
+            <span class="dp" id="kdp"></span>
+            <h4 class="kp" id="kh"></h4>
+            <p id="kp"></p>
+            <div class="rx"><b>処置：</b><span id="krx"></span></div>
+          </div>
+        </div>
+        <p class="mnote">※ インスタで紹介している実際の工事です。お家の状態は、うかがって見てからお伝えします。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="story wrap" id="story">
+  <div class="sh rv"><span class="no">03 — 改修の記録</span><h2 class="kp">使っていない和室が、<wbr>寝室になるまで</h2><p>いま進んでいる現場を、インスタで少しずつ紹介しています。</p></div>
+  <div class="tl">
+    <div class="st rv"><div class="ph"><img src="Df4GWa2EtqH.webp" alt="" loading="lazy"><span class="dt">11月18日</span></div><span class="tag">STEP 1</span><h4>和室を解体</h4><p>不要な物を運び出して、押し入れ・床の間・床・天井を解体。</p></div>
+    <div class="st rv"><div class="ph"><img src="Dgew-0wEUJX.webp" alt="" loading="lazy"><span class="dt">12月3日</span></div><span class="tag">STEP 2</span><h4>床をフローリングに</h4><p>床の捨て貼りと壁の下地をつくって、フロア工事へ。奥にはバリアフリーの新しいトイレ。</p></div>
+    <div class="st rv"><div class="ph"><img src="DhSRbDTkg2a.webp" alt="" loading="lazy"><span class="dt">12月23日</span></div><span class="tag">STEP 3</span><h4>壁の下地を貼る</h4><p>クロスのための合板・石膏ボード。棚や手すりをつけるかもしれない所は合板で。</p></div>
+  </div>
+</section>
+
+<section class="flow wrap" id="flow">
+  <div class="sh rv"><span class="no">04 — 受診の流れ</span><h2 class="kp">ご相談から<wbr>完了まで</h2></div>
+  <ul class="fl">
+    <li class="rv"><span class="n">01</span><div><h4>受付</h4><p>お電話・LINE・インスタのDMで。</p></div></li>
+    <li class="rv"><span class="n">02</span><div><h4>診察（現地を見る）</h4><p>気になる所を見て、原因を調べます。</p></div></li>
+    <li class="rv"><span class="n">03</span><div><h4>お見積り</h4><p>直し方と費用をわかりやすく。</p></div></li>
+    <li class="rv"><span class="n">04</span><div><h4>工事</h4><p>まわりを養生して、ていねいに。</p></div></li>
+    <li class="rv"><span class="n">05</span><div><h4>その後も</h4><p>家のことは、また何でも相談を。</p></div></li>
+  </ul>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="cg">
+      <div>
+        <span class="of" style="color:var(--coral);font-weight:800;letter-spacing:.16em;font-size:14px">05 — CONTACT</span>
+        <h2 class="kp">相生市から、<wbr>近くの町へ<wbr>うかがいます</h2>
+        <div class="area"><span class="m">相生</span><span>姫路</span><span>加古川</span><span>たつの</span><span>赤穂</span></div>
+        <div class="cta">
+          <a class="c1" href="tel:0120-296-115"><span>電話で相談する</span><small>0120-296-115</small></a>
+          <button class="c3" type="button" id="line"><span>LINE公式で相談</span><small>事例やお得情報も</small></button>
+          <a class="c2" href="https://www.instagram.com/housedoctor_aioi/" target="_blank" rel="noopener"><span>インスタのDMで相談</span><small>写真を送るだけでOK</small></a>
+        </div>
+        <dl class="info"><dt>名前</dt><dd>ハウスドクター 建築・リフォーム事業部</dd><dt>場所</dt><dd>兵庫県相生市那波大浜町13-23</dd><dt>工事</dt><dd class="kp">塗装全般・リフォーム・雨もり補修・水まわり・建具・設備ほか</dd></dl>
+      </div>
+      <form id="fm" onsubmit="return false">
+        <h3>無料相談フォーム</h3>
+        <label>お名前<input type="text" placeholder="例）相生 花子"></label>
+        <label>電話番号<input type="tel" placeholder="例）090-0000-0000"></label>
+        <label>気になる所<select><option>屋根・雨もり</option><option>水まわり（トイレ・洗面・台所）</option><option>玄関・窓・建具</option><option>内装・和室の改装</option><option>エアコン・設備</option><option>そのほか</option></select></label>
+        <label>ご相談の内容<textarea placeholder="例）天井にしみが出てきました"></textarea></label>
+        <button class="btn g" type="button" id="send">この内容で相談する</button>
+        <div class="sent" id="sent">これはホームページの見本です。送信はされません（実際に作るときは、ハウスドクターさんに届くようにします）</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer><b>ハウスドクター</b>住まいの総合病院｜兵庫県相生市</footer>
+<div class="note">【制作見本】口コミ・マップサポートが作った見本です</div>
+<div class="dock"><a href="tel:0120-296-115">電話する</a><a href="#contact">無料で相談</a></div>
+
+<script>
+(function(){
+var hd=document.getElementById('hd');addEventListener('scroll',function(){hd.classList.toggle('solid',scrollY>40)},{passive:true});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+var D=[
+ ['屋根・雨もり科','ROOF','雨もりの原因を調べて、<wbr>屋根から直す',['DhPqw2nEu2j','DgzXIs7ktKd'],'相生市の雨漏り補修では、劣化の激しい瓦を葺き替え、合板の上にアスファルトルーフィング。穴の開いた屋根の谷の板金も、周りの瓦をめくって入れ替えます。',['瓦の葺き替え','谷板金の入替','雨もり調査']],
+ ['水まわり科','WATER','にじむ便器、<wbr>止まらない水栓',['DgpEMGiEk4-','Df6tUdHEkp_'],'じんわり水がにじむ便器の交換は、1時間あまりで完了。水が止まらなくなった洗面台の混合栓も、新しいものに取りかえます。',['便器交換','水栓交換','工場の小便器も']],
+ ['玄関・建具科','DOOR','鍵がかかりにくい、<wbr>ガラスが割れた',['DgW8Z2oEidP','DgHmYmPEjtM'],'年数がたって鍵の掛かりが悪くなった木製の玄関引き戸を交換。物がぶつかってヒビの入った玄関ドアのペアガラスも、慎重に入れかえます。',['玄関引き戸','ペアガラス交換']],
+ ['内装・改装科','ROOM','使っていない部屋を、<wbr>使える部屋に',['Dgew-0wEUJX','Df1dqFVklSx'],'和室を洋室の寝室に改修したり、雨もりでしみができて膨らんだ居間の天井を張りかえたり。下地からていねいにつくり直します。',['和室→洋室','天井の改修','バリアフリー']],
+ ['設備・そのほか科','OTHERS','エアコンも、火災報知器も、<wbr>フェンスも',['Dgw2bOlkttz','DfosILokv4V'],'ペットのいるお家のエアコン洗浄、電池の寿命がきた住宅用火災報知器の交換、門扉のあった場所をふさぐフェンスの取付まで。割れた駐車場の桝には急行しました。',['エアコン洗浄','火災報知器','フェンス','駐車場の桝']]
+];
+var tb=document.getElementById('dtabs');D.forEach(function(d,i){var b=document.createElement('button');b.textContent=d[0];b.onclick=function(){dep(i)};tb.appendChild(b)});
+function dep(i){var d=D[i];[].forEach.call(tb.children,function(b,j){b.classList.toggle('on',i===j)});
+ document.getElementById('dph').innerHTML=d[3].map(function(s){return '<div><img src="'+s+'.webp" alt=""></div>'}).join('');
+ document.getElementById('dk').textContent=d[1];document.getElementById('dh').innerHTML=d[2];document.getElementById('dp').textContent=d[4];
+ document.getElementById('dl').innerHTML=d[5].map(function(x){return '<li>'+x+'</li>'}).join('')}
+dep(0);
+var K=[
+ ['天井にしみが出てきた','屋根・雨もり科','Df1dqFVklSx','上の階のベランダからの雨漏りで、居間の天井にしみ','水分を含んで天井材が膨らんでいました（相生市）。','ベランダの防水工事を終えてから、天井を改修'],
+ ['屋根の板金に穴があいた','屋根・雨もり科','DgzXIs7ktKd','屋根の谷の板金に穴','年数がたつと、雨水の流れや温度・紫外線で金属部に穴が開いてきます。','周りの瓦をめくって、谷の板金を入替'],
+ ['便器のまわりに水がにじむ','水まわり科','DgpEMGiEk4-','古くなった便器から、じんわり水がにじむ','使い勝手も気になっていました（相生市）。','最新のトイレに交換。1時間あまりで完了'],
+ ['洗面台の水が止まらない','水まわり科','Df6tUdHEkp_','洗面台の混合栓が古くなって、水が止まらない','毎日使う所なので、早めの交換を。','ピカピカのメッキの水栓に交換'],
+ ['玄関の鍵がかかりにくい','玄関・建具科','DgW8Z2oEidP','古い木製の玄関引き戸、鍵の掛かりが悪い','年数がたって、扉の動きも重くなっていました。','玄関引き戸を交換して、動きもよく'],
+ ['火災報知器がピッと鳴る','設備・そのほか科','DfrNGWxkpKs','住宅用火災報知器からブザー','確認すると電池の寿命。内蔵の電池は約10年です。','電池だけでなく、本体ごと新しく'],
+ ['エアコンのホコリが気になる','設備・そのほか科','Dgw2bOlkttz','取付から3年、ペットもいて常に運転','ホコリが気になるとのご相談（相生市）。','外せる部品は外し、周りを養生して高圧洗浄']
+];
+var sym=document.getElementById('sym');K.forEach(function(k,i){var b=document.createElement('button');b.innerHTML='<i></i><span>'+k[0]+'</span>';b.onclick=function(){kar(i)};sym.appendChild(b)});
+function kar(i){var k=K[i];[].forEach.call(sym.children,function(b,j){b.classList.toggle('on',i===j)});
+ var c=document.getElementById('karte');c.classList.remove('flash');void c.offsetWidth;c.classList.add('flash');
+ document.getElementById('kimg').src=k[2]+'.webp';document.getElementById('kno').textContent='No.0'+(i+1);document.getElementById('kdp').textContent=k[1];
+ document.getElementById('kh').textContent=k[3];document.getElementById('kp').textContent=k[4];document.getElementById('krx').textContent=k[5]}
+kar(0);
+document.getElementById('send').onclick=function(){document.getElementById('sent').style.display='block'};
+document.getElementById('line').onclick=function(){alert('これはホームページの見本です。実際に作るときは、ハウスドクターさんのLINE公式につなげます')};
+})();
+</script>
+</body>
+</html>
