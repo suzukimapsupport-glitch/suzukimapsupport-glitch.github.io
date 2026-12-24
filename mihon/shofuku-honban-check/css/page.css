@@ -1,0 +1,150 @@
+/* 匠福建設 工事ごとのページ（トップと同じ色・字・部品で） */
+
+/* ===== ページの頭（映像＋大きい漢字） ===== */
+.ph{position:relative;min-height:min(94svh,880px);display:flex;align-items:flex-end;overflow:hidden;isolation:isolate;padding:calc(var(--hd) + 48px) 0 clamp(56px,7vw,104px);background:#0c0805}
+.ph .bgv{position:absolute;inset:0;z-index:-3}
+.ph .bgv video,.ph .bgv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--op,50% 50%)}
+.ph .bgv video{opacity:0;transition:opacity .8s}
+.ph .bgv video.ok{opacity:1}
+.ph:before{content:"";position:absolute;inset:0;z-index:-2;background:var(--tint,rgba(255,170,40,.35));mix-blend-mode:soft-light;pointer-events:none}
+.ph:after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(12,8,5,.7) 0,rgba(12,8,5,.18) 30%,rgba(12,8,5,.5) 62%,#140d08 100%),linear-gradient(90deg,rgba(12,8,5,.82) 0,rgba(12,8,5,.35) 55%,rgba(12,8,5,0) 100%)}
+.ph .kj{position:absolute;right:-3vw;top:calc(var(--hd) + 2vh);z-index:-1;font-family:"Zen Old Mincho",serif;font-weight:900;font-size:min(46vw,560px);line-height:1;color:transparent;-webkit-text-stroke:2px var(--kc,rgba(246,184,0,.42));pointer-events:none;opacity:.9}
+.rn .ph .kj{animation:kjIn 1.4s var(--ease) .1s both}
+@keyframes kjIn{from{opacity:0;transform:translate3d(0,4%,0) scale(1.04)}to{opacity:.9;transform:none}}
+.crumb{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:12.5px;font-weight:700;letter-spacing:.06em;opacity:.85;list-style:none}
+.crumb li+li:before{content:"›";margin-right:10px;color:var(--y)}
+.crumb a{text-decoration:underline;text-underline-offset:3px}
+.ph .eb{margin-top:26px;display:inline-flex;align-items:center;gap:12px;font-weight:900;font-size:13px;letter-spacing:.2em;color:var(--y)}
+.ph .eb:before{content:"";width:26px;height:3px;background:currentColor}
+.ph h1{font-family:"Dela Gothic One";font-weight:400;font-size:clamp(33px,6.2vw,88px);line-height:1.1;letter-spacing:.01em;margin-top:14px;text-shadow:0 4px 30px rgba(0,0,0,.45)}
+.ph h1 em{font-style:normal;color:var(--y);white-space:nowrap}
+.ph .tg{font-family:"Zen Old Mincho",serif;font-weight:900;font-size:clamp(19px,2vw,28px);line-height:1.5;margin-top:18px;color:#fbf2e2}
+.ph .lead{max-width:36em}
+.ph .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.ph .acts .btn{height:62px}
+.ph .facts{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin-top:22px}
+.ph .facts li{font-size:12.5px;font-weight:900;letter-spacing:.08em;padding:5px 12px;border-radius:999px;background:rgba(251,241,220,.1);box-shadow:inset 0 0 0 1.5px rgba(246,184,0,.5)}
+.ph .imgnote{position:absolute;right:var(--pad);bottom:14px;font-size:11.5px;font-weight:700;opacity:.72;letter-spacing:.06em}
+.ph .ptx{position:relative;max-width:1000px}
+.ph .lead,.ph .tg{max-width:36em}
+.rn .ph .ptx>*{animation:upIn .8s var(--ease) both}
+.rn .ph .ptx>*:nth-child(2){animation-delay:.08s}.rn .ph .ptx>*:nth-child(3){animation-delay:.16s}.rn .ph .ptx>*:nth-child(4){animation-delay:.24s}.rn .ph .ptx>*:nth-child(5){animation-delay:.32s}.rn .ph .ptx>*:nth-child(6){animation-delay:.4s}.rn .ph .ptx>*:nth-child(7){animation-delay:.48s}
+@keyframes upIn{from{opacity:0;transform:translate3d(0,22px,0)}to{opacity:1;transform:none}}
+@media(max-width:980px){.ph{min-height:auto;padding-top:calc(var(--hd) + 28px);padding-bottom:64px}.ph .kj{font-size:62vw;top:calc(var(--hd) + 10px);right:-8vw}.ph .acts .btn{flex:1 1 100%;justify-content:space-between}.ph .imgnote{bottom:10px}}
+
+/* ===== できること ===== */
+.can{background:linear-gradient(180deg,#140d08,#1c1109);overflow:hidden}
+.can .bgword{right:-3vw;top:30px;font-size:18vw}
+.can .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,5vw,80px);align-items:start}
+.can .side{position:relative}
+.can .side .pf{margin-top:36px;--mat:#f3e6cc;max-width:440px}
+.can .side .pf .fr0{aspect-ratio:4/3}
+.can ol{list-style:none;display:grid;gap:14px}
+.can li{position:relative;display:grid;grid-template-columns:64px 1fr;gap:4px 18px;padding:26px 26px 26px 22px;background:#22160d;border-radius:8px;box-shadow:inset 0 3px 0 var(--y);transition:transform .25s var(--ease),background-color .25s}
+.can li:hover{transform:translateY(-3px);background:#2a1b10}
+.can li i{grid-row:span 2;font-family:Anton;font-style:normal;font-size:44px;line-height:1;color:transparent;-webkit-text-stroke:2px var(--y)}
+.can li b{font-family:"Dela Gothic One";font-weight:400;font-size:clamp(20px,1.8vw,26px);line-height:1.4}
+.can li span{font-size:15px;opacity:.88}
+.can .note{margin-top:18px;font-size:13px;opacity:.7}
+@media(max-width:980px){.can .grid{grid-template-columns:1fr;gap:36px}.can .side{position:static}.can li{grid-template-columns:48px 1fr;padding:22px 18px}.can li i{font-size:34px}}
+
+/* ===== こんな方に（黄色） ===== */
+.who{background:var(--y);color:var(--ink);overflow:hidden}
+.who .kick{color:var(--ink)}
+.who .bgword{left:-2vw;bottom:-3vw;font-size:20vw;-webkit-text-stroke:2px rgba(20,13,8,.12)}
+.who .grid{display:grid;grid-template-columns:1fr 1.1fr;grid-template-areas:"wt ul" "gz ul";gap:0 clamp(32px,5vw,80px);align-items:center}
+.who .wt{grid-area:wt;align-self:end}.who ul{grid-area:ul}.who .gz{grid-area:gz}
+.who ul{list-style:none;display:grid;gap:10px}
+.who li{display:flex;gap:16px;align-items:center;background:var(--ink);color:var(--cream);border-radius:6px;padding:18px 22px;font-weight:900;font-size:clamp(15.5px,1.3vw,18px);line-height:1.55}
+.who li:before{content:"";flex:none;width:26px;height:26px;border-radius:4px;background:var(--y) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='%23140d08' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat}
+.who .ans{margin-top:22px;font-weight:900;font-size:clamp(16px,1.4vw,19px)}
+.who .gz{position:relative;height:250px}
+.who .peek{left:0;bottom:calc(-1 * var(--sec));width:230px}
+.who .bubble{left:190px;top:24px;background:var(--ink);color:var(--y)}
+.who .bubble:after{border-top-color:var(--ink)}
+@media(max-width:980px){.who .grid{grid-template-columns:1fr;grid-template-areas:"wt" "ul" "gz";gap:28px}.who .gz{height:170px}.who .peek{width:130px}.who .bubble{left:112px;top:14px;font-size:12.5px;padding:8px 12px}}
+
+/* ===== 施工事例 ===== */
+.jirei{background:radial-gradient(80% 60% at 70% 20%,#163454 0,#0c1d30 55%,#060f1a 100%);overflow:hidden}
+.jirei .bgword{left:-2vw;top:40px;font-size:17vw}
+.jirei .head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.bas{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(28px,3.4vw,48px);margin-top:48px}
+.bap{background:rgba(6,15,26,.55);border-radius:10px;padding:clamp(16px,2vw,24px);box-shadow:inset 0 0 0 1px rgba(246,184,0,.18)}
+.bap .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bap .pf .fr0{aspect-ratio:4/3;--mat:#f3e6cc}
+.bap .pf figcaption{margin-top:10px;font-size:12px}
+.bap .pf figcaption b{display:inline-block;padding:1px 9px;border-radius:3px;background:rgba(255,255,255,.16);font-size:11.5px;letter-spacing:.1em}
+.bap .pf.af figcaption b{background:var(--y);color:var(--ink)}
+.bap .tag{display:inline-block;margin-top:18px;background:var(--y);color:var(--ink);font-weight:900;font-size:12px;letter-spacing:.12em;padding:2px 10px;border-radius:3px}
+.bap h3{font-family:"Dela Gothic One";font-weight:400;font-size:clamp(20px,1.8vw,26px);line-height:1.4;margin-top:8px}
+.bap p{font-size:14.5px;opacity:.86;margin-top:6px}
+.pgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,2vw,28px);margin-top:48px}
+.pgrid .pf .fr0{aspect-ratio:3/4}
+.pgrid.w3{grid-template-columns:repeat(3,1fr)}
+.jirei .src{margin-top:30px;font-size:12.5px;opacity:.7}
+.jirei .src a{text-decoration:underline;text-underline-offset:3px}
+.none{margin-top:44px;display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center;background:rgba(6,15,26,.6);border-radius:10px;padding:clamp(22px,3vw,36px);box-shadow:inset 0 0 0 2px rgba(246,184,0,.35)}
+.none img{width:clamp(90px,9vw,130px)}
+.none b{display:block;font-family:"Dela Gothic One";font-weight:400;font-size:clamp(20px,1.9vw,27px);line-height:1.45}
+.none p{margin-top:8px;font-size:15px;opacity:.88}
+.none a.u{text-decoration:underline;text-underline-offset:4px;font-weight:900;color:var(--y)}
+.sub-h{margin-top:56px;font-weight:900;font-size:14px;letter-spacing:.16em;color:var(--y);display:flex;align-items:center;gap:12px}
+.sub-h:before{content:"";width:26px;height:3px;background:currentColor}
+@media(max-width:980px){.bas{grid-template-columns:1fr}.pgrid,.pgrid.w3{grid-template-columns:repeat(2,1fr)}.none{grid-template-columns:1fr;text-align:left}.none img{width:90px}}
+
+/* ===== 工事の流れ（トップの部品をそのまま・歩くゴリラなし） ===== */
+.flow .steps{padding-left:84px}
+.flow .steps li:before{background:var(--y)}
+.flow .steps li:last-child{padding-bottom:24px;margin-bottom:0}
+
+/* ===== 対応地域 ===== */
+.area{background:linear-gradient(180deg,#2b1a0e,#1c1109);overflow:hidden}
+.area .bgword{right:-3vw;bottom:-2vw;font-size:17vw}
+.area .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,80px);align-items:start}
+.area .big{display:flex;align-items:baseline;gap:10px;margin-top:30px;font-family:"Dela Gothic One";font-size:clamp(46px,6vw,86px);line-height:1;color:var(--y)}
+.area .big small{font-family:"Zen Kaku Gothic New";font-weight:900;font-size:clamp(16px,1.5vw,20px);color:var(--cream)}
+.area .chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin-top:26px}
+.area .chips li{padding:10px 18px;border-radius:4px;background:#2f1f12;font-weight:900;font-size:15px;box-shadow:inset 0 0 0 2px rgba(246,184,0,.4)}
+.area .chips li.home{background:var(--y);color:var(--ink);box-shadow:none}
+.area .chips-note{margin-top:12px;font-size:12.5px;opacity:.7}
+.area dl{display:grid;grid-template-columns:6.5em 1fr;border-top:3px solid var(--y)}
+.area dt,.area dd{padding:15px 0;border-bottom:2px solid rgba(251,241,220,.14)}
+.area dt{font-weight:900;color:var(--y);font-size:13.5px;letter-spacing:.1em}
+.area dd{font-size:15px;font-weight:500}
+.area dd a{text-decoration:underline;text-underline-offset:4px}
+.area dd small.move{display:block;margin:8px 0 6px;font-size:.82em;line-height:1.7;opacity:.85}
+@media(max-width:980px){.area .grid{grid-template-columns:1fr;gap:40px}.area dl{grid-template-columns:5.5em 1fr}}
+
+/* ===== よくある質問 ===== */
+.faq{background:#100a06;overflow:hidden}
+.faq .bgword{left:-2vw;bottom:-3vw;font-size:19vw;-webkit-text-stroke:2px rgba(246,184,0,.1)}
+.faq .grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,5vw,80px);align-items:start}
+.qa{border-top:3px solid var(--y)}
+.qa details{border-bottom:2px solid rgba(251,241,220,.16)}
+.qa summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:40px 1fr 28px;gap:12px;align-items:center;padding:22px 0;font-weight:900;font-size:clamp(16px,1.35vw,19px);line-height:1.55}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary:before{content:"Q";font-family:Anton;font-size:28px;color:var(--y);line-height:1}
+.qa summary:after{content:"";justify-self:end;width:14px;height:14px;border-right:3px solid var(--y);border-bottom:3px solid var(--y);transform:rotate(45deg) translate(-3px,-3px);transition:transform .25s var(--ease)}
+.qa details[open] summary:after{transform:rotate(225deg) translate(-3px,-3px)}
+.qa .a{display:grid;grid-template-columns:40px 1fr;gap:12px;padding:0 0 24px;font-size:15px;opacity:.9}
+.qa .a:before{content:"A";font-family:Anton;font-size:28px;line-height:1;color:var(--cream);opacity:.6}
+.qa .a a{color:var(--y);text-decoration:underline;text-underline-offset:4px}
+@media(max-width:980px){.faq .grid{grid-template-columns:1fr;gap:28px}}
+
+/* ===== ほかの工事 ===== */
+.others{background:#0b0806;padding:clamp(70px,8vw,110px) 0}
+.ocards{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:34px;list-style:none}
+.ocards a{position:relative;display:block;border-radius:8px;overflow:hidden;aspect-ratio:3/4;background:#1a120b;isolation:isolate}
+.ocards img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .6s var(--ease)}
+.ocards a:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(12,8,5,.1) 30%,rgba(12,8,5,.88))}
+.ocards a:hover img{transform:scale(1.06)}
+.ocards .k{position:absolute;right:10px;top:4px;font-family:"Zen Old Mincho",serif;font-weight:900;font-size:58px;line-height:1.1;color:transparent;-webkit-text-stroke:1.5px var(--y)}
+.ocards b{position:absolute;left:16px;right:16px;bottom:16px;font-family:"Dela Gothic One";font-weight:400;font-size:clamp(17px,1.4vw,21px);line-height:1.35}
+.ocards b small{display:block;font-family:"Zen Kaku Gothic New";font-weight:900;font-size:12px;letter-spacing:.12em;color:var(--y);margin-top:6px}
+.others .home{display:inline-flex;margin-top:30px}
+.others .inote{margin-top:12px;font-size:11.5px;opacity:.6}
+@media(max-width:980px){.ocards{grid-template-columns:repeat(2,1fr)}.ocards li:last-child{grid-column:1/-1}.ocards li:last-child a{aspect-ratio:16/9}}
+@media(max-width:480px){.ocards b{left:12px;right:12px;font-size:15.5px}}
+
+/* お問い合わせ（トップと同じ・ゴリラの位置だけ調整） */
+.ct .peek{position:absolute}
