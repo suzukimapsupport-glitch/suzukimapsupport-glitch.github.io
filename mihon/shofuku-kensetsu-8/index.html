@@ -30,7 +30,7 @@
 </script>
 <script>
 (function(){var d=document.documentElement;if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;d.classList.add('rn');
-try{if(!sessionStorage.getItem('shofuku-v9-intro')&&!location.hash&&!(history.scrollRestoration&&scrollY>0)){d.classList.add('intro');sessionStorage.setItem('shofuku-v9-intro','1');}}catch(e){}})();
+try{if(!sessionStorage.getItem('shofuku-v9-intro')&&!location.hash&&!(history.scrollRestoration&&scrollY>0)){}}catch(e){}})();
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Zen+Old+Mincho:wght@700;900&display=swap" rel="stylesheet">
@@ -600,8 +600,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .intro .cx .hd{opacity:0;transform:translateY(-12px)}
 .intro.introdone .cx .hd{opacity:1;transform:none}
 .rn .cx .hero:not(.go) .sun{transform:translate(-50%,-36%) scale(.92);opacity:0}
-.rn .cx .hero:not(.go) #hg .gp{transform:translate3d(0,40%,0)}
-.rn .cx .hero.go #hg .gp{transition:transform 1.1s cubic-bezier(.2,.9,.25,1.08) .35s}
+.rn .cx .hero:not(.go) #hg .gp{transform:translate3d(0,105%,0)}
+.rn .cx .hero.go #hg .gp{transition:transform 1.5s cubic-bezier(.2,.9,.25,1.06) .25s}
 .rn .cx .hero:not(.go) .ch{transform:translate3d(0,110%,0)}
 .rn .cx .hero:not(.go) .hcopy,.rn .cx .hero:not(.go) .htop .eyebrow,.rn .cx .hero:not(.go) .cue{opacity:0;transform:translate3d(0,14px,0)}
 .rn .cx .hero.go .sun{transition:transform 2.2s cubic-bezier(.2,.7,.1,1) .2s,opacity 1.6s .2s}
@@ -843,22 +843,15 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .cx .hero h1.catch{margin-top:1.6svh;font-family:var(--min);font-weight:900;line-height:1.35;letter-spacing:.06em;color:#fbf2e2;font-size:clamp(22px,min(2.6vw,4.6svh),40px);text-shadow:0 2px 24px rgba(4,8,14,.65)}
 .cx .hero h1.catch b{display:inline-block;margin-top:.15em;color:#ffb27a;font-size:1.18em}
 @media(max-width:980px){.cx .hero h1.catch{font-size:clamp(21px,6vw,30px)}}
+.cx .co dd small.move,#company dd small.move{display:block;margin:8px 0 6px;font-size:.82em;line-height:1.7;opacity:.85}
+#company .msg.greet p{margin:0 0 12px;line-height:1.95}
+#company .msg.greet .gk{font-size:.8em;letter-spacing:.18em;opacity:.7;margin-bottom:6px}
+#company .msg.greet b{display:block;font-size:1.25em;margin-bottom:14px;line-height:1.5}
+#company .msg.greet .sig{text-align:right;margin-top:18px;font-weight:700;line-height:1.7}
+#company .msg.greet .sig span{font-size:1.3em;letter-spacing:.12em}
 </style>
 </head>
 <body>
-<div class="cx">
-<div class="film" id="film">
-  <div class="fv" aria-hidden="true"><picture><source media="(max-width:980px)" srcset="../shofuku-kensetsu-7/img/v8-intro-s.webp"><img src="../shofuku-kensetsu-7/img/v8-intro.webp" alt="" width="1280" height="720" fetchpriority="high"></picture><video muted playsinline preload="none" tabindex="-1"></video></div>
-  <div class="fsh" aria-hidden="true"></div><div class="fgr" aria-hidden="true"></div><div class="fblk" aria-hidden="true"></div>
-  <p class="fcap" aria-hidden="true">沖縄の家を、直す人たち。</p>
-  <div class="fband" aria-hidden="true"><div class="fbin"><i></i><span class="fbrand">匠福建設</span></div></div>
-  <div class="gw fg" id="fg" aria-hidden="true"></div>
-  <p class="fsub" aria-hidden="true">家を、<em>直す</em>。</p>
-  <div class="fbar t" aria-hidden="true"></div><div class="fbar b" aria-hidden="true"></div>
-  <p class="fcount" aria-hidden="true">URASOE ／ OKINAWA</p>
-  <button class="fskip" id="skip" type="button" aria-label="オープニングをとばす">SKIP INTRO</button>
-</div>
-</div>
 
 <header class="hd" id="hd">
   <a class="brand" href="#top" aria-label="匠福建設株式会社 トップへ"><img src="../shofuku-kensetsu/img/logo-s.webp" alt="匠福建設株式会社" width="640" height="276"><span class="sample">制作見本</span></a>
@@ -1057,7 +1050,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
     <div class="list">
       <div class="rs rv"><div class="vis"><figure class="pf "><a class="fr0" href="../shofuku-kensetsu/img/crew.jpg" data-lb data-cap="クロス張りの現場" data-sub="匠福建設の施工より"><img src="../shofuku-kensetsu/img/crew.jpg" alt="クロス張りの現場" width="1000" height="750" loading="lazy" decoding="async"></a><figcaption>クロス張りの現場<small>匠福建設の施工より</small></figcaption></figure></div><div class="txt"><div class="n">01</div><h3>小さな修理から、<br>大きな改装まで</h3><p>手すり1本の取り付けから、お店の改装まで。お家のことなら、どんな小さな事でも全力で対応します。</p></div></div>
       <div class="rs rv"><div class="vis zero"><b>0<small>円</small></b><span>相談・見積 すべて無料</span></div><div class="txt"><div class="n">02</div><h3>相談・見積は<br>完全無料</h3><p>現地調査からお見積りまで費用は一切かかりません。「まだ決めていない」「比較したい」という段階でも大歓迎です。</p></div></div>
-      <div class="rs rv"><div class="vis"><figure class="pf "><a class="fr0" href="../shofuku-kensetsu/img/office.jpg" data-lb data-cap="匠福建設の看板" data-sub="沖縄県浦添市安波茶2丁目13-7"><img src="../shofuku-kensetsu/img/office.jpg" alt="匠福建設の看板" width="800" height="557" loading="lazy" decoding="async"></a><figcaption>匠福建設の看板<small>沖縄県浦添市安波茶2丁目13-7</small></figcaption></figure></div><div class="txt"><div class="n">03</div><h3>浦添から、<br>沖縄全島どこへでも</h3><p>浦添市を拠点に沖縄全島地域対応可能。リフォーム後も近くにいるからすぐ駆けつけます。</p></div></div>
+      <div class="rs rv"><div class="vis zero"><b>全島<small>対応</small></b><span>浦添から、沖縄全島へ</span></div><div class="txt"><div class="n">03</div><h3>浦添から、<br>沖縄全島どこへでも</h3><p>浦添市を拠点に沖縄全島地域対応可能。リフォーム後も近くにいるからすぐ駆けつけます。</p></div></div>
     </div>
   </div>
 </section>
@@ -1139,7 +1132,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
       <p class="kick">会社案内</p>
       <h2 class="h2">匠福建設株式会社</h2>
       <dl>
-        <dt>所在地</dt><dd>〒901-2114<br>沖縄県浦添市安波茶2丁目13-7<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B2%96%E7%B8%84%E7%9C%8C%E6%B5%A6%E6%B7%BB%E5%B8%82%E5%AE%89%E6%B3%A2%E8%8C%B62%E4%B8%81%E7%9B%AE13-7" target="_blank" rel="noopener">Googleマップで見る</a></dd>
+        <dt>所在地</dt><dd>〒901-2114<br>沖縄県浦添市安波茶2丁目13-7<br><small class="move">※現在、那覇市への本店移転手続きを準備しております。旧所在地での来客対応は行っておりません。工事のご相談・現地調査は通常どおり承っております。</small><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B2%96%E7%B8%84%E7%9C%8C%E6%B5%A6%E6%B7%BB%E5%B8%82%E5%AE%89%E6%B3%A2%E8%8C%B62%E4%B8%81%E7%9B%AE13-7" target="_blank" rel="noopener">Googleマップで見る</a></dd>
         <dt>電話</dt><dd><a href="tel:08042810982">080-4281-0982</a></dd>
         <dt>受付</dt><dd>8:00〜20:00（日曜定休）</dd>
         <dt>事業内容</dt><dd>総合リフォーム・内装全般一式<br>外壁塗装・土木工事<br>バリアフリー・介護リフォーム<br>不動産サポート・クリーニング</dd>
@@ -1148,8 +1141,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
       </dl>
     </div>
     <div class="shop rv">
-      <figure class="pf "><a class="fr0" href="../shofuku-kensetsu/img/office.jpg" data-lb data-cap="ゴリラの看板が目印" data-sub="匠福建設株式会社"><img src="../shofuku-kensetsu/img/office.jpg" alt="ゴリラの看板が目印" width="800" height="557" loading="lazy" decoding="async"></a><figcaption>ゴリラの看板が目印<small>匠福建設株式会社</small></figcaption></figure>
-      <div class="msg"><b>浦添市発、「丁寧・正確・きれい」を<br>すべてのリフォーム工事に</b>私たちは、お客様の大切な住まいと向き合う仕事に誇りを持っています。どんな小さな修繕でも「この会社に頼んでよかった」と思っていただけるよう、一つひとつ全力で取り組んでいます。まずはお気軽に声をかけてください。<span style="display:block;margin-top:10px;font-weight:700">匠福建設株式会社　代表</span></div>
+      
+      <div class="msg greet"><p class="gk">代表ごあいさつ</p><b>家のことで困ったら、<br>まず匠福建設へ</b><p>匠福建設は、浦添市を拠点に、沖縄全島でリフォーム工事をしています。</p><p>手すり1本の取り付けから、お店の改装まで。どんな小さな工事でも「この会社に頼んでよかった」と思っていただけるよう、「丁寧・正確・きれい」を大切に、一つひとつ全力で取り組んでいます。</p><p>「まだ決めていない」「いくらかかるか知りたい」という段階でも大丈夫です。相談と見積は無料ですので、どうぞお気軽に声をかけてください。</p><p class="sig">匠福建設株式会社<br>代表取締役　<span>高江洲 義明</span></p></div>
     </div>
   </div>
 </section>
@@ -1313,7 +1306,7 @@ function greet(){act(hg,'a-wave');act(hg,'a-nod');say(hsay,'いらっしゃい�
 function endIntro(){introT.forEach(clearTimeout);D.classList.add('introdone');setTimeout(function(){D.classList.remove('intro','introdone')},700)}
 function stopFilmVideo(){var v=$('video',film);try{v.pause()}catch(e){}}
 function skipIntro(){if(!D.classList.contains('intro'))return;filmT.forEach(clearTimeout);film.classList.add('gone');stopFilmVideo();hero.classList.add('skipped');layoutHero();hero.classList.add('go');endIntro();setTimeout(function(){hero.classList.remove('skipped')},800);setTimeout(greet,500)}
-$('#skip').onclick=skipIntro;
+
 function layoutFilm(){var vw=innerWidth,vh=innerHeight,m=vw<981;var bw=Math.min(vw*(m?.9:.84),1300),bh=Math.min(bw*.26,vh*(m?.15:.2),190),bl=(vw-bw)/2,bt=vh*.5-bh/2;var gw=m?Math.min(vw*.27,130):Math.min(vw*.18,280),gt=bt+bh*.5-.39*gw;
   var st=film.style;st.setProperty('--bw',bw+'px');st.setProperty('--bh',bh+'px');st.setProperty('--bl',bl+'px');st.setProperty('--bt',bt+'px');st.setProperty('--gw',gw+'px');st.setProperty('--gt',gt+'px');st.setProperty('--gin',(-1.7*gw)+'px');st.setProperty('--g0',(bl-1.4*gw)+'px');st.setProperty('--g1',(bl+bw-1.4*gw)+'px')}
 function runFilm(){var t0=performance.now();layoutFilm();mount($('#fg'),'roller',false,false);watch(film);addEventListener('resize',function(){if(D.classList.contains('intro'))layoutFilm()});
@@ -1330,7 +1323,7 @@ function runFilm(){var t0=performance.now();layoutFilm();mount($('#fg'),'roller'
 function startHero(){layoutHero();if(!RN){hero.classList.add('go');return}
   if(D.classList.contains('intro'))return;
   requestAnimationFrame(function(){requestAnimationFrame(function(){hero.classList.add('go')})});
-  introT.push(setTimeout(greet,1300))}
+  introT.push(setTimeout(greet,1900))}
 if(D.classList.contains('intro'))runFilm();
 var hImg=$('.house .hd2');var started=false;function st(){if(started)return;started=true;startHero()}
 if(hImg.complete)st();else{hImg.addEventListener('load',st);hImg.addEventListener('error',st)}setTimeout(st,900);
@@ -1347,7 +1340,7 @@ watch(hero);
 var W6=[
  {k:'塗',no:'01',name:'外壁塗装',t:'外壁を、<br>塗りなおす。',tg:'雨と紫外線から、家を守る。',d:'ひび割れ・色あせの劣化診断から、最適な塗料選定まで一貫対応。建物を雨・紫外線からしっかり守ります。',type:'外壁塗装',vid:'nuri',fl:-1,op:'50% 50%',opm:'62% 50%',tool:'roller',say:'ひび割れ・色あせ、見に行きますよ',fx:'paint',a:'#ffd36a',kc:'#fff1c2',tint:'rgba(255,170,40,.7)',lk:'rgba(255,190,60,.32)'},
  {k:'床',no:'02',name:'内装リフォーム',t:'床と壁を、<br>張りかえる。',tg:'部屋の印象が、ガラリと変わる。',d:'フローリングの傷み、床の古さ。壁紙（クロス）の張り替えから天井工事・間取り変更まで。住宅・事務所・店舗に対応しています。',type:'内装リフォーム',vid:'yuka',fl:-1,op:'50% 50%',opm:'70% 50%',tool:'hammer',say:'床と壁で、部屋は生まれかわります',fx:'wood',beam:1,a:'#f3c98c',kc:'#ffe9c8',tint:'rgba(255,150,60,.6)',lk:'rgba(255,170,90,.28)'},
- {k:'水',no:'03',name:'水まわり',t:'水まわりを、<br>新しく。',tg:'キッチン・浴室・トイレ・洗面台',d:'キッチン・浴室・トイレ・洗面台の設備交換と内装工事を一括対応。専門の協力会社と一緒に施工します。',type:'水まわり工事',vid:'mizu',op:'62% 50%',opm:'68% 50%',tool:'wrench',say:'水まわりも、ご相談ください',fx:'water',a:'#f4d58a',kc:'#d8ecff',tint:'rgba(60,140,170,.55)',lk:'rgba(120,190,230,.18)'},
+ {k:'水',no:'03',name:'水まわり',t:'水まわりを、<br>新しく。',tg:'キッチン・浴室・トイレ・洗面台',d:'キッチン・浴室・トイレ・洗面台の設備交換と内装工事を一括対応。専門の協力会社と一緒に施工します。',type:'水まわり工事',vid:'mizu',op:'62% 50%',opm:'68% 50%',tool:'wrench',say:'水まわりも、ご相談ください',fx:'none',a:'#f4d58a',kc:'#d8ecff',tint:'rgba(60,140,170,.55)',lk:'rgba(120,190,230,.18)'},
  {k:'手',no:'04',name:'バリアフリー',t:'手すりを、<br>つける。',tg:'段差解消・スロープ設置も。',d:'手すり設置・段差解消・スロープ設置など。介護保険リフォームの相談も可能です。老人ホーム・介護施設の改修もご相談ください。',type:'バリアフリー・介護リフォーム',vid:'te',op:'64% 50%',opm:'66% 50%',tool:'hand',say:'手すり一本から、相談できます',fx:'dust',beam:1,a:'#ffc58a',kc:'#ffe6cc',tint:'rgba(255,160,80,.55)',lk:'rgba(255,180,110,.3)'},
  {k:'店',no:'05',name:'店舗・事務所',t:'お店を、<br>つくりかえる。',tg:'美容室・飲食店・事務所',d:'美容室・飲食店・オフィスなど、店舗や事務所の改装。クロスと床の張り替えから軽天下地まで対応します。',type:'店舗・事務所改修',vid:'mise',op:'50% 40%',opm:'36% 45%',tool:'hand',say:'お店の改装も、まかせてください',fx:'glow',a:'#f0c86e',kc:'#f0c86e',tint:'rgba(255,180,80,.5)',lk:'rgba(255,200,110,.3)'},
  {k:'雨',no:'06',name:'屋根・防水',t:'雨漏りを、<br>止める。',tg:'屋根・屋上の防水',d:'雨漏り修繕・屋上防水・屋根材補修に対応。沖縄の気候に合わせた耐久性の高い施工を提供します。',type:'屋根・防水工事',vid:'ame',fl:-1,op:'50% 40%',opm:'58% 50%',tool:'hand',say:'雨もりは、早めに相談してくださいね',fx:'rain',a:'#bcd9f2',kc:'#d6e6ff',tint:'rgba(80,120,160,.5)',lk:'rgba(150,190,230,.16)'}
@@ -1366,7 +1359,7 @@ watch(six);
 /* video: only the shown world plays, only while visible */
 var sixVis=false,sixNear=false;
 function vOf(i){return $('.wv',worlds[i])}
-function VB(k,p){return /^(nuri|mizu|mise)$/.test(k)?'img/v10-'+p+k:k==='te'?'img/v9-'+p+k:'../shofuku-kensetsu-7/img/v8-'+p+k}
+function VB(k,p){return /^(mizu|mise)$/.test(k)?'img/v10-'+p+k:/^(te|nuri)$/.test(k)?'img/v9-'+p+k:'../shofuku-kensetsu-7/img/v8-'+p+k}
 function arm(i){var v=vOf(i),w=W6[i];if(!v.getAttribute('poster'))v.setAttribute('poster',VB(w.vid,'')+(MOB.matches?'-s':'')+'.webp');if(VOK&&!v.getAttribute('src')){v.setAttribute('src',VB(w.vid,'')+'.mp4')}}
 function vSync(){worlds.forEach(function(w,j){var v=vOf(j);if(j===wi&&sixVis&&VOK&&!document.hidden){arm(j);if(v.paused){var p=v.play();if(p&&p.catch)p.catch(function(){})}}else if(!v.paused&&!(busy&&w.classList.contains('on')))v.pause()})}
 document.addEventListener('visibilitychange',function(){vSync();fxRun()});
@@ -1382,7 +1375,7 @@ function pmk(k,init){var p={k:k,ph:R(0,6.28)};
   else if(k==='glow'){p.x=R(0,fxW);p.y=R(0,fxH*.85);p.r=R(8,38);p.vx=R(-.08,.08);p.vy=R(-.1,-.02);p.a=R(.08,.28)}
   else{p.rip=Math.random()<.12;if(p.rip){p.x=R(0,fxW);p.y=R(fxH*.82,fxH);p.r=init?R(0,20):0;p.vr=R(.5,.9);p.a=R(.2,.4)}else{p.x=R(-fxW*.2,fxW);p.y=init?R(0,fxH):R(-80,-10);p.vy=R(11,17);p.vx=p.vy*.2;p.l=R(16,32);p.a=R(.12,.4)}}
   return p}
-var FXN={paint:46,wood:54,water:46,dust:64,glow:22,rain:120};
+var FXN={none:0,paint:46,wood:54,water:46,dust:64,glow:22,rain:120};
 function fxSet(i){var host=$('.wbg',worlds[i]);host.appendChild(fxCv);var r=host.getBoundingClientRect();var dp=Math.min(1.5,devicePixelRatio||1);fxW=r.width;fxH=r.height;fxCv.width=Math.round(fxW*dp);fxCv.height=Math.round(fxH*dp);fx.setTransform(dp,0,0,dp,0,0);fxKind=W6[i].fx;parts=[];var n=Math.round(FXN[fxKind]*(MOB.matches?.55:1));for(var j=0;j<n;j++)parts.push(pmk(fxKind,true))}
 function fxStep(t){fxRaf=0;var dt=Math.min(3,(t-(fxLast||t))/16.7);fxLast=t;fx.clearRect(0,0,fxW,fxH);
   for(var j=0;j<parts.length;j++){var p=parts[j],k=p.k;p.ph+=.02*dt;
@@ -1461,7 +1454,7 @@ var PK={
    p:[['home-after.webp','うるま市 老人ホーム 施工後'],['home-before.webp','同じ現場の施工中'],null]},
  out:{t:'外壁・屋根・防水',d:'外壁のひび割れ・色あせの劣化診断から塗料選びまで一貫対応。雨漏り修繕・屋上防水・屋根材の補修にも対応します。',b:'まずは見に行くよ！',type:'外壁塗装',w:'外壁',p:[]},
  other:{t:'わからない・その他',d:'「どこに頼めばいいかわからない」「まだ迷っている」「金額だけ知りたい」という段階でも大丈夫。相談・見積は完全無料です。',b:'なんでも聞いて！',type:'その他・わからない',
-   p:[['office.jpg','匠福建設の看板'],null,null]}
+   p:[]}
 };
 var KEYS=['floor','wall','water','shop','care','out','other'];
 var cur='floor',photos=$('#pkPhotos'),word=$('#pkWord'),pkGor=$('#pkGor'),pkBub=$('#pkBub'),info=$('#pkInfo'),stage=$('#stage');
