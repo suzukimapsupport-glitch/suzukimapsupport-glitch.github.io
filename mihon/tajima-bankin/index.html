@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<script>/*fixvh*/(function(){var d=document.documentElement,w=-1;function m(){var p=document.createElement('div');p.style.cssText='position:absolute;top:0;left:0;width:1px;visibility:hidden;pointer-events:none;height:100lvh';d.appendChild(p);var h=p.offsetHeight;d.removeChild(p);if(!h||h<innerHeight)h=innerHeight;return h}function s(){if(innerWidth!==w){w=innerWidth;d.style.setProperty('--vh',m()/100+'px')}}s();addEventListener('resize',s);addEventListener('orientationchange',function(){w=-1;setTimeout(s,200)})})();</script>
+<style>/*fixvh*/html{overflow-anchor:none}</style>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>株式会社田島板金｜埼玉県新座市の屋根・板金・雨樋・外壁【制作見本】</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Shippori+Mincho+B1:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#14284a; --ink:#1d2733; --sub:#4c5866; --sky:#d8eaf6; --sky2:#eef6fb;
+  --silver:#e5e8eb; --copper:#b5652f; --copper2:#d88a4e; --cream:#f1e8d8; --sage:#dde6df;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Zen Kaku Gothic New",system-ui,sans-serif;color:var(--ink);background:#f7fafc;line-height:1.9;font-size:16px;word-break:keep-all;overflow-wrap:anywhere;line-break:strict}
+h1,h2,h3,p,li,dd,dt,figcaption{word-break:auto-phrase}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+.nw{white-space:nowrap}
+.mincho{font-family:"Shippori Mincho B1",serif}
+
+/* header */
+.hd{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:14px clamp(16px,3vw,40px);transition:background .3s,box-shadow .3s}
+.hd.on{background:rgba(247,250,252,.92);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(20,40,74,.08)}
+.logo{display:flex;align-items:center;gap:12px;font-weight:900;color:var(--navy);font-size:20px;letter-spacing:.06em}
+.logo svg{width:40px;height:30px}
+.tag{font-size:11px;font-weight:700;border:1.5px solid var(--navy);color:var(--navy);padding:1px 7px;letter-spacing:.08em}
+.nav{display:flex;align-items:center;gap:26px;font-size:14px;font-weight:700;color:var(--navy)}
+.nav a.tel{background:var(--navy);color:#fff;padding:10px 18px;border-radius:3px;white-space:nowrap}
+.nav a.tel small{font-size:11px;margin-right:8px;opacity:.8}
+@media(max-width:960px){.nav a:not(.tel){display:none}}
+@media(max-width:600px){.nav{display:none}.logo{font-size:17px}}
+
+/* hero */
+.hero{position:relative;min-height:calc(var(--vh,1vh)*100);overflow:hidden;background:linear-gradient(180deg,#bcdcf2 0%,#dcedf8 45%,#f4f8fb 100%);display:grid;grid-template-columns:1.02fr 1fr;align-items:center;gap:3vw;padding:110px clamp(18px,5vw,80px) 90px}
+.hero::before{content:"";position:absolute;right:8%;top:-18%;width:60vw;height:60vw;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.95) 0%,rgba(255,255,255,0) 60%);pointer-events:none}
+.hero .copy{position:relative;z-index:2}
+.eyebrow{font-weight:700;color:var(--copper);letter-spacing:.12em;font-size:15px;margin-bottom:18px}
+.hero h1{font-weight:900;color:var(--navy);font-size:clamp(38px,5.4vw,78px);line-height:1.22;letter-spacing:.02em}
+.hero h1 em{font-style:normal;color:var(--copper)}
+.hero .lead{margin-top:24px;color:var(--sub);font-size:clamp(15px,1.3vw,18px);max-width:34em}
+.btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:16px 26px;font-weight:700;border-radius:3px;white-space:nowrap;font-size:16px}
+.btn.pri{background:var(--copper);color:#fff;box-shadow:0 10px 24px -10px rgba(181,101,47,.7)}
+.btn.pri b{font-size:20px;letter-spacing:.04em}
+.btn.sec{border:2px solid var(--navy);color:var(--navy);background:rgba(255,255,255,.5)}
+.sample{position:absolute;left:clamp(18px,5vw,80px);bottom:24px;z-index:3;font-size:12px;color:var(--sub);display:flex;align-items:center;gap:10px}
+.sample b{background:var(--navy);color:#fff;padding:2px 8px;font-size:11px;letter-spacing:.08em}
+
+.stage{position:relative;z-index:2;aspect-ratio:1/1;max-height:calc(var(--vh,1vh)*76);width:100%;justify-self:center}
+.stage .ph{position:absolute;inset:6% 4% 6% 4%;clip-path:polygon(50% 0,100% 34%,100% 100%,0 100%,0 34%);overflow:hidden;opacity:0;transform:scale(1.08);transition:opacity 1.1s ease,transform 2.4s ease}
+.stage .ph img{width:100%;height:100%;object-fit:cover}
+.stage.done .ph{opacity:1;transform:scale(1)}
+.stage svg.fold{position:absolute;inset:0;width:100%;height:100%;overflow:visible;transition:opacity .9s ease .2s}
+.stage.done svg.fold{opacity:0}
+.stage .cap{position:absolute;left:4%;bottom:0;font-size:12px;color:var(--sub);opacity:0;transition:opacity .8s 1s}
+.stage.done .cap{opacity:1}
+.stage .say{position:absolute;right:0;top:44%;background:#fff;color:var(--navy);font-weight:700;padding:12px 18px;font-size:15px;box-shadow:0 14px 30px -14px rgba(20,40,74,.5);opacity:0;transform:translateY(10px);transition:.7s 1.3s}
+.stage.done .say{opacity:1;transform:none}
+.replay{position:absolute;right:4%;bottom:0;font-size:12px;font-weight:700;color:var(--navy);background:none;border:0;cursor:pointer;opacity:0;transition:opacity .6s 1.6s;font-family:inherit}
+.stage.done .replay{opacity:1}
+.stage .lbl{position:absolute;left:50%;top:83%;transform:translateX(-50%);font-weight:700;font-size:14px;color:var(--navy);letter-spacing:.1em;white-space:nowrap;transition:opacity .4s}
+.stage.done .lbl{opacity:0}
+@media(max-width:860px){
+  .hero{grid-template-columns:1fr;padding-top:96px;padding-bottom:80px;gap:20px}
+  .stage{max-width:440px;order:2}
+  .stage .say{right:2%;top:auto;bottom:16%;font-size:13px}
+}
+
+/* common */
+section{position:relative}
+.wrap{max-width:1200px;margin:0 auto;padding:0 clamp(18px,5vw,60px)}
+.kicker{font-weight:700;color:var(--copper);letter-spacing:.12em;font-size:14px;margin-bottom:14px}
+h2{font-weight:900;color:var(--navy);font-size:clamp(30px,3.8vw,52px);line-height:1.3}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .9s ease,transform .9s ease}
+.rv.vis{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+.note{font-size:12px;color:var(--sub)}
+
+/* about */
+.about{padding:130px 0 120px;background:#f7fafc}
+.about .grid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(30px,5vw,80px);align-items:center}
+.about .pic{position:relative}
+.about .pic img.big{width:100%;aspect-ratio:1/1;object-fit:cover}
+.about .pic img.sm{position:absolute;width:46%;right:-6%;bottom:-10%;border:8px solid #f7fafc;aspect-ratio:1080/907;object-fit:cover}
+.about p.body{margin-top:24px;color:var(--sub)}
+.nums{display:grid;grid-template-columns:repeat(2,1fr);gap:30px 24px;margin-top:40px}
+.nums div{border-left:4px solid var(--copper);padding-left:16px}
+.nums b{display:block;font-size:clamp(28px,3vw,40px);font-weight:900;color:var(--navy);line-height:1.2}
+.nums b small{font-size:.5em;margin-left:4px}
+.nums span{font-size:14px;color:var(--sub)}
+@media(max-width:860px){.about .grid{grid-template-columns:1fr}.about .pic img.sm{right:0}}
+
+/* factory */
+.kojo{padding:130px 0;background:linear-gradient(180deg,#f3efe6,#ece5d6);overflow:hidden}
+.kojo::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.0) 0 80px,rgba(255,255,255,.55) 80px 150px,rgba(255,255,255,0) 150px 300px);pointer-events:none}
+.kojo .head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;position:relative}
+.kojo blockquote{font-size:clamp(17px,1.5vw,21px);color:var(--ink);border-left:4px solid var(--navy);padding-left:20px}
+.kojo blockquote cite{display:block;font-size:12px;font-style:normal;color:var(--sub);margin-top:6px}
+.steps3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:60px;position:relative}
+.steps3 figure{position:relative;overflow:hidden}
+.steps3 img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform 1.2s}
+.steps3 figure:hover img{transform:scale(1.05)}
+.steps3 figcaption{position:absolute;left:0;right:0;bottom:0;padding:60px 20px 18px;background:linear-gradient(transparent,rgba(16,26,40,.85));color:#fff}
+.steps3 figcaption b{display:block;font-size:26px;font-weight:900}
+.steps3 figcaption span{font-size:14px;opacity:.9}
+.steps3 .n{position:absolute;top:14px;left:16px;font-size:13px;font-weight:700;color:#fff;background:var(--navy);padding:2px 10px}
+@media(max-width:860px){.kojo .head{grid-template-columns:1fr}.steps3{grid-template-columns:1fr}.steps3 img{aspect-ratio:4/3}}
+
+/* works scenes */
+.scene{min-height:calc(var(--vh,1vh)*100);display:flex;align-items:center;padding:120px 0;overflow:hidden}
+.scene .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(30px,5vw,80px);align-items:center;width:100%}
+.scene.rev .wrap{grid-template-columns:1.15fr 1fr}
+.scene.rev .txt{order:2}
+.scene .profile{width:180px;height:60px;margin-bottom:18px}
+.scene .profile path{fill:none;stroke:currentColor;stroke-width:5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:420;stroke-dashoffset:420;transition:stroke-dashoffset 1.6s ease .2s}
+.scene .txt.vis .profile path{stroke-dashoffset:0}
+.scene .num{font-weight:900;font-size:15px;letter-spacing:.14em}
+.scene h2{margin:6px 0 18px}
+.scene p{color:inherit;opacity:.88}
+.scene ul{list-style:none;margin-top:22px;display:grid;gap:10px}
+.scene li{padding-left:22px;position:relative}
+.scene li::before{content:"";position:absolute;left:0;top:.8em;width:12px;height:3px;background:currentColor;opacity:.7}
+.scene .pics{position:relative;min-height:420px}
+.scene .pics .a{width:82%;object-fit:cover;aspect-ratio:1/1;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
+.scene .pics .b{position:absolute;width:44%;right:0;bottom:-6%;object-fit:cover;aspect-ratio:1/1;border:8px solid var(--bg);box-shadow:0 20px 40px -20px rgba(0,0,0,.4)}
+.scene .pics figcaption{font-size:12px;margin-top:10px;opacity:.75}
+.s-yane{--bg:#cfe4f3;background:linear-gradient(180deg,#bfdcf0,#e4f0f8);color:var(--ink)}
+.s-yane .num,.s-yane .profile{color:#2c6ea3}
+.s-mune{--bg:#e4e8ec;background:linear-gradient(160deg,#f4f6f8 0%,#d6dce2 55%,#eef1f3 100%);color:var(--ink)}
+.s-mune .num,.s-mune .profile{color:#5d6b79}
+.s-kawara{--bg:#f1e8d8;background:#f1e8d8;color:#3a2f22}
+.s-kawara h2{color:#3a2f22}.s-kawara .num,.s-kawara .profile{color:#8a6a3c}
+.s-toi{--bg:#a95b2a;background:linear-gradient(160deg,#b7652f,#93491f);color:#fff7ef}
+.s-toi h2{color:#fff}.s-toi .num,.s-toi .profile{color:#ffd9b8}
+.s-gaiheki{--bg:#dfe7e0;background:#dfe7e0;color:#22332b}
+.s-gaiheki h2{color:#1f3a2e}.s-gaiheki .num,.s-gaiheki .profile{color:#3f7059}
+.scene .small-photo{width:150px;margin-top:22px;box-shadow:0 10px 20px -10px rgba(0,0,0,.4)}
+.badge-row{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:22px;font-weight:700;font-size:14px}
+.badge-row span{border-bottom:2px solid currentColor;padding-bottom:2px}
+@media(max-width:860px){
+  .scene{min-height:auto;padding:90px 0}
+  .scene .wrap,.scene.rev .wrap{grid-template-columns:1fr}
+  .scene.rev .txt{order:0}
+  .scene .pics{min-height:0;padding-bottom:12%}
+}
+
+/* shindan */
+.shindan{padding:130px 0;background:linear-gradient(180deg,#f7fafc,#e9f2f9)}
+.shindan .head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.shindan .head p{max-width:30em;color:var(--sub)}
+.sd{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,4vw,56px);margin-top:50px;align-items:start}
+.house{position:relative}
+.house img{width:100%;aspect-ratio:1400/1204;object-fit:cover}
+.spot{position:absolute;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;background:rgba(255,255,255,.9);border:3px solid var(--copper);cursor:pointer;font:700 14px/28px "Zen Kaku Gothic New";color:var(--copper);text-align:center;padding:0}
+.spot::after{content:"";position:absolute;inset:-10px;border-radius:50%;border:2px solid rgba(255,255,255,.9);animation:ring 2s infinite}
+.spot.on{background:var(--copper);color:#fff;transform:scale(1.2)}
+@keyframes ring{0%{transform:scale(.6);opacity:1}100%{transform:scale(1.5);opacity:0}}
+.house .cap{font-size:12px;color:var(--sub);margin-top:8px}
+.q{font-weight:700;color:var(--navy);margin-bottom:12px}
+.worries{display:grid;gap:10px}
+.worries button{font:inherit;text-align:left;background:#fff;border:2px solid #cfdbe6;border-radius:3px;padding:14px 18px 14px 48px;cursor:pointer;position:relative;color:var(--ink);font-weight:500;transition:.2s}
+.worries button::before{content:"";position:absolute;left:16px;top:50%;width:18px;height:18px;margin-top:-9px;border:2px solid #9fb2c4;border-radius:50%}
+.worries button.on{border-color:var(--copper);background:#fff6ef}
+.worries button.on::before{border-color:var(--copper);background:radial-gradient(circle,var(--copper) 45%,transparent 50%)}
+.ans{margin-top:22px;display:grid;grid-template-columns:96px 1fr;gap:18px;align-items:start;background:var(--navy);color:#fff;padding:22px;border-radius:4px;min-height:190px}
+.ans img{width:96px;border-radius:4px}
+.ans h3{font-size:19px;margin-bottom:6px}
+.ans p{font-size:15px;opacity:.92}
+.ans ul{margin-top:8px;padding-left:1.2em;font-size:14px;opacity:.92}
+.ans .ex{margin-top:12px;display:none}
+.ans .ex.show{display:block}
+.ans .ex img{width:100%;border-radius:2px}
+.ans .ex span{font-size:11px;opacity:.75}
+.ans .who{white-space:nowrap;font-size:10px;opacity:.7;margin-top:6px;text-align:center}
+@media(max-width:860px){.sd{grid-template-columns:1fr}.ans{grid-template-columns:64px 1fr}.ans img{width:64px}}
+
+/* works gallery */
+.gallery{padding:120px 0;background:#fff}
+.gal{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:auto auto;gap:18px;margin-top:44px}
+.gal figure{position:relative;overflow:hidden}
+.gal figure:first-child{grid-row:span 2}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figcaption{position:absolute;left:0;bottom:0;background:rgba(20,40,74,.86);color:#fff;font-size:13px;font-weight:700;padding:6px 14px}
+.gallery .cats{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:20px;font-weight:700;color:var(--navy)}
+.gallery .cats span{border-bottom:3px solid var(--copper2)}
+@media(max-width:760px){.gal{grid-template-columns:1fr}.gal figure:first-child{grid-row:auto}}
+
+/* flow */
+.flow{padding:130px 0;background:linear-gradient(180deg,#14284a,#1d3a63);color:#fff}
+.flow h2{color:#fff}
+.flow .kicker{color:var(--copper2)}
+.ridge{position:relative;margin-top:70px}
+.ridge svg{position:absolute;left:0;top:0;width:100%;height:60px}
+.ridge svg path{fill:none;stroke:#c9d2db;stroke-width:3;stroke-dasharray:2000;stroke-dashoffset:2000;transition:stroke-dashoffset 2.4s ease}
+.ridge.vis svg path{stroke-dashoffset:0}
+.ridge ol{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:16px;padding-top:80px;position:relative}
+.ridge li b{display:block;font-size:13px;color:var(--copper2);letter-spacing:.12em}
+.ridge li h3{font-size:19px;margin:4px 0 8px}
+.ridge li p{font-size:14px;opacity:.82;line-height:1.75}
+.flow .free{margin-top:50px;font-size:18px;font-weight:700}
+.flow .free span{color:var(--copper2)}
+@media(max-width:900px){.ridge svg{display:none}.ridge ol{grid-template-columns:1fr 1fr;padding-top:0;gap:30px 20px}}
+
+/* area */
+.area{position:relative;padding:140px 0;color:#fff;overflow:hidden}
+.area .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.area::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(17,40,30,.86) 0%,rgba(17,40,30,.6) 55%,rgba(17,40,30,.25) 100%)}
+.area .wrap{position:relative;z-index:2}
+.area h2{color:#fff}
+.area .kicker{color:#f3c79e}
+.area dl{margin-top:40px;display:grid;grid-template-columns:auto 1fr;gap:14px 28px;max-width:720px}
+.area dt{font-weight:900;font-size:18px;white-space:nowrap}
+.area dd{opacity:.92}
+.area dt.home{color:#f3c79e}
+.area .note{color:#fff;opacity:.75;margin-top:30px}
+@media(max-width:600px){.area dl{grid-template-columns:1fr;gap:2px}.area dd{margin-bottom:12px}}
+
+/* contact */
+.contact{position:relative;padding:140px 0 120px;background:var(--sky2);overflow:hidden}
+.contact .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:start}
+.slogan{font-size:clamp(34px,4.6vw,64px);color:var(--navy);line-height:1.35;font-weight:800}
+.slogan2{margin-top:18px;font-size:clamp(17px,1.6vw,22px);color:var(--sub)}
+.contact .photo{margin-top:36px;position:relative}
+.contact .photo img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.contact .photo span{position:absolute;left:0;bottom:0;background:rgba(255,255,255,.9);font-size:12px;padding:4px 10px;color:var(--sub)}
+.telbox{background:#fff;padding:clamp(22px,3vw,40px);box-shadow:0 30px 60px -40px rgba(20,40,74,.5)}
+.telbox .big{display:block;font-size:clamp(30px,3.6vw,46px);font-weight:900;color:var(--navy);letter-spacing:.04em;white-space:nowrap}
+.telbox .sub2{font-size:14px;color:var(--sub)}
+.telbox .fd{margin-top:10px;font-weight:700;color:var(--navy)}
+form{margin-top:28px;display:grid;gap:14px}
+label{font-size:14px;font-weight:700;color:var(--navy);display:grid;gap:6px}
+input,select,textarea{font:inherit;padding:12px 14px;border:2px solid #d3dde7;border-radius:3px;background:#f9fbfd;width:100%}
+textarea{min-height:100px}
+form button{font:inherit;font-weight:700;background:var(--copper);color:#fff;border:0;padding:16px;border-radius:3px;cursor:pointer;font-size:17px}
+form .msg{font-size:13px;color:var(--copper);min-height:1.5em}
+@media(max-width:860px){.contact .grid{grid-template-columns:1fr}}
+
+footer{background:#0f1f3a;color:#c9d3df;padding:60px 0 110px;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+footer .logo{color:#fff}
+footer .logo svg path{fill:#fff}
+footer .sample2{margin-top:16px;display:flex;gap:10px;align-items:center;font-size:12px}
+footer .sample2 b{white-space:nowrap;background:#fff;color:var(--navy);padding:2px 8px;font-size:11px}
+
+.fixbar{display:none}
+@media(max-width:760px){
+  .fixbar{display:grid;grid-template-columns:1.3fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;box-shadow:0 -6px 20px rgba(0,0,0,.15)}
+  .fixbar a{padding:15px 8px;text-align:center;font-weight:700;color:#fff;white-space:nowrap;font-size:15px}
+  .fixbar a:first-child{background:var(--copper)}
+  .fixbar a:last-child{background:var(--navy)}
+}
+</style>
+</head>
+<body>
+
+<header class="hd" id="hd">
+  <a class="logo" href="#top">
+    <svg viewBox="0 0 40 30" aria-hidden="true"><path d="M20 1 39 13v3L20 4 1 16v-3z" fill="#14284a"/><path d="M6 15h28v14H6z" fill="none"/><path d="M8 17h5v12H8zm7 0h4v12h-4zm6 0h4v12h-4zm6 0h5v12h-5z" fill="#14284a"/></svg>
+    <span class="nw">田島板金</span><span class="tag nw">制作見本</span>
+  </a>
+  <nav class="nav">
+    <a href="#works">できる工事</a><a href="#shindan">屋根のサイン診断</a><a href="#flow">相談の流れ</a><a href="#area">対応地域</a>
+    <a class="tel" href="#contact"><small>受付 9時〜17時</small>048-477-1579</a>
+  </nav>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+  <div class="copy">
+    <p class="eyebrow">1978年 新座市で創業</p>
+    <h1>平らな<em>一枚</em>を、<br>家を守る<wbr>屋根の<wbr>かたちに</h1>
+    <p class="lead">屋根、板金、雨樋、外壁、各種リフォーム。自社工場で金属を切り出し、曲げて、<wbr>それぞれの家の形に<wbr>合わせていきます。</p>
+    <div class="btns">
+      <a class="btn pri" href="#contact"><span>電話する</span><b>048-477-1579</b></a>
+      <a class="btn sec" href="#contact">見積もりを相談する</a>
+    </div>
+  </div>
+  <div class="stage" id="stage">
+    <div class="ph"><img src="hero-ie.webp" width="1100" height="1650" alt="金属の屋根と外壁の住宅"></div>
+    <svg class="fold" viewBox="0 0 500 500" aria-hidden="true">
+      <defs>
+        <linearGradient id="gL" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f7f9"/><stop offset=".45" stop-color="#b8c2cc"/><stop offset=".7" stop-color="#eef2f5"/><stop offset="1" stop-color="#8a96a3"/></linearGradient>
+        <linearGradient id="gR" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9aa6b2"/><stop offset=".5" stop-color="#dfe5ea"/><stop offset="1" stop-color="#6f7c8a"/></linearGradient>
+      </defs>
+      <polygon id="pL" fill="url(#gL)" points="40,300 250,300 290,250 80,250">
+        <animate id="aL" attributeName="points" dur="1.9s" begin="0.5s" fill="freeze" calcMode="spline" keySplines=".6 0 .2 1" values="40,300 250,300 290,250 80,250; 70,390 250,170 290,120 110,340"/>
+      </polygon>
+      <polygon id="pR" fill="url(#gR)" points="250,300 460,300 500,250 290,250">
+        <animate id="aR" attributeName="points" dur="1.9s" begin="0.5s" fill="freeze" calcMode="spline" keySplines=".6 0 .2 1" values="250,300 460,300 500,250 290,250; 250,170 430,390 470,340 290,120"/>
+      </polygon>
+      <line x1="250" y1="300" x2="290" y2="250" stroke="#fff" stroke-width="2" opacity=".8">
+        <animate id="aC" attributeName="y1" dur="1.9s" begin="0.5s" fill="freeze" calcMode="spline" keySplines=".6 0 .2 1" values="300;170"/>
+        <animate attributeName="y2" dur="1.9s" begin="aC.begin" fill="freeze" calcMode="spline" keySplines=".6 0 .2 1" values="250;120"/>
+      </line>
+    </svg>
+    <p class="lbl" id="lbl">平らな板を、曲げて</p>
+    <p class="say">完成すると見えなくなる<wbr>部分にも、ていねいに</p>
+    <p class="cap">写真：田島板金のHPの施工事例より</p>
+    <button class="replay" id="replay" type="button">もう一度見る</button>
+  </div>
+  <p class="sample"><b>制作見本</b>口コミ・マップサポートが作った見本です</p>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="wrap grid">
+    <div class="pic rv">
+      <img class="big" src="kojo-naka.webp" width="1080" height="1080" alt="天井まで伸びる鉄骨と自然光の工場" loading="lazy">
+      <img class="sm" src="kojo-mae.webp" width="1080" height="907" alt="田島板金の工場の正面" loading="lazy">
+    </div>
+    <div class="rv">
+      <p class="kicker">田島板金とは</p>
+      <h2>屋根は<wbr>365日、<wbr>家を守っている</h2>
+      <p class="body">その役目を支えているのは、職人の手仕事。田島板金は1978年に新座市で創業し、自社工場で金属を切り出して、精密に曲げ、家に合ったかたちをつくってきました。図面をかたちにする力が、私たちの原点です。</p>
+      <div class="nums">
+        <div><b>1978<small>年</small></b><span>新座市で創業</span></div>
+        <div><b>20<small>名</small></b><span>職人が在籍</span></div>
+        <div><b>3<small>名</small></b><span>一級建築板金技能士</span></div>
+        <div><b>自社工場</b><span>材料の加工ができる</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FACTORY -->
+<section class="kojo" id="kojo">
+  <div class="wrap">
+    <div class="head">
+      <div class="rv"><p class="kicker">新座市の自社工場</p><h2>切って、曲げて、<wbr>家に合わせる</h2></div>
+      <blockquote class="rv">平らな板を切り出して、曲げて、それぞれのおうちの形に合わせていきます<cite>田島板金のインスタグラムより</cite></blockquote>
+    </div>
+    <div class="steps3">
+      <figure class="rv"><span class="n">01</span><img src="ita.webp" width="886" height="1108" alt="工場に並ぶ金属板" loading="lazy"><figcaption><b>板を選ぶ</b><span>工場に並ぶ、色も厚みもちがう金属板</span></figcaption></figure>
+      <figure class="rv"><span class="n">02</span><img src="shear.webp" width="886" height="1108" alt="金属板を切る機械" loading="lazy"><figcaption><b>切り出す</b><span>家ごとの寸法に合わせて、板を切る</span></figcaption></figure>
+      <figure class="rv"><span class="n">03</span><img src="punching.webp" width="1200" height="1203" alt="加工した金属の部材" loading="lazy"><figcaption><b>かたちにする</b><span>曲げて、穴をあけて、現場に合う部材へ</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- WORKS -->
+<div id="works"></div>
+<section class="scene s-yane">
+  <div class="wrap">
+    <div class="txt rv">
+      <svg class="profile" viewBox="0 0 180 60"><path d="M6 54 90 8l84 46"/></svg>
+      <p class="num">01　屋根</p>
+      <h2>葺き替えも、<wbr>かぶせる<wbr>工事も</h2>
+      <p>今の屋根をはがして下地からやり直す「葺き替え」と、今の屋根の上に新しい屋根材をのせる「カバー工法」。下地の状態を見てから、合う方法をご提案します。</p>
+      <ul>
+        <li>防水シートは改質アスファルトルーフィングが標準</li>
+        <li>軽い屋根材への変更、換気扇や天窓の追加も相談できる</li>
+        <li>屋根塗装、瓦のズレや板金の浮きの部分補修も</li>
+      </ul>
+    </div>
+    <figure class="pics rv">
+      <img class="a" src="yane-roofing.webp" width="1400" height="1400" alt="防水シートを敷いた屋根" loading="lazy">
+      <img class="b" src="yane-tenmado.webp" width="1080" height="1080" alt="金属屋根の天窓まわり" loading="lazy">
+      <figcaption>写真：田島板金のHP・インスタグラムより</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="scene s-mune rev">
+  <div class="wrap">
+    <div class="txt rv">
+      <svg class="profile" viewBox="0 0 180 60"><path d="M6 50h40l44-40 44 40h40"/></svg>
+      <p class="num">02　板金・棟</p>
+      <h2>雨風を<wbr>いちばん受ける<wbr>てっぺんに</h2>
+      <p>屋根の面と面が交わる「棟」は、雨風にさらされやすい場所。金属は暑さ寒さで伸び縮みするので、年月とともに釘が浮いてくることがあります。下地から確かめて、固定し直します。</p>
+      <ul>
+        <li>棟板金・水切り・雪止めなどの役物</li>
+        <li>自社工場で、家に合わせて板金を加工</li>
+        <li>完成すると見えなくなる部分も、ひとつずつ</li>
+      </ul>
+    </div>
+    <figure class="pics rv">
+      <img class="a" src="hero-mune.webp" width="960" height="960" alt="スレート屋根の棟" loading="lazy">
+      <img class="b" src="mune-kansei.webp" width="480" height="480" alt="仕上がった屋根の棟" loading="lazy">
+      <figcaption>写真：田島板金のインスタグラムより</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="scene s-kawara">
+  <div class="wrap">
+    <div class="txt rv">
+      <svg class="profile" viewBox="0 0 180 60"><path d="M6 40c14-26 28-26 42 0s28 26 42 0 28-26 42 0 28 26 42 0"/></svg>
+      <p class="num">03　瓦・漆喰</p>
+      <h2>瓦の屋根も、<wbr>棟の漆喰から</h2>
+      <p>瓦屋根の棟にある漆喰を詰め直して、雨水が入るのを防ぎます。瓦の取り換えや、ズレの直しも。必要なところだけ直す、という選び方もできます。</p>
+      <ul>
+        <li>漆喰（しっくい）の詰め直し</li>
+        <li>瓦の取り換え・ズレの補修</li>
+      </ul>
+    </div>
+    <figure class="pics rv">
+      <img class="a" src="kawara-shikkui.webp" width="756" height="1080" alt="瓦屋根の棟と漆喰の補修" loading="lazy" style="aspect-ratio:756/1080">
+      <img class="b" src="kawara.webp" width="1200" height="1200" alt="瓦の屋根" loading="lazy">
+      <figcaption>写真：田島板金のインスタグラム・HPより</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="scene s-toi rev">
+  <div class="wrap">
+    <div class="txt rv">
+      <svg class="profile" viewBox="0 0 180 60"><path d="M10 10v24c0 12 10 20 22 20h116c12 0 22-8 22-20V10"/></svg>
+      <p class="num">04　雨樋</p>
+      <h2>屋根で受けた<wbr>雨を、<wbr>きちんと流す</h2>
+      <p>詰まりの掃除から、交換まで。雨樋がうまく流れないと、あふれた水が外壁や足もとを傷めます。住宅だけでなく、公共施設の雨樋の工事も行っています。</p>
+      <ul>
+        <li>詰まりの掃除・部分の直し</li>
+        <li>軒樋・縦樋の交換</li>
+      </ul>
+      <img class="small-photo" src="toi-tate.webp" width="300" height="300" alt="縦樋" loading="lazy">
+    </div>
+    <figure class="pics rv">
+      <img class="a" src="toi-noki.webp" width="964" height="964" alt="屋根と軒先の雨樋" loading="lazy">
+      <figcaption>写真：田島板金のインスタグラム・HPより</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="scene s-gaiheki">
+  <div class="wrap">
+    <div class="txt rv">
+      <svg class="profile" viewBox="0 0 180 60"><path d="M8 10h164M8 26h164M8 42h164M8 58h164"/></svg>
+      <p class="num">05　外壁・防水・リフォーム</p>
+      <h2>屋根から壁まで、<wbr>金属で<wbr>包み直す</h2>
+      <p>外壁は塗装だけでなく、金属サイディングなどへの張り替えも。ベランダや陸屋根の水漏れを防ぐ防水工事、各種リフォームもご相談ください。</p>
+      <div class="badge-row"><span>ニチハ金属外装工事店</span><span>ケイミュー登録施工店</span><span>埼玉県板金工業組合</span></div>
+    </div>
+    <figure class="pics rv">
+      <img class="a" src="gaiheki-kinzoku.webp" width="1600" height="1066" alt="金属の外壁の住宅" loading="lazy" style="aspect-ratio:1600/1066">
+      <img class="b" src="gaiheki-koji.webp" width="1200" height="1200" alt="外壁工事中の足場" loading="lazy">
+      <figcaption>写真：田島板金のHPより</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- SHINDAN -->
+<section class="shindan" id="shindan">
+  <div class="wrap">
+    <div class="head">
+      <div class="rv"><p class="kicker">屋根に登らなくてもわかる</p><h2>屋根の<wbr>サイン診断</h2></div>
+      <p class="rv">気になることを選ぶと、家のどこを見ればいいかが出ます。地上から見るポイントは、田島板金の記事「小さな異変が、家の未来を決めていく。」から。</p>
+    </div>
+    <div class="sd">
+      <div class="house rv">
+        <img src="shindan-ie.webp" width="1400" height="1204" alt="二階建ての家" loading="lazy">
+        <button class="spot" type="button" data-k="mune" style="left:22%;top:24%" aria-label="棟">1</button>
+        <button class="spot" type="button" data-k="yane" style="left:45%;top:33%" aria-label="屋根材">2</button>
+        <button class="spot" type="button" data-k="toi" style="left:10%;top:38%" aria-label="雨樋">3</button>
+        <button class="spot" type="button" data-k="kabe" style="left:20%;top:58%" aria-label="外壁">4</button>
+        <button class="spot" type="button" data-k="naka" style="left:38%;top:46%" aria-label="天井">5</button>
+        <p class="cap">番号を押しても見られます　写真：田島板金のHPより</p>
+      </div>
+      <div class="rv">
+        <p class="q">いちばん近い気がかりは</p>
+        <div class="worries" id="worries">
+          <button type="button" data-k="mune">強い風のあと、屋根のてっぺんが気になる</button>
+          <button type="button" data-k="yane">屋根の色があせて、ひびが見える</button>
+          <button type="button" data-k="toi">雨の日、樋から水があふれている</button>
+          <button type="button" data-k="naka">天井や壁に、シミが出てきた</button>
+          <button type="button" data-k="kabe">外壁の汚れやすきまが、目立ってきた</button>
+        </div>
+        <div class="ans" id="ans" aria-live="polite">
+          <div><img src="yanemori.webp" width="359" height="503" alt="やねもりくん"><p class="who">やねもりくん</p></div>
+          <div id="ansBody">
+            <h3>どれかを選んでください</h3>
+            <p>屋根から顔を出して、お家を見守っているのが、田島板金のやねもりくん。選んだ気がかりに合わせて、見る場所を教えます。</p>
+          </div>
+        </div>
+        <p class="note" style="margin-top:12px">ここに出るのは目安です。ご自分で屋根に登るのは危ないので、気になったら点検をご相談ください。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="case">
+  <div class="wrap">
+    <p class="kicker rv">施工事例</p>
+    <h2 class="rv">新築の屋根から、<wbr>公共施設の雨樋まで</h2>
+    <div class="cats rv"><span>新築</span><span>リフォーム</span><span>塗装</span><span>新設</span></div>
+    <div class="gal">
+      <figure class="rv"><img src="rei-yoru.webp" width="1400" height="933" alt="金属の屋根と外壁の住宅" loading="lazy"><figcaption>住宅の屋根・外壁</figcaption></figure>
+      <figure class="rv"><img src="rei-shinchiku.webp" width="1400" height="934" alt="新築の住宅" loading="lazy"><figcaption>住宅の新築工事</figcaption></figure>
+      <figure class="rv"><img src="rei-toso.webp" width="1200" height="1200" alt="屋根塗装の作業" loading="lazy" style="aspect-ratio:16/10"><figcaption>屋根の塗装工事</figcaption></figure>
+    </div>
+    <p class="note" style="margin-top:14px">写真：田島板金のHPの施工事例より</p>
+  </div>
+</section>
+
+<!-- FLOW -->
+<section class="flow" id="flow">
+  <div class="wrap">
+    <p class="kicker rv">相談の流れ</p>
+    <h2 class="rv">流れがわかれば、<wbr><span class="nw">不安は減る</span></h2>
+    <div class="ridge rv">
+      <svg viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 56 100 10 200 56 300 10 400 56 500 10 600 56 700 10 800 56 900 10 1000 56 1100 10 1200 56"/></svg>
+      <ol>
+        <li><b>STEP 1</b><h3>お問い合わせ</h3><p>電話・インスタのDM・フォームから</p></li>
+        <li><b>STEP 2</b><h3>屋根の点検</h3><p>寸法と傷み具合を見て、写真を撮る</p></li>
+        <li><b>STEP 3</b><h3>見積もりの説明</h3><p>点検の結果と、合う方法を説明</p></li>
+        <li><b>STEP 4</b><h3>ご契約</h3><p>内容に納得いただいてから</p></li>
+        <li><b>STEP 5</b><h3>工事</h3><p>足場を組み、屋根や板金の工事</p></li>
+        <li><b>STEP 6</b><h3>お引き渡し</h3><p>最後に確かめて、仕上がりを見ていただく</p></li>
+      </ol>
+    </div>
+    <p class="free rv"><span>お見積もりは無料</span>　個人のお客様も大歓迎です</p>
+  </div>
+</section>
+
+<!-- AREA -->
+<section class="area" id="area">
+  <img class="bg" src="heirinji.webp" width="1080" height="720" alt="新座市の平林寺の参道" loading="lazy">
+  <div class="wrap">
+    <p class="kicker rv">対応地域</p>
+    <h2 class="rv">新座市から、<wbr>東京・埼玉・<wbr>神奈川・千葉へ</h2>
+    <dl class="rv">
+      <dt class="home">埼玉県新座市</dt><dd>会社と工場のある町</dd>
+      <dt>埼玉県</dt><dd>さいたま市、川越市、所沢市、朝霞市、志木市、和光市など</dd>
+      <dt>東京都</dt><dd>23区、多摩地域</dd>
+      <dt>神奈川県</dt><dd>横浜市、川崎市など東京の近く</dd>
+      <dt>千葉県</dt><dd>千葉市、市川市、船橋市、松戸市、柏市など東京の近く</dd>
+    </dl>
+    <p class="note">写真は新座市の平林寺（田島板金のインスタグラムより）</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap grid">
+    <div class="rv">
+      <p class="slogan mincho">創造力は、<br>想像力だ。</p>
+      <p class="slogan2">見えないところほど、ちゃんと見る。<br>必要なものは必要で。大丈夫なものは、大丈夫で。</p>
+      <div class="photo"><img src="contact-kojo.webp" width="1600" height="1066" alt="田島板金の工場" loading="lazy"><span>新座市の田島板金</span></div>
+    </div>
+    <div class="telbox rv">
+      <p class="kicker">施工・修理のご相談</p>
+      <a class="big" href="#contact" onclick="return false">048-477-1579</a>
+      <p class="sub2">受付 9時〜17時</p>
+      <p class="fd">フリーダイヤル <span class="nw">0120-831-579</span></p>
+      <form id="f" onsubmit="return false">
+        <label>お名前<input type="text" autocomplete="off" placeholder="新座 太郎"></label>
+        <label>ご相談の場所
+          <select><option>屋根</option><option>板金・棟</option><option>瓦・漆喰</option><option>雨樋</option><option>外壁・防水</option><option>まだわからない</option></select>
+        </label>
+        <label>気になっていること<textarea placeholder="例：強い風のあと、屋根のてっぺんが浮いて見える"></textarea></label>
+        <button type="submit">この内容で相談する</button>
+        <p class="msg" id="msg"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="logo"><svg viewBox="0 0 40 30" aria-hidden="true"><path d="M20 1 39 13v3L20 4 1 16v-3z"/><path d="M8 17h5v12H8zm7 0h4v12h-4zm6 0h4v12h-4zm6 0h5v12h-5z"/></svg>株式会社田島板金</div>
+      <p style="margin-top:12px">埼玉県新座市<br>建築板金工事・屋根工事・樋工事・外壁工事・各種金属加工</p>
+      <p class="sample2"><b>制作見本</b>口コミ・マップサポートが作った見本です。実際のホームページではありません</p>
+    </div>
+    <div>
+      <p>TEL 048-477-1579（受付 9時〜17時）</p>
+      <p>© 株式会社田島板金</p>
+    </div>
+  </div>
+</footer>
+
+<nav class="fixbar"><a href="#contact">電話 048-477-1579</a><a href="#contact">相談する</a></nav>
+
+<script>
+// header
+const hd=document.getElementById('hd');
+addEventListener('scroll',()=>hd.classList.toggle('on',scrollY>40),{passive:true});
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// hero fold
+const stage=document.getElementById('stage');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let t=setTimeout(()=>stage.classList.add('done'),reduce?0:2900);
+document.getElementById('replay').addEventListener('click',()=>{
+  stage.classList.remove('done');clearTimeout(t);
+  stage.querySelectorAll('animate').forEach(a=>{a.endElement&&a.endElement()});
+  setTimeout(()=>{stage.querySelectorAll('svg.fold animate').forEach(a=>a.beginElement());t=setTimeout(()=>stage.classList.add('done'),2500)},700);
+});
+// shindan
+const D={
+  mune:{h:'1番　屋根のてっぺん（棟）',p:'屋根の面と面が交わる棟は、いちばん風を受ける場所。金属は暑さ寒さで動くので、釘が浮いてくることがあります。',l:['てっぺんの金属に、浮きやゆがみがないか','一部だけ持ち上がっていないか','風でめくれたような影が見えないか']},
+  yane:{h:'2番　屋根の面（屋根材）',p:'スレートなどの屋根材は、年月とともにひび割れや欠け、反りが出てきます。ひびから入った雨水は、はじめは静かに進みます。',l:['屋根材の割れ・欠け・ズレ','反りや浮きがないか'],ex:true},
+  toi:{h:'3番　軒先の雨樋',p:'樋があふれるのは、落ち葉などの詰まりや、樋の傾き・外れのことが多い場所。あふれた水は外壁や足もとを傷めます。',l:['雨の日に、樋の途中から水が落ちていないか','樋が曲がったり、外れたりしていないか']},
+  naka:{h:'5番　天井・壁のシミ',p:'天井のシミは、屋根の下の防水シートが傷んでいるサインのことも。外から見えなくても、中で雨水が進んでいることがあります。',l:['シミが広がっていないか','雨の日だけ濡れる場所がないか','1番の棟、2番の屋根材も一緒に見る']},
+  kabe:{h:'4番　外壁',p:'外壁は塗り替えのほか、金属サイディングへの張り替えもできます。ベランダの水漏れは防水工事で。',l:['すきまや割れがないか','ベランダの床に水がたまっていないか']}
+};
+const body=document.getElementById('ansBody');
+function pick(k){
+  document.querySelectorAll('[data-k]').forEach(b=>b.classList.toggle('on',b.dataset.k===k));
+  const d=D[k];
+  body.innerHTML='<h3>'+d.h+'</h3><p>'+d.p+'</p><ul>'+d.l.map(x=>'<li>'+x+'</li>').join('')+'</ul>'+
+    (d.ex?'<div class="ex show"><img src="shindan-ware.webp" width="929" height="524" alt="ひびの入った屋根材"><span>改修前の屋根（田島板金のインスタグラムより）</span></div>':'');
+}
+document.querySelectorAll('[data-k]').forEach(b=>b.addEventListener('click',()=>pick(b.dataset.k)));
+// form (sample)
+document.getElementById('f').addEventListener('submit',()=>{document.getElementById('msg').textContent='これは制作見本のため、送信されません'});
+</script>
+</body>
+</html>
