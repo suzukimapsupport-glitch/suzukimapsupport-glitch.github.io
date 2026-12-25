@@ -1,0 +1,17 @@
+ヒキダペイント 制作見本 写真の出どころ（12/25）
+
+■ 本物（ヒキダペイントさんのホームページ https://hikida-paint.netlify.app/ に載っている施工写真。ページ内の画像を取り出して縮小・webp化）
+  hero.webp（ツートン外壁と雨樋）／gaiheki.webp（外壁の白と濃色のツートン）／nokiten.webp・kabe-noki.webp（外壁と軒天）
+  yane.webp（金属屋根の施工後）／yane-zen.webp（屋根の全景）／yane-tsuya.webp（屋根の塗膜の質感）
+  toi.webp（雨樋の仕上がり）／hafu.webp（破風・雨樋）／toi-iro.webp（外壁と雨樋の色合わせ）
+  b-bisu・a-bisu（ビス交換前後）／b-cover・a-cover（配管カバー取り外し中・復旧後）／b-tape・a-tape（配管テープ巻き直し前後）／b-hosyu・a-hosyu（補修前・パテ補修後）
+  s-tekkyo・s-bond・s-backup（シーリングの下地処理）／t-hazusu（竪樋の取り外し）／t-kenma（研磨作業）／yojo（窓の養生）／urakawa（配管裏側の塗装）
+  kiroku.webp（塗料の使用量・希釈率の記録）／mihon-ita.webp（自作のサイディング見本板）／iro-ita.webp（メーカーの色・艶見本板）
+  daihyo.webp（代表の写真）／shigoto.webp（塗装作業風景・相談欄の背景にうすく）
+
+■ 使っていないもの
+  はけおくん（キャラクター画像。ファイルにAI生成の印 C2PA があったため使わない）
+  研究所・劇場・古着・バイクの表紙画像（AIっぽい画像のため使わない）
+  インスタ投稿 DhSQaPBmWHz（AIコンテンツのラベル）・DhPrmEhGXV5・DhNG244md-i・DhKiB1AGdNh・DhFYeAsGfgQ の画像（文字入りの表紙か、AIらしい画像のため使わない）
+
+■ 無料素材（Pexels/Pixabay）は使っていない。
