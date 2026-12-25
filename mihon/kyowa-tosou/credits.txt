@@ -1,0 +1,18 @@
+協和塗装工業 制作見本 写真の出どころ（12/25）
+写真はすべて協和塗装工業さんの物。素材写真（Pexels/Pixabay）・AI画像は使っていない。
+
+■ 会社HP http://kyowatosou.kir.jp/ の img/
+  shokunin.webp … head_img.png（右の職人の所だけ切り出し・文字の帯は外した）
+  drone.webp … doro-nn.png（会社のドローン）
+  kanban.webp … kannban.jpg（協和リ・ウォールの看板）
+  jimusho.webp … okigaruni.jpg の左の事務所の写真だけ切り出し
+
+■ インスタ @kyowa.tosou94 の投稿の1枚目（media/?size=l）。写真の下の「Before ○○様邸」の文字は切り落とした
+  hero.webp … DhR-4k2k1Dm（千葉市若葉区K様邸・12/24）
+  kamagaya.webp … Dg0zv5uk2Zc（鎌ケ谷市N様邸）
+  color-house.webp … DgQ-81iExdX（千葉市花見川区N様邸）
+  wall-mask.png … color-house の外壁だけを白くした色えらび用のマスク（手で形を決めて作った）
+  okujou.webp … DghDOXME4GH（千葉市花見川区K様邸）
+  goodjob.webp・toryo.webp … DgXDviJTtet（GOOD JOB保証の登録証／うしろの塗料カタログ）
+
+■ フォント：Google Fonts（Zen Kaku Gothic New・Inter／SIL Open Font License）
