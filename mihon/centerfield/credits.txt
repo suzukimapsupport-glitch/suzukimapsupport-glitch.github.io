@@ -1,0 +1,27 @@
+株式会社Center Field 制作見本 写真の出どころ（12/25）
+無料素材（Pexels など）は使っていない。写真はすべて会社のもの。
+
+■ 本物（会社の施工事例ページ Notion https://volcano-acorn-321.notion.site/Center-Field-7cc3e72e839a41b3baf5c7042634e5f3 ）
+- hero.webp … 【渋谷】60㎡ オフィスリノベーション 1枚目（ヒーロー）
+- c-shibuya.webp … 同 2枚目（施工事例・遊び）
+- office.webp / office2.webp / denki.webp / c-ota.webp … 【群馬県太田市】140㎡ オフィスデザイン設計リノベーション（それぞれ別の写真）
+- shop.webp / shop2.webp / c-yoga.webp … 【用賀】ケーキ屋 スケルトン工事（それぞれ別の写真）
+- gen-b.webp / gen-a.webp … 【鎌ヶ谷】マンション原状回復工事 キッチン Before / After（右はしのインスタ表示を切り落とした）
+- c-kamagaya.webp … 同 トイレ After
+- reno-b.webp / reno-a.webp … 【川崎】一戸建て フルリフォーム キッチン Before / After（上のページ番号と右下の消音マークを消した）
+- c-kawasaki.webp … 同 浴室 After
+- c-hino.webp … 【日野市】歯科クリニック 80㎡
+- c-ogikubo40.webp … 【荻窪】40㎡ カフェ
+- c-ogikubo30.webp … 【荻窪】30㎡ 居抜きカフェ（下の消音マークを切り落とした）
+- c-ebisu.webp … 【恵比寿】77㎡ 美容テナント
+- c-akiba.webp … 【秋葉原】60㎡ オフィスの原状回復工事
+- c-chiba.webp … 【千葉】戸建 外装塗装・原状回復内装工事 After
+- c-harajuku.webp … 【原宿】マンション1LDKフルリノベ
+  ※オフィスステージング（横浜・天王洲・渋谷25坪・新橋・麻布・鶴瀬）の画像は3Dパース（COOHOMの表示あり）なので使っていない
+
+■ 本物（インスタ @centerfield.inc）
+- c-sumida.webp … 投稿 DhSShGBEYEN（12/24ごろ）墨田区のオフィスリノベーション 1枚目
+
+■ 本物（会社ホームページ https://centerfield-inc.com/ ）
+- team.webp … 「選ばれる7つの理由」ページ（POINT 07 良い環境作り）の写真
+- logo-w.png … ロゴ画像を白にしたもの
