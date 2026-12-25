@@ -1,0 +1,16 @@
+株式会社Re:home 制作見本 写真の出どころ（12/25）
+無料素材（Pexels等）は使っていない。全部、会社HP（https://www.re-home-senka.com/shi-gong-shi-li ）の施工事例の本物の写真。
+「after」「before」の帯と「浴室・洗面リフォーム Re:home」の帯は切り落とした。
+
+- hero-before.webp / hero-after.webp … 「枚方市マンション 浴室・洗面リフォーム｜LIXILリノビオ1216サイズをぎりぎり設置」before / after
+- wash.webp … 同じ事例の洗面室 after
+- bath-before / bath-demo / bath-dan / bath-after.webp … 「～戸建てリフォーム 在来浴室からユニットバスへ～」（工事前・解体・断熱材・完成）
+- tk-bath-before / tk-bath-after.webp … 「高槻市戸建て 浴室リフォーム｜LIXILリノビオフィット…」（インスタ DhJqjFeiQtw と同じ事例）※beforeは使っていない
+- kit-fushimi / kit-fushimi2 / kit-fushimi3.webp … 「京都市伏見区マンション キッチンリフォーム｜LIXIL『シエラ』で吊戸をなくし…」（3＝吊戸のある工事前）
+- tk-kit-before / tk-kit-after.webp … 「高槻市戸建て キッチンリフォーム｜ライフ住器ブロックキッチン…」
+- ldk-before / ldk-after.webp … 「枚方市マンション フルリノベーション｜…みらいエコ住宅2026補助金約28.7万円活用」
+- mansion-ldk.webp … 「～マンション リノベーション LDK～」（京都市伏見区）
+- mansion-kit.webp … 「～マンションリノベーション キッチン～」（大阪市・Panasonic ラクシーナ）
+- cat.webp / cat2.webp … 「～猫道～」（吹田市）
+- wall-fall.webp … 「古い外壁が崩落」（枚方市）
+- wall-paint / caulk / roof.webp … 「外壁塗装で新築のような仕上がりに」（枚方市長尾）
