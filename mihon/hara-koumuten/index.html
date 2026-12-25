@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<script>/*fixvh*/(function(){var d=document.documentElement,w=-1;function m(){var p=document.createElement('div');p.style.cssText='position:absolute;top:0;left:0;width:1px;visibility:hidden;pointer-events:none;height:100lvh';d.appendChild(p);var h=p.offsetHeight;d.removeChild(p);if(!h||h<innerHeight)h=innerHeight;return h}function s(){if(innerWidth!==w){w=innerWidth;d.style.setProperty('--vh',m()/100+'px')}}s();addEventListener('resize',s);addEventListener('orientationchange',function(){w=-1;setTimeout(s,200)})})();</script>
+<style>/*fixvh*/html{overflow-anchor:none}</style>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>【制作見本】HARA工務店｜尼崎市の大工・リフォーム屋さん</title>
+<meta name="description" content="制作見本です。尼崎市の大工・リフォーム屋さん HARA工務店。屋根から床下まで。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#16120e; --ink2:#221b15; --lamp:#f3b85e; --lamp2:#ffd89a; --washi:#f4eee4; --mortar:#d8d2c8;
+  --slate:#1b2127; --tile:#10302f; --wood:#33251a; --mut:rgba(244,238,228,.68);
+  --min:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif;
+  --got:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--ink);color:var(--washi);font-family:var(--got);line-height:1.9;font-size:16px;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:var(--min);font-weight:800;line-height:1.3;word-break:auto-phrase;letter-spacing:.02em}
+p{word-break:auto-phrase}
+.nw{white-space:nowrap}
+.wrap{width:min(1180px,100% - 48px);margin:0 auto}
+.mihon{display:inline-block;border:1px solid currentColor;font-size:11px;font-weight:700;letter-spacing:.1em;padding:1px 7px;line-height:1.6}
+
+/* header */
+.hd{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:16px 28px;transition:background .4s}
+.hd.on{background:rgba(22,18,14,.92);backdrop-filter:blur(8px)}
+.logo{display:flex;align-items:center;gap:12px;font-family:var(--min);font-weight:800;font-size:20px;letter-spacing:.08em}
+.logo i{width:34px;height:34px;border:1.5px solid var(--lamp);display:grid;place-items:center;font-style:normal;font-size:15px;color:var(--lamp);letter-spacing:0}
+.nav{display:flex;align-items:center;gap:26px;font-size:14px;font-weight:700}
+.nav a:not(.tel){opacity:.85}
+.nav a:not(.tel):hover{opacity:1;color:var(--lamp)}
+.tel{background:var(--lamp);color:var(--ink);padding:10px 18px;font-weight:700;letter-spacing:.04em}
+@media(max-width:900px){.nav a:not(.tel){display:none}.hd{padding:12px 16px}.logo{font-size:17px}.tel{padding:8px 12px;font-size:13px}}
+
+/* hero */
+.hero{position:relative;height:calc(var(--vh,1vh)*100);min-height:620px;overflow:hidden;background:#000}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:36% 50%;filter:brightness(.16) saturate(.3);animation:lampOn 3.2s .5s forwards}
+@keyframes lampOn{0%{filter:brightness(.16) saturate(.3)}18%{filter:brightness(.42) saturate(.6)}22%{filter:brightness(.2) saturate(.4)}30%{filter:brightness(.58) saturate(.8)}100%{filter:brightness(1) saturate(1.05)}}
+.hero .glow{position:absolute;inset:0;background:radial-gradient(38% 46% at 36% 40%,rgba(255,196,110,.38),transparent 70%);opacity:0;animation:glow 3.2s .5s forwards;mix-blend-mode:screen}
+@keyframes glow{0%,15%{opacity:0}19%{opacity:.7}23%{opacity:.1}32%,100%{opacity:1}}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(0deg,rgba(14,11,8,.94) 0%,rgba(14,11,8,.7) 30%,rgba(14,11,8,0) 62%),linear-gradient(90deg,rgba(14,11,8,.55) 0%,rgba(14,11,8,0) 60%)}
+.hero .in{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding:0 0 calc(var(--vh,1vh)*7)}
+.kick{font-size:14px;font-weight:700;letter-spacing:.18em;color:var(--lamp);margin-bottom:18px}
+.hero h1{font-size:clamp(44px,5.6vw,86px);line-height:1.18}
+.hero h1 b{color:var(--lamp);font-weight:800;text-shadow:0 0 40px rgba(243,184,94,.45)}
+.hero .lead{margin-top:18px;font-size:clamp(15px,1.25vw,18px);max-width:34em;color:var(--mut);font-weight:500}
+.btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:14px;padding:17px 28px;font-weight:700;font-size:15px;letter-spacing:.06em;border:1.5px solid var(--lamp);transition:.25s}
+.btn.f{background:var(--lamp);color:var(--ink)}
+.btn.f:hover{background:var(--lamp2)}
+.btn.o{color:var(--washi);border-color:rgba(244,238,228,.6)}
+.btn.o:hover{border-color:var(--lamp);color:var(--lamp)}
+.btn svg{width:18px;height:18px}
+.note{margin-top:26px;font-size:12px;color:rgba(244,238,228,.62);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.hero .side{position:absolute;right:32px;bottom:calc(var(--vh,1vh)*9);z-index:2;writing-mode:vertical-rl;font-family:var(--min);font-size:15px;letter-spacing:.5em;color:rgba(244,238,228,.75)}
+.hero .side span{color:var(--lamp)}
+@media(max-width:700px){.hero .side{display:none}.hero .shade{background:linear-gradient(0deg,rgba(14,11,8,.95) 8%,rgba(14,11,8,.5) 55%,rgba(14,11,8,.25))}.btn{padding:15px 20px;font-size:14px}}
+
+/* rail (house height indicator) */
+.rail{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:40;display:none;flex-direction:column;align-items:flex-end;gap:16px;font-size:12px;font-weight:700;letter-spacing:.12em;opacity:0;transition:opacity .4s}
+.rail.show{opacity:1}
+.rail a{display:flex;align-items:center;gap:10px;color:rgba(244,238,228,.45);transition:.3s}
+.rail a::after{content:"";width:8px;height:8px;border:1px solid currentColor;border-radius:50%}
+.rail a.cur{color:var(--lamp)}
+.rail a.cur::after{background:var(--lamp);box-shadow:0 0 12px var(--lamp)}
+.rail.lt a{color:rgba(22,18,14,.45)}
+.rail.lt a.cur{color:#a4641a}
+.rail.lt a.cur::after{background:#a4641a;box-shadow:none}
+@media(min-width:1200px){.rail{display:flex}}
+
+/* intro */
+.intro{padding:130px 0 110px;background:var(--ink)}
+.intro .grid{display:grid;grid-template-columns:1.05fr 1fr;gap:70px;align-items:center}
+.intro h2{font-size:clamp(32px,3.6vw,52px)}
+.intro h2 b{color:var(--lamp)}
+.intro p{margin-top:26px;color:var(--mut);max-width:30em}
+.house{position:relative}
+.house svg{width:100%;height:auto;overflow:visible}
+.house .lbl{font-family:var(--got);font-size:15px;font-weight:700;fill:var(--washi)}
+.house .lbl2{font-family:var(--got);font-size:12px;fill:rgba(244,238,228,.55)}
+.house .hz{cursor:pointer}
+.house .hz rect,.house .hz path.fillz{fill:rgba(243,184,94,0);transition:fill .3s}
+.house .hz:hover rect,.house .hz:hover path.fillz{fill:rgba(243,184,94,.16)}
+@media(max-width:900px){.intro{padding:96px 0 80px}.intro .grid{grid-template-columns:1fr;gap:40px}}
+
+/* menu */
+.menu{padding:0 0 120px;background:var(--ink)}
+.menu h2{font-size:clamp(26px,2.6vw,36px);margin-bottom:34px}
+.mgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:2px}
+.mi{position:relative;aspect-ratio:3/4;overflow:hidden;display:block}
+.mi img{width:100%;height:100%;object-fit:cover;filter:brightness(.55) saturate(.8);transition:transform .8s,filter .5s}
+.mi:hover img{transform:scale(1.05);filter:brightness(.8)}
+.mi::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(14,11,8,.9),transparent 60%)}
+.mi .t{position:absolute;left:22px;right:22px;bottom:22px;z-index:2}
+.mi .n{font-family:var(--min);color:var(--lamp);font-size:14px;letter-spacing:.1em}
+.mi h3{font-size:clamp(22px,2vw,30px);margin:6px 0 4px}
+.mi small{font-size:13px;color:var(--mut);display:block;line-height:1.6}
+@media(max-width:900px){.mgrid{grid-template-columns:1fr 1fr}.mi .t{left:14px;right:14px;bottom:14px}}
+
+/* work scenes */
+.sc{position:relative;padding:130px 0;overflow:hidden}
+.sc .big{position:absolute;font-family:var(--min);font-weight:800;line-height:1;pointer-events:none;color:rgba(255,255,255,.05);font-size:clamp(180px,26vw,420px);top:40px;right:-2vw;writing-mode:vertical-rl;letter-spacing:-.04em}
+.sc .head{display:flex;align-items:center;gap:16px;font-family:var(--min);font-size:15px;letter-spacing:.12em;color:var(--lamp);margin-bottom:22px}
+.sc .head::after{content:"";width:60px;height:1px;background:currentColor}
+.sc h2{font-size:clamp(34px,4.4vw,64px)}
+.sc .body{margin-top:26px;max-width:31em;color:var(--mut)}
+.sc .row{position:relative;display:grid;grid-template-columns:1fr 1.15fr;gap:64px;align-items:center}
+.sc .row.rev{grid-template-columns:1.15fr 1fr}
+.sc .row.rev .txt{order:2}
+.list{margin-top:34px;display:grid;grid-template-columns:1fr 1fr;border-top:1px solid rgba(244,238,228,.2)}
+.list li{list-style:none;padding:13px 4px;border-bottom:1px solid rgba(244,238,228,.2);font-weight:700;font-size:15px;display:flex;gap:10px;align-items:baseline}
+.list li::before{content:"";flex:none;width:6px;height:6px;background:var(--lamp);transform:translateY(-2px)}
+.ph{position:relative}
+.ph figure{position:relative;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph figcaption{position:absolute;left:0;bottom:0;padding:8px 14px;background:rgba(14,11,8,.78);font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--washi)}
+.ph .a{aspect-ratio:4/3}
+.ph .b{position:absolute;width:42%;aspect-ratio:3/4;left:-8%;bottom:-14%;border:6px solid var(--bgc,#000);box-shadow:0 20px 50px rgba(0,0,0,.4)}
+.ph.tall .a{aspect-ratio:4/5;width:78%;margin-left:auto}
+.ph.tall .b{left:0;bottom:-10%;width:46%}
+.fact{margin-top:30px;padding:20px 22px;border-left:3px solid var(--lamp);background:rgba(255,255,255,.04);font-size:14.5px;color:var(--washi)}
+.fact b{color:var(--lamp)}
+.s1{background:var(--slate);--bgc:var(--slate)}
+.s2{background:var(--tile);--bgc:var(--tile)}
+.s2 .big{color:rgba(160,225,215,.06)}
+.s3{background:var(--wood);--bgc:var(--wood)}
+.s4{background:var(--mortar);color:var(--ink);--bgc:var(--mortar)}
+.s4 .big{color:rgba(22,18,14,.06)}
+.s4 .head{color:#9a5c14}
+.s4 .body{color:rgba(22,18,14,.75)}
+.s4 .list{border-color:rgba(22,18,14,.2)}
+.s4 .list li{border-color:rgba(22,18,14,.2)}
+.s4 .list li::before{background:#9a5c14}
+.s4 .fact{background:rgba(22,18,14,.05);color:var(--ink);border-color:#9a5c14}
+.s4 .fact b{color:#9a5c14}
+.trio{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:10px;margin-top:70px}
+.trio figure{position:relative;aspect-ratio:3/4;overflow:hidden}
+.trio figure:first-child{aspect-ratio:auto}
+.trio img{width:100%;height:100%;object-fit:cover}
+.trio figcaption{position:absolute;left:0;bottom:0;padding:8px 14px;background:rgba(14,11,8,.8);font-size:12px;font-weight:700;color:var(--washi)}
+@media(max-width:900px){
+  .sc{padding:96px 0}
+  .sc .row,.sc .row.rev{grid-template-columns:1fr;gap:56px}
+  .sc .row.rev .txt{order:0}
+  .ph .b{left:auto;right:-4%;bottom:-12%;width:40%}
+  .ph.tall .a{width:84%;margin-left:0}
+  .ph.tall .b{left:auto;right:0}
+  .trio{grid-template-columns:1fr 1fr;margin-top:56px}
+  .trio figure:first-child{grid-column:1/-1;aspect-ratio:4/3}
+  .sc .big{font-size:150px;top:20px}
+}
+@media(max-width:520px){.list{grid-template-columns:1fr}}
+
+/* play */
+.play{background:#efe7da;color:var(--ink);padding:130px 0}
+.play .head{display:flex;align-items:center;gap:16px;font-family:var(--min);font-size:15px;letter-spacing:.12em;color:#9a5c14;margin-bottom:22px}
+.play .head::after{content:"";width:60px;height:1px;background:currentColor}
+.play h2{font-size:clamp(32px,4vw,58px)}
+.play .body{margin-top:20px;max-width:36em;color:rgba(22,18,14,.75)}
+.pbox{margin-top:50px;display:grid;grid-template-columns:1.2fr 1fr;gap:0;background:#fffaf2;border:1px solid rgba(22,18,14,.12);box-shadow:0 30px 70px rgba(70,45,10,.12)}
+.stage{position:relative;padding:28px;border-right:1px solid rgba(22,18,14,.1);background:
+ linear-gradient(rgba(22,18,14,.05) 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,rgba(22,18,14,.05) 1px,transparent 1px) 0 0/24px 24px}
+.stage svg{width:100%;height:auto;display:block}
+.stage .cap{position:absolute;left:28px;top:22px;font-size:12px;font-weight:700;letter-spacing:.1em;color:rgba(22,18,14,.55)}
+.ctrl{padding:34px 34px 30px;display:flex;flex-direction:column;gap:26px}
+.ctrl label{display:block;font-weight:700;font-size:14px;margin-bottom:10px}
+.seg{display:grid;grid-template-columns:repeat(4,1fr);border:1.5px solid var(--ink)}
+.seg button{font:inherit;font-weight:700;font-size:14px;padding:10px 0;border:0;background:transparent;cursor:pointer;color:var(--ink)}
+.seg button+button{border-left:1.5px solid var(--ink)}
+.seg button.on{background:var(--ink);color:var(--lamp)}
+.range{width:100%;accent-color:#b26d1c}
+.rv{float:right;font-family:var(--min);font-size:18px}
+.sw{display:grid;grid-template-columns:1fr 1fr;border:1.5px solid var(--ink)}
+.sw button{font:inherit;font-weight:700;padding:14px 0;border:0;background:transparent;cursor:pointer;font-size:15px;color:var(--ink)}
+.sw button+button{border-left:1.5px solid var(--ink)}
+.sw button.on{background:#b26d1c;color:#fff}
+.out{border-top:1px solid rgba(22,18,14,.15);padding-top:22px}
+.out .k{font-size:13px;color:rgba(22,18,14,.6);font-weight:700}
+.out .v{font-family:var(--min);font-size:clamp(28px,2.8vw,40px);line-height:1.25;margin:4px 0 6px}
+.out .v small{font-size:.5em;margin-left:4px}
+.out .msg{font-weight:700;font-size:15px;min-height:3.4em}
+.out .msg.ng{color:#b33a1e}
+.out .msg.ok{color:#2d6a3c}
+.pnote{font-size:12px;color:rgba(22,18,14,.6);line-height:1.7}
+.pcta{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:30px}
+.pcta .btn{border-color:var(--ink);color:var(--ink)}
+.pcta .btn.f{background:var(--ink);color:var(--lamp)}
+@media(max-width:900px){.play{padding:96px 0}.pbox{grid-template-columns:1fr}.stage{border-right:0;border-bottom:1px solid rgba(22,18,14,.1);padding:44px 14px 14px}.stage .cap{left:16px;top:14px}.ctrl{padding:26px 20px}}
+
+/* cases */
+.cases{background:var(--ink);padding:130px 0}
+.cases .head{display:flex;align-items:center;gap:16px;font-family:var(--min);font-size:15px;letter-spacing:.12em;color:var(--lamp);margin-bottom:22px}
+.cases .head::after{content:"";width:60px;height:1px;background:currentColor}
+.cases h2{font-size:clamp(32px,4vw,58px)}
+.tabs{display:flex;gap:0;margin-top:44px;border-bottom:1px solid rgba(244,238,228,.2);overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{font:inherit;font-weight:700;font-size:15px;color:rgba(244,238,228,.55);background:none;border:0;padding:14px 22px;cursor:pointer;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tabs button.on{color:var(--lamp);border-color:var(--lamp)}
+.cbody{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;margin-top:40px;align-items:center}
+.ba{position:relative;overflow:hidden;aspect-ratio:4/3;user-select:none;touch-action:pan-y;cursor:ew-resize;background:#000}
+.ba.p{aspect-ratio:4/5;max-width:560px}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba .af{clip-path:inset(0 0 0 var(--x,50%))}
+.ba .bar{position:absolute;top:0;bottom:0;left:var(--x,50%);width:2px;background:var(--lamp);transform:translateX(-1px)}
+.ba .knob{position:absolute;top:50%;left:var(--x,50%);width:52px;height:52px;border-radius:50%;background:var(--lamp);transform:translate(-50%,-50%);display:grid;place-items:center;color:var(--ink);box-shadow:0 6px 20px rgba(0,0,0,.4)}
+.ba .tg{position:absolute;top:14px;padding:4px 12px;font-size:12px;font-weight:700;background:rgba(14,11,8,.8);letter-spacing:.1em}
+.ba .tg.l{left:14px}.ba .tg.r{right:14px;background:var(--lamp);color:var(--ink)}
+.cinfo h3{font-size:clamp(24px,2.4vw,34px)}
+.cinfo p{margin-top:18px;color:var(--mut)}
+.cinfo .from{margin-top:22px;font-size:12px;color:rgba(244,238,228,.5)}
+@media(max-width:900px){.cases{padding:96px 0}.cbody{grid-template-columns:1fr;gap:30px}.ba.p{max-width:none}.tabs button{padding:12px 14px;font-size:14px}}
+
+/* flow */
+.flow{background:#1f1914;padding:130px 0}
+.flow .head{display:flex;align-items:center;gap:16px;font-family:var(--min);font-size:15px;letter-spacing:.12em;color:var(--lamp);margin-bottom:22px}
+.flow .head::after{content:"";width:60px;height:1px;background:currentColor}
+.flow h2{font-size:clamp(32px,4vw,58px)}
+.flow .body{margin-top:20px;max-width:34em;color:var(--mut)}
+.steps{margin-top:60px;display:grid;grid-template-columns:repeat(5,1fr);gap:0;position:relative}
+.steps::before{content:"";position:absolute;left:0;right:0;top:27px;height:2px;background:linear-gradient(90deg,var(--lamp),rgba(243,184,94,.15))}
+.st{position:relative;padding-right:22px}
+.st .d{width:56px;height:56px;border-radius:50%;background:#1f1914;border:2px solid var(--lamp);display:grid;place-items:center;font-family:var(--min);font-size:20px;color:var(--lamp);position:relative}
+.st:first-child .d{background:var(--lamp);color:var(--ink);box-shadow:0 0 30px rgba(243,184,94,.5)}
+.st h3{font-size:20px;margin:22px 0 10px}
+.st p{font-size:14px;color:var(--mut);line-height:1.8}
+@media(max-width:900px){.flow{padding:96px 0}.steps{grid-template-columns:1fr;gap:30px}.steps::before{left:27px;right:auto;top:0;bottom:0;width:2px;height:auto;background:linear-gradient(180deg,var(--lamp),rgba(243,184,94,.15))}.st{display:grid;grid-template-columns:56px 1fr;column-gap:20px;padding:0}.st .d{grid-row:span 2}.st h3{margin:8px 0 4px}}
+
+/* area */
+.area{background:var(--ink);padding:120px 0;position:relative;overflow:hidden}
+.area .grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.area .head{display:flex;align-items:center;gap:16px;font-family:var(--min);font-size:15px;letter-spacing:.12em;color:var(--lamp);margin-bottom:22px}
+.area .head::after{content:"";width:60px;height:1px;background:currentColor}
+.area h2{font-size:clamp(32px,4vw,58px)}
+.area p{margin-top:22px;color:var(--mut)}
+.area dl{margin-top:30px;display:grid;grid-template-columns:6em 1fr;border-top:1px solid rgba(244,238,228,.2)}
+.area dt,.area dd{padding:14px 0;border-bottom:1px solid rgba(244,238,228,.2);font-size:15px}
+.area dt{font-weight:700;color:var(--lamp)}
+.lampmap{position:relative;aspect-ratio:1;max-width:460px;margin:0 auto;width:100%}
+.lampmap .r{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(243,184,94,.25)}
+.lampmap .r2{inset:16%}.lampmap .r3{inset:32%;background:radial-gradient(circle,rgba(243,184,94,.35),rgba(243,184,94,0) 70%);border-color:rgba(243,184,94,.5)}
+.lampmap .c{position:absolute;left:50%;top:60%;transform:translate(-50%,-50%);text-align:center}
+.lampmap .c b{display:block;font-family:var(--min);font-size:clamp(30px,3.4vw,44px);color:var(--washi)}
+.lampmap .c span{font-size:13px;color:var(--lamp);font-weight:700;letter-spacing:.1em}
+.lampmap .dot{position:absolute;left:50%;top:50%;width:14px;height:14px;border-radius:50%;background:var(--lamp);transform:translate(-50%,-150%);box-shadow:0 0 0 0 rgba(243,184,94,.6);animation:ping 2.4s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(243,184,94,.6)}100%{box-shadow:0 0 0 34px rgba(243,184,94,0)}}
+@media(max-width:900px){.area{padding:96px 0}.area .grid{grid-template-columns:1fr}}
+
+/* contact */
+.ct{position:relative;padding:140px 0 120px;overflow:hidden}
+.ct>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.32)}
+.ct .in{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.ct h2{font-size:clamp(34px,4.4vw,64px)}
+.ct h2 b{color:var(--lamp)}
+.ct .body{margin-top:22px;color:var(--mut);max-width:28em}
+.bigtel{display:block;margin-top:34px;font-family:var(--min);font-size:clamp(36px,4.6vw,62px);letter-spacing:.04em;color:var(--washi);line-height:1.1}
+.bigtel small{display:block;font-family:var(--got);font-size:13px;color:var(--lamp);font-weight:700;letter-spacing:.12em;margin-bottom:8px}
+.hours{margin-top:10px;font-size:14px;color:var(--mut)}
+.line{display:inline-flex;margin-top:28px;align-items:center;gap:12px;background:#06c755;color:#fff;padding:16px 26px;font-weight:700}
+.form{background:rgba(22,18,14,.82);border:1px solid rgba(244,238,228,.16);padding:34px;backdrop-filter:blur(6px)}
+.form h3{font-size:22px;margin-bottom:20px}
+.form label{display:block;font-size:13px;font-weight:700;margin:14px 0 6px;color:var(--mut)}
+.form input,.form select,.form textarea{width:100%;font:inherit;font-size:15px;padding:12px 14px;background:rgba(255,255,255,.06);border:1px solid rgba(244,238,228,.22);color:var(--washi)}
+.form textarea{height:100px;resize:vertical}
+.form select option{color:#000}
+.form button{margin-top:22px;width:100%;font:inherit;font-weight:700;font-size:16px;padding:16px;border:0;background:var(--lamp);color:var(--ink);cursor:pointer}
+.form .fm{font-size:12px;color:rgba(244,238,228,.55);margin-top:12px;min-height:1.6em}
+@media(max-width:900px){.ct{padding:100px 0 90px}.ct .in{grid-template-columns:1fr;gap:44px}.form{padding:24px 18px}}
+
+/* footer */
+.ft{background:#0e0b08;padding:60px 0 120px;font-size:13px;color:rgba(244,238,228,.6)}
+.ft .g{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+.ft .logo{color:var(--washi);margin-bottom:14px}
+.ft p{line-height:1.9}
+.ft .mm{margin-top:30px;padding-top:20px;border-top:1px solid rgba(244,238,228,.12);font-size:12px}
+
+/* fixed bottom (sp) */
+.fb{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;grid-template-columns:1fr 1fr 1fr;background:rgba(14,11,8,.96);border-top:1px solid rgba(243,184,94,.3)}
+.fb a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:9px 0 10px;font-size:11px;font-weight:700}
+.fb a svg{width:20px;height:20px}
+.fb a:nth-child(1){background:var(--lamp);color:var(--ink)}
+.fb a:nth-child(2){color:#33d17a}
+@media(max-width:900px){.fb{display:grid}}
+
+/* reveal */
+.rv-up{opacity:0;transform:translateY(34px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv-up.vis{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv-up{opacity:1;transform:none;transition:none}.hero img{animation:none;filter:brightness(1)}.hero .glow{animation:none;opacity:1}}
+</style>
+</head>
+<body>
+
+<header class="hd" id="hd">
+  <a href="#top" class="logo"><i>H</i>HARA工務店 <span class="mihon" style="font-family:var(--got);font-size:10px;color:var(--lamp)">制作見本</span></a>
+  <nav class="nav">
+    <a href="#menu">できる工事</a><a href="#play">開き戸→引き戸</a><a href="#cases">施工事例</a><a href="#flow">相談の流れ</a><a href="#area">対応地域</a>
+    <a href="#contact" class="tel">06-7165-2102</a>
+  </nav>
+</header>
+
+<nav class="rail" id="rail" aria-label="いまの場所">
+  <a href="#s1" data-s="s1">屋根</a><a href="#s2" data-s="s2">水まわり</a><a href="#s3" data-s="s3">床・建具</a><a href="#s4" data-s="s4">手仕事</a>
+</nav>
+
+<main id="top">
+<section class="hero">
+  <img src="hero.webp" alt="HARA工務店が手がけた住まいのキッチンとダイニング。ペンダントライトが灯っている" fetchpriority="high">
+  <div class="glow"></div><div class="shade"></div>
+  <div class="in wrap">
+    <p class="kick">尼崎市の大工・リフォーム屋さん</p>
+    <h1>暮らしに、<br><b>灯り</b>をともす</h1>
+    <p class="lead">屋根から床下まで。開き戸1枚、スイッチ1つの小さな事でも、お家に関することなら、なんでもご相談ください。</p>
+    <div class="btns">
+      <a href="#contact" class="btn f">写真を送って相談する <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      <a href="#cases" class="btn o">施工事例を見る</a>
+    </div>
+    <p class="note"><span class="mihon">制作見本</span>写真はHARA工務店のホームページの施工事例より</p>
+  </div>
+  <p class="side">屋根から<span>　　</span>床下まで</p>
+</section>
+
+<section class="intro">
+  <div class="wrap grid">
+    <div class="rv-up">
+      <p class="kick">ハラコーが目指す工務店</p>
+      <h2>屋根から、<br><b>床下</b>まで</h2>
+      <p>HARA工務店は、兵庫県尼崎市の工務店です。屋根の工事も、水まわりの入れ替えも、建具の調子が悪いときも。昨日より快適に、リフォームを通して暮らしに明かりを灯すことを目指しています。</p>
+      <p>家の図の、気になる所をさわってみてください。できる工事の案内に飛びます。</p>
+    </div>
+    <div class="house rv-up" aria-label="家の断面図。さわるとその工事の案内へ">
+      <svg viewBox="0 0 520 470" role="img">
+        <defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3b85e" stop-opacity=".22"/><stop offset="1" stop-color="#f3b85e" stop-opacity="0"/></linearGradient></defs>
+        <!-- roof -->
+        <a href="#s1" class="hz"><path class="fillz" d="M40 170 L260 30 L480 170 Z"/><path d="M40 170 L260 30 L480 170" fill="none" stroke="#f3b85e" stroke-width="3"/>
+          <text x="260" y="128" text-anchor="middle" class="lbl">屋根</text><text x="260" y="150" text-anchor="middle" class="lbl2">カバー工法・塗装・樋</text></a>
+        <rect x="70" y="170" width="380" height="250" fill="none" stroke="rgba(244,238,228,.5)" stroke-width="2"/>
+        <line x1="70" y1="295" x2="450" y2="295" stroke="rgba(244,238,228,.3)" stroke-width="1.5"/>
+        <line x1="260" y1="170" x2="260" y2="420" stroke="rgba(244,238,228,.3)" stroke-width="1.5"/>
+        <!-- lamp -->
+        <line x1="165" y1="170" x2="165" y2="196" stroke="rgba(244,238,228,.5)"/><path d="M152 206 h26 l-6 -10 h-14z" fill="#f3b85e"/><path d="M120 208 L210 208 L240 290 L90 290 Z" fill="url(#lg)"/>
+        <!-- kitchen -->
+        <a href="#s2" class="hz"><rect x="72" y="297" width="186" height="121"/>
+          <rect x="96" y="372" width="120" height="44" fill="none" stroke="rgba(244,238,228,.6)" stroke-width="1.5"/><path d="M180 372 v-20 h18" fill="none" stroke="rgba(244,238,228,.6)" stroke-width="1.5"/>
+          <text x="165" y="330" text-anchor="middle" class="lbl">水まわり</text><text x="165" y="350" text-anchor="middle" class="lbl2">キッチン・お風呂</text></a>
+        <!-- door -->
+        <a href="#s3" class="hz"><rect x="262" y="172" width="186" height="121"/>
+          <rect x="370" y="212" width="40" height="80" fill="none" stroke="rgba(244,238,228,.6)" stroke-width="1.5"/><line x1="340" y1="210" x2="420" y2="210" stroke="#f3b85e" stroke-width="2"/>
+          <text x="318" y="232" text-anchor="middle" class="lbl">床・建具</text><text x="318" y="252" text-anchor="middle" class="lbl2">引き戸・畳</text></a>
+        <!-- craft -->
+        <a href="#s4" class="hz"><rect x="262" y="297" width="186" height="121"/>
+          <rect x="300" y="350" width="110" height="66" fill="none" stroke="rgba(244,238,228,.6)" stroke-width="1.5"/><line x1="300" y1="372" x2="410" y2="372" stroke="rgba(244,238,228,.6)"/><line x1="300" y1="394" x2="410" y2="394" stroke="rgba(244,238,228,.6)"/>
+          <text x="355" y="330" text-anchor="middle" class="lbl">大工の手仕事</text></a>
+        <!-- under floor -->
+        <line x1="40" y1="420" x2="480" y2="420" stroke="#f3b85e" stroke-width="3"/>
+        <path d="M80 432 h360" stroke="rgba(244,238,228,.25)" stroke-dasharray="6 8" stroke-width="2"/>
+        <text x="260" y="460" text-anchor="middle" class="lbl2">床下（漏水・配管・床の下地）</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="wrap">
+    <h2 class="rv-up">どこを直したいですか</h2>
+    <div class="mgrid">
+      <a href="#s1" class="mi rv-up"><img src="roof-black.webp" alt="黒いガルバリウム鋼板の屋根" loading="lazy"><div class="t"><span class="n">01</span><h3>屋根・外まわり</h3><small>カバー工法・屋根塗装・樋・ブロック塀</small></div></a>
+      <a href="#s2" class="mi rv-up"><img src="kitchen-after.webp" alt="入れ替えた流し台" loading="lazy"><div class="t"><span class="n">02</span><h3>水まわり</h3><small>キッチン・お風呂・洗面台・トイレ</small></div></a>
+      <a href="#s3" class="mi rv-up"><img src="door-after.webp" alt="開き戸から変えた引き戸" loading="lazy"><div class="t"><span class="n">03</span><h3>床・建具</h3><small>引き戸・畳からフローリング・敷居</small></div></a>
+      <a href="#s4" class="mi rv-up"><img src="bonsai.webp" alt="モルタル仕上げの盆栽高台" loading="lazy"><div class="t"><span class="n">04</span><h3>大工の手仕事</h3><small>造作家具・店舗内装・左官</small></div></a>
+    </div>
+  </div>
+</section>
+
+<section class="sc s1" id="s1">
+  <div class="big" aria-hidden="true">守る</div>
+  <div class="wrap row">
+    <div class="txt rv-up">
+      <p class="head">01　屋根・外まわり</p>
+      <h2>はがさず、<br>かぶせる</h2>
+      <p class="body">古い屋根をはがさずに、上から軽い金属屋根をかぶせるカバー工法。解体や処分が少なく、工事のあいだの暮らしへの負担もおさえられます。屋根が二重になるので、断熱や音にも。</p>
+      <ul class="list">
+        <li>屋根カバー工法</li><li>屋根塗装</li><li>樋の交換</li><li>棟板金の新設</li><li>ブロック塀・外構</li><li>テント・ポスト・シャッター</li>
+      </ul>
+    </div>
+    <div class="ph rv-up">
+      <figure class="a"><img src="roof-after.webp" alt="カバー工法で仕上げた金属屋根" loading="lazy"><figcaption>カバー工法の後</figcaption></figure>
+      <figure class="b"><img src="roof-before.webp" alt="ひび割れや汚れのある工事前の屋根" loading="lazy"><figcaption>工事前</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sc s2" id="s2">
+  <div class="big" aria-hidden="true">流す</div>
+  <div class="wrap row rev">
+    <div class="txt rv-up">
+      <p class="head">02　水まわり</p>
+      <h2>見えなくなる所<span class="nw">まで</span></h2>
+      <p class="body">流し台の下は、完成すると見えなくなる部分。だからこそ、配管の接続まで丁寧に。古いキッチンを外すと、配管まわりの状態もよく分かります。</p>
+      <ul class="list">
+        <li>キッチン入れ替え</li><li>ユニットバス交換</li><li>浴室の再生</li><li>洗面台の交換</li><li>トイレ交換</li><li>給湯器・換気扇</li><li>漏水の原因さがし</li><li>水栓・配水管</li>
+      </ul>
+    </div>
+    <div class="ph tall rv-up">
+      <figure class="a"><img src="bath.webp" alt="ユニットバスの設置工事" loading="lazy"><figcaption>ユニットバス交換</figcaption></figure>
+      <figure class="b"><img src="senmen.webp" alt="交換した洗面台" loading="lazy"><figcaption>洗面台</figcaption></figure>
+    </div>
+  </div>
+  <div class="wrap trio">
+    <figure class="rv-up"><img src="kitchen-work.webp" alt="流し台の下の配管を接続している職人" loading="lazy"><figcaption>流し台の下の配管を接続</figcaption></figure>
+    <figure class="rv-up"><img src="kitchen-before.webp" alt="入れ替え前の流し台" loading="lazy"><figcaption>年季の入った流し台</figcaption></figure>
+    <figure class="rv-up"><img src="kitchen-after.webp" alt="入れ替え後の流し台" loading="lazy"><figcaption>入れ替えた後</figcaption></figure>
+  </div>
+</section>
+
+<section class="sc s3" id="s3">
+  <div class="big" aria-hidden="true">引く</div>
+  <div class="wrap row">
+    <div class="txt rv-up">
+      <p class="head">03　床・建具</p>
+      <h2>スッと動く、<br>を作る</h2>
+      <p class="body">建具がスッと動くかどうかは、敷居と鴨居の溝や、レールの取り付けで決まります。完成すると目立たない部分だから、まっすぐ水平に。畳からフローリングにするときも、根太を組んで高さを合わせ、断熱材を敷いてから床を張ります。</p>
+      <ul class="list">
+        <li>開き戸から引き戸へ</li><li>畳からフローリング</li><li>フローリング増し張り</li><li>敷居の入れ替え</li><li>畳の表替え・襖</li><li>間仕切り壁</li>
+      </ul>
+      <p class="fact"><b>増し張り</b>　今の床の上に薄いフローリングを張る方法。はがさないので、工事が短く、廃材も少なめ。マンションでも施工しやすい方法です。</p>
+    </div>
+    <div class="ph tall rv-up">
+      <figure class="a"><img src="door-rail.webp" alt="引き戸のレールを取り付けたところ" loading="lazy"><figcaption>引き戸のレールを取り付け</figcaption></figure>
+      <figure class="b"><img src="washitsu-neda.webp" alt="畳を外して根太を組んだ床" loading="lazy"><figcaption>根太を組む</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sc s4" id="s4">
+  <div class="big" aria-hidden="true">造る</div>
+  <div class="wrap row rev">
+    <div class="txt rv-up">
+      <p class="head">04　大工の手仕事</p>
+      <h2>寸法ぴったりに、<br>仕込む</h2>
+      <p class="body">既製品だとサイズが合わない場所に、ぴったりの棚やカウンターを。店舗の内装で使う大工の技は、お家のリフォームにもそのまま活かせます。左官の手仕事で仕上げた、HARA工務店オリジナルのモルタルの盆栽高台も作っています。</p>
+      <ul class="list">
+        <li>造作家具・本棚</li><li>店舗の内装・カウンター</li><li>オフィスの間仕切り</li><li>玄関のスロープ</li><li>盆栽高台（左官）</li><li>網戸・ドアクローザー</li>
+      </ul>
+      <p class="fact"><b>en.</b>　HARA工務店が作った、路地裏の小さな隠れ家。信楽焼や手作りキャンドルのセレクトショップで、盆栽高台も置いています（インスタ @en.selectshop）。</p>
+    </div>
+    <div class="ph rv-up">
+      <figure class="a"><img src="zousaku.webp" alt="照明が灯った造作のカウンター" loading="lazy"><figcaption>工場で作って現場に収めた造作家具</figcaption></figure>
+      <figure class="b"><img src="bonsai.webp" alt="モルタル仕上げの盆栽高台" loading="lazy"><figcaption>盆栽高台</figcaption></figure>
+    </div>
+  </div>
+  <div class="wrap trio">
+    <figure class="rv-up"><img src="slope.webp" alt="段差をなくした玄関のスロープ" loading="lazy"><figcaption>段差をなくした玄関スロープ</figcaption></figure>
+    <figure class="rv-up"><img src="tana.webp" alt="造作の棚" loading="lazy"><figcaption>造作の棚</figcaption></figure>
+    <figure class="rv-up"><img src="office.webp" alt="オフィスの間仕切り工事" loading="lazy"><figcaption>オフィスに壁を作る</figcaption></figure>
+  </div>
+</section>
+
+<section class="play" id="play">
+  <div class="wrap">
+    <p class="head rv-up">ためしてみる</p>
+    <h2 class="rv-up">開き戸を、<br>引き戸にしたら</h2>
+    <p class="body rv-up">ドアの幅と、ドアの前の家具までの長さを入れてみてください。開き戸が開くときに使う床の広さと、家具に当たるかどうかがわかります。</p>
+    <div class="pbox rv-up">
+      <div class="stage">
+        <p class="cap">上から見た図</p>
+        <svg id="plan" viewBox="0 0 400 320" aria-label="ドアを上から見た図">
+          <rect x="20" y="40" width="360" height="14" fill="#3a3129"/>
+          <rect id="gap" x="0" y="40" width="0" height="14" fill="#fffaf2"/>
+          <path id="arc" d="" fill="rgba(178,109,28,.16)" stroke="#b26d1c" stroke-width="1.5" stroke-dasharray="5 5"/>
+          <line id="leaf" x1="0" y1="0" x2="0" y2="0" stroke="#16120e" stroke-width="6" stroke-linecap="round"/>
+          <g id="slide"><line id="srail" x1="0" y1="58" x2="0" y2="58" stroke="#b26d1c" stroke-width="2.5"/><rect id="sleaf" x="0" y="60" width="0" height="7" fill="#16120e"/></g>
+          <rect id="furn" x="0" y="0" width="0" height="56" fill="#cbb89c" stroke="#8f7a5c"/>
+          <text id="ftx" x="0" y="0" font-size="13" font-weight="700" fill="#5d4c35" text-anchor="middle">家具</text>
+          <g id="dim"><line id="dl" x1="0" y1="0" x2="0" y2="0" stroke="#16120e" stroke-width="1"/><text id="dt" x="0" y="0" font-size="12" font-weight="700" fill="#16120e"></text></g>
+          <text x="200" y="22" font-size="12" fill="rgba(22,18,14,.5)" text-anchor="middle" id="walltx">壁</text>
+          <g id="level" opacity="0"><rect x="150" y="285" width="100" height="18" rx="9" fill="#e9f3d6" stroke="#6b8a3a"/><line x1="192" y1="285" x2="192" y2="303" stroke="#6b8a3a"/><line x1="208" y1="285" x2="208" y2="303" stroke="#6b8a3a"/><circle id="bub" cx="200" cy="294" r="6" fill="#fff" stroke="#6b8a3a"/><text x="200" y="278" font-size="11" fill="#3e5a1a" text-anchor="middle" font-weight="700">レールは、まっすぐ水平に</text></g>
+        </svg>
+      </div>
+      <div class="ctrl">
+        <div><label>ドアの幅</label><div class="seg" id="wseg"><button data-w="60">60cm</button><button data-w="70">70cm</button><button data-w="80" class="on">80cm</button><button data-w="90">90cm</button></div></div>
+        <div><label for="dr">ドアの前の家具まで <span class="rv" id="dv">70cm</span></label><input type="range" id="dr" class="range" min="30" max="130" step="5" value="70"></div>
+        <div class="sw" id="sw"><button data-m="hiraki" class="on">開き戸</button><button data-m="hiki">引き戸にする</button></div>
+        <div class="out">
+          <p class="k" id="ok">開くときに使う床</p>
+          <p class="v" id="ov">0.50<small>㎡</small></p>
+          <p class="msg" id="om"></p>
+        </div>
+        <p class="pnote">図は目安です。引き戸は、横に戸を逃がす壁が要ります。壁の中の柱や配線で変わるので、実際は現場を見てお伝えします。</p>
+      </div>
+    </div>
+    <div class="pcta rv-up">
+      <a href="#contact" class="btn f">LINEで「引き戸」と送る</a>
+      <span style="font-size:14px;color:rgba(22,18,14,.7)">現場の写真を送ってもらえると話が早いです</span>
+    </div>
+  </div>
+</section>
+
+<section class="cases" id="cases">
+  <div class="wrap">
+    <p class="head rv-up">施工事例</p>
+    <h2 class="rv-up">前と後を、<br>くらべてみる</h2>
+    <div class="tabs rv-up" id="tabs">
+      <button class="on" data-i="0">開き戸→引き戸</button><button data-i="1">キッチン入れ替え</button><button data-i="2">和室→洋室</button><button data-i="3">屋根カバー工法</button>
+    </div>
+    <div class="cbody rv-up">
+      <div class="ba p" id="ba">
+        <img id="bb" src="door-before.webp" alt="工事前">
+        <img id="aa" class="af" src="door-after.webp" alt="工事後">
+        <span class="tg l">前</span><span class="tg r">後</span>
+        <div class="bar"></div><div class="knob"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></div>
+      </div>
+      <div class="cinfo">
+        <h3 id="ct">開き戸を、引き戸に変える</h3>
+        <p id="cp">既存の開き戸と枠を外して、新しい引き戸のレールを取り付け。位置を合わせて、開け閉めの動きを確認しました。引き戸になると、開くときに場所を取らなくなります。</p>
+        <p class="from" id="cf">2026年12月の施工</p>
+        <p class="from">つまみを左右に動かすと、前と後が見られます。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="flow" id="flow">
+  <div class="wrap">
+    <p class="head rv-up">相談の流れ</p>
+    <h2 class="rv-up">写真1枚から</h2>
+    <p class="body rv-up">「引き戸」「キッチン」のように一言と、現場の写真を送ってもらえると話が早いです。場所や時期もお伝えいただくとスムーズです。</p>
+    <div class="steps">
+      <div class="st rv-up"><div class="d">1</div><h3>写真を送る</h3><p>LINE・インスタのDM・お電話で。気になる所の写真があれば一緒に。</p></div>
+      <div class="st rv-up"><div class="d">2</div><h3>見に行く</h3><p>現場で、壁の中や下地の状態も見て、できる方法を考えます。</p></div>
+      <div class="st rv-up"><div class="d">3</div><h3>お見積り</h3><p>工事の中身と金額をお伝えします。決めるのはそのあとで。</p></div>
+      <div class="st rv-up"><div class="d">4</div><h3>工事</h3><p>まずは養生から。周りを汚さないのが、現場の基本です。</p></div>
+      <div class="st rv-up"><div class="d">5</div><h3>一緒に確認</h3><p>開け閉めや水の流れなど、動きを一緒に確かめて仕上げます。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="area" id="area">
+  <div class="wrap grid">
+    <div class="rv-up">
+      <p class="head">対応地域</p>
+      <h2>尼崎の、<br>リフォーム屋さん</h2>
+      <p>尼崎市南塚口町の工務店です。小さな事でも、迅速に対応します。ほかの地域の方も、まずはお問い合わせください。</p>
+      <dl>
+        <dt>拠点</dt><dd>兵庫県尼崎市南塚口町</dd>
+        <dt>電話</dt><dd>06-7165-2102</dd>
+        <dt>受付</dt><dd>9:00〜18:00<span class="nw">（土・日・祝日を除く）</span></dd>
+        <dt>インスタ</dt><dd>@harayusuke</dd>
+      </dl>
+    </div>
+    <div class="lampmap rv-up" aria-hidden="true">
+      <div class="r"></div><div class="r r2"></div><div class="r r3"></div><div class="dot"></div>
+      <div class="c"><span>HARA工務店</span><b>尼崎市</b></div>
+    </div>
+  </div>
+</section>
+
+<section class="ct" id="contact">
+  <img src="zousaku.webp" alt="" loading="lazy">
+  <div class="wrap in">
+    <div class="rv-up">
+      <h2>お家のこと、<br><b>なんでも</b>どうぞ</h2>
+      <p class="body">屋根から床下まで。リフォームのことなら、なんでもハラコーにご相談ください。</p>
+      <a href="#contact" class="bigtel" onclick="return false"><small>お電話</small>06-7165-2102</a>
+      <p class="hours">受付時間 9:00〜18:00（土・日・祝日を除く）</p>
+      <a href="#contact" class="line" onclick="return false"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s5.9-3.5 8-6C21.4 14.3 22 12.7 22 11c0-4.4-4.5-8-10-8z"/></svg>LINEで写真を送る</a>
+    </div>
+    <form class="form rv-up" onsubmit="event.preventDefault();this.querySelector('.fm').textContent='これは制作見本なので、送信されません。'">
+      <h3>相談フォーム</h3>
+      <label for="f1">お名前</label><input id="f1" type="text" autocomplete="off">
+      <label for="f2">ご連絡先（電話かメール）</label><input id="f2" type="text" autocomplete="off">
+      <label for="f3">相談したい所</label>
+      <select id="f3"><option>屋根・外まわり</option><option>水まわり</option><option>床・建具（引き戸など）</option><option>造作・内装</option><option>そのほか</option></select>
+      <label for="f4">場所・時期・気になること</label><textarea id="f4"></textarea>
+      <button type="submit">相談を送る</button>
+      <p class="fm">制作見本のため、押しても送られません。</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="g">
+      <div><div class="logo"><i>H</i>HARA工務店</div><p>兵庫県尼崎市南塚口町<br>TEL 06-7165-2102<br>受付 9:00〜18:00（土・日・祝日を除く）</p></div>
+      <div><p>屋根から床下まで。<br>尼崎市の大工・リフォーム屋さん。<br>Instagram @harayusuke</p></div>
+    </div>
+    <p class="mm"><span class="mihon">制作見本</span>　これは HARA工務店さまのための制作見本です（口コミ・マップサポート作成）。写真はHARA工務店のホームページの施工事例より。電話・LINE・フォームは押しても動きません。</p>
+  </div>
+</footer>
+
+<div class="fb">
+  <a href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>電話</a>
+  <a href="#contact"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s5.9-3.5 8-6C21.4 14.3 22 12.7 22 11c0-4.4-4.5-8-10-8z"/></svg>LINE</a>
+  <a href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v14H4zM4 6l8 7 8-7"/></svg>相談フォーム</a>
+</div>
+
+<script>
+// header
+const hd=document.getElementById('hd');
+const onS=()=>hd.classList.toggle('on',scrollY>40);addEventListener('scroll',onS,{passive:true});onS();
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rv-up').forEach(el=>io.observe(el));
+// rail
+const rail=document.getElementById('rail');
+const secs=['s1','s2','s3','s4'].map(id=>document.getElementById(id));
+const onR=()=>{const mid=innerHeight/2;let cur=null;secs.forEach(s=>{const r=s.getBoundingClientRect();if(r.top<mid&&r.bottom>mid)cur=s.id});
+  rail.classList.toggle('show',!!cur);rail.classList.toggle('lt',cur==='s4');
+  rail.querySelectorAll('a').forEach(a=>a.classList.toggle('cur',a.dataset.s===cur))};
+addEventListener('scroll',onR,{passive:true});onR();
+
+// play: door simulator
+(function(){
+  const S=1.8; // px per cm
+  const hx=62, wy=54; // hinge x, wall inner y
+  let W=80,D=70,mode='hiraki',ang=90,anim=null;
+  const $=id=>document.getElementById(id);
+  function draw(){
+    const r=W*S;
+    $('gap').setAttribute('x',hx);$('gap').setAttribute('width',r);
+    const a=ang*Math.PI/180;
+    // arc area (full swing) for hiraki
+    if(mode==='hiraki'){
+      $('arc').setAttribute('d',`M${hx} ${wy} L${hx+r} ${wy} A${r} ${r} 0 0 1 ${hx} ${wy+r} Z`);
+      $('arc').style.opacity=1;
+    } else $('arc').style.opacity=0;
+    // leaf
+    if(mode==='hiraki'){
+      $('leaf').setAttribute('x1',hx);$('leaf').setAttribute('y1',wy);
+      $('leaf').setAttribute('x2',hx+r*Math.cos(a));$('leaf').setAttribute('y2',wy+r*Math.sin(a));
+      $('leaf').style.opacity=1;$('slide').style.opacity=0;$('level').setAttribute('opacity',0);
+    } else {
+      $('leaf').style.opacity=0;$('slide').style.opacity=1;$('level').setAttribute('opacity',1);
+      const off=slideT*r;
+      $('sleaf').setAttribute('x',hx+off);$('sleaf').setAttribute('width',r);
+      $('srail').setAttribute('x1',hx);$('srail').setAttribute('x2',hx+2*r);
+    }
+    // furniture
+    const fy=wy+D*S;
+    $('furn').setAttribute('x',hx-10);$('furn').setAttribute('y',Math.min(fy,300));$('furn').setAttribute('width',Math.max(W*S+40,120));
+    $('ftx').setAttribute('x',hx-10+Math.max(W*S+40,120)/2);$('ftx').setAttribute('y',Math.min(fy,300)+22);
+    $('dl').setAttribute('x1',hx-18);$('dl').setAttribute('x2',hx-18);$('dl').setAttribute('y1',wy);$('dl').setAttribute('y2',Math.min(fy,300));
+    $('dt').setAttribute('x',hx-58);$('dt').setAttribute('y',(wy+Math.min(fy,300))/2+4);$('dt').textContent=D+'cm';
+    const hit=mode==='hiraki'&&D<W;
+    $('furn').setAttribute('fill',hit?'#f0b9a6':'#cbb89c');$('furn').setAttribute('stroke',hit?'#b33a1e':'#8f7a5c');
+    // output
+    const m2=Math.PI*(W/100)**2/4;
+    if(mode==='hiraki'){
+      $('ok').textContent='開くときに使う床';
+      $('ov').innerHTML=m2.toFixed(2)+'<small>㎡（たたみ約'+(m2/1.62).toFixed(1)+'枚）</small>';
+      $('om').className='msg '+(hit?'ng':'ok');
+      $('om').textContent=hit?'このままだと、ドアが家具に当たります（あと'+(W-D)+'cm足りません）。':'家具には当たりません。ただ、ドアの前の扇の形の所には、物を置けません。';
+    } else {
+      $('ok').textContent='開くときに使う床';
+      $('ov').innerHTML='0<small>㎡</small>';
+      $('om').className='msg ok';
+      $('om').textContent='戸は壁に沿って横に動くので、家具に当たりません。そのかわり、横に約'+W+'cmの壁が要ります。';
+    }
+  }
+  let slideT=0;
+  function go(to){
+    cancelAnimationFrame(anim);
+    const t0=performance.now();
+    if(to==='hiki'){ // close swing then slide
+      const a0=ang;
+      const step=t=>{const p=Math.min((t-t0)/700,1);ang=a0*(1-p);mode='hiraki';draw();
+        if(p<1)anim=requestAnimationFrame(step);else{mode='hiki';const t1=performance.now();const s2=t=>{const q=Math.min((t-t1)/800,1);slideT=1-(1-q)**3;document.getElementById('bub').setAttribute('cx',200+16*(1-q)*Math.cos(q*14));draw();if(q<1)anim=requestAnimationFrame(s2)};anim=requestAnimationFrame(s2)}};
+      anim=requestAnimationFrame(step);
+    } else {
+      const s0=slideT;
+      const step=t=>{const p=Math.min((t-t0)/600,1);slideT=s0*(1-p);mode='hiki';draw();
+        if(p<1)anim=requestAnimationFrame(step);else{mode='hiraki';ang=0;const t1=performance.now();const s2=t=>{const q=Math.min((t-t1)/700,1);ang=90*(1-(1-q)**3);draw();if(q<1)anim=requestAnimationFrame(s2)};anim=requestAnimationFrame(s2)}};
+      anim=requestAnimationFrame(step);
+    }
+  }
+  document.querySelectorAll('#wseg button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#wseg button').forEach(x=>x.classList.toggle('on',x===b));W=+b.dataset.w;draw()});
+  $('dr').oninput=e=>{D=+e.target.value;$('dv').textContent=D+'cm';draw()};
+  document.querySelectorAll('#sw button').forEach(b=>b.onclick=()=>{if(b.classList.contains('on'))return;document.querySelectorAll('#sw button').forEach(x=>x.classList.toggle('on',x===b));go(b.dataset.m)});
+  draw();
+})();
+
+// cases
+(function(){
+  const C=[
+    {b:'door-before.webp',a:'door-after.webp',p:true,t:'開き戸を、引き戸に変える',c:'既存の開き戸と枠を外して、新しい引き戸のレールを取り付け。位置を合わせて、開け閉めの動きを確認しました。引き戸になると、開くときに場所を取らなくなります。',f:'2026年12月の施工'},
+    {b:'kitchen-before.webp',a:'kitchen-after.webp',p:false,t:'年季の入った流し台を、入れ替える',c:'既存のキッチンを撤去して、新しい流し台を据え付け。排水を接続し、コンロを戻して仕上げました。暗かったキッチンが、明るく使いやすくなりました。',f:'2026年12月の施工'},
+    {b:'washitsu-before.webp',a:'washitsu-after.webp',p:true,t:'和室を、フローリングの洋室に',c:'畳を外したあと、そのまま床を張らずに根太を組んで高さを合わせ、断熱材を敷きつめました。冬でも足元が冷えにくい床に。',f:'2026年7月の施工'},
+    {b:'roof-before.webp',a:'roof-after.webp',p:true,t:'屋根カバー工法',c:'ひび割れやサビが出ていた屋根に、上から金属屋根をかぶせました。普段は見えない場所だからこそ、台風や大雨の前に。',f:'2026年7月の施工'}
+  ];
+  const ba=document.getElementById('ba'),bb=document.getElementById('bb'),aa=document.getElementById('aa');
+  document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{
+    document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on',x===b));
+    const d=C[+b.dataset.i];bb.src=d.b;aa.src=d.a;ba.classList.toggle('p',d.p);ba.style.setProperty('--x','50%');
+    document.getElementById('ct').textContent=d.t;document.getElementById('cp').textContent=d.c;document.getElementById('cf').textContent=d.f;
+  });
+  let drag=false;
+  const set=x=>{const r=ba.getBoundingClientRect();const p=Math.max(0,Math.min(100,(x-r.left)/r.width*100));ba.style.setProperty('--x',p+'%')};
+  ba.addEventListener('pointerdown',e=>{drag=true;set(e.clientX);ba.setPointerCapture(e.pointerId)});
+  ba.addEventListener('pointermove',e=>{if(drag)set(e.clientX)});
+  ba.addEventListener('pointerup',()=>drag=false);ba.addEventListener('pointercancel',()=>drag=false);
+})();
+</script>
+</body>
+</html>
