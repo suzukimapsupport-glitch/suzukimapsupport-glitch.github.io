@@ -1,0 +1,22 @@
+株式会社 純真 HP見本（制作見本・ローカルのみ） 写真の出どころ（12/25）
+
+すべて 純真さんのインスタグラム @junshin8 の投稿（本物の施工写真）。Pexels/Pixabay などのイメージ写真は使っていない。
+media/?size=l で取得（カルーセルは1枚目だけ）。
+
+garage.webp    CSy5-uXBkRw（2021/8/20）和室→ガレージ（1枚目＝工事後）… ヒーロー
+niwa.webp      CS_z6xgBKjI（2021/8/25）人工芝・マットスタンプ・目隠しフェンス（相模原市）… 外構の場面
+approach.webp  CS3930gh97n（2021/8/22）玄関アプローチ（マットスタンプ・フレンチグラニット）… 玄関の場面
+paint.webp     DgwkKIZJvKO（2026/12/9）外壁塗装の現場（軒まわりを刷毛で）… 外壁の場面
+interior.webp  CVFBYTqrDKT（2021/10/15）南青山の現場（漆喰壁の補修）… 内装の場面
+turf.webp      Cqz_02_rrD7（2023/4/9）花壇・砂利を撤去して人工芝 … 施工事例
+stamp.webp     CS5wrsEnHc3（2021/8/22）ガーデンスペース（マットスタンプ）… 施工事例
+fence.webp     CS1gad5BXAb（2021/8/21）目隠しフェンス F&F マイティウッド 黒・カーポート … 施工事例
+repaint.webp   CTtoGbqP6Xc（2021/9/12）外壁塗り替え … 施工事例
+reno.webp      CU4CaryPQIH（2021/10/10）六本木 内装フルリノベーション … 施工事例
+
+床えらび（遊び）の合成：
+space-now.webp   CTCbSfJBF58（2021/8/26 タイルデッキ製作中の空きスペース）。投稿の文字「空きスペース 有効活用」を消して切り出し
+space-turf.webp  上の写真の床に、Cqz_02_rrD7 の芝の一部を遠近をつけて重ねた合成
+space-wood.webp  上の写真の床に、CS5wrsEnHc3 の木目マットスタンプの一部を重ねた合成
+→ ページに「写真の合成です（仕上がりのイメージ）」と表示。
+合成スクリプト：作業用（scratchpad）src/play.py
