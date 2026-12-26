@@ -1,0 +1,11 @@
+写真の出どころ（12/26）
+すべて塗り替えサムライ（株式会社アライブ）さんのホームページ nurikae-samurai.jp の施工事例の写真。無料素材は使っていない。
+- hero-before / hero-after … /cases/minami-house-exterior-painting-before / -after（名古屋市南区 戸建て 外壁塗装）
+- s-gaiheki / p-ama-b … /cases/ama-dormitory-after / -before（あま市 病院職員寮）
+- s-yane / p-monier-b … /cases/nakagawa-monier-roof-painting-after / -before（中川区 モニエル瓦）
+- s-hosyu / p-alc-b … /cases/toyokawa-alc-after / -before（豊川市 ALC柱）
+- s-kojo / p-kojo-b … /optimized/minato-factory-after / -before（港区 工場）
+- w-kanban-a / w-kanban-b … /cases/atsuta-kanayama-sign-painting-after / -before（熱田区 看板フレーム）
+- p-bankin-a / p-bankin-b … /optimized/kiyosu-roof-after / -before（板金屋根。ファイル名は kiyosu だが、どの事例か確かめきれないので見本では市名を書いていない）
+- w-nakagawa-a … /optimized/nakagawa-house-after（中川区 築20年戸建て）
+- craft … /craft-work-still（現場の職人）
