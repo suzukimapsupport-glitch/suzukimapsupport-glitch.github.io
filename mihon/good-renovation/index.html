@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<script>/*fixvh*/(function(){var d=document.documentElement,w=-1;function m(){var p=document.createElement('div');p.style.cssText='position:absolute;top:0;left:0;width:1px;visibility:hidden;pointer-events:none;height:100lvh';d.appendChild(p);var h=p.offsetHeight;d.removeChild(p);if(!h||h<innerHeight)h=innerHeight;return h}function s(){if(innerWidth!==w){w=innerWidth;d.style.setProperty('--vh',m()/100+'px')}}s();addEventListener('resize',s);addEventListener('orientationchange',function(){w=-1;setTimeout(s,200)})})();</script>
+<style>/*fixvh*/html{overflow-anchor:none}</style>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>グッドリノベ｜熊本市のリノベーション・全面リフォーム専門店【制作見本】</title>
+<meta name="description" content="【制作見本】熊本市のリノベーション・全面リフォーム専門店グッドリノベ（グッドハート株式会社）。自社職人・自社施工。間取り・水まわり・断熱・耐震・外まわり。北区清水新地にモデルハウス。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Zen+Old+Mincho:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sumi:#151715;--sumi2:#22251f;--kinari:#f3efe7;--paper:#faf8f3;--wood:#a6652f;--wood2:#c98a4f;
+  --ao:#14304d;--ao2:#1d4166;--teal:#173836;--moss:#2c3428;--stone:#e4ddd0;--ink:#1d1f1c;--mute:#6b6a63;
+  --goth:"Zen Kaku Gothic New","Hiragino Sans","Hiragino Kaku Gothic ProN",sans-serif;
+  --min:"Zen Old Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--goth);color:var(--ink);background:var(--paper);font-weight:500;line-height:1.95;letter-spacing:.04em;overflow-x:hidden;word-break:auto-phrase;line-break:strict}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+h1,h2,h3{font-weight:900;line-height:1.3;letter-spacing:.03em;word-break:keep-all;overflow-wrap:anywhere;font-feature-settings:"palt"}
+.wrap{width:min(1200px,100% - 48px);margin:0 auto}
+.mihon{display:inline-block;border:1.5px solid currentColor;font-size:12px;font-weight:700;padding:0 8px;line-height:1.7;letter-spacing:.08em;white-space:nowrap}
+.eyebrow{display:flex;align-items:center;gap:14px;font-size:14px;font-weight:700;letter-spacing:.18em;color:var(--wood)}
+.eyebrow:after{content:"";width:56px;height:1px;background:currentColor}
+.vis{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.vis.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.vis{opacity:1;transform:none;transition:none}}
+
+/* ヘッダー */
+.hd{position:fixed;inset:0 0 auto 0;z-index:60;display:flex;align-items:center;justify-content:space-between;padding:16px clamp(16px,3vw,40px);color:#fff;transition:background .35s,padding .35s}
+.hd.solid{background:rgba(21,23,21,.93);padding-top:10px;padding-bottom:10px;backdrop-filter:blur(6px)}
+.hd .logo{display:flex;align-items:center;gap:14px}
+.hd .logo img{height:26px;width:auto;filter:invert(1)}
+.hd nav{display:flex;align-items:center;gap:26px;font-size:14px;font-weight:700}
+.hd nav a.lk{opacity:.85}
+.hd nav a.lk:hover{opacity:1}
+.hd .call{background:var(--wood);padding:9px 18px;line-height:1.3;display:flex;flex-direction:column}
+.hd .call b{font-size:18px;letter-spacing:.05em}
+.hd .call small{font-size:11px;opacity:.9}
+@media(max-width:960px){.hd nav a.lk,.hd .call{display:none}.hd .logo img{height:22px}}
+
+/* ヒーロー */
+.hero{position:relative;height:calc(var(--vh,1vh)*100);min-height:620px;background:var(--sumi);color:#fff;overflow:hidden;touch-action:pan-y}
+.hero .ph{position:absolute;inset:0}
+.hero .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.hero .after{clip-path:inset(0 0 0 var(--cut,100%))}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,15,13,.82) 0%,rgba(14,15,13,.45) 38%,rgba(14,15,13,0) 62%),linear-gradient(0deg,rgba(14,15,13,.7) 0%,rgba(14,15,13,0) 40%);pointer-events:none}
+.pencil{position:absolute;top:0;bottom:0;left:var(--cut,100%);width:0;z-index:3;pointer-events:none}
+.pencil:before{content:"";position:absolute;top:0;bottom:0;left:-1px;width:2px;background:#fff;box-shadow:0 0 18px rgba(255,255,255,.8)}
+.pencil .grip{position:absolute;top:58%;left:-26px;width:52px;height:52px;border-radius:50%;background:var(--wood);border:2px solid #fff;display:grid;place-items:center;font-size:12px;font-weight:900;letter-spacing:.04em;pointer-events:auto;cursor:ew-resize;touch-action:none;opacity:0;transition:opacity .4s}
+.hero.ready .pencil .grip{opacity:1}
+.hero .tagB,.hero .tagA{position:absolute;z-index:4;top:calc(var(--vh,1vh)*14);font-size:13px;font-weight:900;padding:4px 12px;letter-spacing:.12em}
+.hero .tagB{right:clamp(16px,3vw,40px);background:#fff;color:var(--sumi);transition:opacity .4s}
+.hero .tagA{right:clamp(16px,3vw,40px);background:var(--wood);color:#fff;opacity:0;transition:opacity .4s}
+.hero.done .tagB{opacity:0}.hero.done .tagA{opacity:1}
+.hero .txt{position:absolute;z-index:5;left:clamp(22px,6vw,96px);bottom:clamp(90px,calc(var(--vh,1vh)*13),130px);max-width:min(780px,88vw)}
+.nw{white-space:nowrap;display:inline-block}
+.hero .kicker{font-size:clamp(13px,1.1vw,15px);font-weight:700;letter-spacing:.2em;color:#efd9c2;opacity:0;animation:up .8s 2.9s forwards}
+.hero h1{font-family:var(--min);font-size:clamp(44px,5.4vw,82px);line-height:1.16;margin:14px 0 22px;letter-spacing:.02em}
+.hero h1 .l{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .l span{display:inline-block;white-space:nowrap;transform:translateY(120%);animation:rise 1s cubic-bezier(.2,.8,.2,1) forwards}
+.hero h1 .l:nth-child(1) span{animation-delay:2.5s}
+.hero h1 .l:nth-child(2) span{animation-delay:2.7s}
+.hero h1 em{font-style:normal;color:var(--wood2)}
+.dim{display:flex;align-items:center;gap:12px;font-size:clamp(13px,1.05vw,15px);font-weight:700;opacity:0;animation:up .8s 3.1s forwards}
+.dim i{flex:1;max-width:170px;height:1px;background:#fff;position:relative}
+.dim i:before,.dim i:after{content:"";position:absolute;top:-6px;width:1px;height:13px;background:#fff}
+.dim i:before{left:0}.dim i:after{right:0}
+.hero .sub{max-width:34em;margin-top:18px;font-size:clamp(14px,1.15vw,16px);line-height:2;color:#e9e6df;opacity:0;animation:up .8s 3.3s forwards}
+.hero .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;opacity:0;animation:up .8s 3.5s forwards}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:16px 24px;font-weight:900;font-size:15px;letter-spacing:.06em;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.wood{background:var(--wood);color:#fff}
+.btn.ghost{border:1.5px solid currentColor}
+.btn.line{background:#06c755;color:#fff}
+.btn .ar{width:22px;height:1.5px;background:currentColor;position:relative}
+.btn .ar:after{content:"";position:absolute;right:0;top:-4px;width:8px;height:8px;border-top:1.5px solid currentColor;border-right:1.5px solid currentColor;transform:rotate(45deg)}
+.hero .note{position:absolute;z-index:5;left:clamp(22px,6vw,96px);bottom:26px;font-size:12px;color:#d6d2c8;display:flex;gap:10px;align-items:center;flex-wrap:wrap;right:20px}
+@keyframes rise{to{transform:none}}
+@keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@media(max-width:900px){
+  .hero{height:auto;min-height:0;display:flex;flex-direction:column}
+  .hero .ph{position:relative;height:calc(var(--vh,1vh)*52);min-height:330px;inset:auto}
+  .hero .shade{background:linear-gradient(0deg,rgba(21,23,21,1) 0%,rgba(21,23,21,0) 38%)}
+  .hero .txt{position:relative;left:auto;bottom:auto;padding:4px 22px 0;max-width:none;margin-top:-34px}
+  .hero h1{font-size:clamp(40px,11.4vw,60px);margin:10px 0 18px}
+  .hero .note{position:relative;left:auto;bottom:auto;padding:26px 22px 30px}
+  .hero .tagB,.hero .tagA{top:76px;right:14px}
+  .hero .btns .btn{flex:1 1 100%;justify-content:center}
+  .pencil .grip{top:62%}
+}
+
+/* どこまで直す */
+.range{background:var(--kinari);padding:clamp(80px,11vw,140px) 0}
+.range h2{font-family:var(--min);font-size:clamp(32px,4.2vw,56px);margin:18px 0 18px}
+.range .lead{max-width:40em;color:#3c3d38}
+.gauge{margin-top:56px}
+.gauge .bar{position:relative;height:6px;background:var(--stone);margin:0 26px}
+.gauge .fill{position:absolute;left:0;top:0;bottom:0;background:var(--wood);width:var(--g,0%);transition:width .6s cubic-bezier(.3,.7,.2,1)}
+.gauge .stops{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,1fr);margin-top:-27px}
+.gauge .stop{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:0 6px}
+.gauge .stop:first-child{align-items:flex-start;text-align:left}
+.gauge .stop:last-child{align-items:flex-end;text-align:right}
+.gauge .dot{width:48px;height:48px;border-radius:50%;background:var(--paper);border:2px solid var(--stone);display:grid;place-items:center;font-weight:900;font-size:15px;transition:.3s}
+.gauge .stop.on .dot{background:var(--wood);border-color:var(--wood);color:#fff}
+.gauge .stop b{font-size:clamp(14px,1.5vw,19px);word-break:keep-all;line-height:1.5}
+.gauge .stop small{font-size:13px;color:var(--mute);line-height:1.6}
+.gpanel{margin-top:44px;display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,4vw,64px);align-items:start;border-top:1px solid #cfc6b6;padding-top:36px}
+.gpanel h3{font-size:clamp(22px,2.4vw,30px)}
+.gpanel p{margin-top:12px;color:#3c3d38}
+.gpanel ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 10px}
+.gpanel li{border:1px solid #bdb3a1;padding:4px 12px;font-size:14px;font-weight:700;background:var(--paper)}
+@media(max-width:760px){.gpanel{grid-template-columns:1fr}.gauge .stop small{display:none}.gauge .bar{margin:0 22px}}
+
+/* 工事の場面 */
+.scene{position:relative;padding:clamp(90px,12vw,160px) 0;overflow:hidden}
+.scene .grid{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(28px,5vw,80px);align-items:center}
+.scene.rev .grid{grid-template-columns:1.15fr 1fr}
+.scene.rev .copy{order:2}
+.scene .num{font-family:var(--min);font-size:15px;letter-spacing:.2em;display:flex;align-items:center;gap:14px}
+.scene .num:after{content:"";width:46px;height:1px;background:currentColor}
+.scene h2{font-family:var(--min);font-size:clamp(34px,4.6vw,64px);margin:16px 0 20px}
+.scene .copy p{max-width:30em}
+.scene .facts{margin-top:28px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:currentColor;border:1px solid currentColor}
+.scene .facts div{padding:14px 16px;font-size:14px;font-weight:700;line-height:1.6}
+.scene .pic{position:relative}
+.scene .pic .big{position:relative;overflow:hidden;aspect-ratio:4/3}
+.scene .pic .big img{width:100%;height:118%;object-fit:cover;transform:translateY(var(--py,0px));will-change:transform}
+.scene .pic .inset{position:absolute;width:38%;bottom:-34px;left:-28px;border:6px solid var(--bg);box-shadow:0 16px 40px rgba(0,0,0,.25)}
+.scene.rev .pic .inset{left:auto;right:-28px}
+.scene .pic .inset span{position:absolute;left:0;top:0;background:#fff;color:var(--sumi);font-size:12px;font-weight:900;padding:2px 10px;letter-spacing:.1em}
+.scene .pic .cap{margin-top:46px;font-size:12px;opacity:.8;text-align:right}
+.scene.rev .pic .cap{text-align:left}
+@media(max-width:860px){.scene .pic .cap,.scene.rev .pic .cap{text-align:left}}
+.scene .dimv{position:absolute;top:0;bottom:0;right:-26px;width:1px;background:currentColor;opacity:.5}
+.scene .dimv:before,.scene .dimv:after{content:"";position:absolute;left:-6px;width:13px;height:1px;background:currentColor}
+.scene .dimv:before{top:0}.scene .dimv:after{bottom:0}
+.scene .dimv b{position:absolute;top:50%;left:12px;transform:translateY(-50%);writing-mode:vertical-rl;font-size:13px;letter-spacing:.2em;white-space:nowrap;font-weight:700}
+.scene.rev .dimv{right:auto;left:-26px}
+.scene.rev .dimv b{left:auto;right:12px}
+.s1{--bg:var(--paper);background:var(--paper);color:var(--ink)}
+.s1 .num{color:var(--wood)}
+.s1 .facts{background:#cfc6b6;border-color:#cfc6b6}.s1 .facts div{background:var(--paper)}
+.s2{--bg:var(--teal);background:var(--teal);color:#eef3f1}
+.s2 .facts{background:rgba(255,255,255,.25);border-color:rgba(255,255,255,.25)}.s2 .facts div{background:var(--teal)}
+.s3{--bg:var(--moss);background:var(--moss);color:#f0efe8}
+.s3 .facts{background:rgba(255,255,255,.22);border-color:rgba(255,255,255,.22)}.s3 .facts div{background:var(--moss)}
+.s4{--bg:var(--stone);background:var(--stone);color:var(--ink)}
+.s4 .num{color:var(--wood)}
+.s4 .facts{background:#b9ae9b;border-color:#b9ae9b}.s4 .facts div{background:var(--stone)}
+.giant{position:absolute;font-family:var(--min);font-weight:900;font-size:clamp(160px,24vw,360px);line-height:1;opacity:.06;pointer-events:none;right:-2vw;bottom:-6vw;white-space:nowrap;transform:translateX(var(--gx,0px))}
+.scene.rev .giant{right:auto;left:-2vw}
+@media(max-width:860px){
+  .scene .grid,.scene.rev .grid{grid-template-columns:1fr}
+  .scene.rev .copy{order:0}
+  .scene .pic{margin:0 0 0 0}
+  .scene .pic .inset{left:auto;right:10px;bottom:-30px;width:40%}
+  .scene.rev .pic .inset{right:10px}
+  .scene .dimv{display:none}
+  .scene .facts{grid-template-columns:1fr}
+}
+
+/* 遊び：間取り */
+.play{background:var(--ao);color:#e8eef5;padding:clamp(90px,12vw,150px) 0;position:relative;overflow:hidden}
+.play:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:28px 28px;pointer-events:none}
+.play .wrap{position:relative}
+.play .eyebrow{color:#9fc0e3}
+.play h2{font-family:var(--min);font-size:clamp(32px,4.4vw,58px);margin:16px 0 14px}
+.play .lead{max-width:42em;color:#c9d6e4}
+.planbox{margin-top:44px;display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(24px,4vw,56px);align-items:start}
+.plan{background:#0f253c;border:1px solid rgba(255,255,255,.2);padding:clamp(10px,2vw,22px)}
+.plan svg{width:100%;height:auto;display:block}
+.plan .room{transition:fill .6s}
+.plan .wall{stroke:#e8eef5;stroke-width:7;stroke-linecap:square;transition:opacity .5s}
+.plan .rw{stroke:#ff9a5a;stroke-width:7;stroke-dasharray:14 8;cursor:pointer;transition:opacity .5s}
+.plan .hit{stroke:transparent;stroke-width:34;cursor:pointer}
+.plan .gone{opacity:0!important;animation:none!important;pointer-events:none}
+.plan text{font-family:var(--goth);font-weight:700;fill:#e8eef5}
+.plan .lbl{transition:opacity .5s}
+.plan .pulse{animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.35}}
+.steps{list-style:none;display:grid;gap:10px}
+.steps button{width:100%;text-align:left;display:flex;gap:14px;align-items:center;padding:15px 16px;border:1px solid rgba(255,255,255,.28);font-weight:700;font-size:15px;transition:background .3s,border-color .3s}
+.steps button:hover{background:rgba(255,255,255,.06)}
+.steps button i{font-style:normal;width:30px;height:30px;flex:0 0 30px;border-radius:50%;border:1.5px solid #ff9a5a;color:#ff9a5a;display:grid;place-items:center;font-size:13px}
+.steps button.done{border-color:#ff9a5a;background:rgba(255,154,90,.12)}
+.steps button.done i{background:#ff9a5a;color:#14304d}
+.meter{margin:22px 0 6px;font-size:14px;color:#c9d6e4}
+.meter b{font-size:26px;color:#fff;margin:0 4px}
+.result{margin-top:14px;padding:18px;border-left:3px solid #ff9a5a;background:rgba(255,255,255,.05);min-height:88px}
+.result strong{display:block;font-size:clamp(18px,1.8vw,22px);color:#fff}
+.play .reset{margin-top:14px;font-size:14px;font-weight:700;border-bottom:1px solid currentColor}
+.play .fine{margin-top:26px;font-size:12px;color:#a9bbcf;line-height:1.8}
+@media(max-width:900px){.planbox{grid-template-columns:1fr}}
+
+/* 暮らしの変わり目 */
+.life{background:var(--paper);padding:clamp(90px,12vw,150px) 0}
+.life h2{font-family:var(--min);font-size:clamp(30px,4vw,52px);margin:16px 0 14px}
+.life .lead{max-width:40em;color:#3c3d38}
+.lifebox{margin-top:42px;display:grid;grid-template-columns:300px 1fr;border-top:1px solid #d7cfc0}
+.lifelist{list-style:none;border-right:1px solid #d7cfc0}
+.lifelist button{display:flex;width:100%;justify-content:space-between;align-items:center;padding:16px 18px 16px 0;border-bottom:1px solid #e3dccf;font-weight:700;font-size:16px;text-align:left;transition:color .2s,padding .3s}
+.lifelist button:after{content:"";width:9px;height:9px;border-top:1.5px solid currentColor;border-right:1.5px solid currentColor;transform:rotate(45deg);opacity:.4}
+.lifelist button.on{color:var(--wood);padding-left:10px}
+.lifelist button.on:after{opacity:1}
+.lifepanel{padding:28px clamp(20px,4vw,56px)}
+.lifepanel h3{font-size:clamp(24px,2.6vw,34px);font-family:var(--min)}
+.lifepanel p{margin-top:14px;max-width:32em;color:#3c3d38}
+.lifepanel .rel{margin-top:22px;font-size:14px;font-weight:700;color:var(--wood)}
+@media(max-width:760px){.lifebox{grid-template-columns:1fr}.lifelist{border-right:0;display:flex;overflow-x:auto;gap:8px;padding:14px 0;border-bottom:1px solid #d7cfc0;scrollbar-width:none}.lifelist::-webkit-scrollbar{display:none}.lifelist li{flex:0 0 auto}.lifelist button{border:1px solid #d7cfc0;padding:8px 14px;font-size:14px;width:auto;white-space:nowrap}.lifelist button:after{display:none}.lifelist button.on{padding-left:14px;background:var(--wood);color:#fff;border-color:var(--wood)}.lifepanel{padding:24px 0 0}}
+
+/* 施工事例 */
+.works{background:var(--sumi);color:#f1eee7;padding:clamp(90px,12vw,150px) 0}
+.works .eyebrow{color:var(--wood2)}
+.works h2{font-family:var(--min);font-size:clamp(32px,4.4vw,58px);margin:16px 0 10px}
+.tabs{display:flex;gap:0;margin-top:36px;border-bottom:1px solid rgba(255,255,255,.18);overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{padding:14px 20px;font-weight:700;font-size:15px;white-space:nowrap;opacity:.55;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tabs button.on{opacity:1;border-color:var(--wood2)}
+.case{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(24px,4vw,56px);margin-top:34px;align-items:start}
+.ba{position:relative;aspect-ratio:4/3;overflow:hidden;background:#000;user-select:none}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .af{clip-path:inset(0 0 0 var(--p,50%))}
+.ba .ln{position:absolute;top:0;bottom:0;left:var(--p,50%);width:2px;background:#fff;margin-left:-1px;pointer-events:none}
+.ba .ln:after{content:"動かす";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:var(--wood);color:#fff;font-size:12px;font-weight:900;padding:12px 10px;white-space:nowrap}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;touch-action:pan-y}
+.ba .t{position:absolute;top:12px;font-size:12px;font-weight:900;padding:2px 10px;letter-spacing:.1em;pointer-events:none}
+.ba .t.b{left:12px;background:#fff;color:var(--sumi)}.ba .t.a{right:12px;background:var(--wood);color:#fff}
+.case .info h3{font-size:clamp(22px,2.3vw,30px);font-family:var(--min)}
+.case .info .where{font-size:14px;color:var(--wood2);font-weight:700;margin-bottom:8px}
+.case .info p{margin-top:14px;color:#d8d4ca}
+.case .info dl{margin-top:20px;display:grid;grid-template-columns:auto 1fr;gap:8px 18px;font-size:14px;border-top:1px solid rgba(255,255,255,.18);padding-top:18px}
+.case .info dt{color:#a7a297}
+.works .src{margin-top:22px;font-size:12px;color:#a7a297}
+@media(max-width:860px){.case{grid-template-columns:1fr}}
+
+/* 流れ */
+.flow{background:var(--kinari);padding:clamp(90px,12vw,150px) 0}
+.flow h2{font-family:var(--min);font-size:clamp(30px,4vw,52px);margin:16px 0 14px}
+.flow .lead{max-width:40em;color:#3c3d38}
+.ruler{position:relative;margin-top:50px;padding-left:46px}
+.ruler:before{content:"";position:absolute;left:14px;top:6px;bottom:6px;width:2px;background:var(--stone)}
+.ruler .grow{position:absolute;left:14px;top:6px;width:2px;background:var(--wood);height:var(--rg,0%);transition:height .2s linear}
+.ruler ol{list-style:none;display:grid;gap:30px}
+.ruler li{position:relative;display:grid;grid-template-columns:minmax(180px,260px) 1fr;gap:10px 36px}
+.ruler li:before{content:"";position:absolute;left:-40px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--paper);border:2px solid var(--wood)}
+.ruler h3{font-size:clamp(18px,1.8vw,22px)}
+.ruler p{color:#3c3d38}
+.ruler .chk{margin-top:8px;display:flex;flex-wrap:wrap;gap:6px 8px}
+.ruler .chk span{font-size:13px;border:1px solid #c9bfae;padding:1px 10px;background:var(--paper);font-weight:700}
+@media(max-width:760px){.ruler li{grid-template-columns:1fr}}
+
+/* 見に行ける場所 */
+.visit{background:var(--paper);padding:clamp(90px,12vw,150px) 0}
+.visit .grid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,5vw,72px);align-items:center}
+.visit h2{font-family:var(--min);font-size:clamp(30px,4vw,52px);margin:16px 0 16px}
+.visit .ph{position:relative;aspect-ratio:4/3;overflow:hidden}
+.visit .ph img{width:100%;height:100%;object-fit:cover}
+.places{margin-top:26px;display:grid;gap:0;border-top:1px solid #d7cfc0}
+.places div{padding:16px 0;border-bottom:1px solid #d7cfc0;display:grid;grid-template-columns:140px 1fr;gap:12px}
+.places b{color:var(--wood)}
+.cafe{margin-top:26px;background:var(--sumi);color:#f1eee7;padding:22px 24px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center}
+.cafe .day{font-family:var(--min);font-size:clamp(28px,3vw,40px);line-height:1.1;text-align:center;border-right:1px solid rgba(255,255,255,.25);padding-right:18px}
+.cafe .day small{display:block;font-family:var(--goth);font-size:12px;letter-spacing:.1em;margin-top:6px}
+.cafe p{font-size:14px;line-height:1.8}
+.cafe p b{display:block;font-size:16px;margin-bottom:4px}
+@media(max-width:860px){.visit .grid{grid-template-columns:1fr}.places div{grid-template-columns:1fr;gap:2px}}
+
+/* 対応地域 */
+.area{background:var(--stone);padding:clamp(90px,12vw,150px) 0}
+.area .grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(28px,5vw,72px);align-items:center}
+.area h2{font-family:var(--min);font-size:clamp(30px,4vw,52px);margin:16px 0 16px}
+.wards{max-width:560px;width:100%;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,auto);gap:8px;aspect-ratio:1/0.82}
+.ward{background:var(--paper);border:1px solid #c4b9a6;padding:14px;display:flex;flex-direction:column;justify-content:space-between;font-weight:900;font-size:clamp(17px,1.8vw,22px);position:relative;transition:background .3s,color .3s}
+.ward small{font-size:12px;font-weight:700;color:var(--mute);line-height:1.5}
+.ward:hover,.ward.on{background:var(--wood);color:#fff}
+.ward:hover small,.ward.on small{color:#fff}
+.w-kita{grid-column:2;grid-row:1}.w-nishi{grid-column:1;grid-row:2}.w-chuo{grid-column:2;grid-row:2;background:var(--sumi);color:#fff}.w-chuo small{color:#cfcac0}.w-higashi{grid-column:3;grid-row:2}.w-minami{grid-column:2;grid-row:3}
+.w-near{grid-column:3;grid-row:3;background:transparent;border-style:dashed}
+.area .fine{margin-top:12px;font-size:12px;color:var(--mute)}
+@media(max-width:860px){.area .grid{grid-template-columns:1fr}}
+
+/* 制作見本のメモ */
+.memo{background:var(--paper);padding:clamp(70px,9vw,110px) 0;border-top:1px solid #e2dacb}
+.memo .box{border:1.5px solid var(--ink);padding:clamp(22px,3vw,40px);display:grid;grid-template-columns:auto 1fr;gap:clamp(18px,3vw,40px);align-items:start}
+.memo .rank{font-family:var(--min);text-align:center;line-height:1}
+.memo .rank b{font-size:clamp(64px,8vw,104px);color:var(--wood)}
+.memo .rank small{display:block;font-family:var(--goth);font-size:13px;margin-top:8px;font-weight:700}
+.memo h2{font-size:clamp(19px,2vw,24px)}
+.memo p{margin-top:12px;color:#3c3d38}
+.memo .top3{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+.memo .top3 span{font-size:13px;border:1px solid #c9bfae;padding:2px 10px;font-weight:700}
+@media(max-width:640px){.memo .box{grid-template-columns:1fr}}
+
+/* 相談 */
+.contact{position:relative;color:#fff;background:var(--sumi);overflow:hidden}
+.contact .bg{position:absolute;inset:0}
+.contact .bg img{width:100%;height:100%;object-fit:cover;opacity:.45}
+.contact .bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(21,23,21,.92),rgba(21,23,21,.55))}
+.contact .wrap{position:relative;padding:clamp(100px,13vw,170px) 0;display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,5vw,72px);align-items:center}
+.contact h2{font-family:var(--min);font-size:clamp(34px,4.6vw,62px);margin:16px 0 18px}
+.contact .eyebrow{color:var(--wood2)}
+.tel{margin-top:26px}
+.tel small{display:block;font-size:13px;color:#d9d4ca}
+.tel a{font-size:clamp(34px,4vw,52px);font-weight:900;letter-spacing:.04em;line-height:1.2}
+.tel .sub2{font-size:15px;margin-top:4px;color:#d9d4ca}
+.cbtns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.form{background:rgba(250,248,243,.97);color:var(--ink);padding:clamp(22px,3vw,34px)}
+.form h3{font-size:20px}
+.form label{display:block;font-size:13px;font-weight:700;margin-top:14px}
+.form input,.form select,.form textarea{width:100%;margin-top:6px;border:1px solid #c9bfae;background:#fff;padding:12px;font:inherit;font-size:16px}
+.form textarea{height:90px;resize:none}
+.form .send{margin-top:18px;width:100%;justify-content:center}
+.form .fine{margin-top:10px;font-size:12px;color:var(--mute)}
+@media(max-width:860px){.contact .wrap{grid-template-columns:1fr}.cbtns .btn{flex:1 1 100%;justify-content:center}}
+
+/* フッター */
+.ft{background:#0e0f0d;color:#c9c5bb;padding:56px 0 120px;font-size:13px}
+.ft .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px}
+.ft img{height:24px;width:auto;filter:invert(1);opacity:.9}
+.ft p{margin-top:10px;line-height:1.9}
+.ft .mh{margin-top:26px;padding-top:20px;border-top:1px solid #2a2c28;color:#a19d93}
+
+/* スマホ下の固定ボタン */
+.fix{position:fixed;left:0;right:0;bottom:0;z-index:70;display:none;grid-template-columns:1fr 1fr 1fr;transform:translateY(110%);transition:transform .4s}
+.fix.on{transform:none}
+.fix a{padding:15px 4px;text-align:center;font-weight:900;font-size:14px;color:#fff;letter-spacing:.04em}
+.fix .f1{background:var(--wood)}.fix .f2{background:#06c755}.fix .f3{background:var(--sumi)}
+@media(max-width:960px){.fix{display:grid}}
+
+.toast{position:fixed;left:50%;bottom:84px;transform:translate(-50%,20px);background:var(--sumi);color:#fff;padding:12px 18px;font-size:14px;font-weight:700;z-index:90;opacity:0;pointer-events:none;transition:.3s;max-width:90vw;text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+
+<header class="hd" id="hd">
+  <a class="logo" href="#top" aria-label="グッドリノベ"><img src="logo.webp" alt="グッドリノベ" width="496" height="128"><span class="mihon">制作見本</span></a>
+  <nav>
+    <a class="lk" href="#koji">できる工事</a>
+    <a class="lk" href="#madori">間取り</a>
+    <a class="lk" href="#works">施工事例</a>
+    <a class="lk" href="#visit">モデルハウス</a>
+    <a class="lk" href="#area">対応地域</a>
+    <a class="call" href="#contact" data-dummy><b>0120-529-810</b><small>9:00〜18:00 相談・見学</small></a>
+  </nav>
+</header>
+
+<main id="top">
+<!-- ヒーロー -->
+<section class="hero" id="hero" aria-label="グッドリノベ">
+  <div class="ph" id="heroPh">
+    <img src="hero-before.webp" alt="リノベーション前の平屋（熊本市中央区八王寺）" width="1448" height="1086" fetchpriority="high">
+    <img class="after" src="hero-after.webp" alt="リノベーション後の平屋（熊本市中央区八王寺）" width="1448" height="1086" fetchpriority="high">
+    <div class="shade"></div>
+    <div class="pencil"><span class="grip" id="grip" role="slider" aria-label="前と後を動かす" tabindex="0">前後</span></div>
+    <span class="tagB">リノベ前</span><span class="tagA">リノベ後</span>
+  </div>
+  <div class="txt">
+    <p class="kicker">熊本市のリノベーション・全面リフォーム専門店</p>
+    <h1><span class="l"><span>この家が、</span></span><span class="l"><span><em>こんなに</em>変わる</span></span></h1>
+    <p class="dim">古い平屋<i></i>約22帖のLDKがある平屋へ</p>
+    <p class="sub">間取りも、水まわりも、寒さも。<wbr>自社の職人が、自社で施工します。<wbr>まずはモデルハウスで、変わった家を見てください。</p>
+    <div class="btns">
+      <a class="btn wood" href="#contact" data-dummy>モデルハウスを見学する<span class="ar"></span></a>
+      <a class="btn ghost" href="#works">施工事例を見る</a>
+    </div>
+  </div>
+  <p class="note"><span class="mihon">制作見本</span>写真はグッドリノベのHPにある施工事例（熊本市中央区八王寺）です</p>
+</section>
+
+<!-- どこまで直す -->
+<section class="range" id="koji">
+  <div class="wrap">
+    <p class="eyebrow vis">できる工事</p>
+    <h2 class="vis">直すのは、<wbr>一部でも<wbr>まるごとでも</h2>
+    <p class="lead vis">水まわりの入れ替えだけでも、家じゅうを新しくするのでも。<wbr>今の家の悩みと予算に合わせて、どこまで直すかを一緒に決めます。</p>
+    <div class="gauge vis" id="gauge">
+      <div class="bar"><div class="fill"></div></div>
+      <div class="stops">
+        <button class="stop on" data-g="0"><span class="dot">1</span><b>部分<wbr>リフォーム</b><small>気になる所だけ</small></button>
+        <button class="stop" data-g="50"><span class="dot">2</span><b>まるごと<wbr>リフォーム</b><small>内装をすべて新しく</small></button>
+        <button class="stop" data-g="100"><span class="dot">3</span><b>リノベーション</b><small>性能まで新しく</small></button>
+      </div>
+    </div>
+    <div class="gpanel" id="gpanel" aria-live="polite">
+      <div><h3 id="gT">気になる所だけ、<wbr>部分リフォーム</h3><p id="gP">水まわりの入れ替えや、屋根・外壁の外まわりの工事、間取りの変更など。一部だけの工事もお受けしています。</p></div>
+      <ul id="gL"><li>水まわりの入れ替え</li><li>屋根・外壁</li><li>間取りの変更</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- 01 間取り -->
+<section class="scene s1" aria-label="間取りを変える">
+  <span class="giant" data-gx aria-hidden="true">間取</span>
+  <div class="wrap grid">
+    <div class="copy">
+      <p class="num vis">01　間取り</p>
+      <h2 class="vis"><span class="nw">細かい部屋を、</span><span class="nw">ひとつながりに</span></h2>
+      <p class="vis">暗くて使いづらい、細かく分かれた間取り。<wbr>建物の構造を確かめたうえで、壁や柱の位置から考え直し、家族が集まれるLDKをつくります。</p>
+      <div class="facts vis"><div>間取りをすべて新しく</div><div>対面キッチン</div><div>家事の動線を見直す</div><div>収納をふやす</div></div>
+    </div>
+    <div class="pic vis">
+      <div class="big"><img src="madori.webp" alt="リノベーション後のLDK（熊本市北区清水新地）" width="1448" height="1086" loading="lazy" data-py></div>
+      <div class="inset"><img src="madori-before.webp" alt="リノベーション前の部屋" width="700" height="525" loading="lazy"><span>前</span></div>
+      <span class="dimv"><b>北区清水新地・築46年の平屋</b></span>
+      <p class="cap">施工事例の写真（熊本市北区清水新地）</p>
+    </div>
+  </div>
+</section>
+
+<!-- 02 水まわり -->
+<section class="scene s2 rev" aria-label="水まわり">
+  <span class="giant" data-gx aria-hidden="true">水</span>
+  <div class="wrap grid">
+    <div class="copy">
+      <p class="num vis">02　水まわり</p>
+      <h2 class="vis"><span class="nw">寒いお風呂を、</span><span class="nw">あたたかく</span></h2>
+      <p class="vis">古いタイルのお風呂は、冬の寒さが体にこたえます。<wbr>浴室・洗面・トイレ・キッチンを新しくして、毎日の家事と身じたくを楽にします。</p>
+      <div class="facts vis"><div>ユニットバスで寒暖差を軽く</div><div>ワイドな洗面台</div><div>タンクレストイレ</div><div>キッチンの入れ替え</div></div>
+    </div>
+    <div class="pic vis">
+      <div class="big"><img src="mizu.webp" alt="リノベーション後の浴室（熊本市東区）" width="1600" height="1200" loading="lazy" data-py></div>
+      <div class="inset"><img src="mizu-before.webp" alt="リノベーション前の浴室" width="700" height="525" loading="lazy"><span>前</span></div>
+      <span class="dimv"><b>東区・築55年の平屋</b></span>
+      <p class="cap">施工事例の写真（熊本市東区）</p>
+    </div>
+  </div>
+</section>
+
+<!-- 03 性能 -->
+<section class="scene s3" aria-label="断熱と耐震">
+  <span class="giant" data-gx aria-hidden="true">暖</span>
+  <div class="wrap grid">
+    <div class="copy">
+      <p class="num vis">03　断熱・耐震</p>
+      <h2 class="vis"><span class="nw">見えない所から、</span><span class="nw">新しく</span></h2>
+      <p class="vis">きれいにするのは見た目だけではありません。<wbr>一度骨組みの状態にして、基礎や柱を確かめながら補強を入れていきます。<wbr>窓のサッシも新しくして、冬の寒さと夏の暑さを抑えます。</p>
+      <div class="facts vis"><div>耐震をすべて補強</div><div>断熱をすべて補強</div><div>サッシをすべて新しく</div><div>気密を高める</div></div>
+    </div>
+    <div class="pic vis">
+      <div class="big"><img src="seinou.webp" alt="大きな窓のあるリビング（熊本市東区）" width="1600" height="1200" loading="lazy" data-py></div>
+      <div class="inset"><img src="seinou-before.webp" alt="リノベーション前の部屋" width="700" height="525" loading="lazy"><span>前</span></div>
+      <span class="dimv"><b>東区・築55年の平屋</b></span>
+      <p class="cap">施工事例の写真（熊本市東区）</p>
+    </div>
+  </div>
+</section>
+
+<!-- 04 外まわり -->
+<section class="scene s4 rev" aria-label="外壁と屋根">
+  <span class="giant" data-gx aria-hidden="true">外</span>
+  <div class="wrap grid">
+    <div class="copy">
+      <p class="num vis">04　外壁・屋根</p>
+      <h2 class="vis"><span class="nw">家の顔も、</span><span class="nw">まとめて</span></h2>
+      <p class="vis">外壁の塗装、屋根の遮熱塗装、玄関まわりまで。<wbr>中と外を一緒に直すと、古い家も今の家の顔になります。<wbr>使わない部屋をへらして、家を小さくする減築もできます。</p>
+      <div class="facts vis"><div>外壁の塗装</div><div>屋根の遮熱塗装</div><div>玄関まわり</div><div>減築（約40坪→約30坪の例）</div></div>
+    </div>
+    <div class="pic vis">
+      <div class="big"><img src="soto.webp" alt="リノベーション後の平屋の外観（宇城市）" width="1448" height="1086" loading="lazy" data-py></div>
+      <div class="inset"><img src="soto-before.webp" alt="リノベーション前の外観" width="700" height="525" loading="lazy"><span>前</span></div>
+      <span class="dimv"><b>宇城市・築60年の平屋</b></span>
+      <p class="cap">施工事例の写真（宇城市松橋町）</p>
+    </div>
+  </div>
+</section>
+
+<!-- 遊び：間取りの壁をはずす -->
+<section class="play" id="madori">
+  <div class="wrap">
+    <p class="eyebrow vis">間取りで見る</p>
+    <h2 class="vis">壁を1枚ずつ、<wbr>はずしてみる</h2>
+    <p class="lead vis">リノベーションのおもしろさは、完成写真だけではわかりません。<wbr>中央区八王寺の平屋を例に、間取りがどう変わったかを、自分の手で動かしてみてください。</p>
+    <div class="planbox">
+      <div class="plan vis">
+        <svg viewBox="0 0 640 440" role="img" aria-label="八王寺の平屋をもとにした簡単な間取り図">
+          <defs>
+            <pattern id="tatami" width="60" height="30" patternUnits="userSpaceOnUse"><rect width="60" height="30" fill="#2f5a3f"/><rect x="1" y="1" width="58" height="28" fill="none" stroke="#5f8a66" stroke-width="2"/></pattern>
+            <pattern id="wood" width="640" height="16" patternUnits="userSpaceOnUse"><rect width="640" height="16" fill="#8a5a33"/><line x1="0" y1="15.5" x2="640" y2="15.5" stroke="#6e4524" stroke-width="1"/></pattern>
+            <pattern id="old" width="20" height="20" patternUnits="userSpaceOnUse"><rect width="20" height="20" fill="#3b4a5a"/><rect width="10" height="10" fill="#45566a"/><rect x="10" y="10" width="10" height="10" fill="#45566a"/></pattern>
+          </defs>
+          <!-- 部屋 -->
+          <rect class="room" id="rDK" x="40" y="40" width="300" height="160" fill="url(#old)"/>
+          <rect class="room" id="rW1" x="340" y="40" width="260" height="160" fill="url(#tatami)"/>
+          <rect class="room" id="rW2" x="40" y="200" width="300" height="200" fill="url(#tatami)"/>
+          <rect class="room" id="rW3" x="340" y="200" width="260" height="200" fill="url(#tatami)"/>
+          <!-- 台所 -->
+          <g id="kitchen" style="transition:transform .8s cubic-bezier(.3,.7,.2,1);transform-origin:190px 70px">
+            <rect x="80" y="50" width="220" height="34" fill="#cfd8e2"/>
+            <circle cx="120" cy="67" r="9" fill="none" stroke="#14304d" stroke-width="3"/><circle cx="146" cy="67" r="9" fill="none" stroke="#14304d" stroke-width="3"/>
+            <rect x="220" y="56" width="50" height="22" rx="4" fill="none" stroke="#14304d" stroke-width="3"/>
+          </g>
+          <text id="tK" x="190" y="112" font-size="24" text-anchor="middle" class="lbl">台所（北側）</text>
+          <!-- 外壁と動かない壁 -->
+          <rect x="40" y="40" width="560" height="360" fill="none" stroke="#e8eef5" stroke-width="9"/>
+          <line class="wall" x1="340" y1="200" x2="600" y2="200"/>
+          <line class="wall" x1="340" y1="200" x2="340" y2="400"/>
+          <!-- はずせる壁 -->
+          <line class="rw pulse" id="w1" x1="340" y1="44" x2="340" y2="196"/>
+          <line class="hit" data-step="w1" x1="340" y1="44" x2="340" y2="196"/>
+          <line class="rw pulse" id="w2" x1="44" y1="200" x2="336" y2="200"/>
+          <line class="hit" data-step="w2" x1="44" y1="200" x2="336" y2="200"/>
+          <!-- ラベル -->
+          <text id="tW1" x="470" y="125" font-size="28" text-anchor="middle" class="lbl">和室</text>
+          <text id="tW2" x="190" y="305" font-size="28" text-anchor="middle" class="lbl">和室</text>
+          <text id="tW3" x="470" y="305" font-size="28" text-anchor="middle" class="lbl">和室</text>
+          <rect id="hitW3" data-step="w3" x="340" y="200" width="260" height="200" fill="transparent" style="cursor:pointer"/>
+          <text id="tLDK" x="190" y="220" font-size="40" text-anchor="middle" style="opacity:0;transition:opacity .6s" font-weight="900">約22帖のLDK</text>
+          <text x="40" y="432" font-size="20" fill="#9fb4ca">↑ 北</text>
+          <text x="600" y="432" font-size="18" text-anchor="end" fill="#9fb4ca">説明用の図</text>
+        </svg>
+      </div>
+      <div class="vis">
+        <ul class="steps" id="steps">
+          <li><button data-step="w1"><i>1</i>台所と和室の間の壁をはずす</button></li>
+          <li><button data-step="w2"><i>2</i>台所と奥の和室の間の壁をはずす</button></li>
+          <li><button data-step="k"><i>3</i>台所を、家族の方へ向ける</button></li>
+          <li><button data-step="w3"><i>4</i>残った和室を、洋室にする</button></li>
+        </ul>
+        <p class="meter">できた所<b id="cnt">0</b>/ 4</p>
+        <div class="result" id="result" aria-live="polite"><strong>図の点線の壁か、上のボタンを押してみてください</strong>北側の台所と、3つの和室に分かれた平屋です。</div>
+        <button class="reset" id="reset">最初の間取りにもどす</button>
+      </div>
+    </div>
+    <p class="fine vis">※八王寺の平屋の施工事例（北側の台所・分かれた和室とダイニングキッチン → 約22帖のLDK・対面キッチン・和室を洋室に）をもとにした説明用の図です。部屋の形や広さは実際とはちがいます。どの壁をはずせるかは、建物を調べてから決めます。</p>
+  </div>
+</section>
+
+<!-- 暮らしの変わり目 -->
+<section class="life" id="life">
+  <div class="wrap">
+    <p class="eyebrow vis">リノベの種類</p>
+    <h2 class="vis">暮らしが変わる時が、<wbr>直し時</h2>
+    <p class="lead vis">子どもの独立、定年、親との同居、受けついだ実家。<wbr>家族の形が変わる時に合わせて、7つのリノベーションを用意しています。</p>
+    <div class="lifebox vis">
+      <ul class="lifelist" id="lifelist">
+        <li><button class="on" data-i="0">住みながら</button></li>
+        <li><button data-i="1">同居</button></li>
+        <li><button data-i="2">二世帯</button></li>
+        <li><button data-i="3">空き家相続</button></li>
+        <li><button data-i="4">離れ</button></li>
+        <li><button data-i="5">増築</button></li>
+        <li><button data-i="6">セカンドライフ</button></li>
+      </ul>
+      <div class="lifepanel" aria-live="polite">
+        <h3 id="lT">住みながらリノベーション</h3>
+        <p id="lP">引っ越しや仮住まいをせずに、住みながら部分的にリノベーションができます。生活する場所と工事する場所を分けて進めます。</p>
+        <p class="rel" id="lR">事例：熊本市南区城南町・築29年の2階建て</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 施工事例 -->
+<section class="works" id="works">
+  <div class="wrap">
+    <p class="eyebrow vis">施工事例</p>
+    <h2 class="vis">前と後を、<wbr>くらべてみる</h2>
+    <div class="tabs" id="tabs" role="tablist">
+      <button class="on" data-c="0">中央区八王寺</button>
+      <button data-c="1">東区・築55年</button>
+      <button data-c="2">東区京塚本町</button>
+      <button data-c="3">南区城南町</button>
+    </div>
+    <div class="case">
+      <div class="ba" id="ba">
+        <img id="baB" src="c1-before.webp" alt="施工前" width="1200" height="900" loading="lazy">
+        <img id="baA" class="af" src="c1-after.webp" alt="施工後" width="1200" height="900" loading="lazy">
+        <span class="ln"></span><span class="t b">前</span><span class="t a">後</span>
+        <input type="range" min="0" max="100" value="50" aria-label="前と後をくらべる">
+      </div>
+      <div class="info" aria-live="polite">
+        <p class="where" id="cW">熊本市中央区八王寺</p>
+        <h3 id="cT">北側の台所が、<wbr>約22帖のLDKに</h3>
+        <p id="cP">北側にキッチンがあり、和室とダイニングキッチンが分かれていた平屋。間取りを変えて、光が入る約22帖のLDKと、家族と話しやすい対面キッチンにしました。</p>
+        <dl id="cD"><dt>建物</dt><dd>平屋</dd><dt>工事</dt><dd>全面リノベーション・水まわり・玄関・外観</dd></dl>
+      </div>
+    </div>
+    <p class="src">写真はグッドリノベのHPの施工事例から使っています。</p>
+  </div>
+</section>
+
+<!-- 流れ -->
+<section class="flow" id="flow">
+  <div class="wrap">
+    <p class="eyebrow vis">相談の流れ</p>
+    <h2 class="vis">見えない所まで、<wbr>調べてから決める</h2>
+    <p class="lead vis">床下・外壁・屋根裏まで調べて、写真つきで報告します。<wbr>プランは、納得できるまで何度でも打ち合わせます。</p>
+    <div class="ruler" id="ruler"><span class="grow"></span>
+      <ol>
+        <li class="vis"><h3>出会い・ご相談</h3><div><p>モデルハウスの見学や資料請求から。これからの暮らしへの思いを聞かせてください。</p><div class="chk"><span>性能を体感</span><span>ビフォーアフター</span><span>資金計画</span></div></div></li>
+        <li class="vis"><h3>現地調査</h3><div><p>建物の状態や傷み具合を、見えない所まで調べます。</p><div class="chk"><span>既存の図面</span><span>床下点検</span><span>外壁点検</span><span>小屋裏点検</span></div></div></li>
+        <li class="vis"><h3>調査の報告・ヒアリング</h3><div><p>調べた結果を報告して、悩みと希望の優先順位を一緒に整理します。</p><div class="chk"><span>床下報告書</span><span>外壁報告書</span><span>小屋裏報告書</span></div></div></li>
+        <li class="vis"><h3>プラン・お見積り</h3><div><p>間取りプランとイメージパース、お見積りを出します。資金計画の相談もできます。</p><div class="chk"><span>パース</span><span>資金計画書</span><span>工程の確認</span></div></div></li>
+        <li class="vis"><h3>詳しい設計・仕様決め</h3><div><p>ショールームで実物を見ながら、設備・内装材・照明などを決めていきます。</p><div class="chk"><span>設備機器</span><span>建材・クロス</span><span>照明・コンセント</span></div></div></li>
+        <li class="vis"><h3>工事中のご報告</h3><div><p>現場の進み具合を定期的に報告します。必要なら現場で一緒に確かめます。</p></div></li>
+        <li class="vis"><h3>アフターメンテナンス</h3><div><p>引き渡しのあとも、定期点検で長くサポートします。</p><div class="chk"><span>1年・3年・5年の定期点検</span></div></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 見に行ける場所 -->
+<section class="visit" id="visit">
+  <div class="wrap grid">
+    <div>
+      <p class="eyebrow vis">モデルハウス・ショールーム</p>
+      <h2 class="vis">写真より、<wbr>一度見てほしい</h2>
+      <p class="vis">一軒まるごとリノベーションした家を、モデルハウスとして見ていただけます。<wbr>暖かさや広さは、中に入るとよくわかります。</p>
+      <div class="places vis">
+        <div><b>モデルハウス</b><span>熊本市北区清水新地<br>一軒まるごとリノベーションしたモデルハウス</span></div>
+        <div><b>ショールーム</b><span>熊本市南区田井島<br>ビフォーアフターがわかるショールーム</span></div>
+      </div>
+      <div class="cafe vis">
+        <div class="day">1/16<br>1/17<small>土・日</small></div>
+        <p><b>リノベCafe</b>テーマは「リノベーションできる建物？できない建物？」。築40年、50年の家でもできるのか、施工事例を見ながら話します。</p>
+      </div>
+    </div>
+    <div class="vis"><div class="ph"><img src="model.webp" alt="グッドリノベの施工したLDK（熊本市東区京塚本町）" width="1448" height="1086" loading="lazy"></div><p style="margin-top:10px;font-size:12px;color:var(--mute)">写真は施工事例（熊本市東区京塚本町）です</p></div>
+  </div>
+</section>
+
+<!-- 対応地域 -->
+<section class="area" id="area">
+  <div class="wrap grid">
+    <div>
+      <p class="eyebrow vis">対応地域</p>
+      <h2 class="vis">熊本市の5つの区と、<wbr>その近く</h2>
+      <p class="vis">中央区・北区・東区・西区・南区と、熊本市の近郊の家を担当しています。<wbr>区を押すと、その区の施工事例が出ます。</p>
+      <p class="fine vis" id="wardMsg">区を押してみてください</p>
+    </div>
+    <div class="wards vis" id="wards">
+      <button class="ward w-kita" data-m="北区：清水新地の築46年の平屋をリノベーション。モデルハウスも北区清水新地です。">北区<small>清水新地</small></button>
+      <button class="ward w-nishi" data-m="西区も対応地域です。">西区<small></small></button>
+      <button class="ward w-chuo" data-m="中央区：八王寺の平屋を、約22帖のLDKのある家にリノベーション。">中央区<small>八王寺</small></button>
+      <button class="ward w-higashi" data-m="東区：築55年の平屋（外壁・屋根・水まわり）と、京塚本町の築39年の2階建て。">東区<small>京塚本町ほか</small></button>
+      <button class="ward w-minami" data-m="南区：城南町の築29年の2階建てを、住みながらリノベーション。ショールームも南区田井島です。">南区<small>城南町・田井島</small></button>
+      <button class="ward w-near" data-m="近郊：宇城市松橋町の築60年の平屋を、減築リノベーション。">近郊<small>宇城市など</small></button>
+    </div>
+  </div>
+</section>
+
+<!-- 制作見本のメモ -->
+<section class="memo" aria-label="制作見本のメモ">
+  <div class="wrap">
+    <div class="box vis">
+      <div class="rank"><b>16</b><small>番目</small></div>
+      <div>
+        <h2>この見本を作った理由</h2>
+        <p>お客さんがGoogleで「熊本市 リフォーム」と調べると、一番上に地図と3社だけが出ます。今、グッドリノベはその3社に入っていなくて、地図の一覧を開いて16番目でした（12月26日に確認）。Googleマップの口コミは9件です。</p>
+        <div class="top3"><span>1　リホーム熊本（口コミ98件）</span><span>2　ジョブズ（口コミ88件）</span><span>3　肥後リフォーム（口コミ44件）</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 相談 -->
+<section class="contact" id="contact">
+  <div class="bg"><img src="door.webp" alt="" width="1400" height="1050" loading="lazy"></div>
+  <div class="wrap">
+    <div>
+      <p class="eyebrow vis">ご相談・見学の予約</p>
+      <h2 class="vis">古い家ほど、<wbr>一度ご相談を</h2>
+      <p class="vis">建て替えとリノベーション、どちらがいいか迷っている段階でも大丈夫です。</p>
+      <div class="tel vis">
+        <small>フリーダイヤル（9:00〜18:00）</small>
+        <a href="#contact" data-dummy>0120-529-810</a>
+        <p class="sub2">096-284-1833</p>
+      </div>
+      <div class="cbtns vis">
+        <a class="btn wood" href="#contact" data-dummy>電話で相談する<span class="ar"></span></a>
+        <a class="btn line" href="#contact" data-dummy>LINEで写真を送る</a>
+      </div>
+      <p class="vis" style="margin-top:12px;font-size:12px;color:#cfcac0">※LINEは、ホームページを作るときに用意する場合の見本です。</p>
+    </div>
+    <form class="form vis" id="form" onsubmit="return false">
+      <h3>見学予約・資料請求</h3>
+      <label>ご用件<select><option>モデルハウスの見学</option><option>無料カタログの請求</option><option>リノベCafeの参加</option><option>リフォームの相談</option></select></label>
+      <label>お名前<input type="text" placeholder="例）熊本 太郎"></label>
+      <label>電話番号<input type="tel" placeholder="例）090-0000-0000"></label>
+      <label>家のこと（築年数・気になる所など）<textarea placeholder="例）築40年の平屋。冬の寒さと、台所の暗さが気になる"></textarea></label>
+      <button class="btn wood send" type="button" data-dummy>この内容で送る（見本）</button>
+      <p class="fine">制作見本のため、押しても送られません。</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="row">
+      <div>
+        <img src="logo.webp" alt="グッドリノベ" width="496" height="128">
+        <p>リノベーション＆全面リフォーム専門店<br>運営：グッドハート株式会社（熊本市南区田井島）</p>
+      </div>
+      <div>
+        <p>TEL 0120-529-810 ／ 096-284-1833<br>営業時間 9:00〜18:00<br>建設業許可 熊本県知事許可（般-3）第17115号<br>インスタグラム @good.renovation</p>
+      </div>
+    </div>
+    <p class="mh"><span class="mihon">制作見本</span>　このページは、グッドリノベさんのための制作見本です。公開中のホームページとは別のものです。写真はグッドリノベのHPの施工事例から使っています。</p>
+  </div>
+</footer>
+
+<nav class="fix" id="fix" aria-label="すぐに相談">
+  <a class="f1" href="#contact" data-dummy>電話する</a>
+  <a class="f2" href="#contact" data-dummy>LINE</a>
+  <a class="f3" href="#contact" data-dummy>見学予約</a>
+</nav>
+<div class="toast" id="toast">制作見本のため、ここは動きません</div>
+
+<script>
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // ヘッダーと下のボタン
+  var hd=document.getElementById('hd'),fix=document.getElementById('fix');
+  function onS(){var y=scrollY;hd.classList.toggle('solid',y>40);fix.classList.toggle('on',y>innerHeight*.6)}
+  addEventListener('scroll',onS,{passive:true});onS();
+
+  // 見本のボタン
+  var toast=document.getElementById('toast'),tt;
+  document.querySelectorAll('[data-dummy]').forEach(function(a){a.addEventListener('click',function(e){
+    if(a.getAttribute('href')==='#contact' && !a.closest('#contact') && !a.closest('.fix')) return;
+    e.preventDefault();toast.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('on')},1800)})});
+
+  // 出てくる動き
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll('.vis').forEach(function(el){io.observe(el)});
+
+  // ヒーロー：鉛筆の線で前→後
+  var hero=document.getElementById('hero'),ph=document.getElementById('heroPh'),grip=document.getElementById('grip');
+  function setCut(p){p=Math.max(0,Math.min(100,p));hero.style.setProperty('--cut',p+'%')}
+  if(reduce){setCut(0);hero.classList.add('ready','done')}
+  else{
+    var t0=null,D=2200,delay=700;
+    function an(t){if(!t0)t0=t;var k=(t-t0-delay)/D;if(k<0){requestAnimationFrame(an);return}
+      if(k>1)k=1;var e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;setCut(100-100*e);
+      if(k<1)requestAnimationFrame(an);else{hero.classList.add('done');setTimeout(function(){setCut(innerWidth>900?62:50);hero.classList.add('ready')},900)}}
+    setCut(100);requestAnimationFrame(an);
+  }
+  var drag=false;
+  function pos(x){var r=ph.getBoundingClientRect();setCut((x-r.left)/r.width*100);hero.classList.toggle('done',true)}
+  grip.addEventListener('pointerdown',function(e){drag=true;grip.setPointerCapture(e.pointerId)});
+  grip.addEventListener('pointermove',function(e){if(drag)pos(e.clientX)});
+  grip.addEventListener('pointerup',function(){drag=false});
+  grip.addEventListener('keydown',function(e){var c=parseFloat(getComputedStyle(hero).getPropertyValue('--cut'))||50;if(e.key==='ArrowLeft'){setCut(c-5);e.preventDefault()}if(e.key==='ArrowRight'){setCut(c+5);e.preventDefault()}});
+
+  // どこまで直す
+  var G=[
+    {t:'気になる所だけ、<wbr>部分リフォーム',p:'水まわりの入れ替えや、屋根・外壁の外まわりの工事、間取りの変更など。一部だけの工事もお受けしています。',l:['水まわりの入れ替え','屋根・外壁','間取りの変更']},
+    {t:'内装をすべて、<wbr>まるごとリフォーム',p:'内装を中心に見た目をすべて新しくして、間取りの変更や、最新の設備機器への入れ替えまで行います。',l:['内装をすべて新しく','間取りの変更','設備機器の入れ替え']},
+    {t:'中も外も性能も、<wbr>リノベーション',p:'内装と外装をすべて新しくし、耐震と断熱の補強も行います。見た目だけでなく、性能まで新しい家に近づけます。',l:['耐震の補強','断熱の補強','サッシを新しく','外装の塗装','屋根の遮熱塗装','間取りを新しく']}
+  ];
+  var gauge=document.getElementById('gauge'),stops=gauge.querySelectorAll('.stop');
+  stops.forEach(function(b,i){b.addEventListener('click',function(){
+    stops.forEach(function(s,j){s.classList.toggle('on',j<=i)});
+    gauge.style.setProperty('--g',b.dataset.g+'%');
+    document.getElementById('gT').innerHTML=G[i].t;document.getElementById('gP').textContent=G[i].p;
+    document.getElementById('gL').innerHTML=G[i].l.map(function(x){return '<li>'+x+'</li>'}).join('');
+  })});
+
+  // スクロールで写真と大きい字が少し動く（ページは止めない）
+  var pys=[].slice.call(document.querySelectorAll('[data-py]')),gxs=[].slice.call(document.querySelectorAll('[data-gx]'));
+  var ruler=document.getElementById('ruler');
+  function par(){var h=innerHeight;
+    if(!reduce){pys.forEach(function(im){var r=im.parentNode.getBoundingClientRect();if(r.bottom<0||r.top>h)return;var k=(r.top+r.height/2-h/2)/h;im.style.setProperty('--py',(-8-k*40)+'px')});
+    gxs.forEach(function(g){var r=g.parentNode.getBoundingClientRect();if(r.bottom<0||r.top>h)return;g.style.setProperty('--gx',((r.top/h)*-80)+'px')});}
+    var rr=ruler.getBoundingClientRect();var k=(h*.7-rr.top)/rr.height;ruler.style.setProperty('--rg',Math.max(0,Math.min(1,k))*100+'%');
+  }
+  var tk=false;addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(function(){par();tk=false})}},{passive:true});par();
+
+  // 遊び：間取りの壁をはずす
+  var done={},msgs={
+    w1:['壁を1枚はずしました','台所と和室がつながって、北側の台所に光が入りやすくなります。'],
+    w2:['もう1枚はずしました','台所・和室・奥の和室がひとつながりに。家族が集まれる広さになってきました。'],
+    k:['台所を家族の方へ','壁ぎわの台所を対面キッチンに。料理をしながら、リビングの家族と話せます。'],
+    w3:['和室を洋室に','残った和室は、使いやすい洋室に変えます。']
+  };
+  var cnt=document.getElementById('cnt'),res=document.getElementById('result');
+  function paint(){
+    var n=Object.keys(done).length;cnt.textContent=n;
+    document.getElementById('w1').classList.toggle('gone',!!done.w1);
+    document.getElementById('w2').classList.toggle('gone',!!done.w2);
+    document.querySelectorAll('.hit').forEach(function(h){h.style.display=done[h.dataset.step]?'none':''});
+    var big=done.w1&&done.w2;
+    ['rDK','rW1','rW2'].forEach(function(id){var r=document.getElementById(id);
+      var on=(id==='rDK'&&(done.w1||done.w2))||(id==='rW1'&&done.w1)||(id==='rW2'&&done.w2);r.setAttribute('fill',on?'url(#wood)':(id==='rDK'?'url(#old)':'url(#tatami)'))});
+    document.getElementById('rW3').setAttribute('fill',done.w3?'url(#wood)':'url(#tatami)');
+    document.getElementById('tW1').style.opacity=done.w1?0:1;
+    document.getElementById('tW2').style.opacity=done.w2?0:1;
+    document.getElementById('tW3').textContent=done.w3?'洋室':'和室';
+    document.getElementById('tK').textContent=done.k?'対面キッチン':'台所（北側）';
+    document.getElementById('kitchen').style.transform=done.k?'translate(0px,90px)':'none';
+    document.getElementById('tK').setAttribute('y',done.k?'200':'112');
+    document.getElementById('tLDK').style.opacity=big?1:0;
+    document.getElementById('tLDK').setAttribute('y',done.k?'300':'250');
+    document.querySelectorAll('#steps button').forEach(function(b){b.classList.toggle('done',!!done[b.dataset.step])});
+    if(n===4){res.innerHTML='<strong>八王寺の平屋は、こうして約22帖のLDKに</strong>光が入る広いLDKと対面キッチン、和室は洋室へ。この家の本当の写真は、下の施工事例で見られます。'}
+  }
+  function step(s){if(done[s])return;done[s]=1;paint();if(Object.keys(done).length<4){res.innerHTML='<strong>'+msgs[s][0]+'</strong>'+msgs[s][1]}}
+  document.querySelectorAll('[data-step]').forEach(function(el){el.addEventListener('click',function(){step(el.dataset.step)})});
+  document.getElementById('reset').addEventListener('click',function(){done={};paint();res.innerHTML='<strong>図の点線の壁か、上のボタンを押してみてください</strong>北側の台所と、3つの和室に分かれた平屋です。'});
+
+  // 暮らしの変わり目
+  var L=[
+    ['住みながらリノベーション','引っ越しや仮住まいをせずに、住みながら部分的にリノベーションができます。生活する場所と工事する場所を分けて進めます。','事例：熊本市南区城南町・築29年の2階建て'],
+    ['同居リノベーション','高齢になった両親との同居や、子育てのための同居に。これからの暮らしを快適にしたい方に。',''],
+    ['二世帯リノベーション','それぞれの生活リズムのちがいを、間取りで解消します。専用の場所と共用の場所の使い分けもできます。',''],
+    ['空き家相続リノベーション','祖父母や両親が住まなくなった家を受けついで、自分たち好みのデザインにリノベーションします。',''],
+    ['離れリノベーション','母屋から一歩離れた場所に、別の空間をつくります。',''],
+    ['増築リノベーション','家族が増えて1階の居住スペースを広げたいなど、さまざまな場合に対応します。',''],
+    ['セカンドライフ','趣味を楽しみたい、バリアフリーにしたい。将来を見越して、不自由のないセカンドライフを。','']
+  ];
+  var lb=document.querySelectorAll('#lifelist button');
+  lb.forEach(function(b){b.addEventListener('click',function(){lb.forEach(function(x){x.classList.remove('on')});b.classList.add('on');var d=L[+b.dataset.i];
+    document.getElementById('lT').textContent=d[0];document.getElementById('lP').textContent=d[1];var r=document.getElementById('lR');r.textContent=d[2];r.style.display=d[2]?'':'none'})});
+
+  // 施工事例
+  var C=[
+    {b:'c1-before.webp',a:'c1-after.webp',w:'熊本市中央区八王寺',t:'北側の台所が、<wbr>約22帖のLDKに',p:'北側にキッチンがあり、和室とダイニングキッチンが分かれていた平屋。間取りを変えて、光が入る約22帖のLDKと、家族と話しやすい対面キッチンにしました。',d:[['建物','平屋'],['工事','全面リノベーション・水まわり・玄関・外観']]},
+    {b:'c2-before.webp',a:'c2-after.webp',w:'熊本市東区',t:'築55年の平屋を、<wbr>落ち着いた外観に',p:'瓦屋根の平屋。外壁と屋根を新しくして、シックで落ち着いた外観に。中は台所を北側から南向きの対面式に移し、お風呂・洗面・トイレも新しくしました。',d:[['建物','築55年の平屋'],['工事','フルリノベーション・外壁・屋根・水まわり']]},
+    {b:'c3-before.webp',a:'c3-after.webp',w:'熊本市東区京塚本町',t:'築39年の家の、<wbr>お風呂を新しく',p:'家賃を払い続けるより、と中古の戸建てをリノベーション。断熱と気密をしっかり確保して、暖かい家にしました。写真はお風呂の前と後です。',d:[['建物','築39年・木造2階建て'],['工事','2階建てフルリノベーション']]},
+    {b:'c4-before.webp',a:'c4-after.webp',w:'熊本市南区城南町',t:'住みながら、<wbr>実家を新しく',p:'高齢になったご両親が暮らす築29年の実家を、住みながらリノベーション。生活する場所を分けながら工事を進めました。写真はダイニングキッチンの前と後です。',d:[['建物','築29年・木造2階建て'],['工事','住みながらフルリノベーション']]}
+  ];
+  var ba=document.getElementById('ba'),rng=ba.querySelector('input'),tabs=document.querySelectorAll('#tabs button');
+  rng.addEventListener('input',function(){ba.style.setProperty('--p',rng.value+'%')});
+  tabs.forEach(function(b){b.addEventListener('click',function(){tabs.forEach(function(x){x.classList.remove('on')});b.classList.add('on');var c=C[+b.dataset.c];
+    document.getElementById('baB').src=c.b;document.getElementById('baA').src=c.a;rng.value=50;ba.style.setProperty('--p','50%');
+    document.getElementById('cW').textContent=c.w;document.getElementById('cT').innerHTML=c.t;document.getElementById('cP').textContent=c.p;
+    document.getElementById('cD').innerHTML=c.d.map(function(x){return '<dt>'+x[0]+'</dt><dd>'+x[1]+'</dd>'}).join('')})});
+
+  // 対応地域
+  var wm=document.getElementById('wardMsg'),wb=document.querySelectorAll('#wards .ward');
+  wb.forEach(function(b){b.addEventListener('click',function(){wb.forEach(function(x){x.classList.remove('on')});b.classList.add('on');wm.textContent=b.dataset.m})});
+})();
+</script>
+</body>
+</html>
