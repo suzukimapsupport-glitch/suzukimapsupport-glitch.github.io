@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<script>/*fixvh*/(function(){var d=document.documentElement,w=-1;function m(){var p=document.createElement('div');p.style.cssText='position:absolute;top:0;left:0;width:1px;visibility:hidden;pointer-events:none;height:100lvh';d.appendChild(p);var h=p.offsetHeight;d.removeChild(p);if(!h||h<innerHeight)h=innerHeight;return h}function s(){if(innerWidth!==w){w=innerWidth;d.style.setProperty('--vh',m()/100+'px')}}s();addEventListener('resize',s);addEventListener('orientationchange',function(){w=-1;setTimeout(s,200)})})();</script>
+<style>/*fixvh*/html{overflow-anchor:none}</style>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>株式会社西村総建｜金沢市疋田のリフォーム・神社仏閣（制作見本）</title>
+<meta name="description" content="【制作見本】株式会社西村総建さまのホームページの見本です。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@700;900&family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sumi:#151412; --sumi2:#22201c; --kinari:#f3ecdf; --hinoki:#e4cfa9; --hinoki2:#d3b582;
+  --mori:#10291d; --mori2:#1b3d2b; --kin:#c9a24b; --kin2:#e3c57a; --shu:#5b1e14; --shu2:#7a2a1c;
+  --yoru:#0d1210; --ink:#1d1b17; --ink2:#4a443a; --line:#06c755;
+  --m:"Zen Old Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
+  --g:"BIZ UDPGothic","Hiragino Sans","Yu Gothic",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--sumi);color:var(--kinari);font-family:var(--g);line-height:1.95;letter-spacing:.04em;overflow-x:hidden;word-break:auto-phrase;line-break:strict}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.ph{display:inline-block}
+h1,h2,h3{font-family:var(--m);font-weight:900;font-feature-settings:"palt";line-height:1.32;letter-spacing:.02em;word-break:keep-all;overflow-wrap:anywhere}
+.wrap{width:min(1180px,90vw);margin:0 auto}
+.mihon{display:inline-block;border:1px solid currentColor;font-size:11px;font-weight:700;padding:1px 7px;letter-spacing:.12em;line-height:1.7;white-space:nowrap}
+
+/* ===== header ===== */
+.hd{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:16px 4vw;transition:background .35s,padding .35s}
+.hd.solid{background:rgba(16,20,17,.92);backdrop-filter:blur(6px);padding:10px 4vw}
+.logo{display:flex;align-items:center;gap:12px}
+.stamp{width:38px;height:38px;border:2px solid var(--kin);color:var(--kin);display:grid;place-items:center;font-family:var(--m);font-weight:900;font-size:22px;line-height:1}
+.logo b{font-family:var(--m);font-size:21px;letter-spacing:.18em;white-space:nowrap}
+.logo small{display:block;font-size:10px;letter-spacing:.2em;opacity:.7;line-height:1.2}
+.nav{display:flex;align-items:center;gap:26px;font-size:14px;font-weight:700}
+.nav a.tx{opacity:.85}
+.nav a.tx:hover{opacity:1;color:var(--kin2)}
+.nav .call{background:var(--kin);color:var(--sumi);padding:10px 18px;line-height:1.3;text-align:center}
+.nav .call small{display:block;font-size:10px;letter-spacing:.1em}
+@media(max-width:900px){.nav .tx{display:none}.nav .call{display:none}.hd .mihon{font-size:10px;padding:0 6px}}
+
+/* ===== hero ===== */
+.hero{position:relative;height:calc(var(--vh,1vh)*100);min-height:620px;overflow:hidden;background:#111}
+.hero .ly{position:absolute;inset:0;background:url(hero-shrine.webp) center 40%/cover no-repeat}
+.hero .old{filter:grayscale(1) brightness(.48) contrast(.95)}
+.hero .new{clip-path:inset(0 100% 0 0);animation:plane 3s cubic-bezier(.6,.05,.3,1) .7s forwards}
+@keyframes plane{to{clip-path:inset(0 0 0 0)}}
+.hero .blade{position:absolute;top:0;bottom:0;width:3px;left:0;background:linear-gradient(180deg,transparent,#fff6d8 20%,#fff 50%,#fff6d8 80%,transparent);box-shadow:0 0 28px 8px rgba(255,226,150,.55);opacity:0;animation:blade 3s cubic-bezier(.6,.05,.3,1) .7s forwards}
+@keyframes blade{0%{left:0;opacity:1}92%{opacity:1}100%{left:100%;opacity:0}}
+.hero .shade{position:absolute;inset:0;background:radial-gradient(ellipse at 88% 16%,rgba(10,12,10,.6),transparent 38%),linear-gradient(90deg,rgba(10,12,10,.86) 0%,rgba(10,12,10,.55) 42%,rgba(10,12,10,.05) 75%),linear-gradient(0deg,rgba(10,12,10,.75),transparent 40%)}
+.shv{position:absolute;width:26px;height:26px;pointer-events:none;opacity:0}
+.hero .copy{position:absolute;left:6vw;bottom:calc(var(--vh,1vh)*13);max-width:900px;z-index:3}
+.hero .kicker{font-size:14px;font-weight:700;letter-spacing:.3em;color:var(--kin2);margin-bottom:22px}
+.hero h1{font-size:clamp(40px,6.6vw,96px);line-height:1.16}
+.hero h1 .ph{white-space:nowrap}
+.hero h1 em{font-style:normal;color:var(--kin2)}
+.hero p.lead{margin-top:26px;font-size:clamp(14px,1.25vw,17px);max-width:560px;font-weight:700;opacity:.92}
+.hero .btns{margin-top:32px;display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-flex;align-items:center;gap:14px;padding:16px 28px;font-weight:700;font-size:15px;letter-spacing:.08em}
+.btn.gold{background:var(--kin);color:var(--sumi)}
+.btn.ghost{border:1px solid rgba(243,236,223,.6)}
+.btn .ar{width:26px;height:1px;background:currentColor;position:relative}
+.btn .ar:after{content:"";position:absolute;right:0;top:-4px;width:9px;height:9px;border-top:1px solid currentColor;border-right:1px solid currentColor;transform:rotate(45deg)}
+.hero .year{position:absolute;right:5vw;top:calc(var(--vh,1vh)*15);text-align:right;z-index:3;font-family:var(--m)}
+.hero .year .n{font-size:clamp(60px,8vw,120px);font-weight:900;line-height:1;color:var(--kinari);text-shadow:0 4px 30px rgba(0,0,0,.6)}
+.hero .year .n small{font-size:.32em;margin-left:4px}
+.hero .year .t{font-size:15px;letter-spacing:.3em;font-weight:700;color:var(--kin2);text-shadow:0 2px 12px rgba(0,0,0,.8)}
+.hero .year .swap{display:grid}
+.hero .year .swap>div{grid-area:1/1;transition:opacity .8s,transform .8s}
+.hero .year .b{opacity:0;transform:translateY(16px)}
+.hero.done .year .a{opacity:0;transform:translateY(-16px)}
+.hero.done .year .b{opacity:1;transform:none}
+.hero .note{position:absolute;left:6vw;bottom:calc(var(--vh,1vh)*4);z-index:3;font-size:12px;display:flex;gap:12px;align-items:center;opacity:.85}
+.hero .scroll{position:absolute;right:5vw;bottom:calc(var(--vh,1vh)*4);z-index:3;writing-mode:vertical-rl;font-size:12px;letter-spacing:.4em;opacity:.7}
+@media(max-width:700px){
+  .hero{min-height:640px}
+  .hero .ly{background-position:62% 40%}
+  .hero .shade{background:radial-gradient(ellipse at 85% 14%,rgba(10,12,10,.6),transparent 40%),linear-gradient(0deg,rgba(10,12,10,.92) 8%,rgba(10,12,10,.55) 55%,rgba(10,12,10,.25))}
+  .hero .copy{left:6vw;right:6vw;bottom:calc(var(--vh,1vh)*12)}
+  .hero .year{top:calc(var(--vh,1vh)*12);right:6vw}
+  .hero .btn{padding:14px 18px;font-size:14px}
+  .hero .scroll{display:none}
+  .hero .note{bottom:76px;font-size:11px}
+  .hero .copy{bottom:calc(76px + 34px)}
+}
+
+@media(min-width:701px) and (max-width:900px){.hero .note{bottom:76px}.hero .copy{bottom:120px}.hero .scroll{display:none}}
+/* ===== reason strip ===== */
+.intro{background:var(--kinari);color:var(--ink);padding:120px 0 110px;position:relative;overflow:hidden}
+.intro .grid{display:grid;grid-template-columns:1.05fr 1fr;gap:70px;align-items:center}
+.intro h2{font-size:clamp(32px,4.2vw,58px)}
+.intro p{margin-top:24px;color:var(--ink2);font-size:16px}
+.intro .ph-w{position:relative}
+.intro .ph-w img{width:100%;aspect-ratio:10/7;object-fit:cover}
+.intro .ph-w figcaption{font-size:12px;color:var(--ink2);margin-top:8px}
+.intro .tag{position:absolute;left:-22px;top:-22px;background:var(--mori);color:var(--kin2);font-family:var(--m);font-weight:900;writing-mode:vertical-rl;padding:18px 12px;font-size:20px;letter-spacing:.2em}
+.intro .road{margin-top:34px;display:flex;align-items:stretch;gap:0;border-top:1px solid #cdbf9f;border-bottom:1px solid #cdbf9f}
+.intro .road div{flex:1;padding:16px 10px 14px;text-align:center}
+.intro .road div+div{border-left:1px solid #cdbf9f}
+.intro .road b{display:block;font-family:var(--m);font-size:clamp(22px,2.4vw,32px);color:var(--mori)}
+.intro .road span{font-size:12px;color:var(--ink2);font-weight:700}
+.bigk{position:absolute;font-family:var(--m);font-weight:900;line-height:1;pointer-events:none;user-select:none}
+.intro .bigk{right:-2vw;bottom:-6vw;font-size:30vw;color:rgba(16,41,29,.05)}
+@media(max-width:860px){.intro{padding:90px 0}.intro .grid{grid-template-columns:1fr;gap:50px}.intro .tag{left:auto;right:10px;top:-24px}}
+
+/* ===== index ===== */
+.menu{background:var(--sumi);padding:110px 0 90px}
+.sec-h{display:flex;align-items:baseline;gap:18px;margin-bottom:46px;flex-wrap:wrap}
+.sec-h h2{font-size:clamp(30px,3.6vw,50px)}
+.sec-h .sub{font-size:14px;font-weight:700;opacity:.7}
+.menu ol{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid rgba(243,236,223,.2)}
+.menu li a{display:block;position:relative;padding:28px 18px 30px;border-right:1px solid rgba(243,236,223,.2);overflow:hidden;min-height:210px}
+.menu li:last-child a{border-right:0}
+.menu li a:before{content:"";position:absolute;inset:auto 0 0 0;height:0;background:var(--kin);transition:height .45s cubic-bezier(.6,.05,.3,1);z-index:0}
+.menu li a:hover:before{height:100%}
+.menu li a:hover{color:var(--sumi)}
+.menu li a>*{position:relative;z-index:1}
+.menu .no{font-family:var(--m);font-size:14px;color:var(--kin2);font-weight:900}
+.menu li a:hover .no{color:var(--sumi)}
+.menu .k{font-family:var(--m);font-weight:900;font-size:64px;line-height:1.1;margin:10px 0 8px}
+.menu .t{font-weight:700;font-size:15px;line-height:1.6}
+@media(max-width:900px){.menu ol{grid-template-columns:1fr 1fr}.menu li a{min-height:0;border-bottom:1px solid rgba(243,236,223,.2)}.menu li:nth-child(2n) a{border-right:0}.menu li:last-child{grid-column:1/-1}.menu .k{font-size:46px}}
+
+/* ===== scenes ===== */
+.scene{position:relative;overflow:hidden;padding:130px 0}
+.scene .grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center;position:relative;z-index:2}
+.scene.rev .grid .txt{order:2}
+.scene .lab{display:flex;align-items:center;gap:14px;font-weight:700;font-size:14px;letter-spacing:.2em;margin-bottom:20px}
+.scene .lab:after{content:"";width:70px;height:1px;background:currentColor;opacity:.7}
+.scene h2{font-size:clamp(32px,4vw,58px)}
+.scene p{margin-top:22px;font-size:16px;max-width:520px}
+.scene ul.pts{margin-top:28px;list-style:none;border-top:1px solid currentColor;max-width:520px}
+.scene ul.pts li{padding:13px 0;border-bottom:1px solid;border-color:inherit;font-weight:700;font-size:15px;display:flex;gap:14px}
+.scene ul.pts li:before{content:"";flex:0 0 10px;height:10px;margin-top:9px;background:currentColor;transform:rotate(45deg);opacity:.75}
+.scene .pic{position:relative}
+.scene .pic .frame{overflow:hidden}
+.scene .pic img{width:100%;height:auto;transform:scale(1.12);will-change:transform}
+.scene .cap{font-size:12px;margin-top:10px;opacity:.75}
+.scene .bigk{font-size:34vw;top:50%;transform:translateY(-50%);z-index:1}
+.scene .src{display:inline-block;margin-top:18px;font-size:12px;font-weight:700;opacity:.8;border-bottom:1px solid}
+.s-bath{background:var(--kinari);color:var(--ink)}
+.s-bath .lab{color:#8a6a2e}
+.s-bath .bigk{right:-3vw;color:rgba(138,106,46,.08)}
+.s-kyu{background:var(--hinoki);color:var(--ink)}
+.s-kyu .lab{color:var(--mori)}
+.s-kyu .bigk{left:-4vw;color:rgba(16,41,29,.07)}
+.s-reno{background:var(--mori);color:var(--kinari)}
+.s-reno .lab{color:var(--kin2)}
+.s-reno .bigk{right:-4vw;color:rgba(227,197,122,.06)}
+.s-reno .trio{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:1fr 1fr;gap:12px}
+.s-reno .trio .frame:first-child{grid-row:1/3}
+.s-reno .trio img{height:100%;object-fit:cover}
+.s-ex{background:var(--yoru);color:var(--kinari)}
+.s-ex .lab{color:#f2c06b}
+.s-ex .glow{position:absolute;left:30%;top:40%;width:60vw;height:60vw;border-radius:50%;background:radial-gradient(circle,rgba(242,192,107,.18),transparent 60%);transform:translate(-50%,-50%);z-index:1;pointer-events:none}
+.s-ex .bigk{left:-3vw;color:rgba(242,192,107,.05)}
+.s-sha{background:var(--shu);color:var(--kinari)}
+.s-sha .lab{color:var(--kin2)}
+.s-sha .bigk{right:-4vw;color:rgba(227,197,122,.07)}
+.s-sha .duo{display:grid;grid-template-columns:1fr;gap:12px}
+.s-sha .duo .small{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.s-sha .badge{display:inline-block;margin-top:26px;border:1px solid var(--kin2);color:var(--kin2);padding:12px 18px;font-family:var(--m);font-weight:900;font-size:18px;letter-spacing:.06em;line-height:1.5}
+.s-sha .badge small{display:block;font-family:var(--g);font-size:11px;font-weight:700;opacity:.85;letter-spacing:.1em}
+@media(max-width:860px){
+  .scene{padding:90px 0}
+  .scene .grid{grid-template-columns:1fr;gap:40px}
+  .scene.rev .grid .txt{order:0}
+  .scene .bigk{font-size:70vw;top:30%}
+}
+
+/* ===== more strip ===== */
+.more{background:var(--sumi2);padding:90px 0;border-top:1px solid rgba(243,236,223,.08)}
+.more h2{font-size:clamp(26px,3vw,40px)}
+.more .row{display:flex;flex-wrap:wrap;gap:0;margin-top:34px;border-top:1px solid rgba(243,236,223,.18)}
+.more .row span{flex:1 1 25%;min-width:200px;padding:20px 8px;border-bottom:1px solid rgba(243,236,223,.18);font-weight:700;font-size:15px;display:flex;gap:12px;align-items:center}
+.more .row span i{font-style:normal;font-family:var(--m);color:var(--kin);font-size:13px}
+.more .cap{margin-top:16px;font-size:12px;opacity:.6}
+
+/* ===== play: ema ===== */
+.play{background:var(--kinari);color:var(--ink);padding:120px 0;position:relative;overflow:hidden}
+.play:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(150,110,50,.05) 0 2px,transparent 2px 9px),repeating-linear-gradient(90deg,rgba(150,110,50,.04) 0 1px,transparent 1px 23px);pointer-events:none}
+.play .wrap{position:relative}
+.play .lab{display:flex;align-items:center;gap:14px;font-weight:700;font-size:14px;letter-spacing:.2em;color:#8a6a2e;margin-bottom:18px}
+.play .lab:before{content:"";width:50px;height:1px;background:currentColor}
+.play h2{font-size:clamp(32px,4.4vw,62px)}
+.play .desc{margin-top:16px;color:var(--ink2);max-width:640px}
+.play .board{display:grid;grid-template-columns:1.25fr 1fr;gap:60px;margin-top:56px;align-items:start}
+.step{margin-bottom:34px}
+.step h3{font-size:20px;display:flex;gap:12px;align-items:baseline;margin-bottom:16px}
+.step h3 i{font-style:normal;color:var(--kin);font-size:14px;letter-spacing:.1em}
+.fuda{display:flex;flex-wrap:wrap;gap:16px 12px;padding-top:12px;border-top:2px solid #6b5432;position:relative}
+.fuda button{position:relative;background:linear-gradient(180deg,#ecd8b0,#dcc08c);color:#3b2c16;font-family:var(--m);font-weight:900;font-size:16px;padding:22px 16px 14px;min-width:94px;line-height:1.35;box-shadow:0 3px 0 #b79a63,0 6px 12px rgba(80,55,20,.18);transform-origin:50% -12px;transition:transform .25s,background .25s,color .25s}
+.fuda button:before{content:"";position:absolute;left:50%;top:7px;width:7px;height:7px;margin-left:-3.5px;border-radius:50%;background:#5c4424}
+.fuda button:after{content:"";position:absolute;left:50%;top:-12px;width:1px;height:19px;background:#6b5432}
+.fuda button:hover{transform:rotate(-3deg)}
+.fuda button.on{background:linear-gradient(180deg,#24563c,#163a28);color:var(--kin2);box-shadow:0 3px 0 #0c2216,0 6px 12px rgba(0,0,0,.25);animation:sway .6s}
+@keyframes sway{0%{transform:rotate(0)}30%{transform:rotate(6deg)}60%{transform:rotate(-4deg)}100%{transform:rotate(0)}}
+.ema-w{position:sticky;top:90px}
+.ema{position:relative;background:linear-gradient(180deg,#e9d2a2,#d8b77c);color:#2e2210;clip-path:polygon(50% 0,100% 16%,100% 100%,0 100%,0 16%);padding:80px 34px 34px;min-height:430px;filter:drop-shadow(0 10px 20px rgba(80,55,20,.25))}
+.ema:before{content:"";position:absolute;left:0;right:0;top:15%;height:8px;background:#7a2a1c;opacity:.85}
+.ema .to{font-family:var(--m);font-weight:900;font-size:22px;border-bottom:1px solid rgba(46,34,16,.4);padding-bottom:10px}
+.ema .body{font-family:var(--m);font-weight:700;font-size:17px;line-height:2.1;margin-top:14px;white-space:pre-wrap;min-height:110px}
+.ema .body .empty{opacity:.5;font-family:var(--g);font-size:14px}
+.ema .shots{margin-top:16px;border-top:1px dashed rgba(46,34,16,.45);padding-top:12px;font-size:13px;font-weight:700;line-height:1.85}
+.ema .shots b{display:block;font-size:12px;letter-spacing:.12em;color:#7a2a1c;margin-bottom:4px}
+.ema-btns{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
+.ema-btns button{flex:1;min-width:150px;padding:15px 12px;font-weight:700;font-size:14px}
+.ema-btns .ln{background:var(--line);color:#fff}
+.ema-btns .cp{background:var(--sumi);color:var(--kinari)}
+.ema-note{font-size:12px;color:var(--ink2);margin-top:10px}
+@media(max-width:900px){.play{padding:90px 0}.play .board{grid-template-columns:1fr;gap:30px}.ema-w{position:relative;top:0}.ema{min-height:0;padding:70px 24px 26px}.fuda button{min-width:0;font-size:15px;padding:20px 13px 12px}}
+
+/* ===== works ===== */
+.works{background:var(--sumi);padding:120px 0 100px}
+.works .sec-h{justify-content:space-between}
+.works .arrows{display:flex;gap:10px}
+.works .arrows button{width:52px;height:52px;border:1px solid rgba(243,236,223,.4);font-size:20px}
+.works .arrows button:hover{background:var(--kin);color:var(--sumi);border-color:var(--kin)}
+.rail{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:5vw;padding:0 5vw 20px;scrollbar-width:thin;scrollbar-color:var(--kin) transparent;overscroll-behavior-x:contain}
+.rail figure{flex:0 0 min(560px,80vw);scroll-snap-align:start;position:relative}
+.rail img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.rail figcaption{padding-top:14px}
+.rail figcaption b{display:block;font-family:var(--m);font-size:21px}
+.rail figcaption span{font-size:13px;opacity:.7}
+.rail .k{position:absolute;left:14px;top:14px;background:rgba(16,20,17,.85);color:var(--kin2);font-size:12px;font-weight:700;padding:3px 10px;letter-spacing:.1em}
+.works .cap{margin-top:18px;font-size:12px;opacity:.6}
+
+/* ===== flow ===== */
+.flow{background:var(--hinoki);color:var(--ink);padding:120px 0;position:relative;overflow:hidden}
+.flow .sec-h .sub{color:var(--ink2);opacity:1}
+.flow .list{position:relative;margin-left:20px;padding-left:60px}
+.flow .sumi-line{position:absolute;left:0;top:0;width:2px;height:100%;background:rgba(29,27,23,.15)}
+.flow .sumi-line i{position:absolute;left:0;top:0;width:2px;height:0;background:var(--sumi)}
+.flow .sumi-line:before{content:"";position:absolute;left:-9px;top:-22px;width:20px;height:20px;background:var(--shu2);border-radius:3px}
+.flow .it{position:relative;padding:8px 0 44px;display:grid;grid-template-columns:120px 1fr;gap:20px;align-items:baseline}
+.flow .it:before{content:"";position:absolute;left:-66px;top:20px;width:14px;height:14px;background:var(--hinoki);border:2px solid var(--sumi);transform:rotate(45deg)}
+.flow .it .n{font-family:var(--m);font-weight:900;font-size:44px;line-height:1;color:var(--mori)}
+.flow .it h3{font-size:24px}
+.flow .it p{font-size:15px;color:var(--ink2);margin-top:8px;max-width:620px}
+.flow .it .pillar{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;background:var(--mori);color:var(--kin2);padding:1px 8px;margin-left:10px;vertical-align:middle;font-family:var(--g)}
+@media(max-width:700px){.flow .list{padding-left:36px;margin-left:8px}.flow .it{grid-template-columns:1fr;gap:6px}.flow .it:before{left:-42px}.flow .it .n{font-size:32px}}
+
+/* ===== company ===== */
+.co{background:var(--mori);padding:120px 0;position:relative;overflow:hidden}
+.co .grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.co h2{font-size:clamp(30px,3.8vw,54px)}
+.co p{margin-top:22px;font-size:16px;opacity:.92}
+.co .years{display:flex;align-items:center;gap:20px;margin-top:34px;font-family:var(--m)}
+.co .years div b{display:block;font-size:clamp(40px,4.4vw,64px);font-weight:900;line-height:1;color:var(--kin2)}
+.co .years div span{font-size:13px;font-family:var(--g);font-weight:700;opacity:.8}
+.co .years .arrow{flex:0 0 60px;height:1px;background:var(--kin2);position:relative}
+.co .years .arrow:after{content:"";position:absolute;right:0;top:-5px;width:10px;height:10px;border-top:1px solid var(--kin2);border-right:1px solid var(--kin2);transform:rotate(45deg)}
+.co img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.co .cap{font-size:12px;opacity:.65;margin-top:8px}
+.co dl{margin-top:40px;display:grid;grid-template-columns:150px 1fr;border-top:1px solid rgba(243,236,223,.2);font-size:14px}
+.co dt,.co dd{padding:13px 0;border-bottom:1px solid rgba(243,236,223,.2)}
+.co dt{font-weight:700;color:var(--kin2)}
+@media(max-width:860px){.co{padding:90px 0}.co .grid{grid-template-columns:1fr;gap:40px}.co dl{grid-template-columns:110px 1fr}}
+
+/* ===== area ===== */
+.area{background:var(--kinari);color:var(--ink);padding:120px 0;overflow:hidden}
+.area .grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.area h2{font-size:clamp(32px,4vw,56px)}
+.area p{margin-top:20px;color:var(--ink2)}
+.area .radar{position:relative;aspect-ratio:1;max-width:460px;width:100%;margin:0 auto}
+.area .radar i{position:absolute;inset:0;border:1px solid rgba(16,41,29,.25);border-radius:50%}
+.area .radar i:nth-child(2){inset:16%}
+.area .radar i:nth-child(3){inset:32%}
+.area .radar .sweep{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,rgba(201,162,75,.38),transparent 22%);animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.area .radar .pin{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center}
+.area .radar .pin b{display:block;width:54px;height:54px;margin:0 auto 10px;background:var(--mori);color:var(--kin2);font-family:var(--m);font-size:26px;display:grid;place-items:center}
+.area .radar .pin span{font-family:var(--m);font-weight:900;font-size:18px;white-space:nowrap}
+.area .radar .st{position:absolute;font-size:13px;font-weight:700;color:var(--mori);white-space:nowrap}
+.area .note{margin-top:22px;font-size:13px;border-left:3px solid var(--kin);padding-left:12px;color:var(--ink2)}
+@media(max-width:860px){.area{padding:90px 0}.area .grid{grid-template-columns:1fr}}
+
+/* ===== why (mihon memo) ===== */
+.why{background:var(--sumi2);padding:90px 0}
+.why .box{border:1px solid rgba(201,162,75,.5);padding:44px 48px;display:grid;grid-template-columns:auto 1fr;gap:44px;align-items:center}
+.why .rank{font-family:var(--m);text-align:center}
+.why .rank b{display:block;font-size:110px;line-height:1;font-weight:900;color:var(--kin2)}
+.why .rank span{font-size:14px;font-weight:700;letter-spacing:.1em}
+.why h2{font-size:clamp(22px,2.4vw,32px)}
+.why p{margin-top:14px;font-size:15px;opacity:.9}
+.why .top3{margin-top:16px;font-size:13px;opacity:.75;line-height:1.9}
+@media(max-width:760px){.why .box{grid-template-columns:1fr;padding:32px 24px;gap:20px}.why .rank b{font-size:84px}}
+
+/* ===== contact ===== */
+.ct{position:relative;padding:140px 0 150px;overflow:hidden;background:#0b0e0c}
+.ct .bg{position:absolute;inset:0;background:url(office-ext.webp) center/cover;opacity:.28;filter:grayscale(.3)}
+.ct .bg:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0b0e0c,rgba(11,14,12,.4) 40%,#0b0e0c)}
+.ct .wrap{position:relative;text-align:center}
+.ct h2{font-size:clamp(34px,4.8vw,68px)}
+.ct p.l{margin-top:18px;opacity:.85}
+.ct .tel{display:inline-block;margin-top:40px;font-family:var(--m);font-weight:900;font-size:clamp(40px,7vw,96px);letter-spacing:.04em;line-height:1.1;color:var(--kinari)}
+.ct .tel small{display:block;font-family:var(--g);font-size:14px;letter-spacing:.2em;color:var(--kin2);font-weight:700}
+.ct .sub-tel{margin-top:8px;font-size:14px;opacity:.75}
+.ct .three{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:880px;margin:44px auto 0}
+.ct .three button{padding:22px 10px;font-weight:700;font-size:16px;line-height:1.5}
+.ct .three button small{display:block;font-size:12px;font-weight:400;opacity:.85}
+.ct .three .b1{background:var(--kin);color:var(--sumi)}
+.ct .three .b2{background:var(--line);color:#fff}
+.ct .three .b3{border:1px solid rgba(243,236,223,.55)}
+.ct .cap{margin-top:20px;font-size:12px;opacity:.6}
+@media(max-width:700px){.ct{padding:100px 0 120px}.ct .three{grid-template-columns:1fr}}
+
+/* ===== footer ===== */
+.ft{background:#080a09;padding:60px 0 120px;font-size:13px}
+.ft .grid{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:flex-start}
+.ft .logo{margin-bottom:16px}
+.ft p{opacity:.72;line-height:2}
+.ft .mihon-box{border:1px solid rgba(243,236,223,.3);padding:16px 20px;max-width:440px;opacity:.85;line-height:1.9}
+
+/* ===== fixed bar ===== */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;grid-template-columns:repeat(3,1fr)}
+.bar button{padding:16px 4px;font-weight:700;font-size:15px}
+.bar .b1{background:var(--kin);color:var(--sumi)}
+.bar .b2{background:var(--line);color:#fff}
+.bar .b3{background:var(--sumi);color:var(--kinari)}
+@media(max-width:900px){.bar{display:grid}}
+
+.toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);background:var(--kinari);color:var(--ink);padding:14px 22px;font-weight:700;font-size:14px;z-index:80;opacity:0;pointer-events:none;transition:.3s;box-shadow:0 8px 30px rgba(0,0,0,.35);max-width:90vw;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(30px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.vis{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  .rv{opacity:1;transform:none;transition:none}
+  .hero .new{animation:none;clip-path:none}
+  .hero .blade{display:none}
+  .area .radar .sweep{animation:none}
+}
+</style>
+</head>
+<body>
+
+<header class="hd" id="hd">
+  <a class="logo" href="#top"><span class="stamp">匠</span><span><b>西村総建</b><small>NISHIMURA SOKEN</small></span></a>
+  <span class="mihon">制作見本</span>
+  <nav class="nav">
+    <a class="tx" href="#menu">できる工事</a>
+    <a class="tx" href="#play">相談メモ</a>
+    <a class="tx" href="#works">施工事例</a>
+    <a class="tx" href="#flow">相談の流れ</a>
+    <a class="tx" href="#area">対応地域</a>
+    <a class="call" href="#contact">0120-920-925<small>お電話・ご相談</small></a>
+  </nav>
+</header>
+
+<section class="hero" id="top">
+  <div class="ly old"></div>
+  <div class="ly new"></div>
+  <div class="blade" id="blade"></div>
+  <div class="shade"></div>
+  <div class="year">
+    <div class="swap">
+      <div class="a"><div class="n">11<small>年</small></div><div class="t">宮大工の修行</div></div>
+      <div class="b"><div class="n">2013<small>年</small></div><div class="t">金沢で創業</div></div>
+    </div>
+  </div>
+  <div class="copy">
+    <div class="kicker">金沢市疋田のリフォーム会社</div>
+    <h1><span class="ph">宮大工の手で、</span><br><span class="ph"><em>暮らし</em>を直す</span></h1>
+    <p class="lead">神社仏閣や文化財の建設・修復で学んだ技術を、お住まいと事務所・店舗のリフォームに。お風呂や給湯室の入れかえから、家まるごとのリノベーションまで。</p>
+    <div class="btns">
+      <a class="btn gold" href="#contact">相談してみる<span class="ar"></span></a>
+      <a class="btn ghost" href="#play">相談メモをつくる</a>
+    </div>
+  </div>
+  <div class="note"><span class="mihon">制作見本</span>写真は西村総建さんのHP・インスタの施工写真です</div>
+  <div class="scroll">スクロール</div>
+</section>
+
+<section class="intro">
+  <div class="bigk">匠</div>
+  <div class="wrap grid">
+    <div class="rv">
+      <h2><span class="ph">お寺や神社を</span><span class="ph">直す目で、</span><br><span class="ph">家の傷みを見る</span></h2>
+      <p>代表は金沢生まれ。宮大工として社寺建築や重要文化財の保護、金沢城の再建に携わり、11年の修行のあと2013年に西村総建を立ち上げました。歴史や思い出がつまったお住まいを、丁寧な施工でより快適によみがえらせます。</p>
+      <div class="road">
+        <div><b>社寺</b><span>神社仏閣の新築・改修</span></div>
+        <div><b>住まい</b><span>リフォーム・リノベ</span></div>
+        <div><b>法人</b><span>事務所・店舗の改修</span></div>
+      </div>
+    </div>
+    <figure class="ph-w rv">
+      <span class="tag">社寺の現場</span>
+      <img src="airkanna.webp" alt="神社の狛犬のそばで作業する職人" width="1000" height="700" loading="lazy">
+      <figcaption>神社での作業のようす（西村総建さんのHPより）</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="wrap">
+    <div class="sec-h rv"><h2>どこを直しますか</h2><span class="sub">さわると、その工事の場面へ</span></div>
+    <ol class="rv">
+      <li><a href="#s1"><span class="no">01</span><div class="k">湯</div><div class="t">お風呂・浴室</div></a></li>
+      <li><a href="#s2"><span class="no">02</span><div class="k">給</div><div class="t">キッチン・給湯室<br>事務所・店舗</div></a></li>
+      <li><a href="#s3"><span class="no">03</span><div class="k">家</div><div class="t">リノベーション</div></a></li>
+      <li><a href="#s4"><span class="no">04</span><div class="k">庭</div><div class="t">エクステリア</div></a></li>
+      <li><a href="#s5"><span class="no">05</span><div class="k">社</div><div class="t">神社仏閣</div></a></li>
+    </ol>
+  </div>
+</section>
+
+<section class="scene s-bath" id="s1">
+  <div class="bigk">湯</div>
+  <div class="wrap grid">
+    <div class="txt rv">
+      <div class="lab">01　お風呂</div>
+      <h2><span class="ph">毎日の疲れを、</span><br><span class="ph">癒やす場所へ</span></h2>
+      <p>一日の終わりに、ほっとひと息つける場所。毎日使うお風呂だから、入るたびに気持ちよく使える浴室に入れかえます。</p>
+      <ul class="pts">
+        <li>浴室まるごとの入れかえ</li>
+        <li>引き渡しのあとも、定期訪問で住み心地を確認</li>
+      </ul>
+      <span class="src">12月4日のインスタ投稿より</span>
+    </div>
+    <figure class="pic rv">
+      <div class="frame"><img class="px" src="bath.webp" alt="リフォーム後の明るい浴室。浴槽と手すり、木目の棚" width="1080" height="810" loading="lazy"></div>
+      <figcaption class="cap">浴室リフォーム工事（西村総建さんのインスタより）</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="scene s-kyu rev" id="s2">
+  <div class="bigk">給</div>
+  <div class="wrap grid">
+    <div class="txt rv">
+      <div class="lab">02　給湯室・事務所・店舗</div>
+      <h2><span class="ph">住まいだけでなく、</span><br><span class="ph">事務所も店舗も</span></h2>
+      <p>事務所の給湯室を、明るく清潔感のあるキッチンに。収納もすっきりさせて、限られたスペースを有効に使います。商業施設の改修や内装仕上げ、LGS・ボード工事も自社で行っています。</p>
+      <ul class="pts">
+        <li>給湯室・キッチンの入れかえ</li>
+        <li>商業施設・事務所の改修、内装仕上げ</li>
+      </ul>
+      <span class="src">12月10日のインスタ投稿より</span>
+    </div>
+    <figure class="pic rv">
+      <div class="frame"><img class="px" src="kyutoshitsu.webp" alt="改修後の事務所の給湯室。白いキッチンと吊り戸棚" width="929" height="898" loading="lazy"></div>
+      <figcaption class="cap">事務所 給湯室改修工事（西村総建さんのインスタより）</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="scene s-reno" id="s3">
+  <div class="bigk">家</div>
+  <div class="wrap grid">
+    <div class="txt rv">
+      <div class="lab">03　リノベーション</div>
+      <h2><span class="ph">思い出は残して、</span><br><span class="ph">住み心地を新しく</span></h2>
+      <p>間取りや内装をまるごと見直すリノベーション。木造建築の設計・施工から内装の仕上げまで、大工・左官・クロスなど自社の仲間で行います。</p>
+      <ul class="pts">
+        <li>住宅リフォーム・リノベーション</li>
+        <li>木造建築の設計・施工</li>
+        <li>各種補助金の申請も</li>
+      </ul>
+    </div>
+    <figure class="pic rv">
+      <div class="trio">
+        <div class="frame"><img class="px" src="reno-k1.webp" alt="リノベーション後のLDK。木の格子と明るい床" width="1600" height="1200" loading="lazy"></div>
+        <div class="frame"><img src="reno-k2.webp" alt="天窓と木の梁が見える吹き抜け" width="1600" height="1200" loading="lazy"></div>
+        <div class="frame"><img src="reno-k3.webp" alt="階段と木の天井がある明るい部屋" width="1600" height="1200" loading="lazy"></div>
+      </div>
+      <figcaption class="cap">リノベーション K様邸（西村総建さんのHPより）</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="scene s-ex rev" id="s4">
+  <div class="glow"></div>
+  <div class="bigk">庭</div>
+  <div class="wrap grid">
+    <div class="txt rv">
+      <div class="lab">04　エクステリア</div>
+      <h2><span class="ph">夜の庭に、</span><br><span class="ph">木の塀とあかり</span></h2>
+      <p>目かくしの塀や足もとのあかりなど、家の外まわりも。外から見える所だからこそ、仕上がりの丁寧さが出ます。</p>
+      <ul class="pts">
+        <li>塀・目かくし・照明</li>
+        <li>外まわりのメンテナンス工事</li>
+      </ul>
+    </div>
+    <figure class="pic rv">
+      <div class="frame"><img class="px" src="ex-n2.webp" alt="夜の庭。横板の木の塀と足もとのライト" width="1200" height="900" loading="lazy"></div>
+      <figcaption class="cap">エクステリア N様邸（西村総建さんのHPより）</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="scene s-sha" id="s5">
+  <div class="bigk">社</div>
+  <div class="wrap grid">
+    <div class="txt rv">
+      <div class="lab">05　神社仏閣</div>
+      <h2><span class="ph">木を削って、</span><br><span class="ph">外観を、</span><span class="ph">よみがえらせる</span></h2>
+      <p>神社仏閣の新築・増改修の設計と施工。木部再生の新しい技術「エアー鉋工法」で、美しい外観の再生と木材の長寿命化をめざします。宮大工の経験をもとに、丹精こめて施工します。</p>
+      <div class="badge"><small>西村総建さんのHPより</small>石川県で唯一の<br>エアー鉋施工代理店</div>
+    </div>
+    <figure class="pic rv">
+      <div class="duo">
+        <div class="frame"><img class="px" src="shrine-y.webp" alt="改修後の神社の社殿。しめ縄と瓦屋根" width="1600" height="1200" loading="lazy"></div>
+        <div class="small">
+          <div class="frame"><img src="shrine-carve.webp" alt="社殿の木彫りの獅子" width="1600" height="1200" loading="lazy"></div>
+          <div class="frame"><img src="shrine-inside.webp" alt="社殿の中。天井画と祭壇" width="1478" height="1108" loading="lazy"></div>
+        </div>
+      </div>
+      <figcaption class="cap">神社仏閣 Y神社様ほか（西村総建さんのHPより）</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="more">
+  <div class="wrap">
+    <h2 class="rv">ほかにも、こんな工事を</h2>
+    <div class="row rv">
+      <span><i>一</i>損害保険工事・復旧工事</span>
+      <span><i>二</i>歴史的建築物の修復</span>
+      <span><i>三</i>各種メンテナンス工事</span>
+      <span><i>四</i>内装仕上げ・LGS・ボード</span>
+    </div>
+    <p class="cap">西村総建さんのHP「事業内容」より</p>
+  </div>
+</section>
+
+<section class="play" id="play">
+  <div class="wrap">
+    <div class="lab">ためしてみる</div>
+    <h2><span class="ph">木札をえらんで、</span><br><span class="ph">相談メモ</span></h2>
+    <p class="desc">何をどう伝えればいいか迷ったら、札を3つえらぶだけ。絵馬に相談の下書きと、先に撮っておくと話が早い写真が出ます。そのままLINEやメールに貼れます。</p>
+    <div class="board">
+      <div>
+        <div class="step"><h3><i>一</i>どこを</h3><div class="fuda" data-k="where">
+          <button data-v="お風呂">お風呂</button><button data-v="キッチン・給湯室">キッチン<br>給湯室</button><button data-v="トイレ・洗面所">トイレ<br>洗面所</button><button data-v="家の外まわり">外まわり</button><button data-v="家まるごと">家まるごと</button><button data-v="事務所・店舗">事務所<br>店舗</button><button data-v="神社・お寺">神社<br>お寺</button>
+        </div></div>
+        <div class="step"><h3><i>二</i>どうしたい</h3><div class="fuda" data-k="what">
+          <button data-v="新しく入れかえたい">新しく<br>したい</button><button data-v="こわれた所を直したい">こわれた</button><button data-v="使いにくいので変えたい">使いにくい</button><button data-v="一度見てほしい">見てほしい</button><button data-v="見積もりがほしい">見積もり</button>
+        </div></div>
+        <div class="step"><h3><i>三</i>いつごろ</h3><div class="fuda" data-k="when">
+          <button data-v="できれば急ぎで">急ぎ</button><button data-v="3ヶ月くらいのうちに">3ヶ月<br>くらい</button><button data-v="まだ決めていません">まだ<br>決めてない</button>
+        </div></div>
+      </div>
+      <div class="ema-w">
+        <div class="ema">
+          <div class="to">西村総建さんへ</div>
+          <div class="body" id="emaBody"><span class="empty">左の札をえらぶと、ここに相談の下書きが出ます</span></div>
+          <div class="shots" id="emaShots"><b>先に撮っておくと話が早い写真</b>場所の札をえらぶと出ます</div>
+        </div>
+        <div class="ema-btns">
+          <button class="cp" id="cpBtn">下書きをコピー</button>
+          <button class="ln" data-demo>LINEで送る</button>
+        </div>
+        <p class="ema-note">見本なので、LINEには送られません</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="works" id="works">
+  <div class="wrap sec-h rv">
+    <div><h2>施工事例</h2><span class="sub">横にめくって見られます</span></div>
+    <div class="arrows"><button aria-label="前へ" data-dir="-1">←</button><button aria-label="次へ" data-dir="1">→</button></div>
+  </div>
+  <div class="rail" id="rail">
+    <figure><span class="k">リノベーション</span><img src="reno-k3.webp" alt="リノベーション後の明るい部屋と階段" width="1600" height="1200" loading="lazy"><figcaption><b>K様邸</b><span>リノベーション</span></figcaption></figure>
+    <figure><span class="k">エクステリア</span><img src="ex-n1.webp" alt="木の塀と植栽、足もとのライト" width="1200" height="1036" loading="lazy"><figcaption><b>N様邸</b><span>エクステリア</span></figcaption></figure>
+    <figure><span class="k">事務所</span><img src="kyutoshitsu.webp" alt="事務所の給湯室" width="929" height="898" loading="lazy"><figcaption><b>事務所の給湯室</b><span>給湯室改修工事（インスタ 12月10日）</span></figcaption></figure>
+    <figure><span class="k">お風呂</span><img src="bath.webp" alt="浴室リフォーム後の浴室" width="1080" height="810" loading="lazy"><figcaption><b>浴室</b><span>浴室リフォーム工事（インスタ 12月4日）</span></figcaption></figure>
+    <figure><span class="k">神社仏閣</span><img src="shrine-carve.webp" alt="神社の木彫り" width="1600" height="1200" loading="lazy"><figcaption><b>Y神社様</b><span>神社仏閣</span></figcaption></figure>
+    <figure><span class="k">新築</span><img src="mansion-d.webp" alt="3階建てのマンションの外観" width="1474" height="686" loading="lazy"><figcaption><b>D様</b><span>マンション新築</span></figcaption></figure>
+  </div>
+  <div class="wrap"><p class="cap">写真は西村総建さんのHP・インスタより。作るときは、施工事例を増やして並べかえられます。</p></div>
+</section>
+
+<section class="flow" id="flow">
+  <div class="wrap">
+    <div class="sec-h rv"><h2>相談から、引き渡しのあとまで</h2><span class="sub">西村総建の「4本柱」にそって</span></div>
+    <div class="list" id="flowList">
+      <div class="sumi-line"><i id="sumi"></i></div>
+      <div class="it rv"><div class="n">01</div><div><h3>まずは相談</h3><p>フリーダイヤルかメールで。メールは24時間受け付けています。写真があると話が早く進みます。</p></div></div>
+      <div class="it rv"><div class="n">02</div><div><h3>見積もり<span class="pillar">明瞭な見積もり</span></h3><p>ご相談の中身を聞いて、何にいくらかかるかがわかる見積もりを出します。</p></div></div>
+      <div class="it rv"><div class="n">03</div><div><h3>納得してから契約<span class="pillar">納得契約</span></h3><p>工事の中身と見積もりに納得していただいてから、契約します。</p></div></div>
+      <div class="it rv"><div class="n">04</div><div><h3>工事<span class="pillar">安全施工</span></h3><p>大工・左官・クロス・ボードなど、それぞれ得意な仲間で、安全に施工します。</p></div></div>
+      <div class="it rv"><div class="n">05</div><div><h3>引き渡しのあとも<span class="pillar">アフターフォロー</span></h3><p>住み心地の確認や定期訪問で、ご意見を聞いて不具合を直します。定期訪問のほかにも、いつでもご相談ください。</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="co">
+  <div class="wrap grid">
+    <div class="rv">
+      <h2><span class="ph">チームニシムラ、</span><br><span class="ph">疋田から</span></h2>
+      <p>「社員が生み出す笑顔から 地域社会に幸せの輪を広げる」。お客さまのお役に立ち、社員が笑顔でやりがいをもって働ける会社をめざしています。</p>
+      <div class="years"><div><b>11年</b><span>宮大工として修行</span></div><span class="arrow"></span><div><b>2013年</b><span>6月 西村総建を創業</span></div></div>
+      <dl>
+        <dt>会社名</dt><dd>株式会社西村総建</dd>
+        <dt>所在地</dt><dd>石川県金沢市疋田1丁目333番地</dd>
+        <dt>電話</dt><dd>0120-920-925（フリーダイヤル）<br>076-255-1679</dd>
+        <dt>建設業許可</dt><dd>（般-2）第19144号</dd>
+      </dl>
+    </div>
+    <figure class="rv">
+      <img src="office-in.webp" alt="西村総建の事務所の打ち合わせスペース" width="1100" height="825" loading="lazy">
+      <figcaption class="cap">事務所の打ち合わせスペース（西村総建さんのHPより）</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="area" id="area">
+  <div class="wrap grid">
+    <div class="rv">
+      <h2><span class="ph">金沢市疋田から、</span><br><span class="ph">すぐ見に行ける所へ</span></h2>
+      <p>会社は東金沢駅の近く、疋田1丁目。金沢に縁と実績のある会社として、地元の住まいと建物を見ています。</p>
+      <p class="note">対応できる地域の範囲は、作るときに西村総建さんに確認して入れます（見本では書いていません）。</p>
+    </div>
+    <div class="radar rv" aria-hidden="true">
+      <i></i><i></i><i></i><div class="sweep"></div>
+      <div class="pin"><b>匠</b><span>疋田1丁目</span></div>
+      <span class="st" style="left:68%;top:30%">東金沢駅</span>
+      <span class="st" style="left:6%;top:72%">金沢市内</span>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap">
+    <div class="box rv">
+      <div class="rank"><b>14</b><span>番目</span></div>
+      <div>
+        <h2>この見本を作った理由</h2>
+        <p>お客さんがGoogleで「金沢市 リフォーム」と調べると、一番上に地図と3社だけが出ます。今、西村総建さんはその3社に入っていなくて、地図の一覧を開くと14番目でした（12月26日に確認）。</p>
+        <p class="top3">そのときの上の3社：オリバーリフォーム 金沢（口コミ298件）／セイダイリフォームクリエイト金沢店（54件）／わが家の主治医 日本美装（71件）。西村総建さんは口コミ5件・★5.0。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ct" id="contact">
+  <div class="bg"></div>
+  <div class="wrap rv">
+    <h2><span class="ph">住まいと建物の</span><span class="ph">お困りごと、</span><br><span class="ph">まずは一声</span></h2>
+    <p class="l">住まいのお困りごとは、なんでもご相談ください。</p>
+    <a class="tel" href="#contact" data-demo><small>フリーダイヤル</small>0120-920-925</a>
+    <div class="sub-tel">TEL 076-255-1679　／　Mail 24時間受付</div>
+    <div class="three">
+      <button class="b1" data-demo>電話する<small>0120-920-925</small></button>
+      <button class="b2" data-demo>LINEで写真を送る<small>作るときに用意します</small></button>
+      <button class="b3" data-demo>メールで相談<small>24時間受付</small></button>
+    </div>
+    <p class="cap">制作見本のため、ボタンを押しても発信・送信はされません</p>
+  </div>
+</section>
+
+<footer class="ft">
+  <div class="wrap grid">
+    <div>
+      <a class="logo" href="#top"><span class="stamp">匠</span><span><b>西村総建</b><small>NISHIMURA SOKEN</small></span></a>
+      <p>株式会社西村総建<br>〒920-0003 石川県金沢市疋田1丁目333番地<br>0120-920-925／TEL 076-255-1679<br>建設業許可（般-2）第19144号</p>
+    </div>
+    <div class="mihon-box"><span class="mihon">制作見本</span><br>このページは、株式会社西村総建さまにご提案するための見本です。写真と文は、西村総建さんのホームページとインスタグラムの内容をもとにしています。</div>
+  </div>
+</footer>
+
+<div class="bar">
+  <button class="b1" data-demo>電話</button>
+  <button class="b2" data-demo>LINE</button>
+  <button class="b3" data-demo>相談メモ</button>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var hd=document.getElementById('hd');
+  function onScroll(){hd.classList.toggle('solid',scrollY>60)}
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  /* hero: planing light + shavings */
+  var hero=document.querySelector('.hero');
+  if(reduce){hero.classList.add('done')}else{
+    setTimeout(function(){hero.classList.add('done')},3500);
+    var t0=performance.now()+700,dur=3000;
+    function ease(x){/* approx cubic-bezier(.6,.05,.3,1) */return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2}
+    var made=0;
+    function tick(now){
+      var p=(now-t0)/dur;
+      if(p>=0&&p<=1&&made<46){
+        if(Math.random()<.75){made++;spawn(ease(p))}
+      }
+      if(p<1.05)requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+    function spawn(x){
+      var s=document.createElementNS('http://www.w3.org/2000/svg','svg');
+      s.setAttribute('viewBox','0 0 26 26');s.setAttribute('class','shv');
+      s.innerHTML='<path d="M3 20 C 3 8, 22 4, 22 13 C 22 19, 11 20, 11 14 C 11 10, 17 10, 16 13" fill="none" stroke="'+(Math.random()<.5?'#f2dcaa':'#e0bf82')+'" stroke-width="2.4" stroke-linecap="round"/>';
+      var y=Math.random()*innerHeight*.9;
+      s.style.left=(x*100)+'%';s.style.top=y+'px';
+      hero.appendChild(s);
+      var dx=20+Math.random()*60,dy=40+Math.random()*120,r=(Math.random()*360)|0,sc=.6+Math.random()*1.1;
+      s.animate([{opacity:0,transform:'translate(0,0) rotate(0) scale('+sc+')'},{opacity:1,offset:.15},{opacity:0,transform:'translate('+dx+'px,'+dy+'px) rotate('+r+'deg) scale('+sc+')'}],{duration:1400+Math.random()*900,easing:'cubic-bezier(.2,.6,.4,1)',fill:'forwards'}).onfinish=function(){s.remove()};
+    }
+  }
+
+  /* reveal */
+  var rv=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window&&!reduce){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+    rv.forEach(function(el){io.observe(el)});
+  }else{rv.forEach(function(el){el.classList.add('vis')})}
+
+  /* photo drift + sumi line */
+  var pics=[].slice.call(document.querySelectorAll('img.px'));
+  var sumi=document.getElementById('sumi'),fl=document.getElementById('flowList');
+  var ticking=false;
+  function frame(){
+    ticking=false;var vh=innerHeight;
+    pics.forEach(function(im){var r=im.parentNode.getBoundingClientRect();if(r.bottom<0||r.top>vh)return;var p=(r.top+r.height/2-vh/2)/vh;im.style.transform='scale(1.12) translateY('+(p*-6).toFixed(2)+'%)'});
+    var r=fl.getBoundingClientRect();var p=Math.min(1,Math.max(0,(vh*.7-r.top)/r.height));sumi.style.height=(p*100)+'%';
+  }
+  if(!reduce){addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(frame)}},{passive:true});frame()}else{sumi.style.height='100%'}
+
+  /* works rail arrows */
+  var rail=document.getElementById('rail');
+  document.querySelectorAll('.works .arrows button').forEach(function(b){b.addEventListener('click',function(){var f=rail.querySelector('figure');rail.scrollBy({left:(f.offsetWidth+22)*(+b.dataset.dir),behavior:'smooth'})})});
+
+  /* toast */
+  var toast=document.getElementById('toast'),tt;
+  function say(m){toast.textContent=m;toast.classList.add('show');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('show')},2400)}
+  document.querySelectorAll('[data-demo]').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();say('制作見本なので、発信・送信はしません')})});
+  document.querySelector('.bar .b3').addEventListener('click',function(){document.getElementById('play').scrollIntoView({behavior:'smooth'})});
+
+  /* ema memo */
+  var sel={},SHOTS={
+    'お風呂':['入口から浴室の全体','気になる所のアップ（ひび・カビ・すき間など）','給湯器のシール（型番）'],
+    'キッチン・給湯室':['キッチンの全体','コンロとシンクのまわり','流しの下の収納の中'],
+    'トイレ・洗面所':['トイレ・洗面所の全体','便器や洗面台の横のシール（型番）','床や壁の気になる所'],
+    '家の外まわり':['家の前から全体','気になる所のアップ'],
+    '家まるごと':['家の外観','いちばん直したい部屋','間取りがわかる図（あれば）'],
+    '事務所・店舗':['部屋の全体を2方向から','気になる所のアップ','図面（あれば）'],
+    '神社・お寺':['建物の正面','傷みが気になる木部のアップ']
+  };
+  var body=document.getElementById('emaBody'),shots=document.getElementById('emaShots');
+  document.querySelectorAll('.fuda').forEach(function(g){
+    g.addEventListener('click',function(e){
+      var b=e.target.closest('button');if(!b)return;
+      g.querySelectorAll('button').forEach(function(x){x.classList.remove('on')});
+      b.classList.add('on');sel[g.dataset.k]=b.dataset.v;draw();
+      if(innerWidth<900&&sel.where&&sel.what&&sel.when&&!window._emaShown){window._emaShown=1;document.querySelector('.ema-w').scrollIntoView({behavior:'smooth',block:'center'})}
+    });
+  });
+  function draw(){
+    var w=sel.where,h=sel.what,t=sel.when;
+    if(!w&&!h&&!t)return;
+    var s='';
+    s+=(w?w:'（場所）')+'のことで相談です。\n';
+    s+=(h?h:'（どうしたいか）')+'。\n';
+    s+='時期は、'+(t?t:'（いつごろ）')+'。\n';
+    s+='写真を送るので、見ていただけますか。';
+    body.textContent=s;
+    if(w){shots.innerHTML='<b>先に撮っておくと話が早い写真</b>'+SHOTS[w].map(function(x,i){return '・'+x}).join('<br>')}
+  }
+  document.getElementById('cpBtn').addEventListener('click',function(){
+    var txt='西村総建さんへ\n'+body.textContent;
+    if(!sel.where&&!sel.what&&!sel.when){say('先に札をえらんでください');return}
+    if(navigator.clipboard){navigator.clipboard.writeText(txt).then(function(){say('下書きをコピーしました')},function(){say('コピーできませんでした')})}else{say('コピーできませんでした')}
+  });
+})();
+</script>
+</body>
+</html>
