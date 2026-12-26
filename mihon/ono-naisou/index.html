@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<script>/*fixvh*/(function(){var d=document.documentElement,w=-1;function m(){var p=document.createElement('div');p.style.cssText='position:absolute;top:0;left:0;width:1px;visibility:hidden;pointer-events:none;height:100lvh';d.appendChild(p);var h=p.offsetHeight;d.removeChild(p);if(!h||h<innerHeight)h=innerHeight;return h}function s(){if(innerWidth!==w){w=innerWidth;d.style.setProperty('--vh',m()/100+'px')}}s();addEventListener('resize',s);addEventListener('orientationchange',function(){w=-1;setTimeout(s,200)})})();</script>
+<style>/*fixvh*/html{overflow-anchor:none}</style>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>小野内装｜大分県日田市のクロス張替え・床仕上げ【制作見本】</title>
+<meta name="description" content="【制作見本】大分県日田市の小野内装さんのホームページの見本です。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --kura:#16130f; --kura2:#221d17; --kura3:#2e2720;
+  --ranp:#f0a04b;  /* ランタンの灯り */
+  --ranp2:#ffcf8a;
+  --kami:#efe8dc;  /* 壁紙の白 */
+  --kami2:#e2d8c7;
+  --sumi:#1c1915;
+  --chalk:#86c3b9; /* 倉庫の黒板の色 */
+  --chalk2:#2f5c56;
+  --renga:#9b5a3c;
+  --line:#06c755;
+  --min:"Zen Old Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
+  --goth:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--kura);color:var(--kami);font-family:var(--goth);line-height:1.95;letter-spacing:.03em;overflow-x:hidden;line-break:strict}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer}
+h1,h2,h3{font-family:var(--min);font-weight:900;line-height:1.3;letter-spacing:.04em;font-feature-settings:"palt";word-break:keep-all;overflow-wrap:anywhere}
+p{word-break:auto-phrase}
+.wrap{width:min(1180px,100% - 44px);margin-inline:auto}
+.ph{display:inline-block}
+.imgnote{font-size:11px;opacity:.7;margin-top:8px}
+
+/* 出てくる動き（最後は必ず見える） */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+
+/* ヘッダー */
+.hd{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:14px clamp(16px,3vw,40px);transition:background .4s}
+.hd.on{background:rgba(22,19,15,.92);backdrop-filter:blur(8px)}
+.logo{display:flex;align-items:center;gap:12px}
+.logo b{font-family:var(--min);font-size:22px;letter-spacing:.12em}
+.logo small{display:block;font-size:10px;letter-spacing:.2em;opacity:.75;line-height:1.2}
+.mihon{white-space:nowrap;font-size:11px;font-weight:700;border:1px solid currentColor;padding:2px 8px;letter-spacing:.1em}
+.nav{display:flex;align-items:center;gap:26px;font-size:14px;font-weight:700}
+.nav a.tel{background:var(--ranp);color:var(--sumi);padding:10px 18px;font-size:15px;letter-spacing:.06em}
+.nav a.tel span{font-size:11px;margin-left:8px}
+@media (max-width:900px){.nav a:not(.tel){display:none}.nav a.tel{padding:8px 12px;font-size:13px}.nav a.tel span{display:none}.logo b{font-size:19px}}
+
+/* 1. 最初の画面：ランタンが灯る */
+.hero{position:relative;min-height:calc(var(--vh,1vh)*100);display:flex;align-items:flex-end;overflow:hidden;background:#0b0907}
+.hero .ph1{position:absolute;inset:0;background:url(hero.webp) 62% 40%/cover no-repeat;filter:brightness(.12) saturate(.6);transform:scale(1.08);animation:tomoru 3.2s .3s cubic-bezier(.3,.6,.2,1) forwards}
+@keyframes tomoru{60%{filter:brightness(.75) saturate(1)}100%{filter:brightness(.62) saturate(1);transform:scale(1)}}
+.hero .glow{position:absolute;width:60vmax;height:60vmax;right:-8vmax;top:8%;background:radial-gradient(circle,rgba(255,190,110,.45),rgba(255,160,70,.12) 35%,transparent 62%);opacity:0;animation:glow 3s 1s ease forwards;mix-blend-mode:screen}
+@keyframes glow{to{opacity:1}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,9,7,.92) 0%,rgba(11,9,7,.55) 45%,rgba(11,9,7,0) 75%),linear-gradient(0deg,rgba(11,9,7,.85),transparent 40%)}
+.hero .in{position:relative;z-index:2;padding:0 clamp(20px,6vw,90px) clamp(56px,calc(var(--vh,1vh)*10),110px);max-width:1120px}
+.hero .kicker{font-size:14px;letter-spacing:.22em;color:var(--ranp2);margin-bottom:22px;opacity:0;animation:up 1s 1.4s forwards}
+.hero h1{font-size:clamp(40px,7vw,100px);line-height:1.18}
+.hero h1 .l{display:block;overflow:hidden}
+.hero h1 .l span{display:inline-block;transform:translateY(110%);animation:rise 1.1s cubic-bezier(.2,.8,.2,1) forwards}
+.hero h1 .l:nth-child(1) span{animation-delay:1.6s}
+.hero h1 .l:nth-child(2) span{animation-delay:1.85s}
+.hero h1 em{font-style:normal;color:var(--ranp)}
+@keyframes rise{to{transform:none}}
+@keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.hero .lead{margin-top:26px;font-size:clamp(15px,1.4vw,18px);max-width:34em;opacity:0;animation:up 1s 2.3s forwards}
+.hero .btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px;opacity:0;animation:up 1s 2.6s forwards}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:17px 26px;font-weight:700;letter-spacing:.06em}
+.btn.a{background:var(--ranp);color:var(--sumi)}
+.btn.b{border:1.5px solid rgba(239,232,220,.7)}
+.hero .tag{position:absolute;right:clamp(16px,3vw,40px);bottom:28px;z-index:2;font-size:12px;display:flex;gap:10px;align-items:center;opacity:.85}
+@media (prefers-reduced-motion:reduce){.hero .ph1{animation:none;filter:brightness(.62);transform:none}.hero .glow{animation:none;opacity:1}.hero .kicker,.hero .lead,.hero .btns{animation:none;opacity:1}.hero h1 .l span{animation:none;transform:none}}
+@media (max-width:700px){.hero .ph1{background-position:70% 40%}.hero .tag{left:20px;right:20px;bottom:16px;font-size:11px}.hero .in{padding-bottom:96px}}
+
+/* 共通の場面 */
+.sc{position:relative;padding:clamp(80px,12vw,150px) 0}
+.num{font-family:var(--min);font-size:clamp(70px,11vw,150px);line-height:.9;opacity:.16;font-weight:900;letter-spacing:0}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.24em;margin-bottom:12px}
+.sc h2{font-size:clamp(32px,5vw,68px)}
+.sc .txt{font-size:16px;max-width:36em;margin-top:22px}
+
+/* 01 クロス張替え */
+.kabe{background:var(--kami);color:var(--sumi)}
+.kabe .grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(30px,5vw,80px);align-items:center}
+.kabe .pics{position:relative;aspect-ratio:4/4.2}
+.kabe .pics .p1{position:absolute;left:0;top:0;width:82%;height:78%;object-fit:cover;box-shadow:0 30px 60px rgba(40,30,20,.25)}
+.kabe .pics .p2{position:absolute;right:0;bottom:0;width:48%;height:46%;object-fit:cover;border:10px solid var(--kami);box-shadow:0 20px 40px rgba(40,30,20,.25)}
+.kabe .eyebrow{color:var(--renga)}
+.kabe .mat{margin-top:30px;border-top:2px solid var(--sumi)}
+.kabe .mat div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 0;border-bottom:1px solid rgba(28,25,21,.25)}
+.kabe .mat b{font-family:var(--min);font-size:clamp(20px,2vw,26px)}
+.kabe .mat span{font-size:13px;opacity:.75;text-align:right}
+@media (max-width:860px){.kabe .grid{grid-template-columns:1fr}}
+
+/* 02 床仕上げ */
+.yuka{background:var(--kura3);color:var(--kami);overflow:hidden}
+.yuka .grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(30px,5vw,80px);align-items:center}
+.yuka .eyebrow{color:var(--ranp)}
+.yuka .bigpic{position:relative}
+.yuka .bigpic img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.yuka .bigpic figcaption{font-size:13px;margin-top:12px;opacity:.8}
+.floors{margin-top:30px;list-style:none;counter-reset:f}
+.floors li{display:flex;align-items:baseline;gap:18px;font-family:var(--min);font-size:clamp(22px,2.6vw,34px);font-weight:900;padding:6px 0;border-bottom:1px solid rgba(239,232,220,.15);transition:color .3s,padding .3s}
+.floors li::before{counter-increment:f;content:counter(f,decimal-leading-zero);font-family:var(--goth);font-size:13px;color:var(--ranp);font-weight:700}
+.floors li:hover{color:var(--ranp2);padding-left:10px}
+@media (max-width:860px){.yuka .grid{grid-template-columns:1fr}.yuka .bigpic{order:-1}}
+
+/* 03 介護のための内装 */
+.kaigo{background:var(--chalk);color:#10211e}
+.kaigo .grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,5vw,80px);align-items:center}
+.kaigo img{width:100%;aspect-ratio:3/4;object-fit:cover;box-shadow:0 30px 60px rgba(10,30,28,.3)}
+.kaigo .eyebrow{color:var(--chalk2)}
+.kaigo .point{margin-top:28px;display:grid;gap:14px}
+.kaigo .point p{padding-left:22px;position:relative;font-weight:500}
+.kaigo .point p::before{content:"";position:absolute;left:0;top:.75em;width:10px;height:2px;background:#10211e}
+@media (max-width:860px){.kaigo .grid{grid-template-columns:1fr}.kaigo img{aspect-ratio:4/3;max-height:420px}}
+
+/* 遊び：10年後のかべ */
+.ura{background:#0d0b09;color:var(--kami)}
+.ura .head{max-width:820px}
+.ura .eyebrow{color:var(--ranp)}
+.walls{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2.4vw,30px);margin-top:44px}
+.wall{position:relative;aspect-ratio:4/3.1;overflow:hidden;background:url(tos.webp) center 45%/cover;box-shadow:inset 0 0 80px rgba(0,0,0,.35)}
+.wall::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.18))}
+.wall .seam{position:absolute;top:0;bottom:0;left:50%;width:calc(var(--gap,0) * 1px);transform:translateX(-50%);background:linear-gradient(90deg,rgba(0,0,0,.55),#8f8577 40%,#7d7366 60%,rgba(0,0,0,.55));box-shadow:0 0 calc(var(--gap,0) * 2px) rgba(0,0,0,.6);transition:width .35s}
+.wall .lift{position:absolute;right:0;top:0;width:calc(var(--lift,0) * 1%);height:calc(var(--lift,0) * 1%);background:linear-gradient(225deg,#8a8172 0%,#b9b0a1 48%,rgba(0,0,0,.45) 50%,transparent 70%);transition:width .35s,height .35s;filter:drop-shadow(-6px 6px 8px rgba(0,0,0,.5))}
+.wall .edge{position:absolute;left:0;right:0;bottom:0;height:calc(var(--edge,0) * 1px);background:linear-gradient(0deg,rgba(0,0,0,.55),#9a907f);transition:height .35s}
+.wall .lab{position:absolute;left:14px;top:14px;background:rgba(13,11,9,.85);padding:8px 14px;font-weight:700;font-size:14px;z-index:2}
+.wall .lab small{display:block;font-weight:400;font-size:11px;opacity:.8}
+.wall.good .lab{color:var(--ranp2)}
+.ctrl{margin-top:34px;max-width:820px}
+.ctrl .years{display:flex;justify-content:space-between;font-weight:700;font-size:14px;margin-bottom:10px}
+.ctrl .years span{opacity:.5;transition:opacity .3s,color .3s}
+.ctrl .years span.on{opacity:1;color:var(--ranp)}
+.ctrl input[type=range]{width:100%;-webkit-appearance:none;appearance:none;height:6px;background:linear-gradient(90deg,var(--ranp) var(--p,0%),#3a332b var(--p,0%));outline:none}
+.ctrl input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;border-radius:50%;background:var(--ranp2);border:4px solid #0d0b09;box-shadow:0 0 0 2px var(--ranp);cursor:grab}
+.ctrl input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:var(--ranp2);border:4px solid #0d0b09;box-shadow:0 0 0 2px var(--ranp);cursor:grab}
+.ura .say{margin-top:26px;font-family:var(--min);font-size:clamp(20px,2.4vw,30px);min-height:2.8em;max-width:30em}
+.ura .src{font-size:12px;opacity:.65;margin-top:14px}
+@media (max-width:600px){.wall{aspect-ratio:4/5}.walls{gap:10px}.wall .lab{left:8px;top:8px;padding:6px 9px;font-size:12px}}
+
+/* 魅せる倉庫 */
+.soko{background:var(--ranp);color:var(--sumi);overflow:hidden}
+.soko .grid{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(30px,5vw,80px);align-items:center}
+.soko h2 .ph:last-child{color:#fff3df;-webkit-text-stroke:0}
+.soko .eyebrow{color:#5a2f0e}
+.soko .col{display:grid;grid-template-columns:1.2fr 1fr;grid-template-rows:1fr 1fr;gap:12px;aspect-ratio:1/1}
+.soko .col img{width:100%;height:100%;object-fit:cover}
+.soko .col img:first-child{grid-row:1/3}
+.soko .visit{margin-top:28px;background:var(--sumi);color:var(--kami);padding:20px 24px;font-size:15px}
+.soko .visit b{color:var(--ranp2)}
+@media (max-width:860px){.soko .grid{grid-template-columns:1fr}}
+
+/* 施工事例（指でめくる） */
+.jirei{background:var(--kami2);color:var(--sumi)}
+.jirei .top{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.jirei .eyebrow{color:var(--renga)}
+.arrows{display:flex;gap:10px}
+.arrows button{width:54px;height:54px;background:var(--sumi);color:var(--kami);font-size:22px}
+.rail{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:40px max(22px,calc((100vw - 1180px)/2)) 20px;scroll-padding-inline:max(22px,calc((100vw - 1180px)/2));scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.case{flex:0 0 min(400px,82vw);scroll-snap-align:start}
+.case img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.case .where{font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--renga);margin-top:16px}
+.case h3{font-size:22px;margin-top:4px}
+.case p{font-size:14px;margin-top:8px}
+@media (max-width:700px){.arrows{display:none}}
+
+/* 相談の流れ */
+.nagare{background:var(--kura);color:var(--kami)}
+.nagare .eyebrow{color:var(--ranp)}
+.steps{margin-top:50px;display:grid;grid-template-columns:repeat(5,1fr);gap:0;border-top:1px solid rgba(239,232,220,.2)}
+.step{padding:30px 22px 10px 0;position:relative}
+.step b{font-family:var(--min);font-size:48px;color:var(--ranp);line-height:1;display:block}
+.step h3{font-size:21px;margin-top:14px}
+.step p{font-size:14px;margin-top:10px;opacity:.85}
+@media (max-width:900px){.steps{grid-template-columns:1fr}.step{display:grid;grid-template-columns:70px 1fr;column-gap:10px;padding:22px 0;border-bottom:1px solid rgba(239,232,220,.15)}.step b{grid-row:1/3;font-size:40px}.step h3{margin-top:0}}
+.nagare .note2{font-size:12px;opacity:.6;margin-top:24px}
+
+/* 見本を作った理由 */
+.why{background:#f6f2ea;color:var(--sumi);padding:clamp(60px,8vw,100px) 0}
+.why .box{border-left:6px solid var(--renga);padding:6px 0 6px clamp(18px,3vw,36px);max-width:880px}
+.why .eyebrow{color:var(--renga)}
+.why h2{font-size:clamp(24px,3.2vw,40px)}
+.why p{margin-top:16px;font-size:16px}
+.why ol{margin:20px 0 0 1.4em;font-size:15px}
+.why .rank{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:22px}
+.why .rank div{background:#fff;padding:14px;font-size:13px;line-height:1.6}
+.why .rank div b{display:block;font-family:var(--min);font-size:26px}
+.why .rank .me{background:var(--sumi);color:var(--kami)}
+.why .rank .me b{color:var(--ranp)}
+@media (max-width:700px){.why .rank{grid-template-columns:1fr 1fr}}
+
+/* 対応地域と会社 */
+.area{background:var(--chalk2);color:var(--kami)}
+.area .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,80px)}
+.area .eyebrow{color:var(--chalk)}
+.pref{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:26px;font-family:var(--min);font-size:clamp(26px,3.4vw,44px);font-weight:900}
+.pref span:first-child{color:var(--ranp2)}
+.area dl{display:grid;grid-template-columns:7em 1fr;border-top:1px solid rgba(239,232,220,.25)}
+.area dt,.area dd{padding:14px 0;border-bottom:1px solid rgba(239,232,220,.25);font-size:15px}
+.area dt{font-weight:700;opacity:.8}
+@media (max-width:860px){.area .grid{grid-template-columns:1fr}}
+
+/* お問い合わせ（見本） */
+.form{background:var(--kami);color:var(--sumi)}
+.form .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,80px)}
+.form .eyebrow{color:var(--renga)}
+.ways{display:grid;gap:12px;margin-top:28px}
+.ways a{display:flex;justify-content:space-between;align-items:center;padding:20px 24px;font-weight:700;font-size:17px}
+.ways .t{background:var(--sumi);color:var(--kami)}
+.ways .l{background:var(--line);color:#fff}
+.ways small{font-weight:400;font-size:12px;opacity:.85}
+form{display:grid;gap:14px}
+form label{font-size:13px;font-weight:700}
+form input,form select,form textarea{width:100%;padding:14px;border:0;border-bottom:2px solid var(--sumi);background:#fff;font-size:16px}
+form textarea{min-height:110px}
+form button{background:var(--ranp);color:var(--sumi);padding:18px;font-weight:700;font-size:16px}
+.sent{display:none;background:var(--sumi);color:var(--kami);padding:14px 18px;font-size:14px}
+.sent.on{display:block}
+@media (max-width:860px){.form .grid{grid-template-columns:1fr}}
+
+footer{background:#0b0907;color:var(--kami);padding:50px 0 120px;font-size:13px}
+footer .fl{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
+footer b{font-family:var(--min);font-size:20px;letter-spacing:.12em}
+
+/* 下に固定 */
+.fix{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1fr 1fr;transform:translateY(100%);transition:transform .4s}
+.fix.on{transform:none}
+.fix a{padding:14px 6px;text-align:center;font-weight:700;font-size:14px;line-height:1.3}
+.fix a small{display:block;font-size:10px;font-weight:400;opacity:.85}
+.fix .t{background:var(--ranp);color:var(--sumi)}
+.fix .l{background:var(--line);color:#fff}
+.fix .f{background:var(--sumi);color:var(--kami)}
+@media (min-width:901px){.fix{left:auto;right:24px;bottom:24px;grid-template-columns:auto auto auto;box-shadow:0 10px 30px rgba(0,0,0,.35)}.fix a{padding:14px 22px}}
+</style>
+</head>
+<body>
+
+<header class="hd" id="hd">
+  <a class="logo" href="#top"><span><small>大分県日田市</small><b>小野内装</b></span><span class="mihon">制作見本</span></a>
+  <nav class="nav">
+    <a href="#kabe">クロス</a><a href="#yuka">床</a><a href="#soko">魅せる倉庫</a><a href="#jirei">施工事例</a><a href="#area">対応地域</a>
+    <a class="tel" href="#form">080-5206-5649<span>9時〜20時</span></a>
+  </nav>
+</header>
+
+<section class="hero" id="top">
+  <div class="ph1"></div><div class="glow"></div>
+  <div class="in">
+    <p class="kicker">大分県日田市　クロス張替え・床仕上げ</p>
+    <h1><span class="l"><span><span class="ph">見えなくなる</span><span class="ph">所に、</span></span></span><span class="l"><span><em>手間</em>をかける</span></span></h1>
+    <p class="lead">壁紙（クロス）と床の内装屋です。打合せから、貼る職人が直接うかがいます。日田市内・玖珠郡のお見積りは無料。</p>
+    <div class="btns"><a class="btn a" href="#form">見積りを相談する　→</a><a class="btn b" href="#soko">魅せる倉庫を見る</a></div>
+  </div>
+  <div class="tag"><span class="mihon">制作見本</span>写真は小野内装さんのホームページより</div>
+</section>
+
+<section class="sc kabe" id="kabe">
+  <div class="wrap grid">
+    <div class="pics rv">
+      <img class="p1" src="kitchen.webp" alt="キッチン周りの床とクロスの施工" loading="lazy">
+      <img class="p2" src="brick.webp" alt="レンガ柄のクロスの壁" loading="lazy">
+    </div>
+    <div class="rv">
+      <div class="num">01</div>
+      <p class="eyebrow">クロス張替え</p>
+      <h2><span class="ph">壁一面で、</span><span class="ph">部屋の空気を</span><span class="ph">入れかえる</span></h2>
+      <p class="txt">汚れ・色あせ・たるみが気になってきた壁や、雰囲気を変えたい部屋に。お店なら、白で清潔に見せたり、一面だけ色や柄を変えたり。たくさんのクロスの中から、選ぶところから一緒に考えます。</p>
+      <div class="mat">
+        <div><b>輸入物のクロス</b><span>めずらしい素材も</span></div>
+        <div><b>金箔・布のクロス</b><span>むずかしい材質も</span></div>
+        <div><b>商業ビル・ホテル</b><span>大きな現場の経験</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sc yuka" id="yuka">
+  <div class="wrap grid">
+    <div class="rv">
+      <div class="num">02</div>
+      <p class="eyebrow">床仕上げ工事</p>
+      <h2><span class="ph">足元から、</span><span class="ph">ちょうどいい</span><span class="ph">部屋に</span></h2>
+      <p class="txt">古い床材をはがして、新しい床材で仕上げます。床の高さの調整や、空気の通り道をとる処理も、床仕上げのうち。場所に合う床を選びます。</p>
+      <ul class="floors">
+        <li>フローリング</li><li>クッションフロア</li><li>フロアカーペット</li><li>塩ビタイル</li><li>長尺シート</li>
+      </ul>
+    </div>
+    <figure class="bigpic rv">
+      <img src="nano.webp" alt="由布市のお店のカウンターに床材を貼った施工" loading="lazy">
+      <figcaption>由布市狭間町のお店。白いクロスは傷つきやすく汚れも目立つので、カウンターに床材を貼りました</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="sc kaigo" id="kaigo">
+  <div class="wrap grid">
+    <img class="rv" src="kaigo.webp" alt="老人施設でベッドの横の壁に床材を貼った施工" loading="lazy">
+    <div class="rv">
+      <div class="num">03</div>
+      <p class="eyebrow">介護のための内装</p>
+      <h2><span class="ph">車いすでも、</span><span class="ph">傷つきにくい</span><span class="ph">壁と床</span></h2>
+      <p class="txt">代表は介護福祉士の資格を持ち、介護の仕事をしていた経験があります。使う人の様子に合わせて、素材から提案します。</p>
+      <div class="point">
+        <p>車いすは壁や床が傷みやすいので、傷がつきにくい素材を使う</p>
+        <p>老人施設では、ベッドを上げたときに壁に穴やクロスの傷ができる相談に、床材を貼って対策</p>
+        <p>カーテンレールやブラインドの取りつけも、一緒にまかせられる</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sc ura" id="ura">
+  <div class="wrap">
+    <div class="head rv">
+      <p class="eyebrow">つまみを動かして、年月を進める</p>
+      <h2><span class="ph">貼った直後は、</span><span class="ph">どちらもきれい</span></h2>
+      <p class="txt">モルタルや塗装の面にクロスを貼るとき、小野内装では下地処理剤をぬり、つなぎ目に和紙テープを使い、下地に合わせて糊を変えます。見えなくなる所のちがいは、時間がたってから出てきます。</p>
+    </div>
+    <div class="walls rv" id="walls">
+      <div class="wall good" style="--gap:.8;--lift:0;--edge:0"><div class="seam"></div><div class="lab">下地をととのえた壁<small>下地処理剤・和紙テープ・糊を変える</small></div></div>
+      <div class="wall bad" id="bad"><div class="seam"></div><div class="lift"></div><div class="edge"></div><div class="lab">そのまま貼った壁<small>いつも通りの貼り方</small></div></div>
+    </div>
+    <div class="ctrl rv">
+      <div class="years" id="years"><span class="on">貼った直後</span><span>数ヶ月後</span><span>数年後</span><span>10年後</span></div>
+      <input type="range" id="yr" min="0" max="100" value="0" aria-label="年月を進める">
+      <p class="say" id="say">貼り終えた直後は、どちらもきれいに見えます。</p>
+      <p class="src">動きはイメージです。小野内装さんのインスタの投稿「あなたなら、どちらのクロス屋を選びますか？」の話をもとにしています。どれだけ丁寧に貼っても、建物や環境で不具合が出ることはあります。</p>
+    </div>
+  </div>
+</section>
+
+<section class="sc soko" id="soko">
+  <div class="wrap grid">
+    <div class="rv">
+      <p class="eyebrow">日田市有田町　魅せる倉庫</p>
+      <h2><span class="ph">カタログを</span><span class="ph">閉じて、</span><span class="ph">壁で選ぶ</span></h2>
+      <p class="txt">クロスを大きなボードに貼って、見て・さわって・くらべられるショールームです。小さなサンプルではわかりにくい色や手ざわり、光の当たり方まで。現役の職人が、それぞれのクロスの良いところも、気をつけたい所も説明します。</p>
+      <p class="txt">そして、なぜか鷹や蛇とも会えるクロス屋さん。</p>
+      <div class="visit">見学・相談だけでも大丈夫です。<b>現場に出ていることがあるので、来る前にご連絡ください。</b></div>
+    </div>
+    <div class="col rv">
+      <img src="taka.webp" alt="魅せる倉庫の鷹" loading="lazy">
+      <img src="chalk.webp" alt="チョークで書けるクロスのボード" loading="lazy">
+      <img src="lantern2.webp" alt="倉庫の中のレンガ柄の壁とランタン" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="sc jirei" id="jirei">
+  <div class="wrap top rv">
+    <div><p class="eyebrow">施工事例</p><h2>貼った壁と床</h2></div>
+    <div class="arrows"><button type="button" data-d="-1" aria-label="前へ">←</button><button type="button" data-d="1" aria-label="次へ">→</button></div>
+  </div>
+  <div class="rail" id="rail">
+    <article class="case"><img src="tos.webp" alt="水玉柄のアクセントクロス" loading="lazy" style="object-position:center 40%"><p class="where">TOSテレビ大分様</p><h3>イベントハウスのアクセント</h3><p>ハウジングメッセのイベントハウスで、大きな壁をポップな柄に貼り替え。</p></article>
+    <article class="case"><img src="nano.webp" alt="お店のカウンター" loading="lazy"><p class="where">由布市狭間町　お店</p><h3>カウンターに床材</h3><p>傷と汚れが目立つ白いクロスの所に、床材を貼って強く。</p></article>
+    <article class="case"><img src="kitchen.webp" alt="キッチン周りの床とクロス" loading="lazy"><p class="where">住まい</p><h3>キッチン周りの床とクロス</h3><p>お施主さまとその場で直接打ち合わせて、イメージを形に。</p></article>
+    <article class="case"><img src="usagi.webp" alt="うさぎ柄のクロス" loading="lazy"><p class="where">住まい</p><h3>リリカラ LV-2463</h3><p>小さなうさぎが並ぶ、やさしい柄のクロス。</p></article>
+    <article class="case"><img src="toilet.webp" alt="工事前のタイルのトイレ" loading="lazy" style="object-position:center 60%"><p class="where">K様邸</p><h3>タイルのトイレを、クロスとクッションフロアに</h3><p>写真は工事前。タイルだった床と壁を張り替えました。</p></article>
+    <article class="case"><img src="kaigo.webp" alt="老人施設の壁" loading="lazy"><p class="where">老人施設A様</p><h3>ベッドの横の壁を守る</h3><p>ベッドを上げたときの穴や傷を、床材を貼って防ぐ。</p></article>
+  </div>
+</section>
+
+<section class="sc nagare" id="nagare">
+  <div class="wrap">
+    <div class="rv"><p class="eyebrow">ご相談の流れ</p><h2><span class="ph">話す人と、</span><span class="ph">貼る人が同じ</span></h2></div>
+    <div class="steps rv">
+      <div class="step"><b>1</b><h3>お問い合わせ</h3><p>電話・LINE・メールフォームから、気軽にどうぞ。</p></div>
+      <div class="step"><b>2</b><h3>打合せ</h3><p>施工する職人が直接うかがって、希望とご予算を聞きます。</p></div>
+      <div class="step"><b>3</b><h3>クロス選び</h3><p>魅せる倉庫で、大きなサイズのクロスを見てくらべられます。</p></div>
+      <div class="step"><b>4</b><h3>施工</h3><p>工程ごとに片付けてから次へ。作業は上履きで。</p></div>
+      <div class="step"><b>5</b><h3>そのあとも</h3><p>工事のあとのアフターメンテナンスも、おまかせください。</p></div>
+    </div>
+    <p class="note2">流れの書き方は見本です。中身は小野内装さんのホームページとインスタに書かれていることから作りました。</p>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <div class="box rv">
+      <p class="eyebrow">【制作見本】この見本を作った理由</p>
+      <h2><span class="ph">「日田市 クロス張替え」と</span><span class="ph">調べたとき</span></h2>
+      <p>お客さんがGoogleで「日田市 クロス張替え」と調べると、一番上に地図と3社だけが出ます。今、小野内装さんはその3社に入っていなくて、地図の一覧を開いて4番目でした（12月26日に確認）。</p>
+      <div class="rank">
+        <div><b>1</b>新和リファイン<br>口コミ6件</div>
+        <div><b>2</b>HYGGE STUDIO<br>口コミ2件</div>
+        <div><b>3</b>インテリア春<br>口コミ3件</div>
+        <div class="me"><b>4</b>小野内装 魅せる倉庫<br>口コミ0件</div>
+      </div>
+      <p>マップの小野内装さんのページは、ウェブサイトの欄が空いていて、業種が「建設会社」になっていました。</p>
+    </div>
+  </div>
+</section>
+
+<section class="sc area" id="area">
+  <div class="wrap grid">
+    <div class="rv">
+      <p class="eyebrow">対応地域</p>
+      <h2><span class="ph">大分県を</span><span class="ph">中心に、</span><span class="ph">九州の4県へ</span></h2>
+      <div class="pref"><span>大分県</span><span>福岡県</span><span>佐賀県</span><span>熊本県</span></div>
+      <p class="txt">日田市内・玖珠郡のお見積りは無料です。</p>
+    </div>
+    <dl class="rv">
+      <dt>名前</dt><dd>小野内装</dd>
+      <dt>本社</dt><dd>大分県日田市小迫</dd>
+      <dt>魅せる倉庫</dt><dd>大分県日田市有田町</dd>
+      <dt>電話</dt><dd>080-5206-5649</dd>
+      <dt>営業時間</dt><dd>9:00〜20:00（不定休）</dd>
+      <dt>工事</dt><dd>クロス張替え・床仕上げ工事・カーテンレールやブラインドの設置</dd>
+      <dt>インスタ</dt><dd>@ono_interia</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="sc form" id="form">
+  <div class="wrap grid">
+    <div class="rv">
+      <p class="eyebrow">お問い合わせ</p>
+      <h2><span class="ph">張り替えの</span><span class="ph">相談は、</span><span class="ph">気軽に</span></h2>
+      <p class="txt">電話・LINE・メールフォームで受けつけています。お急ぎのときは電話がはやいです。</p>
+      <div class="ways">
+        <a class="t" href="#form" data-demo>080-5206-5649<small>9時〜20時・不定休</small></a>
+        <a class="l" href="#form" data-demo>LINEで相談する<small>LINE公式アカウント</small></a>
+      </div>
+    </div>
+    <form class="rv" id="demoform">
+      <div><label for="n">お名前</label><input id="n" type="text" autocomplete="off"></div>
+      <div><label for="k">ご相談の内容</label><select id="k"><option>お見積りのご依頼</option><option>工事のご依頼・ご相談</option><option>魅せる倉庫の見学</option><option>その他</option></select></div>
+      <div><label for="m">くわしく</label><textarea id="m" placeholder="例：6畳の部屋のクロスを張り替えたい"></textarea></div>
+      <button type="submit">送信する</button>
+      <p class="sent" id="sent">これは見本なので、送信はされません。</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap fl">
+    <div><b>小野内装</b><br>大分県日田市　クロス張替え・床仕上げ</div>
+    <div>【制作見本】このページは、小野内装さんへのご提案用に作った見本です。写真は小野内装さんのホームページから使っています。</div>
+  </div>
+</footer>
+
+<div class="fix" id="fix">
+  <a class="t" href="#form" data-demo>電話する<small>080-5206-5649</small></a>
+  <a class="l" href="#form" data-demo>LINE<small>相談する</small></a>
+  <a class="f" href="#form">フォーム<small>見積りの相談</small></a>
+</div>
+
+<script>
+(function(){
+  var hd=document.getElementById('hd'),fix=document.getElementById('fix');
+  function onS(){var y=scrollY;hd.classList.toggle('on',y>40);fix.classList.toggle('on',y>innerHeight*.6)}
+  addEventListener('scroll',onS,{passive:true});onS();
+
+  var rvs=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+    rvs.forEach(function(el){io.observe(el)});
+  }else{rvs.forEach(function(el){el.classList.add('in')})}
+
+  // 10年後のかべ
+  var yr=document.getElementById('yr'),bad=document.getElementById('bad'),say=document.getElementById('say'),ys=document.querySelectorAll('#years span');
+  var words=['貼り終えた直後は、どちらもきれいに見えます。','数ヶ月たつと、下地に合わない所は、つなぎ目が少しずつ開いてくることがあります。','数年たつと、端やつなぎ目から、はがれが出ることがあります。','見えなくなる所だからこそ、手間を惜しまない。目先の価格競争より、10年後の信頼。'];
+  function upd(){
+    var v=+yr.value/100;
+    bad.style.setProperty('--gap',(Math.max(0,v-.12)*9).toFixed(2));
+    bad.style.setProperty('--lift',(Math.max(0,v-.4)*38).toFixed(2));
+    bad.style.setProperty('--edge',(Math.max(0,v-.55)*22).toFixed(2));
+    yr.style.setProperty('--p',(v*100)+'%');
+    var i=v<.17?0:v<.5?1:v<.83?2:3;
+    ys.forEach(function(s,k){s.classList.toggle('on',k===i)});
+    if(say.dataset.i!=i){say.textContent=words[i];say.dataset.i=i}
+  }
+  yr.addEventListener('input',upd);upd();
+  document.getElementById('years').addEventListener('click',function(e){var k=[].indexOf.call(ys,e.target);if(k>-1){yr.value=[0,33,66,100][k];upd()}});
+
+  // 施工事例の矢印
+  var rail=document.getElementById('rail');
+  document.querySelectorAll('.arrows button').forEach(function(b){b.addEventListener('click',function(){rail.scrollBy({left:+b.dataset.d*(rail.querySelector('.case').offsetWidth+22),behavior:'smooth'})})});
+
+  // 見本なので送らない
+  var sent=document.getElementById('sent');
+  document.getElementById('demoform').addEventListener('submit',function(e){e.preventDefault();sent.classList.add('on')});
+  document.querySelectorAll('[data-demo]').forEach(function(a){a.addEventListener('click',function(){sent.classList.add('on')})});
+})();
+</script>
+</body>
+</html>
