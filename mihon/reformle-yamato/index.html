@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<script>/*fixvh*/(function(){var d=document.documentElement,w=-1;function m(){var p=document.createElement('div');p.style.cssText='position:absolute;top:0;left:0;width:1px;visibility:hidden;pointer-events:none;height:100lvh';d.appendChild(p);var h=p.offsetHeight;d.removeChild(p);if(!h||h<innerHeight)h=innerHeight;return h}function s(){if(innerWidth!==w){w=innerWidth;d.style.setProperty('--vh',m()/100+'px')}}s();addEventListener('resize',s);addEventListener('orientationchange',function(){w=-1;setTimeout(s,200)})})();</script>
+<style>/*fixvh*/html{overflow-anchor:none}</style>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>株式会社リフォーマル｜大和市のリフォーム・外壁塗装・内装・水まわり【制作見本】</title>
+<meta name="description" content="【制作見本】株式会社リフォーマルさまのホームページの見本です。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Montserrat:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--ind:#16335c;--ind2:#0f2443;--sky:#5f86b5;--sand:#efe7da;--mus:#e0a63a;--coral:#e5674e;--ink:#1a1f27;--tatami:#2c2a28;--moss:#3e4a3a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Zen Maru Gothic",sans-serif;color:var(--ink);background:var(--sand);line-height:1.9;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.big{word-break:keep-all;overflow-wrap:anywhere}
+p,li{line-break:strict}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.mo{font-family:Montserrat,sans-serif;letter-spacing:.12em}
+.notice{background:var(--mus);color:#1a1f27;text-align:center;font-size:13px;font-weight:900;padding:7px 12px}
+header.top{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 44px;background:var(--ind2);color:#fff}
+.logo b{display:block;font-size:22px;font-weight:900;letter-spacing:.08em;line-height:1.2}
+.logo small{font-size:11px;color:#a9bdd8;letter-spacing:.14em}
+nav.g{display:flex;gap:28px;font-size:14px;font-weight:700}
+nav.g a:hover{color:var(--mus)}
+.tel{display:flex;flex-direction:column;align-items:flex-end;line-height:1.2}
+.tel b{font-family:Montserrat;font-weight:800;font-size:22px;letter-spacing:.04em;color:var(--mus)}
+.tel small{font-size:11px;color:#a9bdd8}
+/* hero */
+.hero{position:relative;height:calc(calc(var(--vh,1vh)*100) - 110px);min-height:560px;overflow:hidden;color:#fff;background:var(--tatami)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%}
+.hero .before{filter:grayscale(1) brightness(.75) sepia(.25)}
+.hero .after{clip-path:inset(0 100% 0 0);animation:reveal 2.6s .5s cubic-bezier(.7,0,.2,1) forwards}
+.hero .line{position:absolute;top:0;bottom:0;width:4px;background:var(--mus);left:0;animation:line 2.6s .5s cubic-bezier(.7,0,.2,1) forwards;box-shadow:0 0 30px rgba(224,166,58,.9)}
+@keyframes reveal{to{clip-path:inset(0 0 0 0)}}
+@keyframes line{to{left:100%;opacity:0}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(15,36,67,.92) 0%,rgba(15,36,67,.35) 45%,rgba(15,36,67,0) 70%)}
+.hero .txt{position:absolute;left:64px;right:64px;bottom:64px;z-index:2}
+.place{font-size:14px;font-weight:700;letter-spacing:.1em;margin-bottom:18px}
+.mk{background:var(--mus);color:#111;padding:3px 10px;margin-right:12px;font-weight:900}
+.hero h1{font-size:clamp(42px,5.8vw,92px);line-height:1.2;font-weight:900}
+.hero h1 em{font-style:normal;color:var(--mus)}
+.hero .sub{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-top:26px;flex-wrap:wrap}
+.hero .sub p{font-size:16px;max-width:36em;color:#e6edf6}
+.hero .tag{position:absolute;right:28px;top:24px;z-index:3;background:rgba(15,36,67,.8);font-size:12px;padding:5px 12px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.b1,.b2{display:inline-block;padding:16px 26px;font-weight:900;font-size:16px;border-radius:0}
+.b1{background:var(--coral);color:#fff}
+.b2{background:#fff;color:var(--ind)}
+/* google box */
+.gbox{background:var(--ind);color:#fff;padding:70px 64px;display:grid;grid-template-columns:auto 1fr;gap:50px;align-items:center}
+.gbox .n{font-family:Montserrat;font-weight:800;font-size:110px;line-height:1;color:var(--mus)}
+.gbox .n small{font-size:22px;color:#fff;margin-left:6px}
+.gbox h2{font-size:clamp(24px,2.4vw,34px);font-weight:900;line-height:1.5}
+.gbox p{margin-top:12px;color:#cfdcec;font-size:15px}
+/* scenes */
+.scene{padding:120px 64px}
+.shead{display:flex;align-items:baseline;gap:22px;margin-bottom:46px;flex-wrap:wrap}
+.shead .mo{font-weight:800;font-size:15px;color:var(--coral)}
+.scene h2{font-size:clamp(34px,3.8vw,58px);line-height:1.3;font-weight:900}
+.scene h2 em{font-style:normal}
+.cols{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:center}
+.cols.rev>:first-child{order:2}
+.scene p.t{font-size:16px;max-width:32em}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.chips span{font-weight:900;font-size:14px;padding:8px 14px;background:rgba(0,0,0,.08)}
+.s-gai{background:#dfe8f2}
+.s-gai h2 em{color:var(--ind)}
+.s-yane{background:#2f3a44;color:#eef2f5}
+.s-yane .chips span{background:rgba(255,255,255,.12)}
+.s-yane h2 em{color:var(--mus)}
+.s-bath{background:#f6f1e8}
+.s-bath h2 em{color:#2f7f87}
+.s-wa{background:var(--tatami);color:#f2ece3}
+.s-wa .chips span{background:rgba(255,255,255,.12)}
+.s-wa h2 em{color:#8fb1dc}
+.s-gen{background:#c9644e;color:#fff}
+.s-gen .chips span{background:rgba(255,255,255,.18)}
+.s-gen .shead .mo{color:#ffe0a3}
+.cap{font-size:12px;margin-top:10px;opacity:.75}
+/* compare */
+.cmp{position:relative;aspect-ratio:466/623;max-width:520px;margin:0 auto;overflow:hidden;touch-action:pan-y;user-select:none;box-shadow:0 30px 50px rgba(22,51,92,.25)}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.cmp .a{clip-path:inset(0 0 0 50%)}
+.cmp .bar{position:absolute;top:0;bottom:0;left:50%;width:4px;margin-left:-2px;background:#fff}
+.cmp .kn{position:absolute;top:50%;left:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:var(--ind);color:#fff;display:grid;place-items:center;font-weight:900;font-size:13px}
+.cmp .l1,.cmp .l2{position:absolute;bottom:14px;font-weight:900;font-size:13px;padding:4px 10px;color:#fff}
+.cmp .l1{left:12px;background:rgba(0,0,0,.6)}.cmp .l2{right:12px;background:var(--ind)}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px;max-width:460px}
+.pair img{width:100%;aspect-ratio:413/552;object-fit:cover}
+.pair figcaption{font-size:12px;font-weight:700;margin-top:6px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.duo img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.duo figcaption{font-size:13px;font-weight:700;margin-top:8px}
+.wide img{width:100%;aspect-ratio:1080/900;object-fit:cover}
+/* play */
+.play{background:var(--ind2);color:#fff;padding:120px 64px}
+.play h2{font-size:clamp(34px,3.8vw,58px);font-weight:900;line-height:1.3}
+.play h2 em{font-style:normal;color:var(--mus)}
+.play .lead{margin:16px 0 40px;color:#cfdcec;max-width:40em}
+.pick{display:grid;grid-template-columns:300px 1fr;gap:0;background:#fff;color:var(--ink);min-height:520px}
+.pick .menu{background:#e9eef5;display:flex;flex-direction:column}
+.pick .menu button{flex:1;text-align:left;padding:18px 24px;border:0;border-bottom:1px solid #d3dbe6;background:transparent;font-family:inherit;font-weight:900;font-size:17px;color:var(--ind);cursor:pointer;display:flex;justify-content:space-between;align-items:center}
+.pick .menu button small{font-size:12px;font-weight:700;color:#6a7c95}
+.pick .menu button.on{background:var(--ind);color:#fff}
+.pick .menu button.on small{color:#bcd0ea}
+.pick .view{display:grid;grid-template-columns:1fr 1fr}
+.pick .view img{width:100%;height:100%;object-fit:cover;min-height:360px}
+.pick .info{padding:40px 36px;display:flex;flex-direction:column;justify-content:center}
+.pick .info .q{font-size:14px;font-weight:900;color:var(--coral)}
+.pick .info h3{font-size:28px;font-weight:900;line-height:1.4;margin:8px 0 14px}
+.pick .info p{font-size:15px}
+.pick .info a{margin-top:24px;align-self:flex-start;background:var(--ind);color:#fff;padding:12px 20px;font-weight:900;font-size:14px}
+.fade{animation:fd .45s ease}
+@keyframes fd{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+/* used */
+.used{background:var(--mus);padding:100px 64px;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.used h2{font-size:clamp(32px,3.4vw,52px);font-weight:900;line-height:1.3}
+.used p{font-size:16px;margin-top:16px}
+.used .big{font-family:Montserrat;font-weight:800;font-size:clamp(40px,5vw,80px);line-height:1.05;color:var(--ind2)}
+/* works rail */
+.works{background:var(--sand);padding:110px 0}
+.works .h{padding:0 64px;display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:36px}
+.works h2{font-size:clamp(32px,3.4vw,52px);font-weight:900}
+.works .ar button{width:50px;height:50px;border:2px solid var(--ind);background:transparent;color:var(--ind);font-size:20px;cursor:pointer;margin-left:6px}
+.rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 64px 16px}
+.card{flex:0 0 320px;scroll-snap-align:start;background:#fff}
+.card img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.card div{padding:16px 18px 20px}
+.card .d{font-family:Montserrat;font-weight:800;font-size:13px;color:var(--coral)}
+.card h3{font-size:17px;font-weight:900;margin:4px 0;line-height:1.5}
+.card p{font-size:13px;color:#555}
+/* flow */
+.flow{background:#fff;padding:110px 64px}
+.flow h2{font-size:clamp(32px,3.4vw,52px);font-weight:900;margin-bottom:44px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.step{background:var(--sand);padding:28px 24px;border-top:6px solid var(--ind)}
+.step .k{font-family:Montserrat;font-weight:800;color:var(--ind);font-size:14px}
+.step h3{font-size:20px;font-weight:900;margin:6px 0 8px}
+.step p{font-size:14px}
+/* area */
+.area{background:var(--ind);color:#fff;padding:110px 64px;display:grid;grid-template-columns:1fr 1.3fr;gap:50px}
+.area h2{font-size:clamp(32px,3.4vw,52px);font-weight:900;line-height:1.3}
+.area .big{font-size:clamp(40px,4.6vw,72px);font-weight:900;line-height:1.2;margin-top:10px;color:var(--mus)}
+.area p.list{font-size:13px;color:#cfdcec;line-height:2}
+/* contact */
+.contact{background:var(--sand);padding:110px 64px 140px}
+.contact h2{font-size:clamp(34px,3.8vw,58px);font-weight:900;line-height:1.3}
+.contact .lead{margin:14px 0 36px}
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.cb{display:flex;flex-direction:column;gap:12px}
+.cb a{display:block;padding:22px 24px;font-weight:900;font-size:19px;color:#fff}
+.cb a small{display:block;font-size:12px;font-weight:700;opacity:.9}
+.cb .c1{background:var(--coral)}.cb .c2{background:var(--ind)}.cb .c3{background:linear-gradient(90deg,#8a3ab9,#e95950,#fccc63)}
+form.f{background:#fff;padding:28px}
+form.f label{display:block;font-weight:900;font-size:14px;margin:12px 0 6px}
+form.f label:first-child{margin-top:0}
+form.f input,form.f select,form.f textarea{width:100%;padding:12px;border:1px solid #c9ced6;font-family:inherit;font-size:15px}
+form.f button{margin-top:18px;width:100%;padding:16px;border:0;background:var(--ind);color:#fff;font-family:inherit;font-weight:900;font-size:16px;cursor:pointer}
+.note{font-size:12px;color:#6b7280;margin-top:16px}
+footer{background:var(--ind2);color:#a9bdd8;font-size:13px;padding:36px 64px 110px}
+footer b{color:#fff}
+.fixbar{position:fixed;right:24px;bottom:24px;z-index:60;display:flex;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.fixbar a{padding:14px 22px;font-weight:900;color:#fff}
+.fixbar .t{background:var(--coral)}.fixbar .w{background:var(--ind)}
+.toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:#111;color:#fff;padding:12px 20px;font-size:14px;z-index:80;opacity:0;transition:opacity .3s;pointer-events:none}
+.toast.on{opacity:1}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s}
+.rv.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.hero .after{animation:none;clip-path:none}.hero .line{display:none}.fade{animation:none}}
+@media (max-width:900px){
+ header.top{padding:10px 16px}
+ nav.g{display:none}
+ .tel b{font-size:18px}
+ .hero{height:calc(var(--vh,1vh)*88);min-height:520px}
+ .hero .txt{left:22px;right:22px;bottom:36px}
+ .hero h1{font-size:40px}
+ .hero .tag{right:12px;top:12px}
+ .gbox{grid-template-columns:1fr;gap:16px;padding:60px 22px}
+ .gbox .n{font-size:84px}
+ .scene,.play,.used,.flow,.area,.contact{padding:84px 22px}
+ .cols{grid-template-columns:1fr;gap:36px}
+ .cols.rev>:first-child{order:0}
+ .pick{grid-template-columns:1fr}
+ .pick .menu{flex-direction:row;overflow-x:auto}
+ .pick .menu button{flex:0 0 auto;border-bottom:0;border-right:1px solid #d3dbe6;padding:14px 16px;font-size:15px;gap:6px}
+ .pick .menu button small{display:none}
+ .pick .view{grid-template-columns:1fr}
+ .pick .view img{min-height:0;aspect-ratio:4/3}
+ .pick .info{padding:26px 22px}
+ .used{grid-template-columns:1fr}
+ .works .h{padding:0 22px}.rail{padding:0 22px 16px}.card{flex-basis:76vw}.works .ar{display:none}
+ .steps{grid-template-columns:1fr}
+ .gbox h2{font-size:22px}
+ .used h2{font-size:30px}
+ .area{grid-template-columns:1fr}
+ .cg{grid-template-columns:1fr}
+ footer{padding:30px 22px 100px}
+ .fixbar{left:0;right:0;bottom:0}.fixbar a{flex:1;text-align:center}
+}
+</style>
+</head>
+<body>
+<div class="notice">【制作見本】株式会社リフォーマルさまのためのホームページの見本です（実際の公開ページではありません）</div>
+<header class="top">
+  <a class="logo" href="#top"><b>リフォーマル</b><small>REFORMLE｜神奈川県大和市</small></a>
+  <nav class="g"><a href="#kouji">できる工事</a><a href="#pick">気になる場所</a><a href="#jirei">施工事例</a><a href="#nagare">相談の流れ</a><a href="#area">対応地域</a></nav>
+  <a class="tel js-dummy" href="#contact"><b>0120-620-888</b><small>平日 9:00〜18:00</small></a>
+</header>
+
+<section class="hero" id="top">
+  <img class="before" src="washitsu.webp" alt="">
+  <img class="after" src="washitsu.webp" alt="青い壁と濃い色の畳にリフォームした和室">
+  <span class="line"></span>
+  <span class="tag">写真：リフォーマルの和室リフォーム（2026年12月）</span>
+  <div class="txt">
+    <p class="place"><span class="mk">【制作見本】</span>神奈川県大和市｜リフォーム・外壁塗装・内装・水まわり</p>
+    <h1>住まいの表情を、<br><em>もう一度</em>えらぶ</h1>
+    <div class="sub">
+      <p>外壁・屋根から、浴室・和室・床、玄関の位置まで。大和市を拠点に、神奈川・東京全域で戸建てのリフォーム・リノベーションを行っています。</p>
+      <div class="btns"><a class="b1" href="#contact">見積りを相談する</a><a class="b2" href="#pick">気になる場所からさがす</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="gbox">
+  <div class="n">7<small>種類の工事</small></div>
+  <div>
+    <h2>外装・外構・内装・<wbr>水まわり・新築・解体、<br>中古物件の<wbr>販売と<wbr>リフォームまで</h2>
+    <p>住まいのことを、まとめて相談できる会社です。お問い合わせには、営業日の最短当日〜翌日にご連絡します。</p>
+  </div>
+</section>
+
+<div id="kouji"></div>
+<section class="scene s-gai">
+  <div class="shead rv"><span class="mo">01　EXTERIOR PAINTING</span><h2>白から、<em>落ち着いたブルー</em>へ</h2></div>
+  <div class="cols">
+    <div class="rv">
+      <div class="cmp">
+        <img src="gaiheki-before.webp" alt="外壁塗装前">
+        <img class="a" src="gaiheki-after.webp" alt="外壁塗装後">
+        <span class="bar"></span><span class="kn">動かす</span>
+        <span class="l1">施工前</span><span class="l2">施工後</span>
+        <input type="range" min="0" max="100" value="50" aria-label="施工前と施工後をくらべる">
+      </div>
+      <p class="cap" style="text-align:center">戸建て住宅の外壁塗装（2026年12月の投稿より）</p>
+    </div>
+    <div class="rv">
+      <p class="t">明るいホワイト系だった外壁を、落ち着きのあるブルー系へ塗り替えました。正面から見た印象はもちろん、側面から見ても建物全体の雰囲気が変わります。塗る前には窓や玄関まわりを養生し、足場にメッシュシートを張って、塗料の飛散を防ぎながら進めます。</p>
+      <div class="chips"><span>外壁塗装</span><span>コーキング</span><span>サイディング貼り</span><span>雨樋・破風板金</span><span>擁壁の補修・塗装</span></div>
+      <div class="pair">
+        <figure><img src="side-before.webp" alt="側面 施工前" loading="lazy"><figcaption>側面 施工前</figcaption></figure>
+        <figure><img src="side-after.webp" alt="側面 施工後" loading="lazy"><figcaption>側面 施工後</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="scene s-yane">
+  <div class="shead rv"><span class="mo">02　ROOF</span><h2>屋根を<em>葺き替える</em></h2></div>
+  <div class="cols rev">
+    <div class="wide rv"><img src="yane.webp" alt="葺き替え前の屋根" loading="lazy"><p class="cap">葺き替え前の屋根</p></div>
+    <div class="rv">
+      <p class="t">屋根の葺き替えと、雨樋の交換。防水シートを施工した屋根に木材を取り付けながら、新しい屋根材を一枚ずつ葺いていきます。工事の進み具合は、インスタグラムでも順番にご紹介しています。</p>
+      <div class="chips"><span>屋根の葺き替え</span><span>雨樋の交換</span><span>防水シート</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="scene s-bath">
+  <div class="shead rv"><span class="mo">03　BATHROOM</span><h2>タイルのお風呂を、<em>一から</em></h2></div>
+  <div class="cols">
+    <div class="duo rv">
+      <figure><img src="bath-before.webp" alt="施工前のタイル張りの浴室" loading="lazy"><figcaption>施工前のタイル張りの浴室</figcaption></figure>
+      <figure><img src="bath-shitaji.webp" alt="浴室の下地施工" loading="lazy"><figcaption>解体して、下地を組む</figcaption></figure>
+    </div>
+    <div class="rv">
+      <p class="t">戸建てのフルリフォームの中の、浴室の工事。タイル張りのお風呂場を解体し、壁や床を撤去して、新しい空間づくりに向けて下地を組んでいきます。</p>
+      <div class="chips"><span>浴室リフォーム</span><span>水まわり</span><span>解体工事</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="scene s-wa">
+  <div class="shead rv"><span class="mo">04　INTERIOR</span><h2>和室は、残して<em>新しく</em></h2></div>
+  <div class="cols rev">
+    <div class="duo rv">
+      <figure><img src="floor-washitsu.webp" alt="和室からフローリングへ" loading="lazy"><figcaption>和室の床をフローリングへ</figcaption></figure>
+      <figure><img src="floor-kitchen.webp" alt="キッチンの床を新しいフローリングへ" loading="lazy"><figcaption>キッチンの床を張り替え</figcaption></figure>
+    </div>
+    <div class="rv">
+      <p class="t">壁の色と畳を一新して、昔ながらの和室の良さを残しながら今の暮らしになじむ部屋へ。和室の床を畳からフローリングに変える工事や、床下の状態を確かめて補修してから張り替えるキッチンの床工事も行っています。</p>
+      <div class="chips"><span>和室リフォーム</span><span>フローリング</span><span>床下の補修</span><span>内装工事</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="scene s-gen">
+  <div class="shead rv"><span class="mo">05　LAYOUT</span><h2>窓だった場所を、<br>玄関に</h2></div>
+  <div class="cols">
+    <div class="wide rv"><img src="genkan-before.webp" alt="玄関に変える前の外壁と窓" loading="lazy" style="aspect-ratio:1080/1000"><p class="cap">工事前。この窓の場所が、新しい玄関になります</p></div>
+    <div class="rv">
+      <p class="t">玄関の位置を移す工事。これまで窓があった場所の外壁を開口して下地を組み、新しい玄関ドアを取り付けます。玄関の位置が変わると、住まいの動線や使い勝手も変わります。間取りや暮らし方に合わせたリフォームもご相談ください。</p>
+      <div class="chips"><span>玄関の移設</span><span>間取り変更</span><span>リノベーション</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="play" id="pick">
+  <h2 class="rv">どこが、<em>気になりますか</em></h2>
+  <p class="lead rv">気になる場所をえらぶと、リフォーマルがその場所でしてきた工事と、相談のときに伝えるとよいことが出ます。</p>
+  <div class="pick rv">
+    <div class="menu" id="menu"></div>
+    <div class="view" id="view"></div>
+  </div>
+</section>
+
+<section class="used">
+  <div class="rv">
+    <div class="big mo">USED<br>+ REFORM</div>
+  </div>
+  <div class="rv">
+    <h2>中古の家を、<br>新築のような<wbr>住み心地に</h2>
+    <p>リフォーム会社のノウハウを活かして、中古物件のご紹介とリフォームを合わせてご提案します。新築や今の家のリフォームでは予算が合わない、というときの住み替えの選び方として。</p>
+  </div>
+</section>
+
+<section class="works" id="jirei">
+  <div class="h rv"><h2>施工事例</h2><div class="ar"><button type="button" id="pv" aria-label="前へ">←</button><button type="button" id="nx" aria-label="次へ">→</button></div></div>
+  <div class="rail" id="rail">
+    <article class="card"><img src="gaiheki-after.webp" alt="" loading="lazy"><div><span class="d">2026.12</span><h3>外壁塗装（白からブルーへ）</h3><p>戸建て住宅。正面も側面も雰囲気が変わりました。</p></div></article>
+    <article class="card"><img src="washitsu.webp" alt="" loading="lazy"><div><span class="d">2026.12</span><h3>和室のリフォーム</h3><p>青い壁と濃い色の畳。戸建てフルリフォームの一部。</p></div></article>
+    <article class="card"><img src="yane.webp" alt="" loading="lazy"><div><span class="d">2026.12</span><h3>屋根葺き替え・雨樋交換</h3><p>防水シートの上に、新しい屋根材を一枚ずつ。</p></div></article>
+    <article class="card"><img src="genkan-before.webp" alt="" loading="lazy"><div><span class="d">2026.12</span><h3>玄関の位置を移す工事</h3><p>窓のあった場所を開口して、新しい玄関ドアへ。</p></div></article>
+    <article class="card"><img src="bath-shitaji.webp" alt="" loading="lazy"><div><span class="d">2026.12</span><h3>浴室リフォーム</h3><p>タイル張りの浴室を解体し、下地から。</p></div></article>
+    <article class="card"><img src="floor-kitchen.webp" alt="" loading="lazy"><div><span class="d">2026.12</span><h3>キッチンの床工事</h3><p>床組みを確かめて補修し、新しいフローリングへ。</p></div></article>
+  </div>
+</section>
+
+<section class="flow" id="nagare">
+  <h2 class="rv">ご相談から、工事まで</h2>
+  <div class="steps rv">
+    <div class="step"><span class="k">STEP 1</span><h3>お問い合わせ</h3><p>電話・ウェブ・インスタのDMやコメントから。営業日の最短当日〜翌日にご連絡します。</p></div>
+    <div class="step"><span class="k">STEP 2</span><h3>現地を見る</h3><p>お住まいにうかがい、気になる場所の状態を確かめます。</p></div>
+    <div class="step"><span class="k">STEP 3</span><h3>ご提案・お見積り</h3><p>暮らし方や予算に合わせて、工事の内容をご提案します。</p></div>
+    <div class="step"><span class="k">STEP 4</span><h3>工事・お引き渡し</h3><p>工事の様子もお伝えしながら進めます。施工後のアフターケアも。</p></div>
+  </div>
+</section>
+
+<section class="area" id="area">
+  <div class="rv"><h2>対応地域</h2><div class="big">神奈川・<br>東京全域</div></div>
+  <div class="rv"><p class="list">大和市、横浜市、川崎市、相模原市、厚木市、海老名市、座間市、綾瀬市、藤沢市、茅ヶ崎市、平塚市、横須賀市、鎌倉市、小田原市 ほか神奈川県内。東京23区、町田市、八王子市、立川市、府中市、調布市 ほか東京都内。くわしくはお問い合わせください。</p></div>
+</section>
+
+<section class="contact" id="contact">
+  <h2 class="rv">お気軽に、質問・お見積り</h2>
+  <p class="lead rv">営業時間は平日 9:00〜18:00。ウェブからのお問い合わせは、営業日の最短当日〜翌日にご連絡します。</p>
+  <div class="cg rv">
+    <div class="cb">
+      <a class="c1 js-dummy" href="#contact">電話で相談する<small>0120-620-888（平日 9:00〜18:00）</small></a>
+      <a class="c2 js-dummy" href="#contact">ウェブで相談する<small>下のフォームから</small></a>
+      <a class="c3 js-dummy" href="#contact">インスタのDMで相談する<small>@re.formle</small></a>
+    </div>
+    <form class="f" id="form">
+      <label>お名前</label><input type="text" placeholder="例）大和 花子">
+      <label>気になる場所</label><select><option>外壁・屋根</option><option>浴室・水まわり</option><option>和室・床・内装</option><option>玄関・間取り</option><option>中古物件とリフォーム</option><option>その他</option></select>
+      <label>内容</label><textarea rows="4" placeholder="例）外壁の色を変えたい"></textarea>
+      <button type="submit">送信する（見本）</button>
+    </form>
+  </div>
+  <p class="note">【制作見本】このページのボタンは押しても電話・送信はされません。写真はすべて株式会社リフォーマルのインスタグラムの投稿からお借りしています。</p>
+</section>
+
+<footer><b>株式会社リフォーマル</b>　神奈川県大和市大和南　TEL 0120-620-888　平日 9:00〜18:00</footer>
+<div class="fixbar"><a class="t js-dummy" href="#contact">電話する</a><a class="w js-dummy" href="#contact">ウェブで相談</a></div>
+<div class="toast" id="toast">見本のため、電話・送信はされません</div>
+
+<script>
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -5% 0px'});
+  document.querySelectorAll('.rv').forEach(function(el){if(reduce)el.classList.add('on');else io.observe(el)});
+  document.querySelectorAll('.cmp').forEach(function(c){var r=c.querySelector('input'),a=c.querySelector('.a'),b=c.querySelector('.bar'),k=c.querySelector('.kn');function u(){var v=r.value;a.style.clipPath='inset(0 0 0 '+v+'%)';b.style.left=v+'%';k.style.left=v+'%'}r.addEventListener('input',u);u()});
+  var t=document.getElementById('toast');function toast(){t.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(function(){t.classList.remove('on')},1800)}
+  document.querySelectorAll('.js-dummy').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();toast()})});
+  document.getElementById('form').addEventListener('submit',function(e){e.preventDefault();toast()});
+  var rail=document.getElementById('rail');document.getElementById('nx').onclick=function(){rail.scrollBy({left:340,behavior:'smooth'})};document.getElementById('pv').onclick=function(){rail.scrollBy({left:-340,behavior:'smooth'})};
+  var P=[
+   {k:'外壁',s:'色あせ・色を変えたい',img:'side-after.webp',h:'外壁の塗り替え',p:'白系からブルー系への塗り替えなど、色で住まいの印象を変えられます。コーキングやサイディング貼り、雨樋・破風の板金もあわせて。',tip:'相談のときは「今の外壁の色」と「なりたい雰囲気」を伝えると、話が早く進みます。'},
+   {k:'屋根',s:'古くなってきた',img:'yane.webp',h:'屋根の葺き替え・雨樋交換',p:'防水シートを施工し、新しい屋根材を一枚ずつ葺いていきます。雨樋の交換も同時に。',tip:'いつごろ建てた家か、前に屋根を直したのはいつか。わかる範囲で伝えると、話が進めやすくなります。'},
+   {k:'お風呂',s:'タイルで寒い・古い',img:'bath-before.webp',h:'浴室のリフォーム',p:'タイル張りの浴室を解体し、壁や床を撤去して、下地から新しい空間をつくります。',tip:'今のお風呂の様子（タイル・窓の位置・寒さなど）を伝えると、話が進めやすくなります。'},
+   {k:'和室・床',s:'使い方を変えたい',img:'floor-washitsu.webp',h:'和室・床のリフォーム',p:'畳からフローリングへ、壁の色と畳を一新するモダンな和室へ。床下の状態を確かめて補修してから張り替えます。',tip:'「和室のまま新しく」か「洋室にしたい」か、どちらかだけでも決めておくとスムーズです。'},
+   {k:'玄関・間取り',s:'動線を変えたい',img:'genkan-before.webp',h:'玄関の移設・間取り変更',p:'窓だった場所を玄関に変えるなど、外壁を開口して下地から組み直す工事も行っています。',tip:'家の中の「ここが不便」という場所を、そのまま伝えてください。'},
+   {k:'住み替え',s:'中古の家を買って直す',img:'washitsu.webp',h:'中古物件×リフォーム',p:'中古物件のご紹介とリフォームを合わせてご提案。新築や今の家のリフォームでは予算が合わないときの選び方です。',tip:'住みたい地域と、だいたいの広さを伝えてください。'}
+  ];
+  var menu=document.getElementById('menu'),view=document.getElementById('view');
+  P.forEach(function(o,i){var b=document.createElement('button');b.type='button';b.innerHTML=o.k+'<small>'+o.s+'</small>';b.onclick=function(){show(i)};menu.appendChild(b)});
+  function show(i){var o=P[i];[].forEach.call(menu.children,function(b,j){b.classList.toggle('on',i===j)});view.innerHTML='<img class="fade" src="'+o.img+'" alt="'+o.h+'"><div class="info fade"><span class="q">'+o.k+'が気になる</span><h3>'+o.h+'</h3><p>'+o.p+'</p><p style="margin-top:14px;font-weight:900">'+o.tip+'</p><a href="#contact">この場所で相談する</a></div>'}
+  show(0);
+})();
+</script>
+</body>
+</html>
