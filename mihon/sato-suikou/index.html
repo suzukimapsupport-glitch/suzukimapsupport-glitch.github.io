@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<script>/*fixvh*/(function(){var d=document.documentElement,w=-1;function m(){var p=document.createElement('div');p.style.cssText='position:absolute;top:0;left:0;width:1px;visibility:hidden;pointer-events:none;height:100lvh';d.appendChild(p);var h=p.offsetHeight;d.removeChild(p);if(!h||h<innerHeight)h=innerHeight;return h}function s(){if(innerWidth!==w){w=innerWidth;d.style.setProperty('--vh',m()/100+'px')}}s();addEventListener('resize',s);addEventListener('orientationchange',function(){w=-1;setTimeout(s,200)})})();</script>
+<style>/*fixvh*/html{overflow-anchor:none}</style>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>株式会社 佐藤水工｜横須賀市・三浦市の水道工事・水まわり修理【制作見本】</title>
+<meta name="description" content="【制作見本】株式会社 佐藤水工さまのホームページの見本です。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+1:wght@500;700;800;900&family=Noto+Sans+JP:wght@400;500;700&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--abyss:#0b2427;--teal:#0f3a3f;--aqua:#22c6cc;--aqua2:#9be8ea;--helmet:#ffcc33;--steel:#e9eef0;--ink:#122022;--rust:#d9512c}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans JP",sans-serif;background:var(--abyss);color:#eef6f6;line-height:1.85;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,.mp{font-family:"M PLUS 1",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+p,li,dd,figcaption{line-break:strict}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,90%);margin:0 auto}
+.os{font-family:"Oswald",sans-serif;letter-spacing:.02em}
+.vis{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.vis.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.vis{opacity:1;transform:none;transition:none}}
+
+.mihon-bar{background:var(--helmet);color:#1d1600;text-align:center;font-weight:700;font-size:13px;padding:7px 12px}
+header.top{position:sticky;top:0;z-index:50;background:rgba(11,36,39,.93);backdrop-filter:blur(8px);border-bottom:1px solid rgba(34,198,204,.2)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .drop{width:38px;height:38px;background:var(--aqua);border-radius:50% 50% 50% 0;transform:rotate(-45deg);display:grid;place-items:center}
+.logo .drop b{transform:rotate(45deg);font-family:"M PLUS 1";font-weight:900;color:var(--abyss);font-size:17px}
+.logo .nm{font-family:"M PLUS 1";font-weight:900;font-size:19px;line-height:1.15}
+.logo .nm small{display:block;font-size:11px;font-weight:700;color:#9fc5c7;letter-spacing:.06em}
+nav.g{display:flex;gap:24px;font-size:14px;font-weight:700;color:#cfe3e4}
+nav.g a:hover{color:var(--aqua2)}
+.tel{background:var(--helmet);color:#1d1600;font-family:"Oswald";font-weight:700;font-size:18px;padding:8px 16px;white-space:nowrap}
+@media (max-width:1000px){nav.g{display:none}}
+@media (max-width:560px){.tel{display:none}}
+
+/* ヒーロー */
+.hero{position:relative;overflow:hidden;background:var(--abyss)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;padding:80px 0 90px;position:relative;z-index:2}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.badges span{font-size:13px;font-weight:700;padding:5px 12px;background:rgba(34,198,204,.14);color:var(--aqua2);border-left:3px solid var(--aqua)}
+.badges .mk{background:var(--helmet);color:#1d1600;border-left:0}
+.hero h1{font-size:clamp(38px,5.4vw,76px);font-weight:900;line-height:1.2;letter-spacing:.01em}
+.hero h1 .ln{display:block;white-space:nowrap}
+.hero h1 em{font-style:normal;color:var(--aqua)}
+.hero .lead{margin-top:24px;font-size:16px;color:#d4e6e7;max-width:33em}
+.btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 24px;font-weight:700;font-size:15px;white-space:nowrap;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.y{background:var(--helmet);color:#1d1600}
+.btn.o{border:2px solid var(--aqua);color:var(--aqua2)}
+.tank{position:relative;width:100%;max-width:420px;aspect-ratio:9/14;margin-left:auto;overflow:hidden;box-shadow:0 40px 80px rgba(0,0,0,.55)}
+.tank img{width:100%;height:100%;object-fit:cover;transform:scale(1.1);animation:zm 9s ease-out forwards}
+@keyframes zm{to{transform:scale(1)}}
+.tank .water{position:absolute;left:0;right:0;bottom:0;height:100%;background:linear-gradient(180deg,rgba(34,198,204,.85),rgba(10,80,90,.95));animation:drain 2.6s .8s cubic-bezier(.6,0,.2,1) forwards}
+.tank .water::before{content:"";position:absolute;left:-10%;right:-10%;top:-14px;height:28px;background:radial-gradient(ellipse at 50% 100%,rgba(34,198,204,.85) 60%,transparent 62%) 0 0/60px 28px repeat-x;animation:wave 1.2s linear infinite}
+@keyframes drain{to{height:0}}
+@keyframes wave{to{background-position:60px 0}}
+.tank .cap{position:absolute;left:0;right:0;bottom:0;padding:16px 18px;background:linear-gradient(0deg,rgba(0,0,0,.75),transparent);font-size:12px;color:#d9eaea}
+.tank .cap b{display:block;font-family:"M PLUS 1";font-size:17px;color:#fff}
+.hero .ghost{position:absolute;right:-2%;bottom:-40px;font-family:"Oswald";font-weight:700;font-size:min(22vw,300px);line-height:1;color:rgba(34,198,204,.05);z-index:1}
+@media (prefers-reduced-motion:reduce){.tank .water{animation:none;height:0}.tank img{animation:none;transform:none}}
+@media (max-width:900px){.hero .wrap{grid-template-columns:1fr;gap:44px;padding:54px 0 70px}.tank{margin:0 auto;max-width:360px}}
+
+/* 共通 */
+.sec{padding:112px 0;position:relative;overflow:hidden}
+.lbl{display:flex;align-items:baseline;gap:14px;margin-bottom:14px;font-weight:700;font-size:15px;letter-spacing:.08em}
+.lbl .os{font-size:44px;line-height:1}
+h2{font-size:clamp(28px,3.9vw,52px);font-weight:900;line-height:1.3}
+h2 em{font-style:normal}
+
+/* 修理 */
+.fix-sec{background:var(--steel);color:var(--ink)}
+.fix-sec .lbl{color:#0d7c80}
+.fix-sec h2 em{color:#0d7c80}
+.fix-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:start;margin-top:10px}
+.fix-sec .tx{font-size:16px;color:#344a4c;margin-top:18px}
+.mosaic{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.mosaic figure{position:relative}
+.mosaic figure:first-child{grid-column:1/3}
+.mosaic img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.mosaic figcaption{position:absolute;left:0;bottom:0;background:var(--abyss);color:#fff;font-size:12px;font-weight:700;padding:5px 10px}
+.list{margin-top:26px;display:grid;gap:0}
+.list div{display:grid;grid-template-columns:9em 1fr;gap:12px;padding:14px 0;border-bottom:1px solid rgba(0,0,0,.12);font-size:15px}
+.list b{font-family:"M PLUS 1";font-weight:800}
+@media (max-width:900px){.fix-grid{grid-template-columns:1fr;gap:36px}.list div{grid-template-columns:1fr;gap:2px}}
+
+/* 遊び：自分で直せる？ */
+.quiz{background:var(--teal)}
+.quiz .lbl{color:var(--helmet)}
+.quiz h2 em{color:var(--helmet)}
+.quiz .intro{margin-top:14px;color:#cfe3e4;max-width:40em}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px}
+.card{perspective:1200px;height:420px;cursor:pointer}
+.card .in{position:relative;width:100%;height:100%;transition:transform .7s cubic-bezier(.3,.7,.2,1);transform-style:preserve-3d}
+.card.open .in{transform:rotateY(180deg)}
+.card .f,.card .b{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column}
+.card .f{background:var(--abyss);border:2px solid rgba(34,198,204,.35);padding:26px 22px;justify-content:space-between}
+.card .f .q{font-family:"M PLUS 1";font-weight:900;font-size:24px;line-height:1.4}
+.card .f .s{font-size:14px;color:#a9c9cb}
+.card .f .t{display:inline-block;align-self:flex-start;background:var(--helmet);color:#1d1600;font-weight:700;font-size:13px;padding:8px 14px}
+.card .f .big{font-family:"Oswald";font-weight:700;font-size:90px;line-height:1;color:rgba(34,198,204,.25)}
+.card .b{transform:rotateY(180deg);background:#fff;color:var(--ink)}
+.card .b img{width:100%;height:190px;object-fit:cover}
+.card .b div{padding:16px 18px}
+.card .b small{font-size:12px;font-weight:700;color:#0d7c80}
+.card .b h3{font-size:17px;font-weight:800;margin-top:4px;line-height:1.45}
+.card .b p{font-size:13.5px;color:#3d5254;margin-top:6px;line-height:1.75}
+.quiz .note{font-size:12px;color:#9fc5c7;margin-top:18px}
+@media (max-width:1000px){.cards{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.cards{grid-template-columns:1fr}.card{height:380px}.card .b img{height:170px}.card .f .big{font-size:64px}}
+
+/* 上下水道 */
+.pub{background:#1d2a2c}
+.pub .lbl{color:var(--aqua)}
+.pub h2 em{color:var(--aqua)}
+.pub-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.pub .ph{position:relative}
+.pub .ph img.m{width:100%;aspect-ratio:9/14;object-fit:cover;max-height:640px}
+.pub .ph img.s{position:absolute;right:-30px;bottom:-30px;width:48%;aspect-ratio:9/14;object-fit:cover;border:6px solid #1d2a2c}
+.pub .tx{margin-top:18px;font-size:16px;color:#d4e3e4}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.tags span{font-weight:700;font-size:14px;padding:8px 14px;border:1px solid rgba(155,232,234,.5);color:var(--aqua2)}
+@media (max-width:900px){.pub-grid{grid-template-columns:1fr;gap:60px}.pub .ph img.s{right:-6px}}
+
+/* 新築 */
+.new{background:var(--steel);color:var(--ink)}
+.new .lbl{color:var(--rust)}
+.new h2 em{color:var(--rust)}
+.new .tx{margin-top:16px;font-size:16px;color:#344a4c;max-width:40em}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:40px;padding-bottom:14px}
+.rail figure{flex:0 0 min(400px,80%);scroll-snap-align:start}
+.rail img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.rail figcaption{margin-top:10px;font-size:14px;font-weight:700}
+.rail figcaption span{display:block;font-weight:400;font-size:13px;color:#566b6d}
+.hint{font-size:12px;color:#6a7f81;margin-top:4px}
+
+/* マップ */
+.gm{background:var(--abyss)}
+.gm .lbl{color:var(--helmet)}
+.gm .box{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;margin-top:36px}
+.gm .search{background:#fff;color:#202124;padding:24px 26px;box-shadow:0 20px 50px rgba(0,0,0,.4)}
+.gm .bar2{border:1px solid #dadce0;border-radius:24px;padding:10px 18px;font-size:16px}
+.gm .three div{padding:11px 0;border-bottom:1px solid #eee;font-size:15px;color:#3c4043}
+.gm .three div.me{color:#c5221f;font-weight:700}
+.gm .tx p{margin-top:14px;font-size:16px;color:#d4e6e7}
+.gm .tx strong{color:#fff}
+@media (max-width:900px){.gm .box{grid-template-columns:1fr}}
+
+/* 流れ */
+.flow{background:var(--teal)}
+.flow .lbl{color:var(--aqua)}
+.flow ol{list-style:none;margin-top:44px;display:grid;gap:0;border-top:1px solid rgba(255,255,255,.15)}
+.flow li{display:grid;grid-template-columns:110px 220px 1fr;gap:20px;align-items:center;padding:24px 0;border-bottom:1px solid rgba(255,255,255,.15)}
+.flow li .os{font-size:52px;color:var(--aqua);line-height:1}
+.flow li h3{font-size:21px;font-weight:800}
+.flow li p{color:#cfe3e4;font-size:15px}
+@media (max-width:760px){.flow li{grid-template-columns:64px 1fr;gap:6px 14px}.flow li .os{font-size:40px;grid-row:1/3}.flow li p{grid-column:2}}
+
+/* 会社 */
+.co{background:var(--steel);color:var(--ink)}
+.co .lbl{color:#0d7c80}
+.co h2 em{color:#0d7c80}
+.co-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:40px;align-items:start}
+.co .area{background:var(--abyss);color:#fff;padding:36px}
+.co .area .nm{font-family:"M PLUS 1";font-weight:900;font-size:clamp(34px,4vw,52px);line-height:1.2}
+.co .area .nm em{font-style:normal;color:var(--aqua)}
+.co .area p{margin-top:12px;color:#cfe3e4;font-size:15px}
+.co .area img{margin-top:24px;width:100%;aspect-ratio:4/3;object-fit:cover}
+.co .area small{display:block;font-size:12px;color:#9fc5c7;margin-top:8px}
+.tl{margin-top:30px;border-left:3px solid var(--aqua);padding-left:20px;display:grid;gap:14px}
+.tl div{font-size:15px}
+.tl b{font-family:"Oswald";font-size:18px;color:#0d7c80;display:block}
+dl.info{display:grid;grid-template-columns:7.5em 1fr;font-size:15px}
+dl.info dt,dl.info dd{padding:13px 0;border-bottom:1px solid rgba(0,0,0,.12)}
+dl.info dt{font-weight:700;color:#4c6365}
+@media (max-width:900px){.co-grid{grid-template-columns:1fr}.co .area{padding:26px}dl.info{grid-template-columns:6.5em 1fr}}
+
+/* 問い合わせ */
+.contact{background:linear-gradient(180deg,var(--teal),var(--abyss));text-align:center}
+.contact .lbl{justify-content:center;color:var(--helmet)}
+.contact h2 em{color:var(--helmet)}
+.cb{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:980px;margin:44px auto 0}
+.cb a{padding:26px 16px;font-family:"M PLUS 1";font-weight:900;font-size:19px;display:grid;gap:4px}
+.cb a small{font-family:"Noto Sans JP";font-weight:500;font-size:13px;opacity:.9}
+.cb .c1{background:var(--helmet);color:#1d1600}
+.cb .c1 .os{font-size:26px}
+.cb .c2{background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af)}
+.cb .c3{background:#fff;color:var(--ink)}
+form.fm{max-width:700px;margin:50px auto 0;text-align:left;display:grid;gap:14px}
+form.fm label{font-weight:700;font-size:14px;display:grid;gap:6px}
+form.fm input,form.fm select,form.fm textarea{font:inherit;padding:14px;border:0;background:var(--steel);color:var(--ink)}
+form.fm button{font:inherit;font-weight:700;padding:18px;border:0;background:var(--aqua);color:var(--abyss);font-size:17px;cursor:pointer}
+.contact .note{font-size:13px;color:#9fc5c7;margin-top:16px}
+@media (max-width:760px){.cb{grid-template-columns:1fr}}
+footer{background:#061517;color:#86a3a5;font-size:13px;text-align:center;padding:40px 0 110px}
+.fixbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;grid-template-columns:1.3fr 1fr}
+.fixbar a{padding:13px 6px;text-align:center;font-weight:700;font-size:15px}
+.fixbar a:first-child{background:var(--helmet);color:#1d1600}
+.fixbar a:last-child{background:var(--aqua);color:var(--abyss)}
+@media (max-width:760px){.fixbar{display:grid}}
+</style>
+</head>
+<body>
+<div class="mihon-bar">【制作見本】株式会社 佐藤水工さまのホームページの見本です（ボタンは押しても電話・送信されません）</div>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="drop"><b>佐</b></span><span class="nm">佐藤水工<small>横須賀の水道屋</small></span></a>
+    <nav class="g"><a href="#repair">修理</a><a href="#quiz">自分で直せる？</a><a href="#public">上下水道</a><a href="#new">新築の配管</a><a href="#company">会社のこと</a></nav>
+    <a class="tel" href="#contact">046-827-7312</a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="ghost">SUIKOU</div>
+  <div class="wrap">
+    <div>
+      <div class="badges"><span class="mk">【制作見本】</span><span>横須賀市水道指定工事店</span><span>三浦市水道指定工事店</span></div>
+      <h1><span class="ln">止まらない、</span><span class="ln">流れない、<em>もれる</em></span><span class="ln">横須賀の水道屋へ</span></h1>
+      <p class="lead">トイレの水が止まらない、外の水栓が固くて外れない、床下で水がもれている。横須賀を中心に、住宅設備工事と上下水道の管工事をしている水道屋です。</p>
+      <div class="btns"><a class="btn y" href="#contact">電話で相談する</a><a class="btn o" href="#quiz">自分で直せるか見てみる</a></div>
+    </div>
+    <div class="tank">
+      <img src="hero-namari.webp" alt="道路を掘って鉛の給水管を入れかえる工事（佐藤水工）">
+      <div class="water"></div>
+      <div class="cap"><b>鉛給水管の布設替え工事</b>写真：佐藤水工のインスタの施工動画より</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec fix-sec" id="repair">
+  <div class="wrap">
+    <div class="lbl"><span class="os">01</span>水まわりの修理</div>
+    <div class="fix-grid">
+      <div class="vis">
+        <h2>「困った」の連絡で、<br><em>現場へ</em></h2>
+        <p class="tx">定休日でも、給排水の不具合の連絡があれば現場へ向かったこともあります。水もれの場所を一つずつ確かめて、原因の継手まで見つけます。</p>
+        <div class="list">
+          <div><b>トイレ</b><span>タンクの中の部品の交換（給水が止まらない）</span></div>
+          <div><b>水栓</b><span>外水栓・自動水栓の交換</span></div>
+          <div><b>水もれ</b><span>給水管の漏水の調査と修理</span></div>
+          <div><b>つまり</b><span>排水管のつまりの修理</span></div>
+        </div>
+      </div>
+      <div class="mosaic vis">
+        <figure><img src="pit-rousui.webp" alt="ピットの中の給水管の漏水を調べる"><figcaption>ピット内の漏水を調べる（12月）</figcaption></figure>
+        <figure><img src="toilet-tank.webp" alt="トイレタンクの中の修理"><figcaption>トイレタンクの修理</figcaption></figure>
+        <figure><img src="sotosuisen.webp" alt="外水栓の交換"><figcaption>外水栓の交換</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec quiz" id="quiz">
+  <div class="wrap">
+    <div class="lbl"><span class="os">02</span>自分で直せる？</div>
+    <h2>その症状、<br><em>佐藤水工ならこうした</em></h2>
+    <p class="intro">カードを押すと、佐藤水工が実際に受けた修理の中身が出てきます。自分でやってみて、だめだったら電話を。ご自身で交換しようとして、固くて外れずに依頼をいただいたこともあります。</p>
+    <div class="cards">
+      <div class="card vis" tabindex="0"><div class="in">
+        <div class="f"><div><div class="big">1</div><div class="q">トイレの水が<br>止まらない</div></div><div><p class="s">タンクに水がたまっても、チョロチョロ流れつづける</p><span class="t">押して答えを見る</span></div></div>
+        <div class="b"><img src="toilet-tank.webp" alt="トイレタンクの中"><div><small>2026年12月18日の修理</small><h3>タンクの中の部品の交換で直った</h3><p>給水修繕当番の日に連絡をいただき対応。ダイヤフラムの交換で治りました。</p></div></div>
+      </div></div>
+      <div class="card vis" tabindex="0"><div class="in">
+        <div class="f"><div><div class="big">2</div><div class="q">外の水栓が<br>固くて外れない</div></div><div><p class="s">自分で交換しようとしたけれど、びくともしない</p><span class="t">押して答えを見る</span></div></div>
+        <div class="b"><img src="sotosuisen.webp" alt="外水栓"><div><small>2026年12月22日の工事</small><h3>強く固着していたが、無事に交換</h3><p>ご自身で交換しようとして外せなかった水栓。かなり強烈に固着していましたが、交換を終えました。</p></div></div>
+      </div></div>
+      <div class="card vis" tabindex="0"><div class="in">
+        <div class="f"><div><div class="big">3</div><div class="q">どこかで<br>水がもれている</div></div><div><p class="s">床下やピットがぬれている。でも場所がわからない</p><span class="t">押して答えを見る</span></div></div>
+        <div class="b"><img src="pit-rousui.webp" alt="ピットの中の配管"><div><small>2026年12月19日の修理</small><h3>結露をふきながら、継手のにじみを発見</h3><p>ピットの中は結露でびしょびしょ。ふき取りながら各所をチェックして、継手からのにじみを見つけました。</p></div></div>
+      </div></div>
+      <div class="card vis" tabindex="0"><div class="in">
+        <div class="f"><div><div class="big">4</div><div class="q">排水が<br>流れにくい</div></div><div><p class="s">台所や流しの水が、なかなか引かない</p><span class="t">押して答えを見る</span></div></div>
+        <div class="b"><img src="tsumari.webp" alt="排水管の中"><div><small>佐藤水工の修理動画より</small><h3>原因は油のつまり</h3><p>排水の勾配の足りなさと継手の多さが、つまりの原因になっていたと考えられる現場でした。</p></div></div>
+      </div></div>
+    </div>
+    <p class="note">【制作見本】カードの中身は、佐藤水工のインスタの投稿から書いています。</p>
+  </div>
+</section>
+
+<section class="sec pub" id="public">
+  <div class="wrap pub-grid">
+    <div class="ph vis"><img class="m" src="dogrun-kussaku.webp" alt="ドッグランの給排水設備工事の掘削（佐藤水工）"></div>
+    <div class="vis">
+      <div class="lbl"><span class="os">03</span>上下水道の工事</div>
+      <h2>道路の下の管も、<br><em>入れかえる</em></h2>
+      <p class="tx" style="font-size:13px;color:#9fc5c7">写真：ドッグランの給排水設備工事、トイレ系統の排水管を通す掘削（インスタの動画より）</p>
+      <p class="tx">鉛の給水管の布設替え、給排水の管を通すための掘削、路面の復旧まで。横須賀市と三浦市の水道指定工事店として、道路の下の工事もしています。</p>
+      <div class="tags"><span>鉛給水管の布設替え</span><span>上下水道の管工事</span><span>掘削</span><span>路面復旧</span><span>承認工事</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec new" id="new">
+  <div class="wrap">
+    <div class="lbl"><span class="os">04</span>新築・ビル・お店の配管</div>
+    <h2>見えなくなる前に、<br><em>きっちり</em>仕込む</h2>
+    <p class="tx">戸建ての基礎の先行配管や外の配管から、ビルの床配管・屋上配管・水圧テスト、排水管の防音材まで。クリニックの自動水栓の交換もしています。</p>
+    <div class="rail">
+      <figure><img src="kiso-senkou.webp" alt="戸建て新築の基礎先行配管" loading="lazy"><figcaption>戸建て新築・基礎先行配管<span>2026年12月23日</span></figcaption></figure>
+      <figure><img src="gaibu-haikan.webp" alt="戸建て新築の外部配管" loading="lazy"><figcaption>戸建て新築・外部配管<span>2026年12月24日</span></figcaption></figure>
+      <figure><img src="biru-5f.webp" alt="ビル新築の5階の床配管" loading="lazy"><figcaption>ビル新築・5Fの床配管と保温材<span>2026年12月21日</span></figcaption></figure>
+      <figure><img src="ps-bouon.webp" alt="パイプスペースの排水管の防音材" loading="lazy"><figcaption>ビル新築・排水管の防音材<span>2026年12月17日</span></figcaption></figure>
+      <figure><img src="clinic-suisen.webp" alt="クリニックの手洗いの自動水栓" loading="lazy"><figcaption>クリニック・自動水栓の交換<span>2026年12月17日</span></figcaption></figure>
+    </div>
+    <p class="hint">横にめくると、ほかの現場も見られます</p>
+  </div>
+</section>
+
+<section class="sec gm">
+  <div class="wrap">
+    <div class="lbl"><span class="os">05</span>見本を作った理由</div>
+    <h2>Googleで探す人に、<br>先に見つけてもらう</h2>
+    <div class="box">
+      <div class="search vis">
+        <div class="bar2">横須賀市 水道工事</div>
+        <div class="three"><div>地図の一番上に出る 3社</div><div>（ここに入ると、電話されやすい）</div><div class="me">佐藤水工さんは、地図の一覧の20番目</div></div>
+      </div>
+      <div class="tx vis">
+        <p>お客さんがGoogleで「横須賀市 水道工事」と調べると、一番上に地図と3社だけが出ます。今、佐藤水工さんはその3社に入っていなくて、<strong>地図の一覧を開いて20番目</strong>でした（12月26日に確認）。</p>
+        <p>マップの口コミはまだ0件で、ウェブサイトの欄もありません。インスタには毎日のように現場がのっているので、その中身をマップとこのページに出していけます。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec flow" id="flow">
+  <div class="wrap">
+    <div class="lbl"><span class="os">06</span>相談の流れ</div>
+    <h2>電話1本から</h2>
+    <ol>
+      <li class="vis"><span class="os">1</span><h3>電話・DMで連絡</h3><p>どこで、何が困っているかを教えてください。写真があると早いです。</p></li>
+      <li class="vis"><span class="os">2</span><h3>現場を見る</h3><p>水もれの場所、配管のようすを確かめます。</p></li>
+      <li class="vis"><span class="os">3</span><h3>お見積り</h3><p>直し方と金額をお伝えします。</p></li>
+      <li class="vis"><span class="os">4</span><h3>修理・工事</h3><p>部品の交換から、掘削・配管・路面の復旧まで行います。</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec co" id="company">
+  <div class="wrap">
+    <div class="lbl"><span class="os">07</span>会社のこと・対応地域</div>
+    <h2>横須賀を中心に、<br><em>三浦</em>まで</h2>
+    <div class="co-grid">
+      <div class="area vis">
+        <div class="nm">横須賀市<br><em>三浦市</em></div>
+        <p>横須賀を中心に、住宅設備工事・管工事（上下水道）を専門にしています。横須賀市・三浦市の水道指定工事店です。</p>
+        <img src="truck.webp" alt="佐藤水工の軽トラック" loading="lazy">
+        <small>写真：佐藤水工のインスタより</small>
+      </div>
+      <div class="vis">
+        <dl class="info">
+          <dt>会社名</dt><dd>株式会社 佐藤水工</dd>
+          <dt>所在地</dt><dd>〒239-0824 神奈川県横須賀市西浦賀3丁目2-19</dd>
+          <dt>電話</dt><dd>046-827-7312</dd>
+          <dt>営業時間</dt><dd>月〜土 8:00〜17:00（日曜 定休）</dd>
+          <dt>工事</dt><dd>住宅設備工事・管工事（上下水道）</dd>
+          <dt>指定</dt><dd>横須賀市水道指定工事店・三浦市水道指定工事店</dd>
+          <dt>インスタ</dt><dd>@sato.suikou310</dd>
+        </dl>
+        <div class="tl">
+          <div><b>2025.2.20</b>個人事業者として開業</div>
+          <div><b>2026.4.15</b>法人化・株式会社 佐藤水工 設立</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec contact" id="contact">
+  <div class="wrap">
+    <div class="lbl"><span class="os">08</span>お問い合わせ</div>
+    <h2>水のトラブル、<br><em>まず電話</em>を</h2>
+    <div class="cb">
+      <a class="c1" href="#contact" onclick="return false"><span class="os">046-827-7312</span><small>月〜土 8:00〜17:00</small></a>
+      <a class="c2" href="#contact" onclick="return false">インスタでDM<small>@sato.suikou310</small></a>
+      <a class="c3" href="#fm" onclick="document.getElementById('fm').scrollIntoView({behavior:'smooth'});return false">フォームで送る<small>写真もつけられます</small></a>
+    </div>
+    <form class="fm" id="fm" onsubmit="alert('【制作見本】このフォームは送信されません');return false">
+      <label>お名前<input type="text" placeholder="例）浦賀 一郎"></label>
+      <label>こまっていること<select><option>トイレの水が止まらない</option><option>水栓の交換</option><option>水もれ</option><option>排水のつまり</option><option>給水管の入れかえ・新築の配管</option><option>その他</option></select></label>
+      <label>場所・くわしく<textarea rows="4" placeholder="例）横須賀市○○、外の水栓が固くて回らない"></textarea></label>
+      <button type="submit">相談を送る（見本なので送られません）</button>
+    </form>
+    <p class="note">【制作見本】このページのボタンは押しても電話・送信はされません。</p>
+  </div>
+</section>
+
+<footer>【制作見本】株式会社 佐藤水工｜神奈川県横須賀市西浦賀3丁目2-19<br>写真はすべて佐藤水工さんのインスタの施工写真です。</footer>
+<div class="fixbar"><a href="#contact">電話 046-827-7312</a><a href="#fm">相談フォーム</a></div>
+
+<script>
+(function(){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12});
+  document.querySelectorAll('.vis').forEach(function(el){io.observe(el)});
+  setTimeout(function(){document.querySelectorAll('.vis').forEach(function(el){el.classList.add('on')})},6000);
+  document.querySelectorAll('.card').forEach(function(c){
+    function t(){c.classList.toggle('open')}
+    c.addEventListener('click',t);
+    c.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}});
+  });
+})();
+</script>
+</body>
+</html>
