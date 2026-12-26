@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<script>/*fixvh*/(function(){var d=document.documentElement,w=-1;function m(){var p=document.createElement('div');p.style.cssText='position:absolute;top:0;left:0;width:1px;visibility:hidden;pointer-events:none;height:100lvh';d.appendChild(p);var h=p.offsetHeight;d.removeChild(p);if(!h||h<innerHeight)h=innerHeight;return h}function s(){if(innerWidth!==w){w=innerWidth;d.style.setProperty('--vh',m()/100+'px')}}s();addEventListener('resize',s);addEventListener('orientationchange',function(){w=-1;setTimeout(s,200)})})();</script>
+<style>/*fixvh*/html{overflow-anchor:none}</style>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>【制作見本】株式会社三原板金｜倉敷の屋根・外壁・雨樋の板金工事</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#14171b;--ink2:#1d2228;--steel:#9aa3ab;--galva:#c9ced2;--paper:#eeebe4;
+  --copper:#c0713f;--copper2:#e19a63;--moss:#56694f;--moss2:#7d8f72;--navy:#1f2c3f;--pearl:#d9d6cf;
+  --sans:"Zen Kaku Gothic New",system-ui,sans-serif;--serif:"Shippori Mincho B1",serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:#f2efe9;background:var(--ink);line-height:1.85;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.jp{word-break:keep-all;overflow-wrap:anywhere}
+h1,h2,h3{font-family:var(--serif);font-weight:800;line-height:1.3;word-break:keep-all;overflow-wrap:anywhere}
+
+/* 制作見本 */
+.sample{position:fixed;top:0;left:0;right:0;z-index:60;background:var(--copper);color:#fff;font-size:12px;text-align:center;padding:4px 8px;letter-spacing:.04em}
+header.top{position:fixed;top:24px;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:12px clamp(16px,4vw,48px);background:#14171bf0;box-shadow:0 1px 0 #ffffff14}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-weight:800;font-size:19px;letter-spacing:.06em}
+.logo i{display:block;width:30px;height:30px;background:linear-gradient(135deg,var(--copper2),var(--copper) 55%,#7c4322);clip-path:polygon(50% 0,100% 45%,100% 100%,0 100%,0 45%)}
+.logo small{display:block;font-family:var(--sans);font-size:10px;font-weight:500;letter-spacing:.1em;color:var(--galva)}
+nav.gnav{display:flex;gap:26px;font-size:14px}
+nav.gnav a{opacity:.85}
+nav.gnav a:hover{opacity:1;color:var(--copper2)}
+.htel{background:var(--copper);padding:8px 16px;font-weight:700;font-size:15px;letter-spacing:.04em}
+@media(max-width:900px){nav.gnav{display:none}.htel{font-size:13px;padding:7px 12px}}
+
+/* HERO */
+.hero{position:relative;min-height:calc(var(--vh,1vh)*100);display:flex;align-items:flex-end;overflow:hidden;background:#0d0f12}
+.hero .ph{position:absolute;inset:0;background:url(hero-roof.webp) center 40%/cover;transform:scale(1.12);animation:heroZoom 9s cubic-bezier(.2,.7,.2,1) forwards;filter:saturate(.9) contrast(1.05)}
+@keyframes heroZoom{to{transform:scale(1)}}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,#0d0f1299 0%,#0d0f1200 35%,#0d0f12aa 70%,#0d0f12 100%),linear-gradient(90deg,#0d0f12d0 0%,#0d0f1200 65%)}
+.hero .sweep{position:absolute;inset:-20% -60%;background:linear-gradient(105deg,transparent 42%,#ffffff2e 48%,#ffe2c455 50%,#ffffff22 52%,transparent 58%);transform:translateX(-60%);animation:sweep 3.2s 1s cubic-bezier(.5,0,.2,1) forwards;mix-blend-mode:screen;pointer-events:none}
+@keyframes sweep{to{transform:translateX(60%)}}
+.hero .seams{position:absolute;right:0;top:0;bottom:0;width:38%;display:flex;gap:9%;justify-content:flex-end;padding-right:5%;pointer-events:none}
+.hero .seams b{width:2px;background:linear-gradient(#e19a6300,#e19a63aa,#e19a6300);transform:scaleY(0);transform-origin:top;animation:seam 1.6s cubic-bezier(.3,.6,.2,1) forwards}
+.hero .seams b:nth-child(2){animation-delay:.25s}.hero .seams b:nth-child(3){animation-delay:.5s}.hero .seams b:nth-child(4){animation-delay:.75s}
+@keyframes seam{to{transform:scaleY(1)}}
+.hero .inner{position:relative;z-index:2;padding:0 clamp(18px,6vw,80px) clamp(48px,calc(var(--vh,1vh)*10),110px);max-width:1100px}
+.kicker{text-shadow:0 1px 8px #000c;display:inline-flex;align-items:center;gap:10px;font-size:13px;color:var(--copper2);letter-spacing:.12em;margin-bottom:18px}
+.kicker:before{content:"";width:34px;height:1px;background:var(--copper2)}
+.hero h1{font-size:clamp(40px,7.4vw,100px);letter-spacing:.02em;text-shadow:0 4px 30px #0008}
+.hero h1 em{font-style:normal;background:linear-gradient(100deg,var(--copper2),var(--copper) 60%,#f4c39a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{margin-top:22px;font-size:clamp(15px,1.5vw,18px);max-width:34em;color:#e4e0d8}
+.hero .btns{margin-top:30px;display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;font-weight:700;font-size:15px;letter-spacing:.04em;transition:.25s}
+.btn.cu{background:var(--copper);color:#fff}
+.btn.cu:hover{background:var(--copper2)}
+.btn.ln{border:1px solid #ffffff66}
+.btn.ln:hover{border-color:var(--copper2);color:var(--copper2)}
+.hero .year{position:absolute;right:clamp(18px,5vw,70px);bottom:150px;z-index:2;text-align:right;font-family:var(--serif)}
+.hero .year b{display:block;font-size:clamp(44px,6vw,86px);line-height:1;color:transparent;-webkit-text-stroke:1px #e19a63cc}
+.hero .year span{font-size:13px;letter-spacing:.14em;color:var(--galva)}
+@media(max-width:760px){.hero .year{display:none}.hero .seams{width:22%;gap:18%;padding-right:4%}.hero h1{font-size:48px}.hero .shade{background:linear-gradient(180deg,#0d0f1288 0%,#0d0f1222 30%,#0d0f12cc 55%,#0d0f12 100%)}}
+
+/* 共通の場面 */
+section{position:relative}
+.wrap{max-width:1200px;margin:0 auto;padding:0 clamp(18px,5vw,56px)}
+.label{font-size:13px;letter-spacing:.14em;color:var(--copper2);display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.label:before{content:"";width:26px;height:1px;background:currentColor}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.hero .ph,.hero .sweep,.hero .seams b{animation:none;transform:none}}
+
+/* 地図の枠 */
+.mapnote{background:var(--paper);color:var(--ink);padding:clamp(56px,9vw,110px) 0}
+.mapnote .grid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,5vw,70px);align-items:center}
+.mapnote h2{font-size:clamp(26px,3.4vw,44px)}
+.mapnote h2 em{font-style:normal;color:var(--copper)}
+.mapnote p{margin-top:18px;font-size:16px}
+.search{background:#fff;box-shadow:0 30px 60px -30px #0005;padding:22px 22px 10px}
+.search .q{display:flex;align-items:center;gap:10px;border:1px solid #d8d4cc;border-radius:999px;padding:10px 18px;font-size:16px;font-weight:700}
+.search .q:before{content:"";width:14px;height:14px;border:2px solid #888;border-radius:50%;flex:none}
+.search ol{list-style:none;margin-top:16px}
+.search li{display:flex;justify-content:space-between;gap:12px;padding:12px 4px;border-bottom:1px solid #eee;font-size:14px}
+.search li span{color:#777;flex:none}
+.search li.me{color:var(--copper);font-weight:700;border-bottom:none}
+.search .cap{font-size:12px;color:#888;padding:8px 4px 6px}
+@media(max-width:860px){.mapnote .grid{grid-template-columns:1fr}}
+
+/* 工事の場面 */
+.svc{min-height:calc(var(--vh,1vh)*100);display:flex;align-items:center;padding:clamp(70px,10vw,130px) 0;overflow:hidden}
+.svc .grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(28px,5vw,80px);align-items:center}
+.svc.flip .grid{grid-template-columns:1fr 1.05fr}
+.svc.flip .pic{order:2}
+.svc .pic{position:relative}
+.svc .pic img{width:100%;aspect-ratio:4/3.3;object-fit:cover;box-shadow:0 40px 80px -40px #000a}
+.svc .pic .tag{position:absolute;left:0;bottom:-1px;background:var(--ink);color:#fff;font-size:12px;padding:6px 12px;letter-spacing:.06em}
+.svc .num{font-family:var(--serif);font-size:clamp(70px,10vw,150px);line-height:.8;color:transparent;-webkit-text-stroke:1px currentColor;opacity:.35;position:absolute;right:clamp(10px,4vw,60px);top:clamp(30px,6vw,80px);pointer-events:none}
+.svc h2{font-size:clamp(30px,4.2vw,58px)}
+.svc .sub{font-size:14px;letter-spacing:.1em;margin:10px 0 22px;opacity:.75}
+.svc p{font-size:16px;max-width:30em}
+.svc ul{list-style:none;margin-top:24px;border-top:1px solid currentColor}
+.svc li{padding:13px 0;border-bottom:1px solid #ffffff2a;font-size:15px;display:flex;gap:14px}
+.svc li:before{content:"";width:10px;height:2px;background:var(--copper2);margin-top:13px;flex:none}
+.s1{background:#1b1f24}
+.s2{background:var(--moss);}
+.s2 li{border-color:#ffffff33}
+.s3{background:var(--pearl);color:var(--ink)}
+.s3 li{border-color:#00000022}
+.s3 .label{color:var(--copper)}
+.s4{background:var(--navy)}
+.s5{background:linear-gradient(160deg,#3a2014,#1d120c 70%)}
+.s5 h2 em{font-style:normal;color:var(--copper2)}
+@media(max-width:860px){.svc{min-height:0}.svc .grid,.svc.flip .grid{grid-template-columns:1fr}.svc.flip .pic{order:0}}
+
+/* 遊び：この現場を部位でほどく */
+.play{background:#101317;padding:clamp(70px,10vw,130px) 0}
+.play h2{font-size:clamp(28px,3.8vw,50px)}
+.play .intro{margin-top:14px;max-width:40em;color:#cfcac1}
+.stage{margin-top:36px;display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(20px,3vw,40px);align-items:start}
+.photo{position:relative;user-select:none}
+.photo img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.photo .dim{position:absolute;inset:0;background:#000;opacity:0;transition:opacity .4s;pointer-events:none}
+.photo.sel .dim{opacity:.35}
+.hot{position:absolute;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;border:2px solid #fff;background:#c0713fcc;color:#fff;font-weight:700;font-size:14px;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 0 #e19a6399;animation:pulse 2s infinite;z-index:2;font-family:var(--sans)}
+.hot.on{background:#fff;color:var(--copper);animation:none}
+@keyframes pulse{70%{box-shadow:0 0 0 16px #e19a6300}100%{box-shadow:0 0 0 0 #e19a6300}}
+.panel{background:#1b2026;padding:28px;min-height:100%;border-top:3px solid var(--copper)}
+.panel .sw{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.panel .chip{width:56px;height:56px;flex:none;box-shadow:inset 0 0 0 1px #ffffff33}
+.panel h3{font-size:24px}
+.panel .mat{font-size:14px;color:var(--copper2);letter-spacing:.04em}
+.panel p{margin-top:12px;font-size:15px;color:#dcd7cf}
+.panel .go{display:inline-block;margin-top:18px;border-bottom:1px solid var(--copper2);color:var(--copper2);font-size:14px}
+.panel .hint{color:#9aa3ab;font-size:14px}
+.play .src{margin-top:16px;font-size:12px;color:#8d949b}
+@media(max-width:860px){.stage{grid-template-columns:1fr}.hot{width:46px;height:46px;font-size:13px}}
+
+/* 施工事例 */
+.works{background:var(--paper);color:var(--ink);padding:clamp(70px,10vw,130px) 0 clamp(60px,8vw,100px)}
+.works .head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.works h2{font-size:clamp(28px,3.8vw,50px)}
+.works .label{color:var(--copper)}
+.arrows{display:flex;gap:8px}
+.arrows button{width:48px;height:48px;border:1px solid var(--ink);background:none;font-size:18px;cursor:pointer}
+.arrows button:hover{background:var(--ink);color:#fff}
+.rail{margin-top:30px;display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 clamp(18px,5vw,56px) 14px;scrollbar-width:thin}
+.rail figure{flex:0 0 clamp(260px,30vw,400px);scroll-snap-align:start}
+.rail img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.rail figcaption{margin-top:10px;font-size:14px;font-weight:700}
+.rail figcaption span{display:block;font-weight:400;font-size:12px;color:#6d6a64}
+@media(max-width:700px){.arrows{display:none}}
+
+/* 強み */
+.why{background:#16191d;padding:clamp(70px,10vw,130px) 0}
+.why .grid{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(30px,5vw,80px)}
+.why h2{font-size:clamp(28px,3.8vw,50px)}
+.why .promise{margin-top:26px;font-family:var(--serif);font-size:clamp(20px,2.2vw,28px);line-height:1.6;color:var(--copper2)}
+.why .promise small{display:block;font-family:var(--sans);font-size:12px;color:#9aa3ab;margin-top:8px}
+.why .side img{margin-top:30px;width:100%;aspect-ratio:16/10;object-fit:cover}
+.reasons{list-style:none;counter-reset:r}
+.reasons li{counter-increment:r;display:grid;grid-template-columns:70px 1fr;gap:10px;padding:22px 0;border-bottom:1px solid #ffffff1f}
+.reasons li:before{content:counter(r,decimal-leading-zero);font-family:var(--serif);font-size:34px;color:var(--copper);line-height:1}
+.reasons h3{font-size:20px}
+.reasons p{font-size:15px;color:#cfcac1;margin-top:4px}
+.lic{margin-top:26px;display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--galva)}
+.lic span:before{content:"― ";color:var(--copper)}
+@media(max-width:860px){.why .grid{grid-template-columns:1fr}}
+
+/* 相談の流れ */
+.flow{background:var(--copper);color:#fff;padding:clamp(70px,10vw,120px) 0}
+.flow h2{font-size:clamp(28px,3.8vw,50px)}
+.flow .label{color:#fff}
+.steps{margin-top:40px;display:grid;grid-template-columns:repeat(5,1fr);gap:0;position:relative}
+.steps:before{content:"";position:absolute;left:0;right:0;top:27px;height:2px;background:#ffffff66}
+.step{position:relative;padding-right:18px}
+.step b{display:flex;width:56px;height:56px;border-radius:50%;background:#fff;color:var(--copper);align-items:center;justify-content:center;font-family:var(--serif);font-size:22px;position:relative}
+.step h3{margin-top:16px;font-size:19px}
+.step p{font-size:14px;margin-top:6px;opacity:.92}
+@media(max-width:860px){.steps{grid-template-columns:1fr;gap:26px}.steps:before{left:27px;right:auto;width:2px;top:0;bottom:0;height:auto}.step{display:grid;grid-template-columns:56px 1fr;column-gap:18px;padding:0}.step h3{margin-top:4px}.step p{grid-column:2}}
+
+/* 対応地域 */
+.area{background:var(--moss2);color:#fff;padding:clamp(70px,10vw,120px) 0;overflow:hidden}
+.area .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:center}
+.area h2{font-size:clamp(34px,5.4vw,76px)}
+.area h2 small{display:block;font-size:.42em;margin-top:10px;font-family:var(--sans);font-weight:500}
+.area p{margin-top:18px;font-size:16px}
+.rings{position:relative;aspect-ratio:1;max-width:440px;margin-left:auto;width:100%}
+.rings div{position:absolute;border-radius:50%;border:1px solid #ffffff88;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:flex-start;justify-content:center;font-size:13px;padding-top:10px}
+.rings .r1{width:34%;height:34%;background:#ffffff;color:var(--moss);font-weight:700;align-items:center;padding:0;font-size:16px}
+.rings .r2{width:66%;height:66%}
+.rings .r3{width:98%;height:98%;border-style:dashed}
+@media(max-width:860px){.area .grid{grid-template-columns:1fr}.rings{margin:0 auto;max-width:320px}}
+
+/* 相談 */
+.contact{background:#0f1215;padding:clamp(70px,10vw,130px) 0 140px}
+.contact .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px)}
+.contact h2{font-size:clamp(30px,4vw,54px)}
+.contact .tel{display:block;margin-top:24px;font-family:var(--serif);font-size:clamp(34px,4.4vw,56px);color:var(--copper2);letter-spacing:.03em}
+.contact .info{margin-top:10px;font-size:14px;color:#bdb8b0}
+.contact .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.btn.line{background:#06c755;color:#fff}
+.btn.ig{border:1px solid #ffffff55}
+form.f{background:#1b2026;padding:28px;display:grid;gap:14px}
+form.f label{font-size:13px;color:#bdb8b0;display:grid;gap:6px}
+form.f input,form.f select,form.f textarea{font:inherit;font-size:15px;padding:12px;background:#0f1215;border:1px solid #39414a;color:#fff}
+form.f textarea{min-height:110px}
+form.f button{font:inherit;font-weight:700;padding:15px;background:var(--copper);color:#fff;border:none;cursor:pointer}
+form.f .note{font-size:12px;color:#8d949b}
+.company{margin-top:60px;border-top:1px solid #ffffff22}
+.company dl{display:grid;grid-template-columns:140px 1fr;font-size:14px}
+.company dt,.company dd{padding:14px 0;border-bottom:1px solid #ffffff1a}
+.company dt{color:#9aa3ab}
+@media(max-width:860px){.contact .grid{grid-template-columns:1fr}.company dl{grid-template-columns:100px 1fr}}
+footer{background:#0b0d0f;color:#8d949b;font-size:12px;text-align:center;padding:26px 16px 100px}
+
+/* 下に固定 */
+.fixbar{position:fixed;left:0;right:0;bottom:0;z-index:55;display:grid;grid-template-columns:1fr 1fr 1fr;background:#0f1215f2;border-top:1px solid #ffffff22;backdrop-filter:blur(6px)}
+.fixbar a{padding:14px 6px;text-align:center;font-size:14px;font-weight:700}
+.fixbar a.t{background:var(--copper)}
+.fixbar a.l{background:#06c755}
+@media(min-width:861px){.fixbar{left:auto;right:24px;bottom:24px;grid-template-columns:auto auto auto;border:none;background:none;gap:8px}.fixbar a{padding:12px 20px;background:#1b2026;box-shadow:0 10px 30px -10px #000}}
+.toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);background:#fff;color:var(--ink);padding:12px 18px;font-size:14px;opacity:0;transition:.3s;z-index:70;pointer-events:none;max-width:90vw;text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+<div class="sample">【制作見本】このページは見本です</div>
+
+<header class="top">
+  <a href="#top" class="logo"><i></i><span>三原板金<small>倉敷の建築板金</small></span></a>
+  <nav class="gnav"><a href="#svc">できる工事</a><a href="#play">部位で見る</a><a href="#works">施工事例</a><a href="#flow">相談の流れ</a><a href="#area">対応地域</a></nav>
+  <a href="#contact" class="htel">086-525-0740</a>
+</header>
+
+<section class="hero" id="top">
+  <div class="ph"></div><div class="shade"></div><div class="sweep"></div>
+  <div class="seams"><b></b><b></b><b></b><b></b></div>
+  <div class="inner">
+    <div class="kicker">岡山県倉敷市・玉島の建築板金</div>
+    <h1 class="jp">雨を入れない<br>一枚を<em>折る</em></h1>
+    <p class="lead jp">屋根・外壁・雨樋を、既製品のまま付けずに、現場に合わせて一枚ずつ加工する。<wbr>2008年から倉敷で続けている、三原板金の仕事です。</p>
+    <div class="btns"><a href="#contact" class="btn cu">無料点検・お見積りを相談する</a><a href="#play" class="btn ln">屋根・外壁・雨樋を部位で見る</a></div>
+  </div>
+  <div class="year"><b>2008</b><span>倉敷で板金の仕事をはじめた年</span></div>
+</section>
+
+<section class="mapnote">
+  <div class="wrap grid">
+    <div class="rv">
+      <div class="label">見本を作った理由</div>
+      <h2 class="jp">「倉敷市 屋根工事」で<br>探す人の<em>地図の3社</em></h2>
+      <p class="jp">お客さんがGoogleで「倉敷市 屋根工事」と調べると、一番上に地図と3社だけが出ます。今、三原板金さんはその3社に入っていなくて、地図の一覧の20番目までにも出てきませんでした（12月26日に確認）。</p>
+      <p class="jp" style="font-size:14px;color:#6d6a64">※この枠は見本を作った理由の説明です。実際のホームページには入れません。</p>
+    </div>
+    <div class="search rv">
+      <div class="q">倉敷市 屋根工事</div>
+      <ol>
+        <li><b>地図の1社目</b><span>口コミ 11件</span></li>
+        <li><b>地図の2社目</b><span>口コミ 12件</span></li>
+        <li><b>地図の3社目</b><span>口コミ 9件</span></li>
+        <li class="me">三原板金<span>20番目までに出ない</span></li>
+      </ol>
+      <div class="cap">Googleマップで見た数（12月26日 16時ごろ）</div>
+    </div>
+  </div>
+</section>
+
+<div id="svc"></div>
+<section class="svc s1">
+  <div class="num">01</div>
+  <div class="wrap grid">
+    <div class="pic rv"><img src="s-roof.webp" alt="三原板金が施工した金属屋根" loading="lazy"><div class="tag">施工写真｜金属屋根</div></div>
+    <div class="rv">
+      <div class="label">屋根工事・雨漏り修理</div>
+      <h2 class="jp">倉敷の日差しと<br>台風に負けない屋根</h2>
+      <div class="sub">金属屋根・カバー工法・雨漏りの調査と補修</div>
+      <p class="jp">金属屋根やカバー工法で、強い日差しや台風にも耐える屋根に。<wbr>雨漏りは、どこから入っているかの調査から見ます。</p>
+      <ul><li>ガルバリウム鋼板・ステンレス・チタンなど、場所に合わせて材料を選ぶ</li><li>雨漏りの調査・補修</li><li>屋根の上は危ないので、ご自身でのぼらずにご相談を</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="svc s2 flip">
+  <div class="num">02</div>
+  <div class="wrap grid">
+    <div class="pic rv"><img src="s-wall.webp" alt="金属サイディングの外壁とガレージ" loading="lazy"><div class="tag">施工写真｜金属サイディング</div></div>
+    <div class="rv">
+      <div class="label" style="color:#f4d6bd">外壁工事・サイディング</div>
+      <h2 class="jp">色あせた外壁を<br>金属で張りかえる</h2>
+      <div class="sub">金属サイディング・角波・ガレージや倉庫の外壁</div>
+      <p class="jp">色あせやひび割れの外壁を、金属サイディングで新しく。<wbr>雨風から守りながら、見た目も長く保ちます。</p>
+      <ul><li>住まいの外壁の張りかえ</li><li>ガレージ・農業用倉庫・鉄骨車庫の屋根と外壁</li><li>室内の板金工事も</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="svc s3">
+  <div class="num">03</div>
+  <div class="wrap grid">
+    <div class="pic rv"><img src="w-gutter.webp" alt="交換した雨樋" loading="lazy"><div class="tag">施工写真｜雨樋の交換</div></div>
+    <div class="rv">
+      <div class="label">雨樋・谷樋修理</div>
+      <h2 class="jp">雨の通り道を<br>まっすぐに戻す</h2>
+      <div class="sub">雨樋の交換・谷樋の修理・詰まりや破損</div>
+      <p class="jp">雨樋は、住まいの雨水を流す大切な設備。<wbr>詰まりや破損をそのままにすると、雨漏りや外壁の傷みにつながります。</p>
+      <ul><li>破損した雨樋の一式交換</li><li>谷樋の修理</li><li>銅板の雨樋・一文字の工事も</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="svc s4 flip">
+  <div class="num">04</div>
+  <div class="wrap grid">
+    <div class="pic rv"><img src="s-reroof.webp" alt="葺き替えた金属屋根" loading="lazy"><div class="tag">施工写真｜葺き替え</div></div>
+    <div class="rv">
+      <div class="label" style="color:#9fb6d6">屋根葺き替え工事</div>
+      <h2 class="jp">重い屋根を<br>下地から軽く</h2>
+      <div class="sub">瓦から金属屋根へ・下地から新しく</div>
+      <p class="jp">古くなった屋根を、下地から新しく。<wbr>別の素材にかえることで、屋根を軽くし、地震への備えもご提案します。</p>
+      <ul><li>瓦屋根を軽い金属屋根へ葺き替え</li><li>天窓まわりの納まりも板金で</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="svc s5">
+  <div class="num">05</div>
+  <div class="wrap grid">
+    <div class="pic rv"><img src="copper-shrine.webp" alt="銅板で包んだ神社の屋根" loading="lazy"><div class="tag">施工写真｜銅板工事</div></div>
+    <div class="rv">
+      <div class="label">銅板・神社仏閣</div>
+      <h2 class="jp">寺社の<em>銅板</em>も<br>手で納める</h2>
+      <div class="sub">和気神社ほか・銅板の隅木包み・手づくりの手洗器</div>
+      <p class="jp">寺社の屋根は、住まいとは納まりも素材もちがい、高い技術が求められます。<wbr>難しい現場で育てた腕が、毎日の住まいの工事にもつながっています。</p>
+      <ul><li>銅板の屋根・隅木包み</li><li>銅板の雨樋・手づくりの手洗器</li><li>他社があまり手をつけない、むずかしい納まりも</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="play" id="play">
+  <div class="wrap">
+    <div class="label">部位で見る</div>
+    <h2 class="jp">この現場を、<br>屋根・外壁・雨樋にほどく</h2>
+    <p class="intro jp">12月23日にインスタに出した倉敷の改修工事です。丸をさわると、その場所に何を使ったか、どの工事にあたるかが出ます。「うちのはどこが気になるのか」を伝えるときに使えます。</p>
+    <div class="stage">
+      <div class="photo" id="photo">
+        <img src="post-1223.webp" alt="屋根・外壁・雨樋の改修工事（12月23日のインスタ投稿）">
+        <div class="dim"></div>
+        <button class="hot" style="left:66%;top:58%" data-k="roof">屋根</button>
+        <button class="hot" style="left:46%;top:26%" data-k="wall">外壁</button>
+        <button class="hot" style="left:10%;top:34%" data-k="gutter">雨樋</button>
+      </div>
+      <div class="panel" id="panel"><p class="hint jp">左の写真の丸（屋根・外壁・雨樋）をさわってください。</p></div>
+    </div>
+    <p class="src">写真と材料・色：三原板金のインスタ（2026年12月23日の投稿「屋根・外壁・雨樋改修工事」）より</p>
+  </div>
+</section>
+
+<section class="works" id="works">
+  <div class="wrap head">
+    <div><div class="label">施工事例</div><h2 class="jp">倉敷で手がけた<br>仕上がり</h2></div>
+    <div class="arrows"><button type="button" data-d="-1" aria-label="前へ">←</button><button type="button" data-d="1" aria-label="次へ">→</button></div>
+  </div>
+  <div class="rail" id="rail">
+    <figure><img src="w-skylight.webp" alt="" loading="lazy"><figcaption>瓦屋根を軽い金属屋根へ葺き替え<span>屋根葺き替え工事</span></figcaption></figure>
+    <figure><img src="w-siding.webp" alt="" loading="lazy"><figcaption>色あせた外壁を金属サイディングで<span>外壁工事</span></figcaption></figure>
+    <figure><img src="w-blue.webp" alt="" loading="lazy"><figcaption>青い金属屋根と軒先の雨樋<span>屋根工事</span></figcaption></figure>
+    <figure><img src="w-factory.webp" alt="" loading="lazy"><figcaption>大きな建物の折板屋根<span>屋根工事</span></figcaption></figure>
+    <figure><img src="w-pine.webp" alt="" loading="lazy"><figcaption>松の庭に面した銅板の屋根<span>銅板工事</span></figcaption></figure>
+    <figure><img src="w-copperbox.webp" alt="" loading="lazy"><figcaption>銅板の集水器<span>雨樋・銅板工事</span></figcaption></figure>
+    <figure><img src="w-curve.webp" alt="" loading="lazy"><figcaption>加工場で曲げた板金の部材<span>板金加工</span></figcaption></figure>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap grid">
+    <div class="side rv">
+      <div class="label">三原板金の強み</div>
+      <h2 class="jp">きれいな納まりが<br>いちばんの雨仕舞い</h2>
+      <p class="promise jp">これまで手がけた住まいで、雨漏りの再発はありません<small>三原板金のホームページより</small></p>
+      <img src="workshop.webp" alt="三原板金の加工場で板金を加工する職人" loading="lazy">
+    </div>
+    <div class="rv">
+      <ol class="reasons">
+        <li><div><h3>一枚ごとの加工</h3><p class="jp">現場の形はひとつとして同じではないので、既製品で終わらせず、その場に合わせて板金を加工します。</p></div></li>
+        <li><div><h3>有資格の職人</h3><p class="jp">約30年の経験を持つ代表を中心に、有資格者3名が在籍しています。</p></div></li>
+        <li><div><h3>相談から施工・アフターまで</h3><p class="jp">お問い合わせから施工、そのあとまで、自社の職人が責任を持って対応します。</p></div></li>
+        <li><div><h3>自社施工</h3><p class="jp">下請けに丸投げしないので、細かい所まで目が届き、中間の費用もおさえられます。</p></div></li>
+        <li><div><h3>安全を先に</h3><p class="jp">作業前の注意と危険予知を毎回。危ないと判断した仕事は、無理に受けません。</p></div></li>
+      </ol>
+      <div class="lic"><span>1級建築板金技能士</span><span>ガス溶接</span><span>玉掛け</span><span>石綿</span><span>高所作業</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="flow" id="flow">
+  <div class="wrap">
+    <div class="label">相談の流れ</div>
+    <h2 class="jp">「一度見てほしい」だけで大丈夫</h2>
+    <div class="steps">
+      <div class="step rv"><b>1</b><h3>お問い合わせ</h3><p class="jp">電話・LINE・フォームから。気になる場所の写真があれば送ってください。</p></div>
+      <div class="step rv"><b>2</b><h3>無料点検</h3><p class="jp">職人が見に行きます。屋根の上は私たちが確認します。</p></div>
+      <div class="step rv"><b>3</b><h3>お見積り</h3><p class="jp">点検の結果と、どの工事が合うかをお伝えします。お見積りは無料です。</p></div>
+      <div class="step rv"><b>4</b><h3>施工</h3><p class="jp">自社の職人が、現場に合わせて加工して納めます。</p></div>
+      <div class="step rv"><b>5</b><h3>アフター</h3><p class="jp">工事のあとも、同じ会社が責任を持って見ます。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="area" id="area">
+  <div class="wrap grid">
+    <div class="rv">
+      <div class="label" style="color:#fff">対応地域</div>
+      <h2 class="jp">倉敷から<br>岡山・四国へ<small>倉敷市を中心に、岡山県内と四国を含む周辺地域</small></h2>
+      <p class="jp">エリアの外でも、まずはご相談ください。下請けとして公共工事にも対応しています。</p>
+    </div>
+    <div class="rings rv"><div class="r3">四国を含む周辺地域</div><div class="r2">岡山県内</div><div class="r1">倉敷市</div></div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="grid">
+      <div class="rv">
+        <div class="label">無料点検・お見積り</div>
+        <h2 class="jp">屋根・外壁・雨樋の<br>気になる所を一度見せてください</h2>
+        <a class="tel demo" href="#">086-525-0740</a>
+        <div class="info">携帯 090-1018-0740／営業時間 8:00〜20:00／日曜定休</div>
+        <div class="row"><a class="btn line demo" href="#">LINEで相談する</a><a class="btn ig demo" href="#">インスタ @mihara_bankin_</a></div>
+      </div>
+      <form class="f rv" onsubmit="return false">
+        <label>お名前<input type="text" placeholder="例：倉敷 太郎"></label>
+        <label>電話番号<input type="tel" placeholder="例：090-0000-0000"></label>
+        <label>気になる場所<select><option>屋根・雨漏り</option><option>外壁</option><option>雨樋・谷樋</option><option>葺き替え</option><option>銅板・その他</option></select></label>
+        <label>くわしく<textarea placeholder="例：台風のあと、雨樋が外れているように見える"></textarea></label>
+        <button type="button" class="demo">無料点検を申し込む（見本なので送られません）</button>
+        <div class="note">見本のページなので、入力しても送信されません。</div>
+      </form>
+    </div>
+    <div class="company rv">
+      <dl>
+        <dt>会社名</dt><dd>株式会社三原板金</dd>
+        <dt>所在地</dt><dd>岡山県倉敷市玉島乙島（事務所）</dd>
+        <dt>電話</dt><dd>086-525-0740（TEL・FAX）／携帯 090-1018-0740</dd>
+        <dt>営業時間</dt><dd>8:00〜20:00（日曜定休）</dd>
+        <dt>できる工事</dt><dd>屋根工事／外壁工事／雨樋・谷樋工事／葺き替え工事／板金加工</dd>
+        <dt>設備</dt><dd>板金の折り・切りの機械、加工場、トラック・軽トラ</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<footer>【制作見本】株式会社三原板金さまのホームページの見本です。写真・内容は三原板金のホームページとインスタから。<br>© 口コミ・マップサポート（見本制作）</footer>
+
+<div class="fixbar"><a class="t demo" href="#">電話する</a><a class="l demo" href="#">LINE</a><a href="#contact">点検を相談</a></div>
+<div class="toast" id="toast">見本のページなので、ここからは電話・送信されません</div>
+
+<script>
+(function(){
+  // 出てくる動き（最後は必ず全部見える）
+  var els=[].slice.call(document.querySelectorAll('.rv'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(el){io.observe(el)});
+  }else{els.forEach(function(el){el.classList.add('on')})}
+  setTimeout(function(){els.forEach(function(el){el.classList.add('on')})},6000);
+
+  // 見本ボタン
+  var t=document.getElementById('toast'),tm;
+  [].forEach.call(document.querySelectorAll('.demo'),function(a){a.addEventListener('click',function(e){e.preventDefault();t.classList.add('on');clearTimeout(tm);tm=setTimeout(function(){t.classList.remove('on')},2200)})});
+
+  // 部位で見る
+  var D={
+    roof:{c:'linear-gradient(135deg,#5b6066,#2f3337)',h:'屋根',m:'Tロック333（Unite ギングロ）',p:'たてに長い金属の板を、はぜでつないで葺く屋根。この現場では、銀色がかった黒（ギングロ）を使っています。',s:'屋根工事・雨漏り修理'},
+    wall:{c:'linear-gradient(135deg,#7d8f72,#56694f)',h:'外壁',m:'ニュー角波（Unite モスグリーン）',p:'波の形をした金属の外壁材。この現場では、落ち着いた緑のモスグリーンを使っています。',s:'外壁工事・サイディング'},
+    gutter:{c:'linear-gradient(135deg,#f0eeea,#cfcbc4)',h:'雨樋',m:'半丸105（パールグレー）',p:'屋根の雨を受けて流す、半分の丸の形の雨樋。この現場では、明るいパールグレーを合わせています。',s:'雨樋・谷樋修理'}
+  };
+  var ph=document.getElementById('photo'),pn=document.getElementById('panel');
+  [].forEach.call(document.querySelectorAll('.hot'),function(b){b.addEventListener('click',function(){
+    var d=D[b.dataset.k];
+    [].forEach.call(document.querySelectorAll('.hot'),function(x){x.classList.toggle('on',x===b)});
+    ph.classList.add('sel');
+    pn.innerHTML='<div class="sw"><div class="chip" style="background:'+d.c+'"></div><div><h3>'+d.h+'</h3><div class="mat">'+d.m+'</div></div></div><p class="jp">'+d.p+'</p><p class="jp">あてはまる工事：<b>'+d.s+'</b></p><a class="go" href="#contact">この場所のことを相談する</a>';
+  })});
+
+  var first=document.querySelector('.hot[data-k=roof]');if(first)first.click();
+  // 施工事例の矢印（指でもめくれる）
+  var r=document.getElementById('rail');
+  [].forEach.call(document.querySelectorAll('.arrows button'),function(b){b.addEventListener('click',function(){r.scrollBy({left:(r.clientWidth*0.8)*(+b.dataset.d),behavior:'smooth'})})});
+})();
+</script>
+</body>
+</html>
