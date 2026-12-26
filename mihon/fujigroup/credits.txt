@@ -1,0 +1,15 @@
+株式会社fujigroup 制作見本 写真の出どころ（12/26）
+
+■ 全部本物（会社HP https://fujigroup608.com/ の wp-content/uploads/2023/06/ の施工例写真）
+  建築塗装ページ：shop_b/shop_a（26623/26624 店舗外壁 前/後）・beam_b/beam_a（26625/26626 天井の梁 前/後）
+    hoju2_b/hoju2_a（25122/25126 宝珠 前/後）・hoju_b/hoju_a（25123/25124 宝珠 前/後）
+    wall_b/wall_a（26621/26622 室内の壁 前/後）・roof_b/roof_a（25121/25120 屋根 前/後）
+  fujigroupについて：roof_work（25119）
+  特殊塗装ページ：m_door・m_stone2・m_brick（モルタル造形）／a_can（エイジング2 缶の前後）
+    rep_hole・rep_floor・rep_pillar・rep_brick（26345/26346/26348/26350 リペア）
+    car_ba（26578 車両 前後）・car（26488）／tf_wall・tf_shelf・tf_entry（26508/26509/26510）・tf_floor_work（26500）
+  ヘッダー：hd1・hd2（ヘッダー.jpg／ヘッダー2.jpg）
+  logo.webp：会社HPのサイトアイコン（FUJI PAINT のロゴ）
+  beam_base/beam_mask/beam_shade：26625（梁の塗る前）から作った、遊び用の画像と型
+
+■ 無料素材（Pexels/Pixabay）は使っていない。AI画像なし。
