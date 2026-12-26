@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<script>/*fixvh*/(function(){var d=document.documentElement,w=-1;function m(){var p=document.createElement('div');p.style.cssText='position:absolute;top:0;left:0;width:1px;visibility:hidden;pointer-events:none;height:100lvh';d.appendChild(p);var h=p.offsetHeight;d.removeChild(p);if(!h||h<innerHeight)h=innerHeight;return h}function s(){if(innerWidth!==w){w=innerWidth;d.style.setProperty('--vh',m()/100+'px')}}s();addEventListener('resize',s);addEventListener('orientationchange',function(){w=-1;setTimeout(s,200)})})();</script>
+<style>/*fixvh*/html{overflow-anchor:none}</style>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>アカハイホーム｜横浜市旭区の屋根工事・外壁・コーキング【制作見本】</title>
+<meta name="description" content="【制作見本】アカハイホームさまのホームページの見本です。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --deep:#0f1d27; --deep2:#162a37; --navy:#1d3646;
+  --copper:#b8743f; --copper2:#d99460; --copperD:#7a4520;
+  --tape:#2fb3a1; --tapeD:#13695e;
+  --paper:#f2eee7; --stone:#e3ddd2; --ink:#161b20; --ink2:#46505a;
+  --line:#06c755;
+  --g:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",sans-serif;
+  --m:"Zen Old Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--deep);color:var(--paper);font-family:var(--g);font-weight:500;line-height:1.9;letter-spacing:.03em;overflow-x:hidden;word-break:auto-phrase;line-break:strict;padding-bottom:64px}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+h1,h2,h3{font-family:var(--m);font-weight:900;font-feature-settings:"palt";line-height:1.32;word-break:keep-all;overflow-wrap:anywhere}
+.wrap{width:min(1200px,100% - 44px);margin-inline:auto}
+.mk{display:inline-block;font-size:12px;font-weight:900;letter-spacing:.06em;background:#ffe14d;color:#1a1400;padding:3px 8px;line-height:1.5;white-space:nowrap}
+.note{font-size:11.5px;opacity:.72;margin-top:10px;line-height:1.6}
+.kicker{font-size:13px;font-weight:900;letter-spacing:.24em;color:var(--copper2);display:flex;align-items:center;gap:14px}
+.kicker::before{content:"";width:34px;height:3px;background:currentColor}
+.vis{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.vis.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.vis{opacity:1;transform:none;transition:none}}
+
+/* 見本の帯 */
+.news{background:#0a141b;color:#e9e2d8;font-size:12.5px;text-align:center;padding:6px 14px;letter-spacing:.05em}
+.news .mk{margin-right:10px}
+
+/* ヘッダー */
+.hd{position:sticky;top:0;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px clamp(16px,3vw,40px);background:rgba(15,29,39,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(255,255,255,.07)}
+.logo{display:flex;align-items:center;gap:12px;line-height:1.1}
+.logo .roof{width:40px;height:34px;flex:none;position:relative}
+.logo .roof::before{content:"";position:absolute;left:2px;right:2px;top:4px;height:16px;background:var(--copper);clip-path:polygon(50% 0,100% 100%,0 100%)}
+.logo .roof::after{content:"";position:absolute;left:9px;right:9px;bottom:2px;height:12px;background:var(--paper)}
+.logo b{font-family:var(--m);font-size:21px;letter-spacing:.12em;white-space:nowrap}
+.logo small{display:block;font-size:10.5px;opacity:.72;letter-spacing:.1em;margin-top:4px;white-space:nowrap}
+.nav{display:flex;align-items:center;gap:24px;font-size:13.5px;font-weight:700}
+.nav a.tx{opacity:.84}
+.nav a.tx:hover{opacity:1;color:var(--copper2)}
+.nav .tel{background:var(--copper);color:#fff;padding:9px 16px;font-size:14px;white-space:nowrap}
+@media (max-width:980px){.nav a.tx{display:none}}
+@media (max-width:520px){.nav .tel{display:none}.logo small{display:none}}
+
+/* ヒーロー：瓦の屋根に光が走り、新しい金属屋根に変わる */
+.hero{position:relative;min-height:calc(calc(var(--vh,1vh)*100) - 96px);display:flex;align-items:flex-end;overflow:hidden;background:#0b141b}
+.hero .ly{position:absolute;inset:0;background-size:cover;background-position:center 45%}
+.hero .old{background-image:url(hero-kawara.webp);transform:scale(1.06);animation:zoom 10s cubic-bezier(.2,.6,.2,1) forwards}
+.hero .new{background-image:url(hero-new.webp);clip-path:inset(0 100% 0 0);animation:wipe 2.6s 1.4s cubic-bezier(.65,0,.25,1) forwards}
+@keyframes zoom{to{transform:scale(1)}}
+@keyframes wipe{to{clip-path:inset(0 0 0 0)}}
+.hero .beam{position:absolute;top:0;bottom:0;width:26vw;left:-26vw;pointer-events:none;mix-blend-mode:screen;background:linear-gradient(90deg,transparent,rgba(255,206,150,.0) 20%,rgba(255,196,130,.55) 50%,rgba(255,236,200,.0) 80%,transparent);animation:beam 2.6s 1.4s cubic-bezier(.65,0,.25,1) forwards}
+@keyframes beam{to{left:100vw}}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,18,25,.92) 0%,rgba(10,18,25,.66) 40%,rgba(10,18,25,.1) 75%),linear-gradient(0deg,rgba(10,18,25,.86),transparent 45%)}
+.hero .copy{position:relative;z-index:2;padding:0 clamp(20px,5vw,80px) clamp(64px,calc(var(--vh,1vh)*9),104px);max-width:960px}
+.hero .place{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:14px;font-weight:700;letter-spacing:.12em;margin-bottom:22px;color:#e4dccf}
+.hero h1{font-size:clamp(40px,6.4vw,98px);letter-spacing:.04em;line-height:1.18}
+.hero h1 em{font-style:normal;color:var(--copper2)}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(110%);animation:up 1s cubic-bezier(.2,.8,.2,1) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.25s}
+@keyframes up{to{transform:none}}
+.hero .lead{margin-top:24px;font-size:clamp(15px,1.25vw,17px);max-width:34em;color:#e2dacd;opacity:0;animation:fade 1s 1s forwards}
+@keyframes fade{to{opacity:1}}
+.hero .btns{margin-top:30px;display:flex;gap:12px;flex-wrap:wrap;opacity:0;animation:fade 1s 1.3s forwards}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;font-weight:900;font-size:15px;letter-spacing:.05em;white-space:nowrap;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.p{background:var(--copper);color:#fff}
+.btn.p:hover{background:var(--copper2)}
+.btn.o{border:2px solid rgba(242,238,231,.65)}
+.btn.l{background:var(--line);color:#fff}
+.hero .tag{position:absolute;right:clamp(16px,4vw,60px);top:clamp(24px,calc(var(--vh,1vh)*7),80px);z-index:2;text-align:right;font-family:var(--m)}
+.hero .tag .a,.hero .tag .b{display:block;background:rgba(10,18,25,.72);padding:6px 14px;font-size:clamp(15px,1.4vw,19px);letter-spacing:.14em;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.hero .tag .a{animation:out .4s 2.4s forwards}
+.hero .tag .b{opacity:0;color:var(--copper2);animation:fade .6s 3.4s forwards;margin-top:-1.9em}
+@keyframes out{to{opacity:0}}
+.hero .cap{position:absolute;right:clamp(16px,3vw,40px);bottom:16px;z-index:2;font-size:11.5px;opacity:.78;max-width:min(560px,80vw);text-align:right}
+@media (prefers-reduced-motion:reduce){.hero .old,.hero .new,.hero .beam,.hero h1 .ln>span,.hero .lead,.hero .btns,.hero .tag .a,.hero .tag .b{animation:none;opacity:1;transform:none;clip-path:none}.hero .beam,.hero .tag .a{display:none}.hero .tag .b{margin-top:0}}
+@media (max-width:700px){.hero .tag{display:none}.hero{min-height:calc(calc(var(--vh,1vh)*100) - 90px)}.hero .shade{background:linear-gradient(0deg,rgba(10,18,25,.95) 12%,rgba(10,18,25,.55) 62%,rgba(10,18,25,.2))}.hero .cap{left:20px;right:20px;text-align:left;bottom:12px}.hero .copy{padding-bottom:84px}}
+
+/* こんな所、見てほしい（入口） */
+.door{background:var(--paper);color:var(--ink);padding:clamp(70px,9vw,120px) 0}
+.door h2{font-size:clamp(30px,4.2vw,56px)}
+.door .sub{margin-top:14px;color:var(--ink2);max-width:42em}
+.door .grid{margin-top:44px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:3px solid var(--ink)}
+.door a{display:block;padding:22px 18px 26px;border-right:1px solid #cfc7ba;position:relative;transition:background .3s}
+.door a:last-child{border-right:0}
+.door a:hover{background:#e8e1d5}
+.door .ph{aspect-ratio:4/3;overflow:hidden;margin-bottom:16px}
+.door .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.door a:hover .ph img{transform:scale(1.05)}
+.door b{display:block;font-family:var(--m);font-size:clamp(22px,2vw,28px);line-height:1.3}
+.door span{display:block;font-size:14px;color:var(--ink2);margin-top:6px}
+@media (max-width:900px){.door .grid{grid-template-columns:repeat(2,1fr)}.door a{border-bottom:1px solid #cfc7ba}.door a:nth-child(2n){border-right:0}}
+
+/* 工事ごとの場面 */
+.scene{position:relative;padding:clamp(80px,10vw,140px) 0;overflow:hidden}
+.scene .in{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(30px,5vw,80px);align-items:center}
+.scene.rev .in{grid-template-columns:1fr 1.05fr}
+.scene.rev .pic{order:2}
+.scene .pic{position:relative}
+.scene .pic img{width:100%;aspect-ratio:4/3;object-fit:cover;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.scene .pic .lab{position:absolute;left:-1px;bottom:-1px;background:rgba(10,18,25,.82);color:#fff;font-size:12px;padding:6px 12px}
+.scene .no{font-family:var(--m);font-size:clamp(64px,8vw,120px);line-height:1;opacity:.18;position:absolute;top:clamp(24px,4vw,56px);right:clamp(16px,4vw,60px)}
+.scene h3{font-size:clamp(30px,3.8vw,52px);margin-top:16px}
+.scene p{margin-top:18px;max-width:30em}
+.scene ul{list-style:none;margin-top:22px;display:flex;flex-wrap:wrap;gap:8px 18px;font-weight:700;font-size:14.5px}
+.scene ul li::before{content:"";display:inline-block;width:8px;height:8px;background:currentColor;margin-right:8px;vertical-align:middle;opacity:.7}
+.s1{background:var(--navy)}
+.s2{background:var(--copperD)}
+.s2 .kicker{color:#f2c79f}
+.s3{background:var(--stone);color:var(--ink)}
+.s3 .kicker{color:var(--copperD)}
+.s4{background:var(--tapeD)}
+.s4 .kicker{color:#a6efe3}
+.s5{background:var(--deep2)}
+@media (max-width:820px){.scene .in,.scene.rev .in{grid-template-columns:1fr}.scene.rev .pic{order:0}}
+
+/* 屋根ができるまで */
+.steps{background:var(--deep);padding:clamp(80px,10vw,130px) 0}
+.steps h2{font-size:clamp(28px,3.8vw,50px)}
+.steps .sub{margin-top:12px;color:#cfc6b9;max-width:40em}
+.rail{margin-top:40px;display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.rail figure{position:relative}
+.rail img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.rail figcaption{margin-top:12px;font-size:14px;font-weight:700;line-height:1.5}
+.rail figcaption i{display:block;font-style:normal;font-family:var(--m);font-size:13px;color:var(--copper2);letter-spacing:.16em}
+@media (max-width:900px){.rail{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:62%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}.rail figure{scroll-snap-align:start}}
+
+/* 遊び：点検ライト */
+.play{background:#0a1218;padding:clamp(80px,10vw,130px) 0}
+.play h2{font-size:clamp(30px,4vw,54px)}
+.play .sub{margin-top:12px;color:#cfc6b9;max-width:42em}
+.play .box{margin-top:36px;display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(24px,4vw,56px);align-items:start}
+.stage{position:relative;aspect-ratio:1/1;max-height:640px;overflow:hidden;cursor:crosshair;touch-action:pan-y;background:#000;--x:50%;--y:50%;--r:120px}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.stage .bf{filter:brightness(.38) saturate(.6) blur(1px)}
+.stage .af{-webkit-mask:radial-gradient(circle var(--r) at var(--x) var(--y),#000 72%,transparent 100%);mask:radial-gradient(circle var(--r) at var(--x) var(--y),#000 72%,transparent 100%)}
+.stage.all .af{-webkit-mask:none;mask:none}
+.stage .ring{position:absolute;left:var(--x);top:var(--y);width:calc(var(--r)*2);height:calc(var(--r)*2);margin:calc(var(--r)*-1) 0 0 calc(var(--r)*-1);border-radius:50%;box-shadow:0 0 0 2px rgba(255,232,190,.7),0 0 40px 6px rgba(255,214,150,.35);pointer-events:none}
+.stage.all .ring{display:none}
+.stage .t{position:absolute;top:12px;font-size:12px;font-weight:900;padding:4px 10px;letter-spacing:.08em}
+.stage .t1{left:12px;background:rgba(0,0,0,.6)}
+.stage .t2{right:12px;background:var(--tape);color:#04211d}
+.tabs{display:flex;flex-wrap:wrap;gap:0;border-bottom:2px solid rgba(255,255,255,.18)}
+.tabs button{padding:12px 16px;font-weight:900;font-size:15px;opacity:.6;border-bottom:3px solid transparent;margin-bottom:-2px}
+.tabs button[aria-selected=true]{opacity:1;border-color:var(--copper2);color:var(--copper2)}
+.info h3{font-size:clamp(24px,2.4vw,32px);margin-top:24px}
+.info dl{margin-top:16px;display:grid;grid-template-columns:auto 1fr;gap:8px 18px;font-size:15px}
+.info dt{color:#a9b4bc;font-weight:700}
+.info p{margin-top:16px;color:#d9d1c4;font-size:15px}
+.info .all{margin-top:22px;border:2px solid rgba(242,238,231,.6);padding:10px 18px;font-weight:900}
+@media (max-width:860px){.play .box{grid-template-columns:1fr}}
+
+/* 施工事例 */
+.works{background:var(--paper);color:var(--ink);padding:clamp(80px,10vw,130px) 0}
+.works .top{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.works h2{font-size:clamp(30px,4vw,54px)}
+.works .arrows{display:flex;gap:8px}
+.works .arrows button{width:48px;height:48px;background:var(--ink);color:#fff;font-size:20px}
+.cards{margin-top:34px;display:grid;grid-auto-flow:column;grid-auto-columns:min(380px,80%);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px;scrollbar-width:thin}
+.card{scroll-snap-align:start;background:#fff}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.card .b{padding:18px 20px 22px}
+.card .pl{font-size:13px;color:var(--copperD);font-weight:900;letter-spacing:.06em}
+.card h3{font-size:21px;margin-top:6px}
+.card dl{margin-top:12px;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:14px}
+.card dt{color:#7a8088}
+.works .note{color:var(--ink2)}
+
+/* 大切にしていること */
+.policy{background:var(--navy);padding:clamp(80px,10vw,130px) 0}
+.policy h2{font-size:clamp(30px,4vw,54px)}
+.policy .row{margin-top:40px;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.2)}
+.policy .row div{padding:26px 20px 10px 0}
+.policy .row b{display:block;font-family:var(--m);font-size:clamp(20px,1.8vw,25px);line-height:1.4}
+.policy .row p{margin-top:10px;font-size:14.5px;color:#d3dbe0}
+@media (max-width:900px){.policy .row{grid-template-columns:1fr 1fr;gap:0 20px}}
+@media (max-width:520px){.policy .row{grid-template-columns:1fr}}
+
+/* 相談の流れ */
+.flow{background:var(--paper);color:var(--ink);padding:clamp(80px,10vw,130px) 0}
+.flow h2{font-size:clamp(30px,4vw,54px)}
+.flow ol{list-style:none;margin-top:40px;display:grid;grid-template-columns:repeat(5,1fr);counter-reset:f}
+.flow li{counter-increment:f;padding:0 18px 0 0;position:relative}
+.flow li::before{content:counter(f,decimal-leading-zero);display:block;font-family:var(--m);font-size:44px;color:var(--copper);line-height:1}
+.flow li::after{content:"";position:absolute;top:22px;left:64px;right:14px;height:2px;background:#cfc7ba}
+.flow li:last-child::after{display:none}
+.flow b{display:block;font-size:18px;margin-top:14px;font-weight:900}
+.flow p{font-size:14px;color:var(--ink2);margin-top:6px}
+@media (max-width:900px){.flow ol{grid-template-columns:1fr;gap:26px}.flow li{display:grid;grid-template-columns:70px 1fr;padding:0}.flow li::before{grid-row:span 2}.flow li::after{display:none}.flow b{margin-top:4px}}
+
+/* 対応地域 */
+.area{background:var(--deep2);padding:clamp(80px,10vw,120px) 0}
+.area .in{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(30px,5vw,70px);align-items:start}
+.area h2{font-size:clamp(30px,4vw,52px)}
+.area .big{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:6px}
+.area .big b{font-family:var(--m);font-size:clamp(26px,3vw,40px);white-space:nowrap}
+.area .big b:first-child{color:var(--copper2)}
+.area p{margin-top:20px;color:#cfd6da}
+@media (max-width:820px){.area .in{grid-template-columns:1fr}}
+
+/* 会社とお問い合わせ */
+.co{background:var(--paper);color:var(--ink);padding:clamp(80px,10vw,130px) 0}
+.co .in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,80px)}
+.co h2{font-size:clamp(28px,3.6vw,46px)}
+.co table{margin-top:24px;width:100%;border-collapse:collapse;font-size:15px}
+.co th,.co td{text-align:left;padding:12px 0;border-bottom:1px solid #d3cbbd;vertical-align:top}
+.co th{width:8em;color:var(--ink2);font-weight:700}
+form{margin-top:24px;display:grid;gap:14px}
+form label{font-size:14px;font-weight:700;display:grid;gap:6px}
+form input,form select,form textarea{font:inherit;padding:12px 14px;border:1px solid #bdb4a6;background:#fff;border-radius:0}
+form textarea{min-height:120px}
+form .sendb{background:var(--ink);color:#fff;padding:16px;font-weight:900;font-size:16px}
+form .msg{font-size:14px;color:var(--copperD);font-weight:700;min-height:1.6em}
+.co .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+@media (max-width:860px){.co .in{grid-template-columns:1fr}}
+
+footer{background:#0a1218;padding:40px 0 30px;font-size:13px;color:#a9b2b8}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+/* 下の固定ボタン */
+.fix{position:fixed;left:0;right:0;bottom:0;z-index:70;display:grid;grid-template-columns:1fr 1fr 1fr;box-shadow:0 -6px 20px rgba(0,0,0,.25)}
+.fix a{display:flex;align-items:center;justify-content:center;gap:8px;height:64px;font-weight:900;font-size:15px;white-space:nowrap}
+.fix .a1{background:var(--copper);color:#fff}
+.fix .a2{background:var(--line);color:#fff}
+.fix .a3{background:var(--paper);color:var(--ink)}
+.fix small{font-size:11px;font-weight:700;opacity:.85;display:block;line-height:1.2}
+.fix span{line-height:1.25;text-align:center}
+</style>
+</head>
+<body>
+
+<div class="news"><span class="mk">制作見本</span>アカハイホームさまのホームページの見本です（ボタンを押しても送信・発信はされません）</div>
+
+<header class="hd">
+  <a class="logo" href="#top"><span class="roof" aria-hidden="true"></span><span><b>アカハイホーム</b><small>横浜市旭区｜屋根工事・塗装工事</small></span></a>
+  <nav class="nav">
+    <a class="tx" href="#door">工事の案内</a>
+    <a class="tx" href="#light">点検ライト</a>
+    <a class="tx" href="#works">施工事例</a>
+    <a class="tx" href="#flow">相談の流れ</a>
+    <a class="tx" href="#area">対応地域</a>
+    <a class="tel" href="#contact" data-demo>045-744-8726</a>
+  </nav>
+</header>
+
+<section class="hero" id="top">
+  <div class="ly old" aria-hidden="true"></div>
+  <div class="ly new" aria-hidden="true"></div>
+  <div class="beam" aria-hidden="true"></div>
+  <div class="shade" aria-hidden="true"></div>
+  <div class="tag" aria-hidden="true"><span class="a">築50年以上の瓦屋根</span><span class="b">金属屋根に、ふき替え</span></div>
+  <div class="copy">
+    <div class="place"><span class="mk">制作見本</span>横浜市旭区善部町｜屋根・外壁・コーキング</div>
+    <h1><span class="ln"><span>屋根の上から、</span></span><span class="ln"><span><em>すき間</em>の一本まで</span></span></h1>
+    <p class="lead">アカハイホームは、横浜市旭区の屋根工事・塗装工事の店です。ご相談から現地調査、工事まで代表本人が対応します。現地調査・お見積もりは無料、写真だけのご相談もできます。</p>
+    <div class="btns">
+      <a class="btn p" href="#contact" data-demo>電話で相談する</a>
+      <a class="btn l" href="#contact" data-demo>LINEで写真を送る</a>
+      <a class="btn o" href="#works">施工事例を見る</a>
+    </div>
+  </div>
+  <p class="cap">写真：川崎市川崎区田町。築50年以上の瓦屋根を下ろし、月星商事「MSタフワイド220」に（施工期間4〜6日）</p>
+</section>
+
+<section class="door" id="door">
+  <div class="wrap">
+    <p class="kicker vis" style="color:var(--copperD)">どこを直したいですか</p>
+    <h2 class="vis">気になる所から、<wbr>選んでください</h2>
+    <p class="sub vis">屋根工事が得意ですが、雨樋・庇・外壁・塗装・コーキング・外構まで、お住まいの工事を広く受けています。小さな補修だけのご相談も歓迎です。</p>
+    <div class="grid vis">
+      <a href="#s1"><div class="ph"><img src="r4-hari.webp" alt="金属屋根を張っているところ" loading="lazy"></div><b>屋根</b><span>瓦の割れ・雨漏り・ふき替え</span></a>
+      <a href="#s2"><div class="ph"><img src="hisashi-a.webp" alt="板金でカバーした庇" loading="lazy"></div><b>庇・雨樋</b><span>色あせ・サビ・つまり</span></a>
+      <a href="#s3"><div class="ph"><img src="meji-work.webp" alt="外壁の目地にコーキングをならしているところ" loading="lazy"></div><b>外壁・塗装</b><span>目地のひび・塗り替え</span></a>
+      <a href="#s4"><div class="ph"><img src="furo-tape.webp" alt="浴槽まわりのコーキング工事" loading="lazy"></div><b>お風呂・窓</b><span>コーキングの剥がれ・黒ずみ</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="scene s1" id="s1">
+  <span class="no" aria-hidden="true">01</span>
+  <div class="wrap in">
+    <div class="pic vis"><img src="yane-work.webp" alt="新しい金属屋根の棟まわりの施工" loading="lazy"><span class="lab">川崎市川崎区田町の屋根改修</span></div>
+    <div class="vis">
+      <p class="kicker">屋根工事</p>
+      <h3>瓦が割れた、<wbr>雨がしみる</h3>
+      <p>屋根は毎日、雨や日差しから家を守っているぶん、年月で瓦の割れや雨漏りが出てきます。あらゆる屋根材に対応しているので、家に合う屋根材を一緒に選びます。火災保険を使った屋根修理・雨漏り修理のご相談も受けています。</p>
+      <ul><li>ふき替え</li><li>カバー工法</li><li>雨漏り修理</li><li>瓦から金属屋根へ</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="scene s2 rev" id="s2">
+  <span class="no" aria-hidden="true">02</span>
+  <div class="wrap in">
+    <div class="pic vis"><img src="hisashi-a.webp" alt="新しい板金でカバーした庇" loading="lazy"><span class="lab">庇のカバー工法（施工期間1日）</span></div>
+    <div class="vis">
+      <p class="kicker">庇・雨樋・板金</p>
+      <h3>見落としがちな、<wbr>小さな屋根</h3>
+      <p>窓や玄関を雨から守る庇は、色あせやサビが進んでいても気づきにくい場所です。今の庇を活かして新しい板金でおおう方法なら、川崎区の事例では1日で終わりました。雨樋の変形や落ち葉のつまりも見ます。</p>
+      <ul><li>庇カバー工法</li><li>雨樋の交換・修理</li><li>板金</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="scene s3" id="s3">
+  <span class="no" aria-hidden="true">03</span>
+  <div class="wrap in">
+    <div class="pic vis"><img src="meji-done.webp" alt="外壁のコーキング工事の完工写真" loading="lazy"><span class="lab">横浜市南区永田北・築15年ほどの外壁</span></div>
+    <div class="vis">
+      <p class="kicker">外壁・塗装・コーキング</p>
+      <h3>目地が割れた、<wbr>色があせた</h3>
+      <p>外壁の目地やサッシまわりのコーキングは、雨水を止める大事な所です。窯業系・金属系のサイディング、塗り替えにも対応します。外壁塗装とセットでなく、コーキングだけのご相談もできます。</p>
+      <ul><li>外壁・サイディング</li><li>塗装工事</li><li>目地・サッシまわり</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="scene s4 rev" id="s4">
+  <span class="no" aria-hidden="true">04</span>
+  <div class="wrap in">
+    <div class="pic vis"><img src="furo-tape.webp" alt="浴槽まわりのコーキングを打ち直す前の養生" loading="lazy"><span class="lab">横浜市戸塚区平戸の浴室コーキング</span></div>
+    <div class="vis">
+      <p class="kicker">お風呂・窓まわり</p>
+      <h3>浴槽のすき間が、<wbr>黒くなってきた</h3>
+      <p>浴室のコーキングの剥がれ・ひび割れ・黒ずみは、大きなリフォームをしなくても部分補修で直せることがあります。防カビ剤入りのコーキング材を使います。戸建て・マンション・アパートも受けています。</p>
+      <ul><li>浴室コーキング</li><li>窓まわり</li><li>写真だけの相談OK</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="steps">
+  <div class="wrap">
+    <p class="kicker vis">屋根ができるまで</p>
+    <h2 class="vis">瓦を下ろして、<wbr>新しい屋根へ</h2>
+    <p class="sub vis">川崎市川崎区田町の、築50年以上の瓦屋根の改修。下地や防水の状態まで見てから張っていきます。</p>
+    <div class="rail vis">
+      <figure><img src="r1-oroshi.webp" alt="棟の瓦を外しているところ" loading="lazy"><figcaption><i>STEP 1</i>瓦を下ろす</figcaption></figure>
+      <figure><img src="r2-shitaji.webp" alt="屋根の下地" loading="lazy"><figcaption><i>STEP 2</i>下地をととのえる</figcaption></figure>
+      <figure><img src="r3-sheet.webp" alt="防水シートを張った屋根" loading="lazy"><figcaption><i>STEP 3</i>防水シートを張る</figcaption></figure>
+      <figure><img src="r4-hari.webp" alt="金属屋根を張っているところ" loading="lazy"><figcaption><i>STEP 4</i>金属屋根を張る</figcaption></figure>
+      <figure><img src="r5-kansei.webp" alt="張り終えた金属屋根" loading="lazy"><figcaption><i>STEP 5</i>仕上がり</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="play" id="light">
+  <div class="wrap">
+    <p class="kicker vis">点検ライト</p>
+    <h2 class="vis">ライトを当てた所だけ、<wbr>工事のあと</h2>
+    <p class="sub vis">暗い方が工事の前、ライトの中が工事のあとです。指やマウスで動かして、どこがどう変わるかを見てください。ご自宅の同じ場所と見くらべるのにも使えます。</p>
+    <div class="box vis">
+      <div class="stage" id="stage" aria-label="工事の前と後を見くらべる写真">
+        <img class="bf" id="bf" src="hisashi-b.webp" alt="工事の前">
+        <img class="af" id="af" src="hisashi-a.webp" alt="工事のあと">
+        <span class="ring" aria-hidden="true"></span>
+        <span class="t t1">前</span><span class="t t2">あと</span>
+      </div>
+      <div class="info">
+        <div class="tabs" role="tablist">
+          <button role="tab" aria-selected="true" data-k="hisashi">庇</button>
+          <button role="tab" aria-selected="false" data-k="furo">浴槽のすき間</button>
+          <button role="tab" aria-selected="false" data-k="furomado">お風呂の窓</button>
+          <button role="tab" aria-selected="false" data-k="mado">外の窓まわり</button>
+        </div>
+        <h3 id="i-h">窓の上の庇</h3>
+        <dl id="i-dl"></dl>
+        <p id="i-p"></p>
+        <button class="all" id="allb" type="button">全部「あと」にする</button>
+      </div>
+    </div>
+    <p class="note">写真はすべてアカハイホームの施工写真です。費用・時間はその工事のときの目安で、状態によって変わります。</p>
+  </div>
+</section>
+
+<section class="works" id="works">
+  <div class="wrap">
+    <div class="top">
+      <div><p class="kicker vis" style="color:var(--copperD)">施工事例</p><h2 class="vis">最近の工事</h2></div>
+      <div class="arrows"><button type="button" data-d="-1" aria-label="前へ">←</button><button type="button" data-d="1" aria-label="次へ">→</button></div>
+    </div>
+    <div class="cards" id="cards">
+      <article class="card"><img src="hero-new.webp" alt="瓦から金属屋根にふき替えた屋根" loading="lazy"><div class="b"><p class="pl">川崎市川崎区田町</p><h3>瓦下ろし・屋根改修</h3><dl><dt>建物</dt><dd>戸建て・築50年以上</dd><dt>屋根材</dt><dd>月星商事 MSタフワイド220</dd><dt>期間</dt><dd>4〜6日</dd><dt>費用目安</dt><dd>100万〜150万円</dd></dl></div></article>
+      <article class="card"><img src="hisashi-b.webp" alt="色あせた庇（施工前）" loading="lazy"><div class="b"><p class="pl">川崎市川崎区田町</p><h3>庇のカバー工法</h3><dl><dt>建物</dt><dd>築50年以上</dd><dt>内容</dt><dd>今の庇を新しい板金でカバー</dd><dt>期間</dt><dd>1日</dd></dl></div></article>
+      <article class="card"><img src="meji-work.webp" alt="外壁のコーキング工事" loading="lazy"><div class="b"><p class="pl">横浜市南区永田北</p><h3>外壁のコーキング工事</h3><dl><dt>建物</dt><dd>戸建て・築15年ほど</dd><dt>期間</dt><dd>2〜3日</dd></dl></div></article>
+      <article class="card"><img src="mado-work.webp" alt="窓まわりのコーキング工事" loading="lazy"><div class="b"><p class="pl">横浜市緑区鴨居</p><h3>窓まわりのコーキング</h3><dl><dt>時間</dt><dd>約1時間</dd><dt>費用目安</dt><dd>2万〜5万円</dd></dl></div></article>
+      <article class="card"><img src="furomado-a.webp" alt="浴室の窓まわりのコーキング（施工後）" loading="lazy"><div class="b"><p class="pl">横浜市戸塚区平戸</p><h3>浴室のコーキング</h3><dl><dt>材料</dt><dd>防カビ剤入りコーキング材</dd><dt>時間</dt><dd>約1〜2時間</dd><dt>費用目安</dt><dd>2万〜5万円</dd></dl></div></article>
+      <article class="card"><img src="setagaya.webp" alt="浴室の洗い場まわりの養生" loading="lazy"><div class="b"><p class="pl">東京都世田谷区池尻</p><h3>浴室のコーキング</h3><dl><dt>費用目安</dt><dd>2万〜6万円</dd></dl></div></article>
+    </div>
+    <p class="note">費用は施工範囲・形・下地の状態などで変わります。くわしくは現地を見てからお伝えします。</p>
+  </div>
+</section>
+
+<section class="policy">
+  <div class="wrap">
+    <p class="kicker vis">大切にしていること</p>
+    <h2 class="vis">代表が、<wbr>最後まで見る</h2>
+    <div class="row vis">
+      <div><b>代表本人が現地調査</b><p>ご相談・現地調査は代表が担当し、状態と必要な工事をわかりやすく説明します。</p></div>
+      <div><b>丸投げしない</b><p>施工を下請けにまかせず、ほかの職人に頼むときも当方が責任を持って管理します。</p></div>
+      <div><b>無理にすすめない</b><p>必要のない大きな工事はすすめません。しつこい営業もしません。相見積もりも歓迎です。</p></div>
+      <div><b>小さな補修から</b><p>庇・雨どい・軒天・コーキングなど、部分の修繕だけでもご相談ください。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="flow" id="flow">
+  <div class="wrap">
+    <p class="kicker vis" style="color:var(--copperD)">相談の流れ</p>
+    <h2 class="vis">まずは、<wbr>写真1枚からでも</h2>
+    <ol class="vis">
+      <li><b>お問い合わせ</b><p>電話・メール・LINEで。写真だけのご相談もできます。</p></li>
+      <li><b>現地調査</b><p>代表が伺って、屋根や外壁の状態を確かめます（無料）。</p></li>
+      <li><b>お見積もり</b><p>必要な工事と費用をご説明します（無料・相見積もり歓迎）。</p></li>
+      <li><b>工事</b><p>早さと品質の両方を大切に、進めていきます。</p></li>
+      <li><b>アフターフォロー</b><p>工事のあとも、気になることがあればご連絡ください。</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="area" id="area">
+  <div class="wrap in">
+    <div>
+      <p class="kicker vis">対応地域</p>
+      <h2 class="vis">横浜市旭区を中心に</h2>
+    </div>
+    <div class="vis">
+      <div class="big"><b>横浜市全域</b><b>川崎市全域</b><b>相模原市全域</b><b>東京都23区</b></div>
+      <p>旭区・神奈川区・瀬谷区・中区・南区など、横浜市内はすぐに伺います。そのほかの神奈川県内の市町村も、まずはお問い合わせください。</p>
+    </div>
+  </div>
+</section>
+
+<section class="co" id="contact">
+  <div class="wrap in">
+    <div class="vis">
+      <p class="kicker" style="color:var(--copperD)">会社のこと</p>
+      <h2>アカハイホーム</h2>
+      <table>
+        <tr><th>運営</th><td>横浜市屋根修理マイスター</td></tr>
+        <tr><th>所在地</th><td>神奈川県横浜市旭区善部町</td></tr>
+        <tr><th>営業時間</th><td>9:00〜18:00（不定休）</td></tr>
+        <tr><th>電話</th><td>045-744-8726</td></tr>
+        <tr><th>おもな工事</th><td>屋根工事・雨樋工事・外壁・サイディング工事・塗装工事・外構工事・コーキング・その他の修繕</td></tr>
+        <tr><th>保険</th><td>工事保険（対人・対物賠償責任保険）</td></tr>
+        <tr><th>所属</th><td>公益社団法人 保土ケ谷法人会</td></tr>
+        <tr><th>Instagram</th><td>@akahai_home</td></tr>
+      </table>
+      <div class="cta">
+        <a class="btn p" href="#contact" data-demo>045-744-8726</a>
+        <a class="btn l" href="#contact" data-demo>LINEで相談</a>
+      </div>
+    </div>
+    <div class="vis">
+      <p class="kicker" style="color:var(--copperD)">お問い合わせ</p>
+      <h2>写真だけでも、<wbr>どうぞ</h2>
+      <form id="f" onsubmit="return false">
+        <label>お名前<input type="text" autocomplete="off" placeholder="例：横浜 花子"></label>
+        <label>気になる場所<select><option>屋根</option><option>庇・雨樋</option><option>外壁・塗装</option><option>お風呂・窓まわりのコーキング</option><option>そのほか</option></select></label>
+        <label>ご相談の内容<textarea placeholder="例：浴槽のまわりのコーキングが黒くなってきた"></textarea></label>
+        <button class="sendb" type="submit">送信する（見本のため送られません）</button>
+        <p class="msg" id="fm" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><span>アカハイホーム｜横浜市旭区の屋根工事・塗装工事</span><span>このページは制作見本です（検索には出ません）</span></div>
+</footer>
+
+<nav class="fix" aria-label="お問い合わせ">
+  <a class="a1" href="#contact" data-demo><span><small>9:00〜18:00</small>電話する</span></a>
+  <a class="a2" href="#contact" data-demo><span><small>写真OK</small>LINE</span></a>
+  <a class="a3" href="#contact"><span><small>24時間</small>フォーム</span></a>
+</nav>
+
+<script>
+(function(){
+  // 出てくる動き
+  var els=document.querySelectorAll('.vis');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(el){io.observe(el)});
+  }else{els.forEach(function(el){el.classList.add('on')})}
+  // 見本のボタン
+  document.querySelectorAll('[data-demo]').forEach(function(a){a.addEventListener('click',function(){var m=document.getElementById('fm');if(m)m.textContent='見本のため、電話・LINEはつながりません。'})});
+  document.getElementById('f').addEventListener('submit',function(){document.getElementById('fm').textContent='見本のため送信はされません。本番ではここからアカハイホームに届きます。'});
+  // 施工事例の矢印
+  var cards=document.getElementById('cards');
+  document.querySelectorAll('.arrows button').forEach(function(b){b.addEventListener('click',function(){cards.scrollBy({left:(+b.dataset.d)*(cards.clientWidth*.8),behavior:'smooth'})})});
+  // 点検ライト
+  var D={
+    furo:{b:'furo-b.webp',a:'furo-a.webp',h:'浴槽と壁のすき間',dl:[['場所','横浜市戸塚区平戸'],['工事','浴室コーキング工事'],['材料','防カビ剤入りコーキング材'],['時間','約1〜2時間'],['費用目安','2万〜5万円']],p:'剥がれて黒ずんだ古いコーキングを取って、新しく打ち直しました。'},
+    furomado:{b:'furomado-b.webp',a:'furomado-a.webp',h:'お風呂の窓の下',dl:[['場所','横浜市戸塚区平戸'],['工事','浴室コーキング工事'],['材料','防カビ剤入りコーキング材']],p:'窓まわりと壁の取り合いは、湿気で傷みやすい所です。'},
+    mado:{b:'mado-b.webp',a:'mado-a.webp',h:'外の窓まわり',dl:[['場所','横浜市緑区鴨居'],['工事','窓まわりのコーキング'],['時間','約1時間'],['費用目安','2万〜5万円']],p:'サッシと外壁のすき間は、雨水が入りやすい所です。'},
+    hisashi:{b:'hisashi-b.webp',a:'hisashi-a.webp',h:'窓の上の庇',dl:[['場所','川崎市川崎区田町'],['工事','庇のカバー工法'],['建物','築50年以上'],['期間','1日']],p:'色あせた今の庇を活かして、新しい板金でおおいました。'}
+  };
+  var st=document.getElementById('stage'),bf=document.getElementById('bf'),af=document.getElementById('af');
+  var ih=document.getElementById('i-h'),idl=document.getElementById('i-dl'),ip=document.getElementById('i-p');
+  function show(k){var d=D[k];bf.src=d.b;af.src=d.a;ih.textContent=d.h;idl.innerHTML=d.dl.map(function(r){return '<dt>'+r[0]+'</dt><dd>'+r[1]+'</dd>'}).join('');ip.textContent=d.p;
+    document.querySelectorAll('.tabs button').forEach(function(b){b.setAttribute('aria-selected',b.dataset.k===k?'true':'false')});}
+  document.querySelectorAll('.tabs button').forEach(function(b){b.addEventListener('click',function(){show(b.dataset.k)})});
+  show('hisashi');
+  function rad(){st.style.setProperty('--r',Math.round(st.clientWidth*.24)+'px')}
+  rad();addEventListener('resize',rad);
+  var touched=false,t0=performance.now();
+  function mv(e){touched=true;var r=st.getBoundingClientRect();st.style.setProperty('--x',(e.clientX-r.left)+'px');st.style.setProperty('--y',(e.clientY-r.top)+'px')}
+  st.addEventListener('pointermove',mv);st.addEventListener('pointerdown',mv);
+  // さわる前はライトがゆっくり動く
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function loop(t){if(touched)return;var s=(t-t0)/1000,w=st.clientWidth,h=st.clientHeight;st.style.setProperty('--x',(w*(.5+.28*Math.sin(s*.7)))+'px');st.style.setProperty('--y',(h*(.5+.22*Math.sin(s*1.1)))+'px');requestAnimationFrame(loop)}
+  if(!reduce)requestAnimationFrame(loop);else st.classList.add('all');
+  var allb=document.getElementById('allb');
+  allb.addEventListener('click',function(){var on=st.classList.toggle('all');allb.textContent=on?'ライトにもどす':'全部「あと」にする'});
+})();
+</script>
+</body>
+</html>
