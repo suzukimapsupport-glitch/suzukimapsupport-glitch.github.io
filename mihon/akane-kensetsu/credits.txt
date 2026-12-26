@@ -1,0 +1,17 @@
+写真の出どころ（12/26）
+すべて茜建設さんのホームページ（akane-kensetsu.com）に載っている施工写真。無料素材は使っていない。
+- hero-yane.webp … img/slide03.webp（瓦屋根の塗装後）
+- s-gaiheki.webp … news/upload/29-0.jpg（12/22 外壁塗装 施工中）／play-kabe.webp はこの写真の左上を切り出し
+- s-yane.webp … news/upload/24-0.jpg（12/19 屋根塗装）
+- s-bousui.webp … news/upload/20-0.jpg（2025/01 防水工事）
+- s-naisou.webp … img/link05.jpg（内装工事のバナー写真）
+- s-tenpo.webp … img/slide02.webp（店舗の建物）
+- w-kawara.webp … news/upload/21-0.jpg（12/24 瓦屋根の屋根塗装）
+- w-senjou.webp … news/upload/26-0.jpg（12/20 高圧洗浄）
+- w-reform.webp … news/upload/28-0.jpg（12/21 住宅リフォーム施工中）
+- w-naisou.webp … news/upload/32-0.jpg（12/26 内装工事）
+- w-bousui.webp … img/link02.jpg（防水工事のバナー写真）
+- w-tenpo2024.webp … news/upload/14-0.jpg（2024/03/24 外壁塗装工事）
+- w-yane2024.webp … news/upload/13-0.jpg（2024/03/24 屋根塗装工事）
+- w-gaiheki.webp … img/link01.jpg（相談の段の背景）
+使わなかった写真：12/18・12/19・12/20・12/21・12/23のお知らせ画像（文字入りのイメージ画像で、施工写真ではないため）。
