@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<script>/*fixvh*/(function(){var d=document.documentElement,w=-1;function m(){var p=document.createElement('div');p.style.cssText='position:absolute;top:0;left:0;width:1px;visibility:hidden;pointer-events:none;height:100lvh';d.appendChild(p);var h=p.offsetHeight;d.removeChild(p);if(!h||h<innerHeight)h=innerHeight;return h}function s(){if(innerWidth!==w){w=innerWidth;d.style.setProperty('--vh',m()/100+'px')}}s();addEventListener('resize',s);addEventListener('orientationchange',function(){w=-1;setTimeout(s,200)})})();</script>
+<style>/*fixvh*/html{overflow-anchor:none}</style>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>【制作見本】株式会社SBK｜甲斐市の建築板金・屋根・雨樋</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@400;500;700;800;900&family=Zen+Old+Mincho:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#0e3b39;--teal2:#14514e;--deep:#0a2523;--sun:#f3b81c;--sun2:#ffd35a;--cream:#f5f0e4;--ink:#18201f;--rust:#b4552d;--sky:#cfe3e6;
+--sans:"M PLUS 1p",system-ui,sans-serif;--serif:"Zen Old Mincho",serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--cream);line-height:1.85;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;word-break:keep-all;overflow-wrap:anywhere}
+.jp{word-break:keep-all;overflow-wrap:anywhere}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(18px,5vw,52px)}
+.sample{position:fixed;top:0;left:0;right:0;z-index:60;background:var(--sun);color:var(--ink);font-size:12px;font-weight:700;text-align:center;padding:4px 8px}
+header.top{position:fixed;top:25px;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:10px clamp(16px,4vw,44px);background:#0e3b39f2}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:900;font-size:22px;letter-spacing:.04em}
+.logo b{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;background:var(--sun);color:var(--teal);font-size:13px;font-weight:900;clip-path:polygon(0 30%,50% 0,100% 30%,100% 100%,0 100%);padding-top:8px}
+.logo small{display:block;font-size:10px;font-weight:500;color:#cfe3e6;letter-spacing:.08em;line-height:1.2}
+nav.gnav{display:flex;gap:24px;color:#fff;font-size:14px;font-weight:500}
+nav.gnav a:hover{color:var(--sun)}
+.htel{background:var(--sun);color:var(--teal);font-weight:800;padding:8px 16px;font-size:15px}
+@media(max-width:900px){nav.gnav{display:none}.htel{font-size:13px;padding:7px 11px}}
+
+/* HERO */
+.hero{background:var(--teal);color:#fff;min-height:calc(var(--vh,1vh)*100);display:grid;grid-template-columns:1fr 1.08fr;align-items:center;gap:0;padding-top:80px;overflow:hidden;position:relative}
+.hero:after{content:"";position:absolute;inset:auto 0 0 0;height:90px;background:linear-gradient(#0e3b3900,#0a2523)}
+.hero .txt{padding:clamp(30px,5vw,70px) clamp(18px,5vw,70px);position:relative;z-index:2}
+.badge{display:inline-block;background:var(--sun);color:var(--teal);font-weight:800;font-size:13px;padding:4px 12px;margin-bottom:22px}
+.hero h1{font-family:var(--serif);font-size:clamp(40px,5.6vw,80px);font-weight:900;letter-spacing:.01em}
+.hero h1 span{display:block}
+.hero h1 .y{color:var(--sun)}
+.hero .lead{margin-top:24px;font-size:clamp(15px,1.4vw,17px);max-width:30em;color:#e2eeec}
+.hero .btns{margin-top:30px;display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:15px 24px;font-weight:800;font-size:15px;transition:.2s}
+.btn.y{background:var(--sun);color:var(--teal)}
+.btn.y:hover{background:var(--sun2)}
+.btn.o{border:2px solid #ffffff88;color:#fff}
+.btn.o:hover{border-color:var(--sun);color:var(--sun)}
+.hero .pic{position:relative;height:100%;min-height:560px}
+.hero .pic .img{position:absolute;inset:6% 0 6% 0;background:url(bessou.webp) center 60%/cover;clip-path:polygon(12% 0,100% 0,100% 100%,0 100%);transform:translateX(30px);opacity:0;animation:inR 1.1s .2s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes inR{to{transform:none;opacity:1}}
+.chips{position:absolute;left:14%;right:5%;top:10%;z-index:3;display:flex;flex-wrap:wrap;gap:10px}
+.chips span{background:var(--sun);color:var(--teal);font-weight:900;font-size:clamp(14px,1.3vw,18px);padding:8px 16px;box-shadow:4px 4px 0 var(--deep);opacity:0;transform:translateY(-18px);animation:chip .5s cubic-bezier(.3,1.5,.5,1) forwards}
+.chips span:nth-child(1){animation-delay:1.2s}.chips span:nth-child(2){animation-delay:1.4s}.chips span:nth-child(3){animation-delay:1.6s}.chips span:nth-child(4){animation-delay:1.8s}.chips span:nth-child(5){animation-delay:2s}.chips span:nth-child(6){animation-delay:2.2s}
+@keyframes chip{to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.chips span{animation:none;opacity:1;transform:none}}
+/* old */
+.ridge{position:absolute;left:18%;right:6%;top:18%;height:16px;background:linear-gradient(#d9dfe0,#8f9a9b 60%,#5f6a6b);box-shadow:0 10px 24px #0007;transform:translateY(-260px) rotate(-14deg);opacity:0;animation:ridge 1.1s 1.2s cubic-bezier(.3,1.4,.5,1) forwards;z-index:3}
+.ridge i{position:absolute;top:4px;width:8px;height:8px;border-radius:50%;background:var(--sun);transform:scale(0);animation:pop .3s forwards}
+.ridge i:nth-child(1){left:8%;animation-delay:2.3s}.ridge i:nth-child(2){left:30%;animation-delay:2.45s}.ridge i:nth-child(3){left:52%;animation-delay:2.6s}.ridge i:nth-child(4){left:74%;animation-delay:2.75s}.ridge i:nth-child(5){left:94%;animation-delay:2.9s}
+@keyframes ridge{to{transform:none;opacity:1}}
+@keyframes pop{to{transform:scale(1)}}
+.ridge-note{position:absolute;left:18%;top:calc(18% + 30px);z-index:3;background:var(--deep);color:var(--sun);font-size:13px;font-weight:700;padding:4px 10px;opacity:0;animation:fade .5s 3.1s forwards}
+@keyframes fade{to{opacity:1}}
+.hero .cap{position:absolute;left:8%;bottom:calc(6% + 10px);z-index:3;background:#0a2523cc;font-size:12px;padding:4px 10px}
+@media(max-width:860px){.hero{grid-template-columns:1fr;min-height:0;padding-top:90px}.hero .pic{min-height:360px;order:-1}.hero .pic .img{inset:0;clip-path:none}.chips{left:16px;right:16px;top:16px}}
+@media(prefers-reduced-motion:reduce){.hero .pic .img,.ridge,.ridge i,.ridge-note{animation:none;opacity:1;transform:none}}
+
+/* 数字の帯 */
+.facts{background:var(--deep);color:#fff;padding:34px 0}
+.facts .row{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.facts b{display:block;font-family:var(--serif);font-size:clamp(28px,3vw,42px);color:var(--sun);line-height:1.1}
+.facts span{font-size:13px;color:#cfe3e6}
+@media(max-width:760px){.facts .row{grid-template-columns:1fr 1fr}}
+
+/* 遊び */
+.ask{background:var(--cream);padding:clamp(70px,10vw,130px) 0}
+.ask h2{font-family:var(--serif);font-size:clamp(30px,4.2vw,56px);font-weight:900}
+.ask h2 em{font-style:normal;background:linear-gradient(transparent 62%,var(--sun) 62%)}
+.ask .intro{margin-top:14px;max-width:40em}
+.asker{margin-top:36px;display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(20px,3vw,44px);align-items:start}
+.qs{display:flex;flex-direction:column;gap:10px}
+.qs button{font:inherit;text-align:left;font-size:16px;font-weight:700;padding:16px 18px 16px 52px;background:#fff;border:2px solid var(--ink);cursor:pointer;position:relative;transition:.15s;color:var(--ink)}
+.qs button:before{content:"？";position:absolute;left:14px;top:50%;transform:translateY(-50%);width:26px;height:26px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px}
+.qs button:hover{background:#fff7df}
+.qs button.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+.qs button.on:before{content:"！";background:var(--sun);color:var(--teal)}
+.ans{background:var(--teal);color:#fff}
+.ans .ph{aspect-ratio:4/3;background:#0a2523 center/cover;position:relative}
+.ans .ph span{position:absolute;left:0;top:0;background:var(--sun);color:var(--teal);font-weight:800;font-size:12px;padding:4px 10px}
+.ans .body{padding:24px 26px 28px}
+.ans .yes{font-family:var(--serif);font-size:30px;color:var(--sun);font-weight:900}
+.ans h3{font-size:20px;margin-top:4px}
+.ans p{margin-top:10px;font-size:15px;color:#dcebe9}
+.ans .src{margin-top:14px;font-size:12px;color:#9cc2bf}
+@media(max-width:860px){.asker{grid-template-columns:1fr}.ans{position:static}}
+
+/* 工事 */
+.svc{background:#16211f;color:#f1efe8;padding:clamp(70px,10vw,130px) 0}
+.svc .head h2{font-family:var(--serif);font-size:clamp(30px,4.2vw,56px);font-weight:900}
+.svc .head p{margin-top:12px;max-width:38em}
+.kind{display:grid;grid-template-columns:110px 1fr 1fr;gap:clamp(16px,3vw,40px);align-items:center;padding:clamp(30px,4vw,50px) 0;border-bottom:1px solid #ffffff2a}
+.kind:first-of-type{border-top:1px solid #ffffff2a;margin-top:40px}
+.kind .n{font-family:var(--serif);font-size:64px;font-weight:900;color:var(--sun);line-height:1}
+.kind h3{font-size:clamp(22px,2.4vw,30px);font-weight:900}
+.kind p{margin-top:8px;font-size:15px}
+.kind ul{list-style:none;margin-top:12px;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;font-weight:700;color:#9fd3cd}
+.kind ul li:before{content:"■ ";color:var(--sun)}
+.kind img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.kind figcaption{font-size:12px;color:#a9b8b5;margin-top:6px}
+@media(max-width:860px){.kind{grid-template-columns:1fr}.kind .n{font-size:44px}}
+
+/* 現場ノート */
+.note{background:var(--sky);padding:clamp(70px,10vw,130px) 0}
+.note h2{font-family:var(--serif);font-size:clamp(30px,4.2vw,56px);font-weight:900}
+.note .sub{margin-top:10px}
+.rail{margin-top:30px;display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 clamp(18px,5vw,52px) 16px}
+.card{flex:0 0 clamp(270px,28vw,360px);scroll-snap-align:start;background:#fff;box-shadow:6px 6px 0 var(--teal)}
+.card img{width:100%;aspect-ratio:1;object-fit:cover}
+.card .t{padding:16px 18px 20px}
+.card time{font-size:12px;font-weight:800;color:var(--rust)}
+.card h3{font-size:17px;margin-top:2px}
+.card p{font-size:14px;margin-top:6px;color:#3c4746}
+.arrows{display:flex;gap:8px;margin-top:6px}
+.arrows button{width:46px;height:46px;border:2px solid var(--ink);background:#fff;font-size:18px;cursor:pointer;font-weight:900}
+@media(max-width:700px){.arrows{display:none}}
+.note .head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+
+/* 見本を作った理由 */
+.why{background:var(--sun);padding:clamp(60px,9vw,110px) 0}
+.why .grid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,5vw,70px);align-items:center}
+.why h2{font-family:var(--serif);font-size:clamp(26px,3.4vw,44px);font-weight:900}
+.why p{margin-top:16px}
+.why .small{font-size:13px;color:#4b3f12}
+.gs{background:#fff;padding:20px 20px 10px;box-shadow:8px 8px 0 var(--ink)}
+.gs .q{border:1px solid #ccc;border-radius:999px;padding:9px 16px;font-weight:800}
+.gs ol{list-style:none;margin-top:12px}
+.gs li{display:flex;justify-content:space-between;gap:10px;padding:11px 2px;border-bottom:1px solid #eee;font-size:14px}
+.gs li span{color:#777}
+.gs li.me{color:var(--rust);font-weight:800;border:none}
+.gs .cap{font-size:12px;color:#888;padding:6px 2px}
+@media(max-width:860px){.why .grid{grid-template-columns:1fr}}
+
+/* 流れ */
+.flow{background:var(--deep);color:#fff;padding:clamp(70px,10vw,130px) 0}
+.flow h2{font-family:var(--serif);font-size:clamp(30px,4.2vw,56px);font-weight:900}
+.flow h2 span{color:var(--sun)}
+.steps{list-style:none;margin-top:40px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.steps li{border-top:4px solid var(--sun);padding-top:16px}
+.steps b{font-family:var(--serif);font-size:40px;color:var(--sun);line-height:1}
+.steps h3{font-size:19px;margin-top:8px}
+.steps p{font-size:14px;margin-top:6px;color:#cfe3e6}
+@media(max-width:860px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.steps{grid-template-columns:1fr}}
+
+/* 地域・会社 */
+.area{background:var(--teal);color:#fff;padding:clamp(70px,10vw,120px) 0}
+.area .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:center}
+.area h2{font-family:var(--serif);font-size:clamp(34px,5vw,70px);font-weight:900}
+.area h2 span{color:var(--sun)}
+.area p{margin-top:16px}
+.pin{position:relative;aspect-ratio:1.2;background:radial-gradient(circle at 50% 55%,#14514e 0 22%,transparent 22.2%),radial-gradient(circle at 50% 55%,#ffffff12 0 45%,transparent 45.2%),radial-gradient(circle at 50% 55%,#ffffff0a 0 68%,transparent 68.2%);max-width:460px;width:100%;margin-left:auto}
+.pin b{position:absolute;left:50%;top:55%;transform:translate(-50%,-50%);background:var(--sun);color:var(--teal);font-weight:900;padding:10px 18px;font-size:18px}
+.pin b:after{content:"";position:absolute;left:50%;bottom:-10px;transform:translateX(-50%);border:10px solid transparent;border-top-color:var(--sun);border-bottom:none}
+.pin span{position:absolute;left:50%;top:80%;transform:translateX(-50%);font-size:13px;color:#cfe3e6;white-space:nowrap}
+@media(max-width:860px){.area .grid{grid-template-columns:1fr}.pin{margin:0 auto}}
+
+.contact{background:var(--cream);padding:clamp(70px,10vw,130px) 0 140px}
+.contact .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px)}
+.contact h2{font-family:var(--serif);font-size:clamp(30px,4vw,52px);font-weight:900}
+.contact .tel{display:block;margin-top:22px;font-family:var(--serif);font-weight:900;font-size:clamp(36px,4.6vw,58px);color:var(--teal)}
+.contact .info{font-size:14px;color:#4a5654}
+.contact .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.btn.ig{border:2px solid var(--ink)}
+form.f{background:#fff;padding:26px;display:grid;gap:14px;box-shadow:8px 8px 0 var(--teal)}
+form.f label{font-size:13px;font-weight:700;display:grid;gap:6px}
+form.f input,form.f select,form.f textarea{font:inherit;font-size:15px;padding:12px;border:2px solid #cfd6d5;background:#fbfaf6}
+form.f textarea{min-height:100px}
+form.f button{font:inherit;font-weight:800;padding:15px;background:var(--teal);color:#fff;border:none;cursor:pointer}
+form.f .n{font-size:12px;color:#6b7674}
+.company{margin-top:60px}
+.company dl{display:grid;grid-template-columns:150px 1fr;font-size:14px;border-top:2px solid var(--ink)}
+.company dt,.company dd{padding:14px 0;border-bottom:1px solid #d6d0c2}
+.company dt{font-weight:800}
+@media(max-width:860px){.contact .grid{grid-template-columns:1fr}.company dl{grid-template-columns:100px 1fr}}
+footer{background:var(--deep);color:#9cc2bf;font-size:12px;text-align:center;padding:26px 16px 100px}
+.fixbar{position:fixed;left:0;right:0;bottom:0;z-index:55;display:grid;grid-template-columns:1fr 1fr}
+.fixbar a{padding:15px 8px;text-align:center;font-weight:800;font-size:15px}
+.fixbar .t{background:var(--sun);color:var(--teal)}
+.fixbar .m{background:var(--teal);color:#fff}
+@media(min-width:861px){.fixbar{left:auto;right:24px;bottom:24px;gap:8px;grid-template-columns:auto auto}.fixbar a{padding:12px 22px;box-shadow:4px 4px 0 var(--ink)}}
+.toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:12px 18px;font-size:14px;opacity:0;transition:.3s;z-index:70;pointer-events:none;max-width:90vw;text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<div class="sample">【制作見本】このページは見本です</div>
+<header class="top">
+  <a href="#top" class="logo"><b>SBK</b><span>株式会社SBK<small>甲斐市の建築板金</small></span></a>
+  <nav class="gnav"><a href="#ask">こんなことも</a><a href="#svc">できる工事</a><a href="#note">現場ノート</a><a href="#flow">相談の流れ</a><a href="#area">地域・会社</a></nav>
+  <a href="#contact" class="htel">055-279-2797</a>
+</header>
+
+<section class="hero" id="top">
+  <div class="txt">
+    <div class="badge">山梨県甲斐市・建築板金一筋32年</div>
+    <h1><span>飛んだ板金も</span><span>割れた波板も</span><span class="y">ひと声で</span></h1>
+    <p class="lead jp">屋根・雨樋・外壁の板金工事から、ちょっとした直しまで。<wbr>「少しばかりのご依頼でも、お気軽に」が、SBKの考え方です。</p>
+    <div class="btns"><a href="#contact" class="btn y">電話・フォームで相談する</a><a href="#ask" class="btn o">こんなことも頼める？</a></div>
+  </div>
+  <div class="pic">
+    <div class="img" role="img" aria-label="別荘の屋根と山（SBKの現場）"></div>
+    <div class="chips"><span>棟板金</span><span>波板</span><span>雨樋</span><span>雪止め</span><span>外壁</span><span>雨もり</span></div>
+    <div class="cap">現場写真｜別荘の屋根（インスタより）</div>
+  </div>
+</section>
+
+<section class="facts">
+  <div class="wrap row">
+    <div><b>32年</b><span>板金工事業ひとすじ</span></div>
+    <div><b>山梨県</b><span>知事許可</span></div>
+    <div><b>9:00〜17:00</b><span>月〜土（日曜定休）</span></div>
+    <div><b>甲斐市</b><span>西八幡が拠点</span></div>
+  </div>
+</section>
+
+<section class="ask" id="ask">
+  <div class="wrap">
+    <h2 class="jp"><em>こんなことも</em>頼める？</h2>
+    <p class="intro jp">「こんな小さなこと、頼んでいいのかな」と思ったら、近いものを押してください。SBKがインスタに載せた、実際の工事が出ます。</p>
+    <div class="asker">
+      <div class="qs" id="qs">
+        <button type="button" data-k="0">強い風で、屋根のてっぺんの板金が飛んだ</button>
+        <button type="button" data-k="1">天窓のあたりから雨もりする</button>
+        <button type="button" data-k="2">古い壁の漆喰が、年々はがれてくる</button>
+        <button type="button" data-k="3">蔵にネズミや虫が入らないようにしたい</button>
+        <button type="button" data-k="4">別荘の屋根に、雪止めと落ち葉よけを</button>
+        <button type="button" data-k="5">アパートの階段の屋根を、波板で直したい</button>
+        <button type="button" data-k="6">もう売っていない雨樋が、こわれた</button>
+      </div>
+      <div class="ans" id="ans">
+        <div class="ph" id="aph"><span id="atag">工事前</span></div>
+        <div class="body"><div class="yes">できます</div><h3 id="ah"></h3><p id="ap" class="jp"></p><div class="src" id="asrc"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="svc" id="svc">
+  <div class="wrap">
+    <div class="head rv"><h2 class="jp">板金で、家の外まわりを</h2><p class="jp">屋根板金工事・雨樋工事・波板工事・スレートの張り替え・外壁、ほかのリフォーム工事まで。</p></div>
+    <div class="kind rv"><div class="n">01</div><div><h3>屋根の板金工事</h3><p class="jp">立平葺き・横葺き・カバー工法。雨もりは、ホースで水をかけて、もれていないかを確かめてから終わります。</p><ul><li>立平葺き</li><li>カバー工法</li><li>谷・棟の板金</li><li>雨もり</li></ul></div><figure><img src="tani.webp" alt="瓦風の板金屋根の谷" loading="lazy"><figcaption>増築部分の谷を、現地で加工して取り付け（2025年5月）</figcaption></figure></div>
+    <div class="kind rv"><div class="n">02</div><div><h3>雨樋工事</h3><p class="jp">軒樋・集水器・箱型の樋。お寺の大きな樋や、もう売っていない樋の板金加工も。</p><ul><li>軒樋の交換</li><li>箱型の樋</li><li>落ち葉よけネット</li><li>雪止め金具</li></ul></div><figure><img src="tera-toi.webp" alt="お寺の軒の樋の取り付け" loading="lazy"><figcaption>お寺の、樋がかかっていない所への取り付け（2025年7月）</figcaption></figure></div>
+    <div class="kind rv"><div class="n">03</div><div><h3>外壁・波板</h3><p class="jp">劣化したモルタルや漆喰の上から、鉄板サイディングでカバー。ポリカーボネートの波板・平板の張り替えも。</p><ul><li>鉄板サイディング</li><li>波板の張り替え</li><li>柱巻き</li><li>笠木</li></ul></div><figure><img src="container-blue.webp" alt="張り替えたコンテナハウスの外壁" loading="lazy"><figcaption>コンテナハウスの外壁。役物がひとつとして同じでない現場（2025年3月）</figcaption></figure></div>
+    <div class="kind rv"><div class="n">04</div><div><h3>お寺・倉庫・お店も</h3><p class="jp">お寺の腰葺きのカバー工法、工場の雨もり補修、折板屋根の部分張り替え、ガソリンスタンドの看板補修まで。</p><ul><li>お寺</li><li>工場・倉庫</li><li>アパート</li><li>お店</li></ul></div><figure><img src="tera-koshi.webp" alt="お寺の腰葺きの穴あき" loading="lazy"><figcaption>お寺の腰葺きの穴あき。カバー工法の前（2025年5月）</figcaption></figure></div>
+  </div>
+</section>
+
+<section class="note" id="note">
+  <div class="wrap head">
+    <div><h2 class="jp">インスタの現場ノート</h2><p class="sub jp">長めの文で、現場ごとに書いています。その中から少しだけ。</p></div>
+    <div class="arrows"><button type="button" data-d="-1" aria-label="前へ">←</button><button type="button" data-d="1" aria-label="次へ">→</button></div>
+  </div>
+  <div class="rail" id="rail">
+    <article class="card"><img src="hero-tatehira.webp" alt="" loading="lazy"><div class="t"><time>2025.07</time><h3>立平葺きの屋根、完了</h3><p class="jp">暑い日に空調服を出したら、バッテリーを忘れていた日の現場。</p></div></article>
+    <article class="card"><img src="container-wood.webp" alt="" loading="lazy"><div class="t"><time>2025.03</time><h3>事務所の外壁を張り替え</h3><p class="jp">お施主さまの希望の色でガラッと。見違えたと喜んでいただきました。</p></div></article>
+    <article class="card"><img src="mortar.webp" alt="" loading="lazy"><div class="t"><time>2025.11</time><h3>モルタルの上からカバー</h3><p class="jp">補修ではむずかしい劣化を、1枚ずつ細かく切って上からカバー。約80mの大きな家。</p></div></article>
+    <article class="card"><img src="roofing.webp" alt="" loading="lazy"><div class="t"><time>2026.04</time><h3>リフォームの屋根から</h3><p class="jp">ベランダのデッキ、新築の立平葺き、鉄板サイディング、看板の補修まで。</p></div></article>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap grid">
+    <div class="rv">
+      <h2 class="jp">「甲斐市 屋根工事」で<br>探す人に見つけてもらう</h2>
+      <p class="jp">お客さんがGoogleで「甲斐市 屋根工事」と調べると、一番上に地図と3社だけが出ます。今、SBKさんはその3社に入っていなくて、地図の一覧の20番目までにも出てきませんでした（12月26日に確認）。</p>
+      <p class="small jp">※この枠は、見本を作った理由の説明です。実際のホームページには入れません。</p>
+    </div>
+    <div class="gs rv">
+      <div class="q">甲斐市 屋根工事</div>
+      <ol><li><b>地図の1社目</b><span>口コミ 68件</span></li><li><b>地図の2社目</b><span>口コミ 3件</span></li><li><b>地図の3社目</b><span>口コミ 0件</span></li><li class="me">株式会社SBK<span>20番目までに出ない</span></li></ol>
+      <div class="cap">Googleマップで見た数（12月26日 16時半ごろ）</div>
+    </div>
+  </div>
+</section>
+
+<section class="flow" id="flow">
+  <div class="wrap">
+    <h2 class="jp">相談は、<span>ひと声</span>から</h2>
+    <ol class="steps">
+      <li class="rv"><b>1</b><h3>電話・フォーム</h3><p class="jp">「こんなことも頼める？」くらいで大丈夫です。</p></li>
+      <li class="rv"><b>2</b><h3>現地を見る</h3><p class="jp">現場を見て、どこから雨が入っているか、どう直すかを確かめます。</p></li>
+      <li class="rv"><b>3</b><h3>お見積り</h3><p class="jp">直し方と金額をお伝えします。OKをいただいてから工事です。</p></li>
+      <li class="rv"><b>4</b><h3>工事・確認</h3><p class="jp">終わったら、お施主さまに見ていただいて完了です。</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="area" id="area">
+  <div class="wrap grid">
+    <div class="rv">
+      <h2 class="jp"><span>甲斐市</span>から<br>山梨の現場へ</h2>
+      <p class="jp">山梨県甲斐市西八幡が拠点です。別荘地やお寺、工場、お店まで。行ける地域は、お電話でお気軽にたずねてください。</p>
+    </div>
+    <div class="pin rv"><b>甲斐市西八幡</b><span>株式会社SBK</span></div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="grid">
+      <div class="rv">
+        <h2 class="jp">小さな直しでも<br>お気軽にどうぞ</h2>
+        <a href="#" class="tel demo">055-279-2797</a>
+        <div class="info">月〜土 9:00〜17:00（日曜定休）</div>
+        <div class="row"><a href="#" class="btn ig demo">インスタ @sbk_bankin</a></div>
+      </div>
+      <form class="f rv" onsubmit="return false">
+        <label>お名前<input type="text" placeholder="例：甲斐 太郎"></label>
+        <label>電話番号<input type="tel" placeholder="例：090-0000-0000"></label>
+        <label>どこのこと？<select><option>屋根</option><option>雨樋</option><option>外壁</option><option>波板・倉庫</option><option>そのほか・ちょっとした直し</option></select></label>
+        <label>くわしく<textarea placeholder="例：風で波板が1枚割れた"></textarea></label>
+        <button type="button" class="demo">送る（見本なので送られません）</button>
+        <div class="n">見本のページなので、入力しても送信されません。</div>
+      </form>
+    </div>
+    <div class="company rv">
+      <dl>
+        <dt>会社名</dt><dd>株式会社SBK</dd>
+        <dt>所在地</dt><dd>山梨県甲斐市西八幡</dd>
+        <dt>電話</dt><dd>055-279-2797</dd>
+        <dt>営業時間</dt><dd>月〜土 9:00〜17:00（日曜定休）</dd>
+        <dt>許可</dt><dd>山梨県知事許可</dd>
+        <dt>できる工事</dt><dd>建築板金／屋根板金工事／雨樋工事／波板工事／スレート張り替え／外壁／ほかリフォーム工事</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<footer>【制作見本】株式会社SBKさまのホームページの見本です。写真・内容はSBKのインスタとGoogleマップから。<br>© 口コミ・マップサポート（見本制作）</footer>
+<div class="fixbar"><a href="#" class="t demo">電話する</a><a href="#contact" class="m">フォームで相談</a></div>
+<div class="toast" id="toast">見本のページなので、ここからは電話・送信されません</div>
+
+<script>
+(function(){
+  var els=[].slice.call(document.querySelectorAll('.rv'));
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});els.forEach(function(el){io.observe(el)})}else{els.forEach(function(el){el.classList.add('on')})}
+  setTimeout(function(){els.forEach(function(el){el.classList.add('on')})},6000);
+  var t=document.getElementById('toast'),tm;
+  [].forEach.call(document.querySelectorAll('.demo'),function(a){a.addEventListener('click',function(e){e.preventDefault();t.classList.add('on');clearTimeout(tm);tm=setTimeout(function(){t.classList.remove('on')},2200)})});
+  var A=[
+    {img:'munaban.webp',tag:'工事前',h:'棟板金を、もとの場所へ',p:'強い風で飛んでしまった棟板金。下地がまだしっかりしていたので、もとに戻してビス留めしました。',s:'インスタ 2026年8月の投稿より'},
+    {img:'tenmado.webp',tag:'工事前',h:'屋根をカバー工法で',p:'天窓のあたりからの雨もりで、大工さんからのご依頼。屋根をカバー工法で葺き、そのあとの夕立や豪雨でも、もれはないとのことでした。',s:'インスタ 2025年8月の投稿より'},
+    {img:'shikkui.webp',tag:'工事前',h:'撤去せずに、上から張る',p:'年々はがれてくる漆喰の壁に、撤去せず上から木下地と鉄板サイディングを張りました。柱の出がそろっていない所も、下地で合わせています。',s:'インスタ 2025年4月の投稿より'},
+    {img:'kura.webp',tag:'工事中',h:'お蔵の中を板金で',p:'着物や書物、お米をネズミや害虫から守りたい、というご要望。大工さんの下地のあと、床まで板金で処理しました。',s:'インスタ 2026年1月の投稿より'},
+    {img:'bessou.webp',tag:'工事のとき',h:'後付けの雪止めと落ち葉よけ',p:'塗装が終わった別荘の屋根に、後付けタイプの雪止め金具、雨樋、集水器の落ち葉よけネットを取り付けました。',s:'インスタ 2025年8月の投稿より'},
+    {img:'kaidan.webp',tag:'工事中',h:'ガルバリウムの波板で',p:'アパートの全塗装にあわせて、階段の屋根のポリカ波板をいったん外す工事。塗装のあとは、お施主さまの希望でガルバリウムの波板にして取り付けます（6m弱の上り階段）。',s:'インスタ 2025年3月の投稿より'},
+    {img:'kakekae.webp',tag:'工事後',h:'雨樋を掛け替え',p:'竪樋が廃盤だったので、軒樋と竪樋をいっしょに取り替えました。廃盤の樋を板金で加工した現場もあります。',s:'インスタ 2025年3月・2026年4月の投稿より'}
+  ];
+  var bs=[].slice.call(document.querySelectorAll('#qs button'));
+  function show(i){var a=A[i];bs.forEach(function(b,j){b.classList.toggle('on',j===i)});document.getElementById('aph').style.backgroundImage='url('+a.img+')';document.getElementById('atag').textContent=a.tag;document.getElementById('ah').textContent=a.h;document.getElementById('ap').textContent=a.p;document.getElementById('asrc').textContent=a.s}
+  bs.forEach(function(b,i){b.addEventListener('click',function(){show(i)})});show(0);
+  var r=document.getElementById('rail');
+  [].forEach.call(document.querySelectorAll('.arrows button'),function(b){b.addEventListener('click',function(){r.scrollBy({left:r.clientWidth*0.8*(+b.dataset.d),behavior:'smooth'})})});
+})();
+</script>
+</body>
+</html>
