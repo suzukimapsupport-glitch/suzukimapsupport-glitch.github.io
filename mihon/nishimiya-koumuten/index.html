@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<script>/*fixvh*/(function(){var d=document.documentElement,w=-1;function m(){var p=document.createElement('div');p.style.cssText='position:absolute;top:0;left:0;width:1px;visibility:hidden;pointer-events:none;height:100lvh';d.appendChild(p);var h=p.offsetHeight;d.removeChild(p);if(!h||h<innerHeight)h=innerHeight;return h}function s(){if(innerWidth!==w){w=innerWidth;d.style.setProperty('--vh',m()/100+'px')}}s();addEventListener('resize',s);addEventListener('orientationchange',function(){w=-1;setTimeout(s,200)})})();</script>
+<style>/*fixvh*/html{overflow-anchor:none}</style>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>西宮稔工務店｜宇都宮のお抱え大工・リフォーム・家具・店舗【制作見本】</title>
+<meta name="description" content="【制作見本】西宮稔工務店さまのホームページの見本です。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kaisei+Opti:wght@700&family=M+PLUS+1:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sumi:#171513; --sumi2:#221f1b;
+  --ply:#e3c99c; --ply2:#f3e6cc; --kraft:#c49a62;
+  --ao:#0e7f83; --ao2:#14a3a8;
+  --ichigo:#c8343c; --ichigo2:#f6d9d6;
+  --mori:#2d3b2a;
+  --ink:#1d1a16;
+  --g:"M PLUS 1","Hiragino Sans","Yu Gothic",sans-serif;
+  --m:"Kaisei Opti","Hiragino Mincho ProN","Yu Mincho",serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--sumi);color:var(--ply2);font-family:var(--g);font-weight:500;line-height:1.9;letter-spacing:.03em;overflow-x:hidden;word-break:normal;overflow-wrap:break-word;line-break:strict}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+h1,h2,h3{font-family:var(--m);font-weight:700;font-feature-settings:"palt";line-height:1.34;word-break:auto-phrase}
+.w{display:inline-block}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.mk{display:inline-block;font-size:12px;font-weight:900;letter-spacing:.06em;background:#ffe14d;color:#1a1400;padding:3px 9px;line-height:1.5;white-space:nowrap}
+.cap{font-size:11.5px;opacity:.72;margin-top:10px;line-height:1.6}
+.vis{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.vis.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.vis{opacity:1;transform:none;transition:none}}
+.k{font-size:13.5px;font-weight:900;letter-spacing:.22em}
+/* のこぎりの刃の線 */
+.ha{display:block;width:min(260px,60%);height:10px;margin-top:16px;background:linear-gradient(135deg,currentColor 25%,transparent 25%) 0 0/10px 10px,linear-gradient(225deg,currentColor 25%,transparent 25%) 0 0/10px 10px;clip-path:inset(0 100% 0 0);transition:clip-path 1.2s cubic-bezier(.6,.05,.2,1) .2s;opacity:.85}
+.on .ha,.ha.on{clip-path:inset(0 0 0 0)}
+@media (prefers-reduced-motion:reduce){.ha{clip-path:none}}
+
+/* ヘッダー */
+.hd{position:sticky;top:0;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px clamp(16px,3vw,40px);background:rgba(23,21,19,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(255,255,255,.07)}
+.logo{line-height:1.15}
+.logo b{display:block;font-family:var(--m);font-size:21px;letter-spacing:.12em;white-space:nowrap}
+.logo small{display:block;font-size:10.5px;opacity:.72;letter-spacing:.14em;margin-top:3px;white-space:nowrap}
+.nav{display:flex;align-items:center;gap:22px;font-size:13.5px;font-weight:700}
+.nav a.tx{opacity:.85}
+.nav a.tx:hover{color:var(--ao2);opacity:1}
+.nav .ask{background:var(--ao);color:#fff;padding:9px 16px;font-size:14px;white-space:nowrap}
+@media (max-width:980px){.nav a.tx{display:none}}
+
+/* ヒーロー：丸ノコの線が走って写真が出る */
+.hero{position:relative;min-height:calc(calc(var(--vh,1vh)*100) - 62px);display:grid;grid-template-columns:1fr 1fr;background:var(--sumi);overflow:hidden}
+.hero .txt{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(30px,5vw,80px) clamp(20px,5vw,80px) clamp(50px,calc(var(--vh,1vh)*8),90px)}
+.hero .place{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:14px;font-weight:700;letter-spacing:.12em;margin-bottom:22px;color:#e8dcc4}
+.hero h1{font-size:clamp(40px,5.6vw,88px);letter-spacing:.03em;line-height:1.2}
+.hero h1 em{font-style:normal;color:var(--ao2)}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.05em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(110%);animation:up 1s cubic-bezier(.2,.8,.2,1) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.25s}
+@keyframes up{to{transform:none}}
+.hero .lead{margin-top:22px;font-size:clamp(15px,1.2vw,17px);max-width:30em;color:#e6dccb;opacity:0;animation:fade 1s 1.1s forwards}
+@keyframes fade{to{opacity:1}}
+.hero .btns{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap;opacity:0;animation:fade 1s 1.4s forwards}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;font-weight:900;font-size:15px;letter-spacing:.05em;white-space:nowrap;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.p{background:var(--ao);color:#fff}
+.btn.p:hover{background:var(--ao2)}
+.btn.o{border:2px solid rgba(243,230,204,.6)}
+.hero .pic{position:relative;overflow:hidden}
+.hero .pic .im{position:absolute;inset:0;background:url(hero-maru.webp) center 30%/cover no-repeat;clip-path:inset(0 0 100% 0);animation:cut 1.6s .4s cubic-bezier(.7,0,.2,1) forwards}
+@keyframes cut{to{clip-path:inset(0 0 0 0)}}
+.hero .pic .blade{position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,transparent,#fff,var(--ao2),#fff,transparent);box-shadow:0 0 24px 6px rgba(20,163,168,.75);animation:blade 1.6s .4s cubic-bezier(.7,0,.2,1) forwards;opacity:0}
+@keyframes blade{0%{top:0;opacity:1}95%{opacity:1}100%{top:100%;opacity:0}}
+.hero .pic .dust{position:absolute;inset:0;pointer-events:none}
+.hero .pic .dust i{position:absolute;width:5px;height:5px;border-radius:50%;background:#f1d9a8;opacity:0;animation:dust 2.6s ease-out forwards}
+@keyframes dust{0%{opacity:0;transform:translate(0,0)}15%{opacity:.95}100%{opacity:0;transform:translate(var(--dx),var(--dy))}}
+.hero .pic .tag{position:absolute;right:clamp(16px,3vw,40px);top:clamp(24px,calc(var(--vh,1vh)*5),48px);writing-mode:vertical-rl;font-family:var(--m);font-size:clamp(18px,1.8vw,26px);letter-spacing:.3em;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.6);opacity:0;animation:fade 1s 2.1s forwards;white-space:nowrap}
+.hero .pic .hcap{position:absolute;right:16px;bottom:14px;font-size:11.5px;color:#fff;opacity:.85;text-shadow:0 1px 6px rgba(0,0,0,.7)}
+@media (prefers-reduced-motion:reduce){.hero .pic .im{animation:none;clip-path:none}.hero .pic .blade,.hero .pic .dust{display:none}.hero h1 .ln>span,.hero .lead,.hero .btns,.hero .pic .tag{animation:none;opacity:1;transform:none}}
+@media (max-width:860px){.hero{grid-template-columns:1fr;min-height:0}.hero .pic{order:-1;height:calc(var(--vh,1vh)*56);min-height:340px}.hero .txt{padding-top:34px}.hero .pic .tag{font-size:17px}}
+
+/* お抱え大工とは */
+.oka{background:var(--ply2);color:var(--ink);padding:clamp(80px,10vw,140px) 0}
+.oka .in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,80px);align-items:center}
+.oka .k{color:var(--ao)}
+.oka h2{font-size:clamp(30px,3.8vw,52px);margin-top:10px}
+.oka .ha{color:var(--kraft)}
+.oka p{margin-top:22px;font-size:16px;max-width:31em}
+.oka .quote{margin-top:24px;font-family:var(--m);font-size:clamp(19px,1.7vw,24px);line-height:1.9;color:var(--ao);border-left:4px solid var(--ao);padding-left:18px}
+.oka figure img{width:100%;aspect-ratio:3/2;object-fit:cover}
+@media (max-width:860px){.oka .in{grid-template-columns:1fr}}
+
+/* 相談の目次（大きい行） */
+.menu{background:var(--sumi2);padding:clamp(70px,9vw,120px) 0}
+.menu h2{font-size:clamp(30px,4vw,54px)}
+.menu .sub{margin-top:12px;color:#d6cbb6}
+.menu ul{list-style:none;margin-top:40px;border-top:1px solid rgba(255,255,255,.15)}
+.menu li a{display:grid;grid-template-columns:5em 1fr auto;align-items:baseline;gap:16px;padding:22px 6px;border-bottom:1px solid rgba(255,255,255,.12);transition:background .3s,padding .3s}
+.menu li a:hover{background:rgba(20,163,168,.12);padding-left:18px}
+.menu .n{font-family:var(--m);font-size:15px;color:var(--ao2);letter-spacing:.15em}
+.menu .v{font-family:var(--m);font-size:clamp(24px,3vw,40px);line-height:1.3}
+.menu .e{font-size:13.5px;opacity:.75;text-align:right}
+@media (max-width:640px){.menu li a{grid-template-columns:3em 1fr}.menu .e{grid-column:2;text-align:left}}
+
+/* 場面 */
+.sc{position:relative;padding:clamp(80px,10vw,140px) 0;overflow:hidden}
+.sc .in{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,5vw,76px);align-items:center}
+.sc.rev .in{grid-template-columns:1fr 1.1fr}
+.sc.rev .pics{order:2}
+.sc .big{position:absolute;right:-.05em;bottom:-.18em;font-family:var(--m);font-size:clamp(120px,18vw,260px);line-height:1;opacity:.08;pointer-events:none;white-space:nowrap}
+.sc h2{font-size:clamp(30px,3.9vw,54px);margin-top:10px}
+.sc p{margin-top:20px;font-size:16px;max-width:30em}
+.sc ul{list-style:none;margin-top:20px;display:grid;gap:8px}
+.sc li{position:relative;padding-left:26px;font-weight:700}
+.sc li::before{content:"";position:absolute;left:0;top:.75em;width:14px;height:6px;background:linear-gradient(135deg,currentColor 50%,transparent 50%) 0 0/6px 6px;opacity:.8}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:end}
+.pics img{width:100%;object-fit:cover;aspect-ratio:3/4;transform:translateY(30px);opacity:0;transition:transform 1.2s cubic-bezier(.2,.7,.2,1),opacity 1.2s}
+.pics img:nth-child(2){transition-delay:.18s;aspect-ratio:3/4}
+.pics.on img{transform:none;opacity:1}
+.pics.one{grid-template-columns:1fr}
+.pics.one img{aspect-ratio:4/5;max-height:640px}
+@media (prefers-reduced-motion:reduce){.pics img{transform:none;opacity:1}}
+.s-hon{background:var(--ply);color:var(--ink)}
+.s-hon .k,.s-hon .ha{color:#7a4f1d}
+.s-ichigo{background:var(--ichigo2);color:#2b1414}
+.s-ichigo .k,.s-ichigo .ha{color:var(--ichigo)}
+.s-deck{background:var(--mori);color:#eef0e6}
+.s-deck .k,.s-deck .ha{color:#c7dca4}
+.s-mold{background:#efebe3;color:var(--ink)}
+.s-mold .k,.s-mold .ha{color:var(--ao)}
+.s-gara{background:#0f2f33;color:#e3f1f1}
+.s-gara .k,.s-gara .ha{color:#7fd6d9}
+.tags{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:16px;font-size:14px;font-weight:700;opacity:.85}
+@media (max-width:860px){.sc .in,.sc.rev .in{grid-template-columns:1fr}.sc.rev .pics{order:0}}
+
+/* ワークショップ */
+.ws{background:var(--ao);color:#fff;padding:clamp(80px,10vw,140px) 0;position:relative;overflow:hidden}
+.ws .in{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(28px,5vw,70px);align-items:center}
+.ws h2{font-size:clamp(30px,4vw,56px);margin-top:10px}
+.ws .k{color:#c9f3f4}
+.ws .ha{color:#c9f3f4}
+.ws p{margin-top:20px;font-size:16px;max-width:30em}
+.ws .duo{display:grid;grid-template-columns:.8fr 1fr;gap:12px;align-items:end}
+.ws .duo img{width:100%;object-fit:cover}
+.ws .duo img:first-child{aspect-ratio:3/4}
+.ws .duo img:last-child{aspect-ratio:4/3}
+@media (max-width:860px){.ws .in{grid-template-columns:1fr}}
+
+/* 本箱テトリス（遊び） */
+.play{background:var(--sumi);padding:clamp(80px,10vw,140px) 0}
+.play .k{color:var(--ao2)}
+.play h2{font-size:clamp(30px,4vw,56px);margin-top:10px}
+.play .ha{color:var(--kraft)}
+.play .lead{margin-top:18px;max-width:40em;color:#e1d6c2}
+.pboard{margin-top:40px;display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(24px,4vw,56px);align-items:start}
+.wall{position:relative;background:#efe6d6;padding:14px;box-shadow:inset 0 0 0 6px #d8c7a8}
+.wall .grid{display:grid;grid-template-columns:repeat(6,1fr);grid-template-rows:repeat(4,1fr);gap:6px;aspect-ratio:6/4}
+.cell{background:rgba(0,0,0,.04);outline:1px dashed rgba(90,70,40,.25);position:relative;transition:background .15s}
+.cell:hover{background:rgba(14,127,131,.15)}
+.box{position:absolute;inset:0;background:linear-gradient(#e7c58f,#d4a866);box-shadow:inset 0 0 0 5px #b98a4c,inset 0 -10px 0 5px #c79a5c,0 4px 8px rgba(0,0,0,.25);animation:pop .25s ease}
+.box.tall{bottom:calc(-100% - 6px)}
+.box.wide{right:calc(-100% - 6px)}
+@keyframes pop{from{transform:scale(.6);opacity:0}to{transform:none;opacity:1}}
+.tools h3{font-family:var(--g);font-size:17px;font-weight:900;letter-spacing:.06em;margin-bottom:12px}
+.sizes{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}
+.sz{border:2px solid rgba(243,230,204,.4);padding:10px 16px;font-weight:900;font-size:14.5px}
+.sz[aria-pressed="true"]{background:var(--ply);border-color:var(--ply);color:var(--ink)}
+.count{font-family:var(--m);font-size:clamp(22px,2.2vw,30px);line-height:1.5}
+.count b{color:var(--ao2);font-size:1.4em}
+.ptext{margin-top:14px;font-size:14.5px;color:#d9cdb6}
+.prow{margin-top:20px;display:flex;gap:10px;flex-wrap:wrap}
+.prow .btn{font-size:14px;padding:12px 18px}
+@media (max-width:860px){.pboard{grid-template-columns:1fr}}
+
+/* 施工の記録（横にめくる） */
+.rec{background:var(--ply2);color:var(--ink);padding:clamp(80px,10vw,140px) 0}
+.rec .k{color:var(--ao)}
+.rec h2{font-size:clamp(30px,4vw,54px);margin-top:10px}
+.rec .ha{color:var(--kraft)}
+.strip{margin-top:40px;display:grid;grid-auto-flow:column;grid-auto-columns:min(320px,78%);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(20px,calc((100% - 1180px)/2)) 16px;scroll-padding:0 max(20px,calc((100% - 1180px)/2));scrollbar-width:thin}
+.strip article{scroll-snap-align:start}
+.strip img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.strip .d{margin-top:12px;font-size:12.5px;font-weight:900;letter-spacing:.12em;color:var(--ao)}
+.strip h3{font-size:19px;margin-top:2px}
+.strip p{font-size:14px;margin-top:6px}
+.arrows{display:flex;gap:10px;justify-content:flex-end;margin-top:8px}
+.arrows button{width:48px;height:48px;border:2px solid var(--ink);font-size:18px;font-weight:900}
+@media (max-width:860px){.arrows{display:none}}
+
+/* Google枠 */
+.gm{background:var(--sumi2);padding:clamp(70px,9vw,120px) 0}
+.gm .box2{display:grid;grid-template-columns:auto 1fr;gap:clamp(20px,4vw,50px);align-items:start}
+.gm .pin{font-family:var(--m);font-size:clamp(64px,8vw,120px);line-height:1;color:var(--ao2)}
+.gm .k{color:var(--ao2)}
+.gm h2{font-size:clamp(26px,3.2vw,42px);margin-top:10px}
+.gm p{margin-top:16px;font-size:16px;max-width:42em;color:#ddd2bf}
+@media (max-width:640px){.gm .box2{grid-template-columns:1fr}}
+
+/* 流れ */
+.flow{background:var(--ply);color:var(--ink);padding:clamp(80px,10vw,140px) 0}
+.flow .k{color:#7a4f1d}
+.flow h2{font-size:clamp(30px,4vw,54px);margin-top:10px}
+.flow .ha{color:#7a4f1d}
+.flow ol{list-style:none;margin-top:44px;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
+.flow li{background:var(--ply2);padding:26px 22px 28px;position:relative}
+.flow li::before{counter-increment:s;content:"0" counter(s);font-family:var(--m);font-size:40px;line-height:1;color:var(--ao)}
+.flow h3{font-size:20px;margin-top:12px}
+.flow p{font-size:14.5px;margin-top:8px}
+@media (max-width:860px){.flow ol{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.flow ol{grid-template-columns:1fr}}
+
+/* 会社・地域 */
+.about{background:var(--sumi);padding:clamp(80px,10vw,130px) 0}
+.about .in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,80px)}
+.about .k{color:var(--ao2)}
+.about h2{font-size:clamp(28px,3.6vw,48px);margin-top:10px}
+.about .ha{color:var(--kraft)}
+.about .town{margin-top:22px;font-family:var(--m);font-size:clamp(26px,3vw,40px);color:var(--ply)}
+.about .town small{display:block;font-family:var(--g);font-size:14px;color:#cbbfa9;margin-top:6px}
+.about dl{display:grid;grid-template-columns:7.5em 1fr;border-top:2px solid var(--ply)}
+.about dt,.about dd{padding:14px 0;border-bottom:1px solid rgba(243,230,204,.2);font-size:15px}
+.about dt{font-weight:900;color:var(--ply)}
+@media (max-width:860px){.about .in{grid-template-columns:1fr}}
+
+/* 問い合わせ */
+.cta{background:var(--ao);color:#fff;padding:clamp(80px,10vw,130px) 0 clamp(120px,12vw,160px)}
+.cta h2{font-size:clamp(30px,4.2vw,58px)}
+.cta .sub{margin-top:12px;color:#d9f4f4}
+.cta .row{margin-top:34px;display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px)}
+.cta .btn.wh{background:#fff;color:var(--ao)}
+.cta form{display:grid;gap:12px}
+.cta label{font-size:13.5px;font-weight:700;display:grid;gap:6px}
+.cta input,.cta textarea,.cta select{font:inherit;font-size:16px;padding:12px 14px;background:#0b5f62;color:#fff;border:1px solid #4fb7ba}
+.cta textarea{min-height:110px;resize:vertical}
+.cta .fnote{font-size:12.5px;color:#cdeeee}
+@media (max-width:860px){.cta .row{grid-template-columns:1fr}}
+.ft{background:#0d0c0b;color:#968b7a;font-size:12.5px;padding:26px 0 96px;text-align:center;line-height:1.8}
+
+.fix{position:fixed;left:0;right:0;bottom:0;z-index:70;display:grid;grid-template-columns:1fr 1fr;box-shadow:0 -6px 20px rgba(0,0,0,.25)}
+.fix a{display:flex;align-items:center;justify-content:center;padding:15px 8px;font-weight:900;font-size:15px;letter-spacing:.06em;white-space:nowrap}
+.fix .a{background:var(--ao);color:#fff}
+.fix .b{background:var(--ply2);color:var(--ink)}
+@media (min-width:861px){.fix{left:auto;right:24px;bottom:24px;grid-template-columns:auto auto}.fix a{padding:14px 22px}}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#fff;color:#111;padding:12px 18px;font-weight:700;font-size:14px;z-index:80;opacity:0;pointer-events:none;transition:opacity .3s;box-shadow:0 10px 30px rgba(0,0,0,.3);max-width:90vw;text-align:center}
+.toast.on{opacity:1}
+</style>
+</head>
+<body>
+
+<header class="hd">
+  <a class="logo" href="#top"><b>西宮稔工務店</b><small>宇都宮のお抱え大工</small></a>
+  <nav class="nav">
+    <a class="tx" href="#menu">相談できること</a>
+    <a class="tx" href="#play">本箱をならべる</a>
+    <a class="tx" href="#rec">施工の記録</a>
+    <a class="tx" href="#flow">相談の流れ</a>
+    <a class="ask" href="#cta">問い合わせる</a>
+  </nav>
+</header>
+
+<section class="hero" id="top">
+  <div class="txt">
+    <div class="place"><span class="mk">【制作見本】</span><span class="w">栃木県宇都宮市</span><span class="w">住宅・店舗｜リフォーム・リノベーション</span></div>
+    <h1><span class="ln"><span>まちの大工に、</span></span><span class="ln"><span><em>なんでも</em>相談を</span></span></h1>
+    <p class="lead">西宮稔工務店は、宇都宮の大工です。家やお店のリフォーム・リノベーション、本棚や作業台などの造作、ウッドデッキまで。見えないところも、きれいに仕上げます。</p>
+    <div class="btns">
+      <a class="btn p" href="#cta">問い合わせる →</a>
+      <a class="btn o" href="#play">本箱をならべてみる</a>
+    </div>
+  </div>
+  <div class="pic">
+    <div class="im"></div>
+    <div class="blade"></div>
+    <div class="dust" id="dust"></div>
+    <div class="tag">見えなくても、綺麗に</div>
+    <div class="hcap">写真：西宮稔工務店のインスタより</div>
+  </div>
+</section>
+
+<section class="oka">
+  <div class="wrap in">
+    <div class="vis">
+      <div class="k">お抱え大工</div>
+      <h2>「あの人に頼めば」と<br>思える大工でいたい</h2>
+      <span class="ha"></span>
+      <p>宇都宮のばんば通り商店街の太鼓神輿には、二十歳のころから20年以上、担ぎ手として参加しています。仕事でも、20代のころからの友人のいちご農園の作業場や、まちの図書館の本棚づくりなど、顔の見える相談に応えています。</p>
+      <p class="quote">こうして友人の役に立てることが、いちばん嬉しい</p>
+      <p class="cap" style="color:#5d5245">インスタの投稿（柳田いちご農園①）より</p>
+    </div>
+    <figure class="vis">
+      <img src="matsuri.webp" alt="宮まつりの太鼓神輿" loading="lazy" width="1080" height="719">
+      <figcaption class="cap" style="color:#5d5245">写真：宮まつり ばんば通り商店街の太鼓神輿（インスタより）</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="wrap">
+    <h2 class="vis">こんなこと、<br>頼めます</h2>
+    <p class="sub vis">インスタにのせている、最近の仕事から。</p>
+    <ul class="vis">
+      <li><a href="#s1"><span class="n">01</span><span class="v">本棚・家具をつくる</span><span class="e">まちの図書館の本棚</span></a></li>
+      <li><a href="#s2"><span class="n">02</span><span class="v">作業場・キッチンを直す</span><span class="e">いちご農園の作業台</span></a></li>
+      <li><a href="#s3"><span class="n">03</span><span class="v">ウッドデッキ</span><span class="e">階段つきのデッキ</span></a></li>
+      <li><a href="#s4"><span class="n">04</span><span class="v">お店の壁・内装の造作</span><span class="e">モールディング加工</span></a></li>
+      <li><a href="#s5"><span class="n">05</span><span class="v">ガレージの断熱</span><span class="e">ヨドコウガレージ</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sc s-hon" id="s1">
+  <div class="big" aria-hidden="true">本棚</div>
+  <div class="wrap in">
+    <div class="pics vis"><img src="hondana-kumi.webp" alt="本棚を組み立てる大工" loading="lazy" width="1080" height="1080"><img src="hondana-kansei.webp" alt="本が並んだ木の本棚" loading="lazy" width="640" height="1136"></div>
+    <div class="vis">
+      <div class="k">01 本棚・家具</div>
+      <h2>本が並ぶと、<br>まちの居場所になる</h2>
+      <span class="ha"></span>
+      <p>宇都宮・泉が丘のみんなの図書館「ユカシブンコ」の本棚をつくりました。1階は真四角に近いシンプルな本棚。側板と仕切り板に溝をついて大枠を組み、棚板をはめこんでいます。</p>
+      <ul>
+        <li>1階：溝をついて組む、シンプルな本棚</li>
+        <li>2階：ばらばらの本箱を壁にならべた本棚</li>
+        <li>釜川沿いのお店の本棚づくりも</li>
+      </ul>
+      <p class="cap">写真：ユカシブンコの本棚づくり（インスタより）</p>
+    </div>
+  </div>
+</section>
+
+<section class="sc s-ichigo rev" id="s2">
+  <div class="big" aria-hidden="true">作業台</div>
+  <div class="wrap in">
+    <div class="pics vis"><img src="ichigo-kitchen.webp" alt="床を上げてキッチンを置いた作業場" loading="lazy" width="1080" height="1440"><img src="ichigo-dai.webp" alt="作業台の板を切る大工" loading="lazy" width="1080" height="1080"></div>
+    <div class="vis">
+      <div class="k">02 作業場・キッチン</div>
+      <h2>いちごの梱包台を、<br>もう少し広く</h2>
+      <span class="ha"></span>
+      <p>柳田いちご農園さんの作業場。土間だった一角に床を上げてキッチンを置き、次に、もとのミニキッチンを撤去して隣の部屋へ新設。空いたところに梱包の作業台をのばしました。</p>
+      <ul>
+        <li>土間に床を上げる</li>
+        <li>キッチンの撤去・新設</li>
+        <li>大きな作業台もつくれます</li>
+      </ul>
+      <p class="cap">写真：柳田いちご農園①②（インスタより）</p>
+    </div>
+  </div>
+</section>
+
+<section class="sc s-deck" id="s3">
+  <div class="big" aria-hidden="true">デッキ</div>
+  <div class="wrap in">
+    <div class="pics one vis"><img src="deck.webp" alt="ウッドデッキの階段をつくる大工" loading="lazy" width="720" height="1280" style="aspect-ratio:3/4"></div>
+    <div class="vis">
+      <div class="k">03 ウッドデッキ</div>
+      <h2>庭に、<br>もうひと部屋</h2>
+      <span class="ha"></span>
+      <p>ウッドデッキの施工も受けています。写真は4年前、娘さんがカメラマンになって撮ってくれた、ウッドデッキの階段づくりの一場面です。</p>
+      <p class="cap">写真：【娘カメラマン】の投稿（インスタより）</p>
+    </div>
+  </div>
+</section>
+
+<section class="sc s-mold rev" id="s4">
+  <div class="big" aria-hidden="true">造作</div>
+  <div class="wrap in">
+    <div class="pics one vis"><img src="molding.webp" alt="モールディングを加工する道具" loading="lazy" width="720" height="1280" style="aspect-ratio:3/4"></div>
+    <div class="vis">
+      <div class="k">04 お店の壁・内装</div>
+      <h2>壁の飾りまで、<br>自分で削る</h2>
+      <span class="ha"></span>
+      <p>壁を飾るモールディングを、自分で加工しています。お店の外壁の腰壁や、内装の壁、事務所の什器などに使っています。</p>
+      <div class="tags"><span>外壁の腰壁</span><span>内装の壁面</span><span>事務所の什器</span></div>
+      <p class="cap">写真：【モールディング加工】の投稿（インスタより）</p>
+    </div>
+  </div>
+</section>
+
+<section class="sc s-gara" id="s5">
+  <div class="big" aria-hidden="true">断熱</div>
+  <div class="wrap in">
+    <div class="pics one vis"><img src="garage.webp" alt="断熱材を入れたガレージの中" loading="lazy" width="1080" height="1440" style="aspect-ratio:4/5"></div>
+    <div class="vis">
+      <div class="k">05 ガレージの断熱</div>
+      <h2>見えなくても、<br>綺麗にやる</h2>
+      <span class="ha"></span>
+      <p>ヨドコウのガレージに、簡易的な断熱工事。仕上げ材をはらないので、断熱そのものを綺麗に納めました。</p>
+      <p class="cap">写真：【ヨドコウガレージの断熱】の投稿（インスタより・12月24日）</p>
+    </div>
+  </div>
+</section>
+
+<section class="ws">
+  <div class="wrap in">
+    <div class="vis">
+      <div class="k">みんなでつくる</div>
+      <h2>本棚づくりを、<br>ワークショップに</h2>
+      <span class="ha"></span>
+      <p>ユカシブンコの2階の本棚は、参加したみなさんと一緒につくりました。先に本箱とベンチをつくっておいて、みんなで2階へ運び、壁に取りつけ。午後は青空の下で、みんなで塗装しました。</p>
+      <p class="cap" style="color:#d9f4f4">写真：ユカシブンコの本棚づくり②③（インスタより）</p>
+    </div>
+    <div class="duo vis"><img src="ws-hakobi.webp" alt="本箱を組み立てる様子" loading="lazy" width="1080" height="1440"><img src="ws-tosou.webp" alt="青空の下で本箱を塗装するみなさん" loading="lazy" width="1080" height="810"></div>
+  </div>
+</section>
+
+<section class="play" id="play">
+  <div class="wrap">
+    <div class="vis">
+      <div class="k">本箱をならべる</div>
+      <h2>テトリスみたいに、<br>本棚を考える</h2>
+      <span class="ha"></span>
+      <p class="lead">ユカシブンコの本棚は、本箱の位置をテトリスのように決めてから取りつけました。壁のマスを押すと、本箱が置けます。置きたい壁の形を考えて、そのまま相談できます。</p>
+    </div>
+    <div class="pboard vis">
+      <div class="wall"><div class="grid" id="grid"></div></div>
+      <div class="tools">
+        <h3>本箱の形</h3>
+        <div class="sizes" id="sizes">
+          <button class="sz" aria-pressed="true" data-s="sq">ふつう</button>
+          <button class="sz" aria-pressed="false" data-s="wide">よこ長</button>
+          <button class="sz" aria-pressed="false" data-s="tall">たて長</button>
+          <button class="sz" aria-pressed="false" data-s="del">とる</button>
+        </div>
+        <div class="count">本箱 <b id="cnt">0</b> 個</div>
+        <p class="ptext" id="ptext">マスを押して、本箱をならべてください。</p>
+        <div class="prow">
+          <button class="btn o" id="reset" type="button">やりなおす</button>
+          <a class="btn p" href="#cta" id="send">この形で相談する →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="rec" id="rec">
+  <div class="wrap vis">
+    <div class="k">施工の記録</div>
+    <h2>インスタの<br>現場から</h2>
+    <span class="ha"></span>
+  </div>
+  <div class="strip" id="strip">
+    <article><img src="garage.webp" alt="断熱したガレージ" loading="lazy" width="1080" height="1440"><div class="d">12月24日</div><h3>ヨドコウガレージの断熱</h3><p>仕上げ材なしなので、綺麗に。</p></article>
+    <article><img src="ichigo-dai.webp" alt="作業台をのばす" loading="lazy" width="1080" height="1080"><div class="d">12月17日</div><h3>柳田いちご農園②</h3><p>キッチンを移して、梱包台をのばす。</p></article>
+    <article><img src="ichigo-kitchen.webp" alt="作業場のキッチン" loading="lazy" width="1080" height="1440"><div class="d">12月13日</div><h3>柳田いちご農園①</h3><p>土間の一角に床を上げて、キッチン。</p></article>
+    <article><img src="barabara.webp" alt="ばらばら本棚" loading="lazy" width="720" height="1280"><div class="d">12月1日</div><h3>ばらばら本棚ができるまで</h3><p>ユカシブンコ、12月6日オープン。</p></article>
+    <article><img src="hondana-kumi.webp" alt="本棚の組み立て" loading="lazy" width="1080" height="1080"><div class="d">11月28日</div><h3>ユカシブンコの本棚④</h3><p>溝をついて、棚板をはめこむ。</p></article>
+    <article><img src="ws-tosou.webp" alt="みんなで塗装" loading="lazy" width="1080" height="810"><div class="d">11月24日</div><h3>ユカシブンコの本棚③</h3><p>青空の下、みんなで塗装。</p></article>
+  </div>
+  <div class="wrap arrows"><button type="button" data-d="-1" aria-label="前へ">←</button><button type="button" data-d="1" aria-label="次へ">→</button></div>
+</section>
+
+<section class="gm">
+  <div class="wrap box2 vis">
+    <div class="pin">?</div>
+    <div>
+      <div class="k">この見本を作った理由</div>
+      <h2>「宇都宮市 リフォーム」と<br>調べたときに</h2>
+      <p>お客さんがGoogleで「宇都宮市 リフォーム」と調べると、一番上に地図と3社だけが出ます。今、西宮稔工務店さんはその3社に入っていなくて、地図の一覧の20番目までにも出てきませんでした（12月26日に確認）。地図で「西宮稔工務店」と調べても、ページが出てきませんでした。</p>
+    </div>
+  </div>
+</section>
+
+<section class="flow" id="flow">
+  <div class="wrap">
+    <div class="vis">
+      <div class="k">相談の流れ</div>
+      <h2>まずはフォームから</h2>
+      <span class="ha"></span>
+    </div>
+    <ol class="vis">
+      <li><h3>問い合わせ</h3><p>下のフォームか、インスタのプロフィールのリンクから。</p></li>
+      <li><h3>話を聞く</h3><p>直したいところ、つくりたいものをうかがいます。</p></li>
+      <li><h3>見積もり</h3><p>内容と金額をお伝えして、決めていただきます。</p></li>
+      <li><h3>工事・製作</h3><p>見えないところまで、きれいに仕上げます。</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap in">
+    <div class="vis">
+      <div class="k">地域</div>
+      <h2>宇都宮の<br>お抱え大工</h2>
+      <span class="ha"></span>
+      <div class="town">宇都宮市<small>住宅・店舗のリフォーム・リノベーション</small></div>
+    </div>
+    <div class="vis">
+      <dl>
+        <dt>屋号</dt><dd>西宮稔工務店</dd>
+        <dt>大工</dt><dd>西宮 稔</dd>
+        <dt>地域</dt><dd>栃木県宇都宮市</dd>
+        <dt>仕事</dt><dd>住宅・店舗のリフォーム・リノベーション／本棚・作業台などの造作／ウッドデッキ／モールディング加工／ガレージの断熱</dd>
+        <dt>問い合わせ</dt><dd>フォーム（インスタのプロフィールのリンク）</dd>
+        <dt>インスタ</dt><dd>@minoru_carpentry</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="cta">
+  <div class="wrap">
+    <h2 class="vis">気軽に、相談を</h2>
+    <p class="sub vis">家のこと、お店のこと、つくりたい家具のこと。</p>
+    <div class="row vis">
+      <div>
+        <p style="font-size:16px">インスタのメッセージや、フォームからどうぞ。</p>
+        <p style="margin-top:22px;display:flex;gap:12px;flex-wrap:wrap"><a class="btn wh" href="#cta" data-demo="ig">インスタで相談する</a></p>
+        <p class="cap" style="color:#d9f4f4">【制作見本】このページのボタンを押しても、どこにもつながりません。</p>
+      </div>
+      <form id="f">
+        <label>お名前<input type="text" name="n" autocomplete="off"></label>
+        <label>相談したいこと
+          <select name="k"><option>リフォーム・リノベーション</option><option>本棚・家具・作業台</option><option>ウッドデッキ</option><option>お店の内装</option><option>そのほか</option></select>
+        </label>
+        <label>内容<textarea name="t" id="ft"></textarea></label>
+        <button class="btn wh" type="submit">送信する（見本なので送られません）</button>
+        <p class="fnote">【制作見本】入力した内容はどこにも送られません。</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="ft">© 西宮稔工務店　｜　【制作見本】このページは、西宮稔工務店さまにご提案するための見本です。写真は西宮稔工務店さまのインスタの投稿を使っています。</footer>
+
+<div class="fix">
+  <a class="a" href="#cta">問い合わせる</a>
+  <a class="b" href="#play">本箱をならべる</a>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.vis,.pics');
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:0});
+    els.forEach(function(el){io.observe(el)});
+  }else{els.forEach(function(el){el.classList.add('on')})}
+
+  // おがくず
+  var dust=document.getElementById('dust');
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    for(var i=0;i<34;i++){var d=document.createElement('i');var y=Math.random()*100;d.style.left=(20+Math.random()*60)+'%';d.style.top=y+'%';d.style.setProperty('--dx',(Math.random()*160-80)+'px');d.style.setProperty('--dy',(-20-Math.random()*90)+'px');d.style.animationDelay=(.4+y/100*1.5)+'s';dust.appendChild(d)}
+  }
+
+  var t=document.getElementById('toast'),tm;
+  function toast(s){t.textContent=s;t.classList.add('on');clearTimeout(tm);tm=setTimeout(function(){t.classList.remove('on')},2600)}
+  document.querySelectorAll('[data-demo]').forEach(function(a){a.addEventListener('click',function(){toast('【制作見本】本番では、ここから西宮稔工務店さんに相談できます')})});
+  document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();toast('【制作見本】見本なので送信されません')});
+
+  // 横にめくる
+  var strip=document.getElementById('strip');
+  document.querySelectorAll('.arrows button').forEach(function(b){b.addEventListener('click',function(){strip.scrollBy({left:+b.dataset.d*340,behavior:'smooth'})})});
+
+  // 本箱テトリス（6x4）
+  var C=6,R=4,grid=document.getElementById('grid'),occ={},mode='sq',boxes=[];
+  for(var r=0;r<R;r++)for(var c=0;c<C;c++){var el=document.createElement('button');el.type='button';el.className='cell';el.dataset.r=r;el.dataset.c=c;el.setAttribute('aria-label',(r+1)+'段目 '+(c+1)+'列目');grid.appendChild(el)}
+  function cellEl(r,c){return grid.children[r*C+c]}
+  function render(){
+    [].forEach.call(grid.children,function(el){el.innerHTML=''});
+    boxes.forEach(function(b){var d=document.createElement('span');d.className='box'+(b.s==='wide'?' wide':b.s==='tall'?' tall':'');cellEl(b.r,b.c).appendChild(d)});
+    document.getElementById('cnt').textContent=boxes.length;
+    var s=boxes.filter(function(b){return b.s==='sq'}).length,w=boxes.filter(function(b){return b.s==='wide'}).length,tl=boxes.filter(function(b){return b.s==='tall'}).length;
+    document.getElementById('ptext').textContent=boxes.length?('ふつう'+s+'個・よこ長'+w+'個・たて長'+tl+'個。壁の幅や置く場所を書いて、相談できます。'):'マスを押して、本箱をならべてください。';
+  }
+  function cells(b){var a=[[b.r,b.c]];if(b.s==='wide')a.push([b.r,b.c+1]);if(b.s==='tall')a.push([b.r+1,b.c]);return a}
+  function rebuild(){occ={};boxes.forEach(function(b,i){cells(b).forEach(function(p){occ[p[0]+'-'+p[1]]=i})})}
+  grid.addEventListener('click',function(e){
+    var el=e.target.closest('.cell');if(!el)return;var r=+el.dataset.r,c=+el.dataset.c,k=r+'-'+c;
+    if(mode==='del'||occ[k]!==undefined){if(occ[k]!==undefined){boxes.splice(occ[k],1);rebuild();render()}return}
+    var b={r:r,c:c,s:mode};var ok=cells(b).every(function(p){return p[0]<R&&p[1]<C&&occ[p[0]+'-'+p[1]]===undefined});
+    if(!ok){toast('ここには入りません。ほかのマスをえらんでください');return}
+    boxes.push(b);rebuild();render();
+  });
+  document.querySelectorAll('#sizes .sz').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('#sizes .sz').forEach(function(o){o.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');mode=b.dataset.s})});
+  document.getElementById('reset').addEventListener('click',function(){boxes=[];rebuild();render()});
+  document.getElementById('send').addEventListener('click',function(){if(boxes.length){document.getElementById('ft').value='本箱をならべた本棚を相談したいです。\n'+document.getElementById('ptext').textContent.replace('壁の幅や置く場所を書いて、相談できます。','')+'\n置きたい場所：\n壁の幅：';document.querySelector('#f select').value='本棚・家具・作業台'}});
+  // はじめの見本の並び
+  [{r:0,c:0,s:'wide'},{r:0,c:3,s:'sq'},{r:1,c:1,s:'tall'},{r:1,c:4,s:'wide'},{r:2,c:3,s:'sq'},{r:3,c:0,s:'sq'},{r:3,c:4,s:'sq'}].forEach(function(b){boxes.push(b)});rebuild();render();
+})();
+</script>
+</body>
+</html>
