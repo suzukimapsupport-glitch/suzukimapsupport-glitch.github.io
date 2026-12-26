@@ -1,0 +1,10 @@
+写真はすべて 上佐古塗装さまのインスタ @uesako_tosou の本物の投稿（無料素材は使っていない）。「施工完了」「施工後」の文字ラベルは切り落とした。
+door = https://www.instagram.com/p/DhJx8pTjnT6/ （2026/12/19 木製玄関扉）
+ie = https://www.instagram.com/p/DhIKZEID2_c/ （2026/12/19 戸建ての外壁と付帯部）
+brick = https://www.instagram.com/p/DhB6lFTjnji/ （2026/12/16 ジョリパット エンシェントブリック）
+shutter = https://www.instagram.com/p/DhB5vX3jnQA/ （2026/12/16 シャッター）
+shutter-green = https://www.instagram.com/p/DWLOIF4AFKY/ （2026/03/21 シャッター）
+kuro = https://www.instagram.com/p/DYCIZ5XEShD/ （2026/05/07 艶消し黒）
+genjou = https://www.instagram.com/p/Depywo_klsc/ （2026/10/18 原状回復）
+ep = https://www.instagram.com/p/DfbmGcQoHgH/ （2026/11/06 EP塗装）
+wara = https://www.instagram.com/p/DZpUOf8Ael9/ （2026/06/16 藁入りとエンシェントブリック）
