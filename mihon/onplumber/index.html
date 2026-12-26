@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<script>/*fixvh*/(function(){var d=document.documentElement,w=-1;function m(){var p=document.createElement('div');p.style.cssText='position:absolute;top:0;left:0;width:1px;visibility:hidden;pointer-events:none;height:100lvh';d.appendChild(p);var h=p.offsetHeight;d.removeChild(p);if(!h||h<innerHeight)h=innerHeight;return h}function s(){if(innerWidth!==w){w=innerWidth;d.style.setProperty('--vh',m()/100+'px')}}s();addEventListener('resize',s);addEventListener('orientationchange',function(){w=-1;setTimeout(s,200)})})();</script>
+<style>/*fixvh*/html{overflow-anchor:none}</style>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>株式会社オーエヌプラマー｜豊後高田市の水道工事・給排水【制作見本】</title>
+<meta name="description" content="【制作見本】株式会社オーエヌプラマーさまのホームページの見本です。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0b1622;--deep:#0f2236;--water:#2f8fe0;--water2:#7cc4ff;--cone:#ff7a1a;--soil:#3a2c20;--concrete:#2b3036;--paper:#eef3f7}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Zen Kaku Gothic New",sans-serif;background:var(--ink);color:#f2f6fa;line-height:1.85;-webkit-font-smoothing:antialiased;overflow-x:hidden;word-break:keep-all;overflow-wrap:anywhere}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,90%);margin:0 auto}
+.num{font-family:"Bebas Neue",sans-serif;letter-spacing:.04em}
+p,li p,dd,.answer,.cap,figcaption{word-break:normal;line-break:strict}
+.vis{opacity:0;transform:translateY(30px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.vis.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.vis{opacity:1;transform:none;transition:none}}
+
+/* 上の帯・ヘッダー */
+.mihon-bar{background:var(--cone);color:#1a0d00;text-align:center;font-weight:900;font-size:13px;padding:7px 12px;letter-spacing:.06em}
+header.top{position:sticky;top:0;z-index:50;background:rgba(11,22,34,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(124,196,255,.15)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:20px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .mark{width:44px;height:44px;border-radius:50%;background:var(--water);display:grid;place-items:center;font-family:"Bebas Neue";font-size:21px;color:#fff;letter-spacing:.02em;box-shadow:inset 0 0 0 4px rgba(255,255,255,.18)}
+.logo b{display:block;font-size:17px;font-weight:900;letter-spacing:.04em;line-height:1.2}
+.logo small{display:block;font-size:11px;color:#9fb4c8;letter-spacing:.08em}
+nav.g{display:flex;gap:26px;font-size:14px;font-weight:700;color:#c9d7e4}
+nav.g a:hover{color:var(--water2)}
+.tel-btn{background:var(--water);color:#fff;font-weight:900;padding:11px 18px;font-size:15px;letter-spacing:.05em;white-space:nowrap}
+@media (max-width:980px){nav.g{display:none}}
+@media (max-width:560px){.tel-btn{display:none}.logo small{font-size:10px}}
+
+/* ヒーロー */
+.hero{position:relative;overflow:hidden;background:#071019;min-height:760px}
+.hero .bg{position:absolute;inset:0;background:url(blue-pipe-road.webp) center/cover no-repeat;opacity:.28;filter:saturate(.7);transform:scale(1.06);animation:zoom 10s ease-out forwards}
+@keyframes zoom{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#071019 0%,rgba(7,16,25,.85) 45%,rgba(7,16,25,.2) 100%)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;padding:90px 0 80px}
+.place{font-size:14px;font-weight:700;color:#bcd0e2;letter-spacing:.08em;margin-bottom:22px}
+.mk{display:inline-block;background:#ffd23f;color:#1b1400;font-weight:900;padding:2px 10px;margin-right:12px;font-size:13px}
+.hero h1{font-size:clamp(34px,5vw,70px);font-weight:900;line-height:1.22;letter-spacing:.02em}
+.hero h1 .ln{display:block;overflow:hidden;white-space:nowrap}
+.hero h1 .ln>span{display:inline-block;transform:translateY(110%);animation:up 1s cubic-bezier(.2,.8,.2,1) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.18s}
+.hero h1 em{font-style:normal;color:var(--water2)}
+@keyframes up{to{transform:none}}
+.hero .lead{margin-top:28px;font-size:16px;color:#d5e2ee;max-width:34em}
+.btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 26px;font-weight:900;font-size:15px;letter-spacing:.05em;white-space:nowrap;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.main{background:var(--water);color:#fff}
+.btn.line{border:2px solid rgba(255,255,255,.7)}
+.kanji-v{position:absolute;right:3%;top:90px;z-index:3;writing-mode:vertical-rl;font-weight:900;font-size:22px;letter-spacing:.5em;color:rgba(255,255,255,.85)}
+/* 地上と地下 */
+.xray{position:relative;aspect-ratio:3/4;max-height:600px;margin-left:auto;width:100%;max-width:450px;box-shadow:0 40px 80px rgba(0,0,0,.6)}
+.xray img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.xray .over{clip-path:inset(0 0 0 0);animation:dig 2.6s 1s cubic-bezier(.7,0,.2,1) forwards}
+@keyframes dig{to{clip-path:inset(0 0 52% 0)}}
+.xray .scan{position:absolute;left:-6%;right:-6%;height:3px;background:var(--water2);box-shadow:0 0 18px 4px rgba(124,196,255,.8);top:100%;animation:scan 2.6s 1s cubic-bezier(.7,0,.2,1) forwards}
+@keyframes scan{from{top:100%}to{top:48%}}
+.xray .tag{position:absolute;left:14px;font-size:12px;font-weight:900;padding:4px 10px;letter-spacing:.06em}
+.xray .t1{top:14px;background:rgba(0,0,0,.7)}
+.xray .t2{bottom:14px;background:var(--water);opacity:0;animation:fade .6s 3.4s forwards}
+@keyframes fade{to{opacity:1}}
+.xray .cap{position:absolute;right:0;bottom:-30px;font-size:11px;color:#8ea6bb}
+@media (prefers-reduced-motion:reduce){.xray .over{animation:none;clip-path:inset(0 0 52% 0)}.xray .scan{animation:none;top:48%}.xray .t2{animation:none;opacity:1}.hero h1 .ln>span{animation:none;transform:none}}
+@media (max-width:900px){.hero .wrap{grid-template-columns:1fr;gap:56px;padding:56px 0 76px}.xray{margin:0 auto;max-width:400px}.kanji-v{display:none}.hero{min-height:0}}
+
+/* 見出し共通 */
+.sec{padding:120px 0;position:relative;overflow:hidden}
+.eyebrow{display:flex;align-items:center;gap:14px;font-weight:900;font-size:15px;letter-spacing:.14em;color:var(--water2);margin-bottom:18px}
+.eyebrow .num{font-size:30px;color:var(--cone)}
+.eyebrow::after{content:"";width:60px;height:2px;background:currentColor;opacity:.6}
+h2{font-size:clamp(30px,4vw,54px);font-weight:900;line-height:1.3;letter-spacing:.02em}
+h2 em{font-style:normal;color:var(--water2)}
+.big-bg{position:absolute;font-weight:900;font-size:min(28vw,380px);line-height:1;color:rgba(255,255,255,.035);pointer-events:none;user-select:none}
+
+/* 工事ごと */
+.work{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.work.rev .ph{order:2}
+.work .ph{position:relative}
+.work .ph img{width:100%;aspect-ratio:4/5;object-fit:cover;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.work .ph .sub{position:absolute;width:44%;right:-24px;bottom:-34px;border:6px solid currentColor;aspect-ratio:1;object-fit:cover}
+.work .ph .lbl{position:absolute;left:0;top:22px;background:var(--cone);color:#1b0d00;font-weight:900;font-size:12px;padding:5px 12px;letter-spacing:.06em}
+.work p.tx{margin-top:22px;font-size:16px;color:#dbe6f0}
+.work ul{list-style:none;margin-top:26px;display:grid;gap:12px}
+.work li{font-weight:700;font-size:15px;padding-left:28px;position:relative}
+.work li::before{content:"";position:absolute;left:0;top:.78em;width:16px;height:3px;background:var(--water2)}
+.s1{background:var(--deep)}
+.s2{background:var(--soil)}
+.s2 .eyebrow,.s2 h2 em{color:#ffc58f}
+.s2 li::before{background:#ffc58f}
+.s3{background:var(--concrete)}
+.s1 .ph .sub{color:var(--deep)}.s2 .ph .sub{color:var(--soil)}.s3 .ph .sub{color:var(--concrete)}
+@media (max-width:900px){.work{grid-template-columns:1fr;gap:56px}.work.rev .ph{order:0}.work .ph .sub{right:-8px;width:40%}.sec{padding:86px 0}}
+
+/* 漏水チェック（遊び） */
+.check{background:var(--paper);color:#0d1b28}
+.check .eyebrow{color:var(--water)}
+.check h2 em{color:var(--water)}
+.check .intro{margin-top:18px;font-size:16px;max-width:40em;color:#33475a}
+.meter{display:grid;grid-template-columns:400px 1fr;gap:60px;margin-top:56px;align-items:start}
+.dial{position:relative;width:100%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 40%,#fff 0 55%,#dfe7ee 56% 100%);box-shadow:0 0 0 18px #1a2a3a,0 0 0 22px #4a5d70,0 30px 60px rgba(0,0,0,.25)}
+.dial .digits{position:absolute;left:50%;top:26%;transform:translateX(-50%);display:flex;gap:4px}
+.dial .digits span{font-family:"Bebas Neue";font-size:34px;background:#0d1b28;color:#fff;width:30px;text-align:center;line-height:1.3}
+.dial .digits span.r{background:#c62828}
+.dial .unit{position:absolute;left:50%;top:44%;transform:translateX(-50%);font-size:12px;font-weight:700;color:#5b6f82;letter-spacing:.1em}
+.pilot{position:absolute;left:50%;top:66%;width:74px;height:74px;margin:-37px 0 0 -37px;border-radius:50%;background:#e9eef3;border:3px solid #0d1b28}
+.pilot i{position:absolute;inset:6px;border-radius:50%;background:conic-gradient(#c62828 0 25%,#fff 0 50%,#c62828 0 75%,#fff 0)}
+.pilot.spin i{animation:spin 1.1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.dial .pl{position:absolute;left:50%;top:80%;transform:translateX(-50%);font-size:12px;font-weight:900;color:#c62828;white-space:nowrap}
+.steps-q{display:grid;gap:14px}
+.q{background:#fff;border-left:6px solid var(--water);padding:20px 24px;box-shadow:0 10px 30px rgba(13,27,40,.08)}
+.q h3{font-size:18px;font-weight:900}
+.q p{font-size:15px;color:#40566b;margin-top:6px}
+.toggle{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
+.toggle button{font:inherit;font-weight:900;font-size:15px;padding:14px 20px;border:2px solid #0d1b28;background:#fff;cursor:pointer}
+.toggle button.on{background:#0d1b28;color:#fff}
+.answer{margin-top:18px;padding:22px 24px;background:#0d1b28;color:#fff;font-size:16px;min-height:96px}
+.answer b{color:var(--water2)}
+.answer.warn b{color:#ffb37a}
+.note-s{font-size:12px;color:#6a7d8f;margin-top:14px}
+@media (max-width:900px){.meter{grid-template-columns:1fr;gap:48px}.dial{max-width:320px;margin:0 auto}}
+
+/* 施工事例 前後 */
+.case{background:#071019}
+.ba{position:relative;margin-top:50px;width:100%;max-width:980px;aspect-ratio:3/2;overflow:hidden;user-select:none;touch-action:pan-y;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .after{clip-path:inset(0 0 0 50%)}
+.ba .bar{position:absolute;top:0;bottom:0;left:50%;width:3px;background:#fff;transform:translateX(-50%)}
+.ba .knob{position:absolute;top:50%;left:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:var(--water);display:grid;place-items:center;font-weight:900;color:#fff;font-size:20px;box-shadow:0 6px 20px rgba(0,0,0,.4);cursor:ew-resize}
+.ba .l{position:absolute;top:16px;font-weight:900;font-size:13px;padding:5px 12px;background:rgba(0,0,0,.7)}
+.ba .l.a{left:16px}.ba .l.b{right:16px;background:var(--water)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize}
+.case .cap{margin-top:18px;font-size:14px;color:#9fb4c8;max-width:980px}
+.quote{margin-top:46px;font-size:clamp(20px,2.4vw,28px);font-weight:900;line-height:1.7;border-left:4px solid var(--cone);padding-left:22px;max-width:30em}
+.quote small{display:block;font-size:13px;color:#8ea6bb;font-weight:500;margin-top:8px}
+.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:50px;padding-bottom:12px}
+.strip figure{flex:0 0 min(300px,72%);scroll-snap-align:start}
+.strip img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.strip figcaption{font-size:13px;color:#b5c7d8;margin-top:10px;font-weight:700}
+
+/* マップの枠 */
+.gm{background:var(--deep)}
+.gm .box{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;margin-top:40px}
+.gm .search{background:#fff;color:#202124;padding:26px 28px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.gm .bar2{border:1px solid #dadce0;border-radius:24px;padding:10px 18px;font-size:16px}
+.gm .three{margin-top:18px;border-top:1px solid #eee}
+.gm .three div{padding:12px 0;border-bottom:1px solid #eee;font-size:15px;color:#3c4043}
+.gm .three div.me{color:#9aa0a6}
+.gm .tx p{font-size:16px;color:#d5e2ee;margin-top:16px}
+.gm .tx strong{color:#fff}
+@media (max-width:900px){.gm .box{grid-template-columns:1fr}}
+
+/* 流れ */
+.flow{background:var(--paper);color:#0d1b28}
+.flow .eyebrow{color:var(--water)}
+.flow ol{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:56px;position:relative}
+.flow ol::before{content:"";position:absolute;left:4%;right:4%;top:34px;height:6px;background:var(--water);border-radius:3px}
+.flow li{position:relative;padding:0 12px;text-align:center}
+.flow li .num{display:grid;place-items:center;width:74px;height:74px;margin:0 auto;border-radius:50%;background:#0d1b28;color:#fff;font-size:34px;position:relative;box-shadow:0 0 0 6px var(--paper)}
+.flow li h3{font-size:18px;font-weight:900;margin-top:20px}
+.flow li p{font-size:14px;color:#40566b;margin-top:8px;text-align:left}
+@media (max-width:900px){.flow ol{grid-template-columns:1fr;gap:30px}.flow ol::before{left:36px;right:auto;width:6px;top:10px;bottom:10px;height:auto}.flow li{display:grid;grid-template-columns:74px 1fr;gap:22px;text-align:left;padding:0}.flow li .num{margin:0}.flow li h3{margin-top:6px}}
+
+/* 地域・会社 */
+.area{background:var(--ink)}
+.area .grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-top:46px}
+.area .city{position:relative;padding:44px;background:linear-gradient(135deg,#123153,#0b1d30);overflow:hidden}
+.area .city .nm{font-size:clamp(40px,5vw,66px);font-weight:900;line-height:1.1}
+.area .city p{margin-top:16px;color:#c5d5e3;font-size:15px}
+.area .city .pin{position:absolute;right:28px;top:28px;width:22px;height:22px;border-radius:50%;background:var(--cone);box-shadow:0 0 0 0 rgba(255,122,26,.7);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 26px rgba(255,122,26,0)}100%{box-shadow:0 0 0 0 rgba(255,122,26,0)}}
+dl.co{display:grid;grid-template-columns:8em 1fr;font-size:15px}
+dl.co dt,dl.co dd{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+dl.co dt{color:#8ea6bb;font-weight:700}
+@media (max-width:900px){.area .grid{grid-template-columns:1fr}.area .city{padding:32px}dl.co{grid-template-columns:6.5em 1fr}}
+
+/* 問い合わせ */
+.contact{background:linear-gradient(180deg,#0f2236,#071019);text-align:center}
+.contact h2{margin-top:6px}
+.contact .eyebrow{justify-content:center}
+.contact .eyebrow::after{display:none}
+.cbtns{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:48px auto 0;max-width:980px}
+.cbtns a{padding:28px 18px;font-weight:900;font-size:18px;display:grid;gap:6px}
+.cbtns a small{font-size:13px;font-weight:500;opacity:.85}
+.cbtns .c1{background:var(--water)}
+.cbtns .c2{background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af)}
+.cbtns .c3{background:#fff;color:#0d1b28}
+form.fm{max-width:720px;margin:56px auto 0;text-align:left;display:grid;gap:14px}
+form.fm label{font-weight:700;font-size:14px;display:grid;gap:6px}
+form.fm input,form.fm select,form.fm textarea{font:inherit;padding:14px;border:0;background:#f2f6fa;color:#0d1b28}
+form.fm button{font:inherit;font-weight:900;padding:18px;background:var(--cone);color:#1b0d00;border:0;font-size:17px;cursor:pointer}
+.contact .note{font-size:13px;color:#8ea6bb;margin-top:18px}
+.recruit{margin-top:70px;padding:30px;border:2px dashed rgba(124,196,255,.4);max-width:980px;margin-left:auto;margin-right:auto;font-size:15px;color:#c9d7e4}
+.recruit b{color:#fff;font-size:18px;display:block;margin-bottom:6px}
+@media (max-width:760px){.cbtns{grid-template-columns:1fr}}
+footer{background:#050b12;color:#7f95a9;font-size:13px;padding:40px 0 110px;text-align:center}
+.fix{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;grid-template-columns:1fr 1fr;background:#071019;border-top:1px solid rgba(124,196,255,.2)}
+.fix a{padding:14px 6px;text-align:center;font-weight:900;font-size:15px}
+.fix a:first-child{background:var(--water)}
+@media (max-width:760px){.fix{display:grid}}
+</style>
+</head>
+<body>
+<div class="mihon-bar">【制作見本】株式会社オーエヌプラマーさまのホームページの見本です（ボタンは押しても電話・送信されません）</div>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="mark">ONP</span><span><b>オーエヌプラマー</b><small>豊後高田の水道屋</small></span></a>
+    <nav class="g"><a href="#works">できる工事</a><a href="#check">水もれチェック</a><a href="#case">施工の様子</a><a href="#flow">相談の流れ</a><a href="#area">対応地域</a></nav>
+    <a class="tel-btn" href="#contact">0978-28-9988</a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="bg"></div>
+  <div class="kanji-v">一管入魂</div>
+  <div class="wrap">
+    <div>
+      <p class="place"><span class="mk">【制作見本】</span>大分県豊後高田市｜水道工事・給排水・空調</p>
+      <h1><span class="ln"><span>見えない場所に、</span></span><span class="ln"><span><em>確かな</em>技術を</span></span></h1>
+      <p class="lead">水道本管の工事から、家への給水・下水の取出し、給排水・空調・換気、水もれの修理まで。豊後高田市を拠点に、地面の下の「当たり前に水が出る」を支えています。</p>
+      <div class="btns"><a class="btn main" href="#contact">工事の相談をする →</a><a class="btn line" href="#check">水もれを自分で確かめる</a></div>
+    </div>
+    <div class="xray" aria-label="地上と地下の写真">
+      <img src="trench-blue.webp" alt="地中に布設した青い水道管（オーエヌプラマーの施工）">
+      <img class="over" src="road-valve.webp" alt="工事が終わった道路と仕切弁のふた">
+      <div class="scan"></div>
+      <span class="tag t1">地上：工事のあと</span>
+      <span class="tag t2">その下：私たちの仕事</span>
+      <span class="cap">写真：オーエヌプラマーのインスタの施工写真</span>
+    </div>
+  </div>
+</section>
+
+<div id="works"></div>
+<section class="sec s1">
+  <div class="big-bg" style="right:-2%;top:40px">管</div>
+  <div class="wrap work">
+    <div class="ph vis"><img src="honkan-line.webp" alt="道路の下に水道本管を布設している現場"><img class="sub" src="trench-blue.webp" alt="掘削した溝の中の青い水道管"><span class="lbl">豊後高田市内・水道本管工事</span></div>
+    <div class="vis">
+      <div class="eyebrow"><span class="num">01</span>水道本管工事</div>
+      <h2>街の下に、<br><em>水の道</em>をつなぐ</h2>
+      <p class="tx">掘削、布設、融着、埋め戻し、舗装の復旧まで。限られた道幅の中で重機と手作業を合わせ、水道配水用のポリエチレン管を一本ずつつないでいきます。</p>
+      <ul><li>水道配水用ポリエチレン管の布設</li><li>掘削から舗装の復旧まで</li><li>完成後に残るのは、仕切弁のふただけ</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec s2">
+  <div class="big-bg" style="left:-3%;top:40px">土</div>
+  <div class="wrap work rev">
+    <div class="ph vis"><img src="saddle.webp" alt="本管にサドル分水栓を取り付けて給水管を引き込む作業"><img class="sub" src="gesui-drill.webp" alt="下水の管に穴をあけて支管をつなぐ作業"><span class="lbl">給水・下水の取出し工事</span></div>
+    <div class="vis">
+      <div class="eyebrow"><span class="num">02</span>給水・下水の取出し</div>
+      <h2>新しい家に、<br><em>水を届けて</em>流す</h2>
+      <p class="tx">道路の水道本管にサドル分水栓を取り付けて、家まで給水管を引き込みます。下水は本管への支管の接続から、勾配をとった配管、公共ますの設置まで。家を建てるときの、最初の水まわりです。</p>
+      <ul><li>サドル分水栓の取り付け・給水管の引き込み</li><li>下水本管への支管接続・公共ますの設置</li><li>埋める深さと配管の位置を確かめながら施工</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec s3">
+  <div class="big-bg" style="right:-2%;top:40px">水</div>
+  <div class="wrap work">
+    <div class="ph vis"><img src="indoor-pipe.webp" alt="建物の中の給排水の配管"><img class="sub" src="blue-pipe-road.webp" alt="道路わきに置かれた青い水道管"><span class="lbl">給排水・空調・換気</span></div>
+    <div class="vis">
+      <div class="eyebrow"><span class="num">03</span>給排水・空調・消火配管</div>
+      <h2>建物の中も、<br><em>水と空気</em>の通り道</h2>
+      <p class="tx">建物の中の給水・排水の配管、空調・換気の工事、消火設備の配管も行っています。水もれの修理のご相談もどうぞ。</p>
+      <ul><li>給排水の配管工事</li><li>空調・換気の工事</li><li>消火設備の配管・水もれの修理</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec check" id="check">
+  <div class="wrap">
+    <div class="eyebrow"><span class="num">04</span>水もれチェック</div>
+    <h2>水道代が急に高い？<br><em>メーターで</em>確かめる</h2>
+    <p class="intro">家の水を全部止めたまま、水道メーターの小さな羽根（パイロット）が回っていたら、どこかで水がもれているかもしれません。下のボタンで、メーターを見たときの様子をえらんでください。</p>
+    <div class="meter">
+      <div class="dial vis" aria-hidden="true">
+        <div class="digits"><span>0</span><span>4</span><span>2</span><span>7</span><span class="r">3</span></div>
+        <div class="unit">m³</div>
+        <div class="pilot" id="pilot"><i></i></div>
+        <div class="pl">パイロット</div>
+      </div>
+      <div>
+        <div class="steps-q">
+          <div class="q"><h3>1．家の中の蛇口を全部しめる</h3><p>トイレのタンクに水がたまり終わるまで、少し待ちます。</p></div>
+          <div class="q"><h3>2．水道メーターのふたを開ける</h3><p>多くは家の前の地面や、敷地の入り口ちかくにあります。</p></div>
+          <div class="q"><h3>3．パイロットを見る</h3><p>回っているか、止まっているか。</p></div>
+        </div>
+        <div class="toggle"><button type="button" data-k="stop" class="on">止まっている</button><button type="button" data-k="spin">ゆっくり回っている</button></div>
+        <div class="answer" id="ans"><b>止まっているなら</b>、メーターから先の管で水がもれている様子はありません。気になる所があれば、その場所の写真を送ってください。</div>
+        <p class="note-s">【制作見本】作るときは、オーエヌプラマーさんの言葉と写真に合わせて直します。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec case" id="case">
+  <div class="big-bg" style="right:-2%;top:30px">掘</div>
+  <div class="wrap">
+    <div class="eyebrow"><span class="num">05</span>施工の様子</div>
+    <h2>掘って、つないで、<br><em>元の道</em>にもどす</h2>
+    <div class="ba vis" id="ba">
+      <img src="toridashi-dig.webp" alt="掘削中の現場">
+      <img class="after" src="road-valve.webp" alt="工事が終わった道路と仕切弁のふた" id="baAfter">
+      <span class="l a">工事中</span><span class="l b">完成</span>
+      <div class="bar" id="baBar"></div><div class="knob" id="baKnob">⇆</div>
+      <input type="range" min="0" max="100" value="50" id="baIn" aria-label="工事中と完成をくらべる">
+    </div>
+    <p class="cap">つまみを左右に動かすと、工事中と完成後をくらべられます（写真はインスタの別々の現場の写真です。作るときは同じ現場の前後の写真に差しかえます）。</p>
+    <p class="quote vis">掘削の跡は消え、街はいつもの風景に戻る。<small>オーエヌプラマーのインスタ（2026年12月16日の投稿）より</small></p>
+    <div class="strip">
+      <figure><img src="honkan-dig.webp" alt="重機で掘削している水道本管工事" loading="lazy"><figcaption>水道本管工事（12月）</figcaption></figure>
+      <figure><img src="trench-blue.webp" alt="溝の中に布設した青い管" loading="lazy"><figcaption>ハイポリ管の布設（12月）</figcaption></figure>
+      <figure><img src="gesui-drill.webp" alt="下水の管に穴をあける作業" loading="lazy"><figcaption>下水本管への穿孔（12月）</figcaption></figure>
+      <figure><img src="saddle-bolt.webp" alt="サドル分水栓をボルトで締める作業" loading="lazy"><figcaption>サドル分水栓の取り付け</figcaption></figure>
+      <figure><img src="road-valve.webp" alt="工事後の仕切弁" loading="lazy"><figcaption>完成。残るのは仕切弁だけ</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec gm">
+  <div class="wrap">
+    <div class="eyebrow"><span class="num">06</span>見本を作った理由</div>
+    <h2>Googleで探す人に、<br><em>先に見つけてもらう</em></h2>
+    <div class="box">
+      <div class="search vis">
+        <div class="bar2">豊後高田市 水道工事</div>
+        <div class="three"><div>地図の一番上に出る 3社</div><div>（ここに入ると、電話されやすい）</div><div class="me">オーエヌプラマーさんは、地図の一覧の7番目</div></div>
+      </div>
+      <div class="tx vis">
+        <p>お客さんがGoogleで「豊後高田市 水道工事」と調べると、一番上に地図と3社だけが出ます。今、オーエヌプラマーさんはその3社に入っていなくて、<strong>地図の一覧を開いて7番目</strong>でした（12月26日に確認）。</p>
+        <p>マップの口コミは1件で、ウェブサイトの欄は、Wixの無料のアドレス（onoost.wixsite.com）のままです。インスタにはこれだけの現場が毎週のっているので、その中身をこのページとマップに出していけます。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec flow" id="flow">
+  <div class="wrap">
+    <div class="eyebrow"><span class="num">07</span>相談の流れ</div>
+    <h2>電話1本、DM1通から</h2>
+    <ol>
+      <li class="vis"><span class="num">1</span><div><h3>ご連絡</h3><p>電話かインスタのDMで、場所と困っていることを教えてください。</p></div></li>
+      <li class="vis"><span class="num">2</span><div><h3>現地を見る</h3><p>水もれの場所や、引き込む管の位置を見に行きます。</p></div></li>
+      <li class="vis"><span class="num">3</span><div><h3>お見積り</h3><p>工事の中身と金額をお伝えします。</p></div></li>
+      <li class="vis"><span class="num">4</span><div><h3>工事</h3><p>掘削から配管、埋め戻し、復旧まで行います。</p></div></li>
+      <li class="vis"><span class="num">5</span><div><h3>完了のご報告</h3><p>工事が終わったら、ご報告します。</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec area" id="area">
+  <div class="wrap">
+    <div class="eyebrow"><span class="num">08</span>対応地域・会社のこと</div>
+    <h2>豊後高田市の<br><em>水道屋</em>です</h2>
+    <div class="grid">
+      <div class="city vis"><span class="pin"></span><div class="nm">豊後高田市</div><p>大分県豊後高田市界を拠点に、市内の水道工事・給排水の工事をしています。</p></div>
+      <dl class="co vis">
+        <dt>会社名</dt><dd>株式会社オーエヌプラマー</dd>
+        <dt>所在地</dt><dd>〒879-0615 大分県豊後高田市界1592番地2</dd>
+        <dt>電話</dt><dd>0978-25-5003（本社）<br>0978-28-9988（営業所）</dd>
+        <dt>営業時間</dt><dd>月〜金 8:00〜17:00（土・日 定休）</dd>
+        <dt>工事</dt><dd>水道本管工事・給排水・空調・換気・消火配管・水もれ修理</dd>
+        <dt>インスタ</dt><dd>@onplumber</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="sec contact" id="contact">
+  <div class="wrap">
+    <div class="eyebrow"><span class="num">09</span>お問い合わせ</div>
+    <h2>水のことなら、<br><em>まず相談</em>を</h2>
+    <div class="cbtns">
+      <a class="c1" href="#contact" onclick="return false">電話する<small>0978-28-9988（平日 8:00〜17:00）</small></a>
+      <a class="c2" href="#contact" onclick="return false">インスタでDM<small>@onplumber</small></a>
+      <a class="c3" href="#fm" onclick="document.getElementById('fm').scrollIntoView({behavior:'smooth'});return false">フォームで送る<small>写真もつけられます</small></a>
+    </div>
+    <form class="fm" id="fm" onsubmit="alert('【制作見本】このフォームは送信されません');return false">
+      <label>お名前<input type="text" placeholder="例）豊後 太郎"></label>
+      <label>ご相談の内容<select><option>水もれ・水道代が高い</option><option>新築の給水・下水の引き込み</option><option>給排水・空調・換気</option><option>その他</option></select></label>
+      <label>場所・くわしく<textarea rows="4" placeholder="例）豊後高田市○○、庭の地面がいつもぬれている"></textarea></label>
+      <button type="submit">相談を送る（見本なので送られません）</button>
+    </form>
+    <p class="note">【制作見本】このページのボタンは押しても電話・送信はされません。</p>
+    <div class="recruit vis"><b>現場スタッフ募集中</b>未経験からの挑戦も歓迎しています。くわしくはインスタのプロフィールのリンクか、DMで。</div>
+  </div>
+</section>
+
+<footer>【制作見本】株式会社オーエヌプラマー｜大分県豊後高田市界1592番地2<br>写真はすべてオーエヌプラマーさんのインスタ・ホームページの施工写真です。</footer>
+<div class="fix"><a href="#contact">電話する</a><a href="#fm">相談フォーム</a></div>
+
+<script>
+(function(){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12});
+  document.querySelectorAll('.vis').forEach(function(el){io.observe(el)});
+  setTimeout(function(){document.querySelectorAll('.vis').forEach(function(el){el.classList.add('on')})},6000);
+  // 前後くらべ
+  var inp=document.getElementById('baIn'),af=document.getElementById('baAfter'),bar=document.getElementById('baBar'),kn=document.getElementById('baKnob');
+  function setBA(v){af.style.clipPath='inset(0 0 0 '+v+'%)';bar.style.left=v+'%';kn.style.left=v+'%'}
+  inp.addEventListener('input',function(){setBA(inp.value)});
+  // 水もれチェック
+  var ans=document.getElementById('ans'),pilot=document.getElementById('pilot');
+  var T={stop:'<b>止まっているなら</b>、メーターから先の管で水がもれている様子はありません。気になる所があれば、その場所の写真を送ってください。',
+         spin:'<b>回っているなら</b>、メーターから先のどこかで水がもれているかもしれません。地面がいつもぬれている所、水の音がする所があれば、その写真といっしょにご相談ください。'};
+  document.querySelectorAll('.toggle button').forEach(function(b){b.addEventListener('click',function(){
+    document.querySelectorAll('.toggle button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+    ans.innerHTML=T[b.dataset.k];ans.classList.toggle('warn',b.dataset.k==='spin');pilot.classList.toggle('spin',b.dataset.k==='spin');
+  })});
+})();
+</script>
+</body>
+</html>
