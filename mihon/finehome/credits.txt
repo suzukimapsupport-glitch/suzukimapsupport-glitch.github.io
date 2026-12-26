@@ -1,0 +1,18 @@
+株式会社ファインホーム 制作見本 写真の出どころ（12/26）
+
+■ 本物（インスタ @finehome.19930726 の投稿 DhVObofmbE1（12/24・守口市の外壁塗装）の1枚目。media/?size=l）
+  hero.webp … そのまま（ヒーロー）
+  case.webp … 家の正面だけ切り出し（施工事例）
+  t-brick.webp … 正面のレンガ調の外壁を細く切り出し（01の重なりの図・遊びのベルアートの柄）
+
+■ イメージ（Pexels・Pexels License＝無料・商用OK。ページで「Free」表示とAI生成の表示がないことを確認）ページに「写真はイメージです」
+  wash.webp … 02 洗う「Back View of a Person Pressure Washing a House」撮影：Caitlin Whealy
+     https://www.pexels.com/photo/back-view-of-a-person-pressure-washing-a-house-5652626/
+  rain.webp … 03 防ぐ（背景にうすく）「Rain Drops」投稿：Pixabay（Pexels上）
+     https://www.pexels.com/photo/rain-drops-459451/
+  room.webp … 04 張りかえる「Empty room of modern apartment」撮影：Max Vakhtbovych
+     https://www.pexels.com/photo/empty-room-of-modern-apartment-7031599/
+     加工：スクロールで「古い壁紙」の色の帯がはがれる効果はCSSで重ねているだけ（写真は加工していない）
+
+■ Googleマップのお客さんの写真（口コミの写真）は使っていない。AI画像・Mixkitは使っていない。
+■ フォント：Google Fonts（Shippori Mincho B1・BIZ UDPGothic／SIL Open Font License）
