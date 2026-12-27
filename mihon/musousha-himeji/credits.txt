@@ -1,0 +1,21 @@
+株式会社夢創社 制作見本 写真の出どころ（12/27）
+
+■ 本物（インスタ @k.musousha の投稿の1枚目。media/?size=l。下の「AFTER・夢創社」の文字の帯を切り落とした）
+  h-white.webp … DhVSeUdE1IK（12/24）外壁塗装｜ホワイト（南欧風）… ヒーロー・01の場面・遊び・施工事例
+  h-navy.webp … DhX75xUE9yc（12/25）外壁塗装｜ネイビー … ヒーロー・遊び・施工事例
+  h-graybrown.webp … DhVSLljkxei 外壁塗装｜ダークグレー×ブラウン
+  h-khaki.webp … DhVRw4CExOA 外壁塗装｜カーキ×ベージュ
+  h-whitegray.webp … DhVSqwGE8Hk 外壁塗装｜ホワイト×ダークグレー
+
+■ 本物（会社HP https://k-musousha.com/ の写真・絵）
+  ashiba.webp … ご挨拶ページの写真（夢創社の看板がかかった足場）
+  chara.svg … キャラクター「夢ちゃん・創くん」（ご挨拶ページ）
+  help-1〜8.svg … サービス内容ページ「暮らしのお手伝い」の絵
+
+■ いまのHPの写真（会社の施工写真かどうかは不明なので、ページに「写真はイメージです（いまのホームページの写真）」と表示）
+  p-roller.webp（トップ）／e-yane.webp（私たちの想い）／e-toi.webp・e-bousui.webp（サービス内容・外装）
+  i-kitchen・i-bath・i-toilet・i-kyuto・i-hood・i-cross・i-floor・i-tesuri・i-fusuma.webp（サービス内容・内装）
+
+■ 無料素材（Pexels/Pixabay）・AI画像は使っていない
+■ 家の図（色の試着室）と地図の絵は、ページの中のSVGで描いている
+■ フォント：Google Fonts（Zen Maru Gothic・Zen Kaku Gothic New／SIL Open Font License）
