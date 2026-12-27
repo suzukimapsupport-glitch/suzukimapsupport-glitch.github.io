@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>takiya内装｜広島市佐伯区のクロス（壁紙）・床の貼り替え【制作見本】</title>
+<meta name="description" content="広島市佐伯区のクロス屋、takiya内装の制作見本です。クロス（壁紙）の貼り替え・補修、床の貼り替え。現地確認から施工完了まで一貫対応。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kaisei+Opti:wght@500;700&family=IBM+Plex+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#221a20;--plum:#35212f;--plum2:#4a2f42;--linen:#f5f0e8;--linen2:#ebe3d6;
+  --sage:#c7cfba;--sage2:#aeb99f;--sage-d:#4f5c46;--rose:#ecd8cf;--rose2:#dcbcb0;
+  --moss:#262a1f;--moss2:#33382a;--acc:#b23f5c;--acc2:#d6738b;--pale:#f3c9d2;
+  --mincho:"Kaisei Opti","Hiragino Mincho ProN","Yu Mincho",serif;
+  --gothic:"IBM Plex Sans JP","Hiragino Sans","Yu Gothic",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font-family:var(--gothic);color:var(--ink);background:var(--linen);line-height:1.9;font-size:16px;-webkit-font-smoothing:antialiased;line-break:strict;word-break:auto-phrase;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,.hd-t{font-family:var(--mincho);font-weight:700;word-break:keep-all;overflow-wrap:anywhere;line-height:1.35;letter-spacing:.02em}
+.wrap{width:min(1200px,90vw);margin:0 auto}
+.note{font-size:12px;letter-spacing:.04em;opacity:.78}
+.tag{display:inline-block;font-family:var(--gothic);font-size:11px;font-weight:700;letter-spacing:.08em;border:1px solid currentColor;padding:1px 7px;line-height:1.6;vertical-align:middle}
+
+/* header */
+.hd{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:16px 4vw;color:var(--linen);transition:background .35s,padding .35s}
+.hd.solid{background:rgba(34,26,32,.94);padding:10px 4vw;backdrop-filter:blur(6px)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--mincho);font-weight:700;font-size:21px;letter-spacing:.04em}
+.logo .mk{width:30px;height:30px;display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.logo .mk i{background:var(--pale)}
+.logo .mk i:nth-child(2){background:var(--sage)}
+.logo .mk i:nth-child(3){background:var(--linen)}
+.nav{display:flex;align-items:center;gap:26px;font-size:14px;font-weight:500}
+.nav a.tx{text-decoration:none;opacity:.92}
+.nav a.tx:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
+.nav .tel{background:var(--acc);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;letter-spacing:.06em;line-height:1.3;text-align:center}
+.nav .tel small{display:block;font-size:10.5px;font-weight:500;opacity:.9}
+@media (max-width:980px){.nav a.tx{display:none}}
+@media (max-width:600px){.logo{font-size:18px}.nav .tel{padding:8px 12px;font-size:13px}.nav .tel small{display:none}}
+
+/* hero */
+.hero{position:relative;height:100svh;min-height:620px;max-height:1100px;overflow:hidden;background:#2a2026;container-type:size;color:var(--linen)}
+.stage{position:absolute;--sw:max(100cqw,149.96cqh);width:var(--sw);aspect-ratio:1600/1067;top:50%;left:clamp(calc(100cqw - var(--sw)),calc(50cqw - var(--fx,.5) * var(--sw)),0px);transform:translateY(-50%)}
+.stage>img{width:100%;height:100%;object-fit:cover}
+.wall{position:absolute;left:52.69%;top:12.09%;width:36.69%;height:66.35%;overflow:hidden}
+.wall .old{position:absolute;inset:0;mix-blend-mode:multiply;background:
+  radial-gradient(ellipse 30% 18% at 22% 30%,rgba(160,130,70,.22),transparent 70%),
+  radial-gradient(ellipse 18% 26% at 78% 64%,rgba(150,120,60,.18),transparent 70%),
+  radial-gradient(ellipse 40% 12% at 50% 98%,rgba(120,95,60,.25),transparent 70%),
+  linear-gradient(#efe3c6,#e9dcbd)}
+.strips{position:absolute;inset:0;display:flex}
+.strip{position:relative;flex:1;overflow:hidden}
+.strip i{position:absolute;top:0;bottom:0;width:600%;left:calc(var(--i) * -100%);mix-blend-mode:multiply;background-color:#c9d1bb;background-size:16.6667% auto;clip-path:inset(0 0 100% 0);animation:drop 1s cubic-bezier(.55,.06,.3,1) forwards;animation-delay:calc(var(--i) * .3s + .5s)}
+.strip b{position:absolute;left:-3px;right:-3px;top:0;height:clamp(8px,1.3vw,18px);background:linear-gradient(#f7f3ea,#d9d2c2 45%,#a89f8c 100%);box-shadow:0 6px 10px rgba(0,0,0,.28);opacity:0;animation:roll 1s cubic-bezier(.55,.06,.3,1) forwards;animation-delay:calc(var(--i) * .3s + .5s)}
+.strip::after{content:"";position:absolute;top:0;bottom:0;left:0;width:1px;background:rgba(255,255,255,.7);opacity:0;animation:seam 1.5s ease forwards;animation-delay:calc(var(--i) * .3s + .5s)}
+.strip:first-child::after{display:none}
+@keyframes drop{to{clip-path:inset(0 0 0 0)}}
+@keyframes roll{0%{top:0;opacity:1}92%{opacity:1}100%{top:100%;opacity:0}}
+@keyframes seam{0%{opacity:0}20%{opacity:.9}70%{opacity:.5}100%{opacity:0}}
+.sw{position:absolute;left:60.875%;top:50.23%;width:1.375%;height:3.47%;background-image:url(img/hero-room.webp);background-size:7272.7% auto;background-position:61.71% 51.98%}
+.walltag{position:absolute;left:53.6%;top:13.6%;font-size:clamp(11px,.85vw,13px);font-weight:700;letter-spacing:.08em;color:var(--sage-d);background:rgba(245,240,232,.86);padding:3px 9px;opacity:0;transform:translateY(6px);animation:tagin .7s ease forwards 3.3s}
+@keyframes tagin{to{opacity:1;transform:none}}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(30,20,27,.88) 0%,rgba(30,20,27,.62) 34%,rgba(30,20,27,.08) 52%,transparent 60%),linear-gradient(0deg,rgba(30,20,27,.55),transparent 30%)}
+.hero-in{position:absolute;left:6vw;bottom:13vh;width:min(560px,44vw);z-index:3}
+.eyebrow{font-size:14px;font-weight:700;letter-spacing:.14em;color:var(--pale);display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:34px;height:2px;background:var(--pale)}
+.hero h1{font-size:clamp(40px,5.2vw,78px);margin:18px 0 20px;line-height:1.22}
+.hero h1 em{font-style:normal;color:var(--pale)}
+.hero p.lead{font-size:clamp(15px,1.15vw,17px);font-weight:500;max-width:30em}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:14px;text-decoration:none;font-weight:700;font-size:15px;letter-spacing:.06em;padding:16px 24px;border:2px solid transparent;cursor:pointer;font-family:inherit;line-height:1.3}
+.btn.p{background:var(--acc);color:#fff}
+.btn.p:hover{background:#9a3149}
+.btn.g{border-color:rgba(245,240,232,.75);color:var(--linen);background:transparent}
+.btn.g:hover{background:rgba(245,240,232,.12)}
+.btn .ar{display:inline-block;width:22px;height:1.5px;background:currentColor;position:relative}
+.btn .ar::after{content:"";position:absolute;right:0;top:-4px;width:9px;height:9px;border-top:1.5px solid currentColor;border-right:1.5px solid currentColor;transform:rotate(45deg)}
+.hero-note{position:absolute;left:6vw;bottom:4vh;z-index:3;font-size:12px;display:flex;gap:10px;align-items:center;max-width:88vw;line-height:1.6}
+.hero-note .tag{flex:none}
+@media (max-width:760px){
+  .hero{--fx:.73}
+  .hero .shade{background:linear-gradient(0deg,rgba(30,20,27,.95) 0%,rgba(30,20,27,.86) 42%,rgba(30,20,27,.2) 66%,transparent 78%)}
+  .hero-in{left:6vw;right:6vw;width:auto;bottom:calc(64px + 7vh)}
+  .hero h1{margin:12px 0 14px}
+  .btns{margin-top:20px}
+  .btn{padding:14px 18px;font-size:14px}
+  .hero-note{bottom:calc(64px + 2vh);font-size:11px}
+  .walltag{left:60%;top:24%}
+  .hero-note .lg{display:none}
+}
+@media (max-width:860px){.hero-note{bottom:76px}.hero-in{bottom:120px}}
+@media (min-width:761px) and (max-width:1100px){.hero{--fx:.6}.hero .shade{background:linear-gradient(0deg,rgba(30,20,27,.92) 0%,rgba(30,20,27,.7) 40%,transparent 70%)}.hero-in{width:auto;right:6vw}}
+
+/* index */
+.menu{background:var(--linen);padding:90px 0 80px}
+.menu .hd-t{font-size:clamp(26px,2.6vw,38px);margin-bottom:10px}
+.menu .sub{max-width:40em;margin-bottom:44px}
+.mlist{display:grid;grid-template-columns:repeat(4,1fr);border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink)}
+.mlist a{position:relative;display:block;text-decoration:none;padding:26px 22px 30px;border-left:1px solid rgba(34,26,32,.25);overflow:hidden;isolation:isolate}
+.mlist a:first-child{border-left:0}
+.mlist a::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--c);transform:scaleY(0);transform-origin:top;transition:transform .55s cubic-bezier(.55,.06,.3,1)}
+.mlist a:hover::before,.mlist a:focus-visible::before{transform:scaleY(1)}
+.mlist .n{font-family:var(--mincho);font-size:14px;letter-spacing:.1em;opacity:.7}
+.mlist .v{font-family:var(--mincho);font-size:clamp(44px,4.4vw,64px);line-height:1.15;display:block;margin:6px 0 8px}
+.mlist .t{display:block;font-weight:700;font-size:15px}
+.mlist .d{display:block;font-size:13px;opacity:.8;margin-top:4px;line-height:1.7}
+.hours{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:22px;font-size:14px;font-weight:500}
+.hours b{font-weight:700}
+@media (max-width:860px){.mlist{grid-template-columns:repeat(2,1fr)}.mlist a:nth-child(3){border-left:0}.mlist a:nth-child(n+3){border-top:1px solid rgba(34,26,32,.25)}}
+@media (max-width:420px){.mlist a{padding:20px 14px 22px}}
+
+/* scenes */
+.scene{position:relative;overflow:hidden;padding:clamp(90px,12vh,140px) 0;min-height:92vh;display:flex;align-items:center}
+.scene .big{position:absolute;font-family:var(--mincho);font-weight:700;font-size:clamp(220px,34vw,520px);line-height:1;top:50%;right:-2vw;transform:translateY(calc(-50% + var(--py,0px)));opacity:.13;pointer-events:none;user-select:none;writing-mode:vertical-rl;white-space:nowrap}
+.scene .grid{position:relative;display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(36px,5vw,80px);align-items:center}
+.scene.rev .grid{grid-template-columns:1fr 1.1fr}
+.scene.rev .ph{order:2}
+.scene.rev .big{right:auto;left:-2vw}
+.scene .no{font-family:var(--mincho);font-size:15px;letter-spacing:.14em;display:flex;align-items:center;gap:14px;margin-bottom:16px}
+.scene .no::after{content:"";width:60px;height:1.5px;background:currentColor;opacity:.7}
+.scene h2{font-size:clamp(32px,3.6vw,54px);margin-bottom:22px}
+.scene p{max-width:30em}
+.scene .pts{list-style:none;margin-top:26px;display:grid;gap:0;max-width:28em}
+.scene .pts li{padding:12px 0 12px 26px;position:relative;border-top:1px solid currentColor;border-color:rgba(127,127,127,.35);font-weight:500;font-size:15px}
+.scene .pts li::before{content:"";position:absolute;left:2px;top:22px;width:12px;height:6px;background:currentColor;opacity:.7}
+.ph{position:relative}
+.ph figure{position:relative;overflow:hidden}
+.ph img{width:100%;height:auto;transform:scale(calc(1.08 - var(--pz,0)*.08));transition:transform .1s linear}
+.ph figcaption{font-size:12px;margin-top:10px;opacity:.85;line-height:1.6}
+.ig{display:inline-block;font-weight:700;letter-spacing:.06em;margin-right:6px}
+.s1{background:var(--sage);color:#1f261b}
+.s1 .big{color:var(--sage-d);opacity:.2}
+.s2{background:var(--rose);color:#3a2028}
+.s2 .big{color:#a9707f;opacity:.2}
+.s3{background:var(--moss);color:#ece6d8}
+.s3 .big{color:#8c9a6e;opacity:.16}
+.s4{background:var(--plum);color:#f3e9ee}
+.s4 .big{color:var(--acc2);opacity:.15}
+.s2 .ph img,.s4 .ph .main img{aspect-ratio:4/5;object-fit:cover}
+.s4 .ph{display:grid;grid-template-columns:1fr;position:relative}
+.s4 .ph .sub{position:absolute;left:-12%;bottom:-8%;width:52%;box-shadow:0 18px 40px rgba(0,0,0,.4);border:6px solid var(--plum)}
+.s4 .ph .sub img{transform:none}
+.s4 .ph .sub figcaption{position:absolute;left:0;right:0;bottom:0;margin:0;padding:6px 8px;background:rgba(34,26,32,.82);font-size:11px}
+.ovn{position:absolute;right:10px;top:10px;z-index:2;font-size:11px;background:rgba(34,26,32,.75);color:#fff;padding:2px 8px}
+.s4 .jump{display:inline-flex;margin-top:28px;color:var(--pale);font-weight:700;text-decoration:none;gap:12px;align-items:center;border-bottom:1.5px solid currentColor;padding-bottom:4px}
+.frame1{background:#fff;padding:10px 10px 0;box-shadow:0 20px 50px rgba(30,40,25,.25)}
+.frame1 figcaption{padding:6px 2px 10px;margin:0 !important;color:#333}
+@media (max-width:860px){
+  .scene{min-height:0}
+  .scene .grid,.scene.rev .grid{grid-template-columns:1fr;gap:34px}
+  .scene.rev .ph{order:0}
+  .scene .big{font-size:52vw;top:30%}
+  .s4 .ph{margin-left:8%}
+  .s4 .ph .sub{left:-10%;width:56%}
+  .s2 .ph,.s4 .ph{max-width:520px}
+}
+
+/* play */
+.play{background:var(--linen2);padding:clamp(90px,12vh,140px) 0}
+.play .head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:44px}
+.play h2{font-size:clamp(32px,3.7vw,56px)}
+.play .src{font-size:13px;margin-top:10px;opacity:.75}
+.tabs{display:flex;border-bottom:1.5px solid var(--ink);margin-bottom:0;overflow-x:auto;scrollbar-width:none}
+.tabs button{appearance:none;border:0;background:transparent;font-family:var(--mincho);font-weight:700;font-size:clamp(16px,1.5vw,21px);padding:14px 26px 12px;cursor:pointer;color:var(--ink);opacity:.5;position:relative;white-space:nowrap}
+.tabs button[aria-selected="true"]{opacity:1}
+.tabs button[aria-selected="true"]::after{content:"";position:absolute;left:0;right:0;bottom:-1.5px;height:5px;background:var(--acc)}
+.tabs button span{font-size:.75em;margin-right:6px;opacity:.7}
+.pbox{display:grid;grid-template-columns:minmax(280px,.8fr) 1.2fr;gap:clamp(24px,4vw,56px);padding-top:34px;align-items:start}
+.book{position:relative;background:#fbf8f2;padding:28px 26px 24px;box-shadow:0 1px 0 rgba(0,0,0,.08),0 24px 40px -24px rgba(60,40,50,.35)}
+.book .lbl{font-size:12px;font-weight:700;letter-spacing:.1em;opacity:.7;margin-bottom:12px;display:flex;justify-content:space-between}
+.card{position:relative;width:100%;aspect-ratio:148/100;background-color:#eee;background-size:34% auto;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.card::after{position:absolute;right:8px;bottom:8px;font-size:11px;font-weight:700;color:#3a2a30;background:rgba(251,248,242,.9);padding:1px 7px;content:attr(data-n)}
+.ctrl{margin-top:22px}
+.ctrl .q{font-weight:700;font-size:14px;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{appearance:none;font-family:inherit;font-size:14px;font-weight:500;border:1.5px solid rgba(34,26,32,.35);background:transparent;padding:8px 14px 8px 8px;display:flex;align-items:center;gap:9px;cursor:pointer;color:var(--ink)}
+.chips button i{width:26px;height:26px;display:block;background-size:cover;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
+.chips button[aria-pressed="true"]{border-color:var(--ink);background:#fff;box-shadow:inset 0 0 0 1px var(--ink)}
+.seg{display:inline-flex;border:1.5px solid var(--ink);margin-top:4px}
+.seg button{appearance:none;font-family:inherit;font-size:14px;font-weight:700;border:0;background:transparent;padding:9px 16px;cursor:pointer;color:var(--ink)}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--linen)}
+.range{width:100%;accent-color:var(--acc);margin-top:6px}
+.rl{display:flex;justify-content:space-between;font-size:13px;font-weight:700}
+.tip{margin-top:22px;padding:16px 18px;background:var(--plum);color:var(--linen);font-size:15px;line-height:1.8}
+.tip b{color:var(--pale)}
+.room{position:relative}
+.rstage{position:relative;aspect-ratio:1224/1300;overflow:hidden;background:#ddd;width:min(100%,calc(74vh * 1224 / 1300));margin-left:auto}
+.tape{position:absolute;left:12%;top:40%;width:15%;aspect-ratio:148/100;box-shadow:0 2px 6px rgba(0,0,0,.25);transition:opacity .4s}
+.tape::before{content:"";position:absolute;left:30%;top:-6px;width:40%;height:12px;background:rgba(240,235,215,.85);transform:rotate(-3deg)}
+.tape span{position:absolute;left:0;right:0;top:100%;margin-top:6px;font-size:11px;font-weight:700;color:#3a2a30;text-align:center;white-space:nowrap}
+.rstage>img{width:100%;height:100%;object-fit:cover}
+.rwall{position:absolute;left:0;right:0;top:0;height:62.06%;overflow:hidden}
+.rpaper{position:absolute;inset:0;mix-blend-mode:multiply;background-size:4.2% auto;transition:opacity .6s,clip-path .7s cubic-bezier(.55,.06,.3,1),background-color .4s}
+.rlight{position:absolute;inset:0;pointer-events:none;transition:opacity .2s}
+.rlight.night{mix-blend-mode:multiply;background:radial-gradient(ellipse 70% 55% at 50% 8%,rgba(255,214,160,1),rgba(196,140,90,1) 55%,rgba(90,62,48,1) 100%)}
+.rlight.day{mix-blend-mode:soft-light;background:linear-gradient(100deg,rgba(210,230,255,.9),rgba(255,255,255,.2) 60%)}
+.rlabel{position:absolute;left:14px;top:14px;background:rgba(245,240,232,.9);font-size:12px;font-weight:700;padding:4px 10px;letter-spacing:.06em}
+.room figcaption{font-size:12px;margin-top:8px;opacity:.75;text-align:right}
+.verdict{position:absolute;left:14px;right:14px;bottom:14px;background:rgba(34,26,32,.86);color:#fff;padding:12px 14px;font-size:14px;font-weight:500;line-height:1.7}
+@media (max-width:860px){
+  .play .head{grid-template-columns:1fr;gap:12px}
+  .pbox{grid-template-columns:1fr}
+  .room{order:-1}
+  .book{display:flex;flex-direction:column;padding:20px 18px}
+  .book .ctrl{order:-1;margin:0 0 18px}
+  .card{aspect-ratio:148/70}
+  .rstage{max-height:none}
+  .tabs button{padding:12px 16px 10px}
+}
+
+/* cases */
+.cases{background:var(--linen);padding:clamp(90px,12vh,140px) 0}
+.cases h2{font-size:clamp(30px,3.4vw,50px);margin-bottom:12px}
+.cgrid{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(24px,3vw,44px);margin-top:44px;align-items:start}
+.citem img{width:100%;height:auto}
+.citem .meta{display:flex;gap:12px;align-items:baseline;margin-top:12px;font-size:13px;font-weight:700;letter-spacing:.04em}
+.citem .meta time{font-family:var(--mincho);font-size:15px}
+.citem p{font-size:15px;margin-top:4px}
+.cright{display:grid;gap:clamp(24px,3vw,40px)}
+.know{background:var(--sage);padding:28px 28px 26px;color:#1f261b}
+.know h3{font-size:clamp(20px,1.8vw,26px);margin-bottom:8px}
+.know p{font-size:15px}
+.know .stamp{margin-top:16px;padding-top:14px;border-top:1px solid rgba(31,38,27,.3);font-size:14px}
+@media (max-width:860px){.cgrid{grid-template-columns:1fr}.cgrid .tall{max-width:440px}}
+.tall img{aspect-ratio:3/4;object-fit:cover;object-position:center 45%}
+
+/* why */
+.why{background:var(--ink);color:var(--linen);padding:80px 0}
+.why .row{display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,4vw,60px);align-items:start}
+.why .k{font-family:var(--mincho);font-size:14px;letter-spacing:.14em;color:var(--pale);padding-top:8px;white-space:nowrap}
+.why h2{font-size:clamp(24px,2.5vw,36px);margin-bottom:18px}
+.serp{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:26px;border:1px solid rgba(245,240,232,.3)}
+.serp div{padding:18px 18px 20px;border-left:1px solid rgba(245,240,232,.3);font-size:14px;line-height:1.7}
+.serp div:first-child{border-left:0}
+.serp b{display:block;font-family:var(--mincho);font-size:clamp(17px,1.5vw,21px);margin-bottom:6px;color:#fff}
+.serp .x b{color:var(--pale)}
+@media (max-width:760px){.why .row{grid-template-columns:1fr;gap:6px}.serp{grid-template-columns:1fr}.serp div{border-left:0;border-top:1px solid rgba(245,240,232,.3)}.serp div:first-child{border-top:0}}
+
+/* flow */
+.flow{background:var(--rose);padding:clamp(90px,12vh,140px) 0;color:#3a2028;overflow:hidden}
+.flow h2{font-size:clamp(30px,3.4vw,50px);margin-bottom:12px}
+.rollbar{position:relative;height:16px;margin:54px 0 0;background:rgba(58,32,40,.12)}
+.rollbar i{position:absolute;left:0;top:0;bottom:0;width:calc(var(--fp,0) * 100%);background-color:#c7cfba;background-size:auto 100%;box-shadow:inset 0 -2px 0 rgba(0,0,0,.08)}
+.rollbar i::after{content:"";position:absolute;right:-10px;top:-6px;bottom:-6px;width:20px;border-radius:10px;background:linear-gradient(90deg,#a89f8c,#efe9dc 45%,#cfc7b6)}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;list-style:none}
+.steps li{padding:26px 20px 0 0;position:relative}
+.steps .sn{font-family:var(--mincho);font-size:clamp(40px,3.6vw,56px);line-height:1;color:var(--acc)}
+.steps h3{font-size:clamp(18px,1.6vw,22px);margin:12px 0 8px}
+.steps p{font-size:14.5px;line-height:1.8}
+@media (max-width:900px){
+  .rollbar{display:none}
+  .steps{grid-template-columns:1fr;margin-top:30px;border-left:3px solid var(--sage2)}
+  .steps li{padding:0 0 26px 26px;display:grid;grid-template-columns:auto 1fr;column-gap:18px;align-items:baseline}
+  .steps .sn{font-size:36px;grid-row:span 2}
+  .steps h3{margin:0 0 4px}
+}
+
+/* area + contact */
+.area{background:var(--linen);padding:clamp(90px,12vh,130px) 0}
+.area .row{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(30px,5vw,80px);align-items:start}
+.area h2{font-size:clamp(30px,3.4vw,50px);margin-bottom:18px}
+.base{font-family:var(--mincho);font-weight:700;font-size:clamp(22px,2.2vw,32px);line-height:1.5;margin:26px 0 8px}
+.base small{display:block;font-family:var(--gothic);font-size:14px;font-weight:500;opacity:.75}
+.tbl{width:100%;border-collapse:collapse;font-size:15px}
+.tbl th,.tbl td{text-align:left;padding:14px 4px;border-bottom:1px solid rgba(34,26,32,.2);vertical-align:top}
+.tbl th{width:7.5em;font-weight:700;white-space:nowrap}
+.contact{position:relative;background:var(--plum);color:var(--linen);padding:clamp(90px,12vh,140px) 0;overflow:hidden}
+.contact::before{content:"";position:absolute;inset:0;opacity:.07;background-size:90px auto;background-image:var(--leaf)}
+.contact .row{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,80px)}
+.contact h2{font-size:clamp(32px,3.7vw,56px);margin-bottom:18px}
+.bigtel{display:block;font-family:var(--mincho);font-weight:700;font-size:clamp(34px,4.4vw,64px);letter-spacing:.04em;text-decoration:none;margin:24px 0 2px;line-height:1.2}
+.contact .btns .btn.l{background:#3f8f5a;color:#fff}
+.form{background:rgba(245,240,232,.06);border:1px solid rgba(245,240,232,.25);padding:28px}
+.form label{display:block;font-size:13px;font-weight:700;margin:0 0 6px}
+.form input,.form select,.form textarea{width:100%;font:inherit;font-size:15px;padding:11px 12px;border:1px solid rgba(245,240,232,.35);background:rgba(255,255,255,.95);color:var(--ink);margin-bottom:16px;border-radius:0}
+.form textarea{height:96px;resize:vertical}
+.form .btn{width:100%;justify-content:center}
+.form .note{margin-top:10px}
+@media (max-width:860px){.area .row,.contact .row{grid-template-columns:1fr}}
+
+footer{background:#17111a;color:#cfc4cb;padding:50px 0 120px;font-size:13px;line-height:1.9}
+footer .fl{font-family:var(--mincho);font-size:20px;color:#fff;margin-bottom:8px}
+footer .demo{margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.15);font-size:12px;opacity:.85}
+@media (min-width:861px){footer{padding-bottom:50px}}
+
+/* mobile bar */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;grid-template-columns:1fr 1fr 1fr;height:60px;padding-bottom:env(safe-area-inset-bottom)}
+.mbar a{display:flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:15px;color:#fff;letter-spacing:.06em}
+.mbar .a1{background:var(--acc)}
+.mbar .a2{background:#3f8f5a}
+.mbar .a3{background:var(--ink)}
+@media (max-width:860px){.mbar{display:grid}}
+.toast{position:fixed;left:50%;bottom:84px;transform:translate(-50%,16px);background:#111;color:#fff;font-size:13.5px;font-weight:700;padding:12px 18px;opacity:0;pointer-events:none;transition:.35s;z-index:90;max-width:90vw;text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.vis{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .rv{opacity:1;transform:none;transition:none}
+  .strip i{animation:none;clip-path:none}
+  .strip b,.strip::after{display:none}
+  .walltag{animation:none;opacity:1;transform:none}
+  .ph img{transform:none}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="hd" id="hd">
+  <a href="#top" class="logo" aria-label="takiya内装">
+    <span class="mk" aria-hidden="true"><i></i><i></i><i></i></span>
+    takiya内装 <span class="tag">制作見本</span>
+  </a>
+  <nav class="nav">
+    <a class="tx" href="#menu">できる工事</a>
+    <a class="tx" href="#play">壁紙えらび</a>
+    <a class="tx" href="#cases">インスタの現場</a>
+    <a class="tx" href="#flow">相談の流れ</a>
+    <a class="tx" href="#area">対応地域</a>
+    <a class="tel" href="#" data-demo="電話">090-2006-2563<small>月〜土 9:00-18:00</small></a>
+  </nav>
+</header>
+
+<section class="hero" aria-label="最初の画面">
+  <div class="stage" aria-hidden="true">
+    <img src="img/hero-room.webp" alt="" width="1600" height="1067" fetchpriority="high">
+    <div class="wall">
+      <div class="old"></div>
+      <div class="strips" id="strips"></div>
+    </div>
+    <div class="sw"></div>
+    <div class="walltag">新しい壁紙に貼りかえ</div>
+  </div>
+  <div class="shade"></div>
+  <div class="hero-in">
+    <p class="eyebrow">広島市佐伯区のクロス屋</p>
+    <h1>一部屋から、<wbr><em>貼りかえる</em></h1>
+    <p class="lead">クロス（壁紙）と床の貼り替え。現地確認から施工完了まで、一貫して対応します。</p>
+    <div class="btns">
+      <a class="btn p" href="#contact">相談してみる <span class="ar"></span></a>
+      <a class="btn g" href="#play">壁紙えらびのコツ</a>
+    </div>
+  </div>
+  <p class="hero-note"><span class="tag">制作見本</span><span>写真はイメージです（Pexels）<span class="lg">。takiya内装さんの写真はインスタより、下の工事と現場の所で使っています</span></span></p>
+</section>
+
+<section class="menu" id="menu">
+  <div class="wrap">
+    <h2 class="hd-t rv">できる工事</h2>
+    <p class="sub rv">壁紙の貼り替えから、補修、床まで。どこを直したいかで選んでください。</p>
+    <div class="mlist rv">
+      <a href="#s1" style="--c:var(--sage)"><span class="n">01</span><span class="v">貼る</span><span class="t">クロス貼り替え</span><span class="d">古い壁紙をはがして新しく</span></a>
+      <a href="#s2" style="--c:var(--rose)"><span class="n">02</span><span class="v">直す</span><span class="t">壁紙の補修</span><span class="d">気になる所の相談から</span></a>
+      <a href="#s3" style="--c:#c9c2a8"><span class="n">03</span><span class="v">敷く</span><span class="t">床の貼り替え</span><span class="d">壁といっしょに床も</span></a>
+      <a href="#s4" style="--c:var(--pale)"><span class="n">04</span><span class="v">見る</span><span class="t">現地確認・壁紙えらび</span><span class="d">貼る前に、その部屋で</span></a>
+    </div>
+    <p class="hours rv"><span><b>営業時間</b>　月〜土 9:00-18:00</span><span><b>休み</b>　日・祝</span><span><b>場所</b>　広島市佐伯区五日市駅前</span></p>
+  </div>
+</section>
+
+<section class="scene s1" id="s1">
+  <span class="big" aria-hidden="true">貼る</span>
+  <div class="wrap grid">
+    <div class="ph rv">
+      <figure class="frame1"><img src="img/insta-haru.webp" alt="壁に向かって壁紙を貼る職人の後ろ姿" width="1080" height="608" loading="lazy"><figcaption><span class="ig">インスタより</span>12月23日の投稿（作業の動画）</figcaption></figure>
+    </div>
+    <div class="tx rv">
+      <p class="no">01　クロス貼り替え</p>
+      <h2>古い壁紙をはがして、<wbr>新しい一枚に</h2>
+      <p>汚れや色あせが気になってきた壁紙を、はがして貼り替えます。家まるごとでなく、一部屋だけの相談もどうぞ。</p>
+      <ul class="pts">
+        <li>部屋ごとのクロス貼り替え</li>
+        <li>壁紙えらびの相談から</li>
+        <li>汚れ・色あせが気になる壁に</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="scene s2 rev" id="s2">
+  <span class="big" aria-hidden="true">直す</span>
+  <div class="wrap grid">
+    <div class="ph rv">
+      <figure><img src="img/hosyu.webp" alt="ヘラで壁を整える手元" width="1001" height="1500" loading="lazy"></figure>
+      <p class="note" style="margin-top:10px">写真はイメージです</p>
+    </div>
+    <div class="tx rv">
+      <p class="no">02　壁紙の補修</p>
+      <h2>気になる所だけ、<wbr>直す相談も</h2>
+      <p>めくれ、すき間、傷。全部を貼り替える前に、まず補修で直せるかを相談できます。</p>
+      <ul class="pts">
+        <li>壁紙の補修</li>
+        <li>インスタのメッセージで相談できる</li>
+        <li>直し方は、現地を見てから</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="scene s3" id="s3">
+  <span class="big" aria-hidden="true">敷く</span>
+  <div class="wrap grid">
+    <div class="ph rv">
+      <figure><img src="img/yuka.webp" alt="床材を並べて貼る手元" width="1600" height="1067" loading="lazy"></figure>
+      <p class="note" style="margin-top:10px">写真はイメージです</p>
+    </div>
+    <div class="tx rv">
+      <p class="no">03　床の貼り替え</p>
+      <h2>床も、まとめて<wbr>貼り替える</h2>
+      <p>壁紙だけでなく、床の貼り替えもしています。壁と床を同じ時に考えると、部屋の色合わせがしやすくなります。</p>
+      <ul class="pts">
+        <li>床の貼り替え</li>
+        <li>壁紙と床の内装リフォーム</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="scene s4 rev" id="s4">
+  <span class="big" aria-hidden="true">見る</span>
+  <div class="wrap grid">
+    <div class="ph rv">
+      <figure class="main"><span class="ovn">写真はイメージです</span><img src="img/genchi.webp" alt="メジャーで壁の長さを測る手元" width="1001" height="1500" loading="lazy"></figure>
+      <figure class="sub"><img src="img/insta-kabe.webp" alt="壁紙を貼る前の部屋の壁" width="750" height="608" loading="lazy"><figcaption><span class="ig">インスタより</span>12月23日の投稿</figcaption></figure>
+      
+    </div>
+    <div class="tx rv">
+      <p class="no">04　現地確認・壁紙えらび</p>
+      <h2>貼る前に、<wbr>その部屋で見る</h2>
+      <p>現地確認から施工完了まで、一貫して対応。壁紙の見本は、実際に貼る部屋で見比べるのがおすすめです。</p>
+      <ul class="pts">
+        <li>現地調査・お見積もり</li>
+        <li>壁や下地の状態を確かめる</li>
+        <li>昼と夜の光でも見比べる</li>
+      </ul>
+      <a class="jump" href="#play">壁紙えらびのコツを、さわって確かめる <span class="btn" style="padding:0;border:0"><span class="ar"></span></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="play" id="play">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="eyebrow rv" style="color:var(--acc)">プロが教える壁紙の知識</p>
+        <h2 class="rv" style="margin-top:12px">カタログの1枚と、<wbr>壁いっぱいはちがう</h2>
+      </div>
+      <div class="rv">
+        <p>壁紙は、はがき大の見本で見るときと、壁いっぱいに貼ったときで、見え方が変わります。気をつけたい3つを、ここで切りかえて確かめられます。</p>
+        <p class="src">takiya内装さんのインスタ、12月23日の投稿「壁紙選びで気をつけること」より</p>
+      </div>
+    </div>
+
+    <div class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" data-t="0"><span>1</span>白さ</button>
+      <button role="tab" aria-selected="false" data-t="1"><span>2</span>柄</button>
+      <button role="tab" aria-selected="false" data-t="2"><span>3</span>昼と夜の光</button>
+    </div>
+
+    <div class="pbox">
+      <div class="left">
+        <div class="book">
+          <p class="lbl"><span>見本帳の1枚（はがき大）</span><span id="cname">白</span></p>
+          <div class="card" id="card" data-n="見本"></div>
+          <div class="ctrl" id="ctrl"></div>
+        </div>
+        <p class="tip" id="tip"></p>
+      </div>
+      <figure class="room">
+        <div class="rstage" id="rstage">
+          <img src="img/play-room.webp" alt="白い壁と木の床の部屋" width="1224" height="1300" loading="lazy">
+          <div class="rwall"><div class="rpaper" id="rpaper"></div><div class="tape" id="tape"><span>見本をはった所</span></div></div>
+          <div class="rlight day" id="lday" style="opacity:0"></div>
+          <div class="rlight night" id="lnight" style="opacity:0"></div>
+          <span class="rlabel">壁いっぱいに貼ると</span>
+          <p class="verdict" id="verdict"></p>
+        </div>
+        <figcaption>部屋の写真はイメージです（Pexels）。壁紙の柄と光は、見え方を説明するための再現です</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="cases" id="cases">
+  <div class="wrap">
+    <h2 class="rv">インスタの現場から</h2>
+    <p class="rv">takiya内装さんは、2026年12月からインスタで現場と壁紙の知識を発信しています。</p>
+    <div class="cgrid">
+      <div class="citem tall rv">
+        <img src="img/insta-shitaji.webp" alt="下地ボードが見えている廊下" width="640" height="1136" loading="lazy">
+        <p class="meta"><time datetime="2026-12-26">12月26日</time><span>インスタの投稿より</span></p>
+        <p>壁紙を貼る前の、下地ボードの廊下。</p>
+      </div>
+      <div class="cright">
+        <div class="citem rv">
+          <img src="img/insta-heya.webp" alt="古い壁紙をはがしている途中の部屋と脚立" width="576" height="356" loading="lazy" style="width:min(100%,576px)">
+          <p class="meta"><time>12月</time><span>インスタのリールより</span></p>
+          <p>作業中の部屋。脚立と、はがした壁紙。</p>
+        </div>
+        <div class="know rv">
+          <h3>プロが教える<wbr>壁紙の知識<wbr>いろいろ</h3>
+          <p>インスタのプロフィールより。「壁紙のお困り事、ご相談はメッセージでお答え致します。」</p>
+          <p class="stamp">クロス屋さんの言葉のLINEスタンプも販売中。「クロス屋さんの、あたり前に毎日使える言葉」の第2弾は来春の予定です。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="flow" id="flow">
+  <div class="wrap">
+    <h2 class="rv">相談の流れ</h2>
+    <p class="rv">現地確認から施工完了まで、同じ窓口で一貫して対応します。</p>
+    <div class="rollbar" aria-hidden="true"><i id="rollbar"></i></div>
+    <ol class="steps">
+      <li class="rv"><span class="sn">1</span><h3>相談する</h3><p>電話か、インスタのメッセージで。壁紙の困りごとを聞かせてください。</p></li>
+      <li class="rv"><span class="sn">2</span><h3>現地確認</h3><p>お住まいにうかがい、壁や床の状態を確かめます。</p></li>
+      <li class="rv"><span class="sn">3</span><h3>お見積もり</h3><p>確かめた内容をもとに、見積もりをお出しします。</p></li>
+      <li class="rv"><span class="sn">4</span><h3>壁紙えらび</h3><p>見本は、実際に貼る部屋で見比べて決めます。</p></li>
+      <li class="rv"><span class="sn">5</span><h3>施工・完了</h3><p>貼り替えから完了まで、同じ窓口で対応します。</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="area" id="area">
+  <div class="wrap row">
+    <div class="rv">
+      <h2>対応地域</h2>
+      <p>広島市佐伯区の五日市駅前を拠点にしています。対応できる地域は、電話かメッセージでお気軽にたずねてください。</p>
+      <p class="base">広島市佐伯区<wbr>五日市駅前<small>＃広島クロス　＃広島市佐伯区</small></p>
+    </div>
+    <table class="tbl rv">
+      <tr><th>会社名</th><td>takiya内装</td></tr>
+      <tr><th>工事</th><td>クロス（壁紙）貼り替え・壁紙の補修・床の貼り替え・現地調査・お見積もり</td></tr>
+      <tr><th>営業時間</th><td>月〜土 9:00-18:00（日・祝は休み）</td></tr>
+      <tr><th>電話</th><td>090-2006-2563</td></tr>
+      <tr><th>インスタ</th><td>@takiya_naiso</td></tr>
+    </table>
+  </div>
+</section>
+
+<section class="why" aria-label="この見本について">
+  <div class="wrap row">
+    <p class="k">この見本について</p>
+    <div>
+      <h2>探している人に、<wbr>見つけてもらうために</h2>
+      <p>Googleで「広島市 クロス 張替え」と調べると、いちばん上に地図と3社だけが出ます。</p>
+      <div class="serp">
+        <div><b>上に出るのは3社だけ</b>検索のいちばん上の地図には、3社が出ます。</div>
+        <div class="x"><b>今は入っていない</b>takiya内装さんは、その3社に入っていません。</div>
+        <div class="x"><b>地図の一覧にも出ない</b>地図の一覧（6件）にも、まだ出てきません。</div>
+      </div>
+      <p class="note" style="margin-top:14px">12月27日に確認。Googleマップのウェブサイトの欄は、今は空いています。</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap row">
+    <div class="rv">
+      <h2>壁紙のこと、<wbr>まず聞いてみる</h2>
+      <p>一部屋だけでも、補修だけでも。壁紙の困りごとは、電話かメッセージで。</p>
+      <a class="bigtel" href="#" data-demo="電話">090-2006-2563</a>
+      <p class="note">月〜土 9:00-18:00（日・祝は休み）</p>
+      <div class="btns">
+        <a class="btn p" href="#" data-demo="電話">電話する <span class="ar"></span></a>
+        <a class="btn l" href="#" data-demo="LINE">LINEで相談</a>
+        <a class="btn g" href="#" data-demo="インスタのメッセージ">インスタで相談</a>
+      </div>
+    </div>
+    <form class="form rv" onsubmit="return false">
+      <label for="f1">お名前</label><input id="f1" type="text" autocomplete="off">
+      <label for="f2">電話番号</label><input id="f2" type="tel" autocomplete="off">
+      <label for="f3">相談したいこと</label>
+      <select id="f3"><option>クロス（壁紙）の貼り替え</option><option>壁紙の補修</option><option>床の貼り替え</option><option>まだ決めていない</option></select>
+      <label for="f4">くわしく（部屋の数・気になる所など）</label><textarea id="f4"></textarea>
+      <button class="btn p" type="button" data-demo="送信">送る（見本のため送られません）</button>
+      <p class="note">制作見本のため、このフォームは送信されません。</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="fl">takiya内装</p>
+    <p>広島市佐伯区五日市駅前　／　月〜土 9:00-18:00（日・祝は休み）　／　090-2006-2563</p>
+    <p class="demo">【制作見本】このページは、takiya内装さんのための制作見本です。会社の公式ページではありません。写真の一部はイメージ（Pexels）で、takiya内装さんの写真はインスタの投稿より使っています。</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="相談">
+  <a class="a1" href="#" data-demo="電話">電話</a>
+  <a class="a2" href="#" data-demo="LINE">LINE</a>
+  <a class="a3" href="#contact">相談フォーム</a>
+</nav>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function(){
+  var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function svg(s){return 'url("data:image/svg+xml,'+encodeURIComponent(s)+'")'}
+  function weave(c,a){a=a||.09;return svg("<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><filter id='a'><feTurbulence type='fractalNoise' baseFrequency='.9 .04' numOctaves='2' seed='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 "+a+" 0'/></filter><filter id='b'><feTurbulence type='fractalNoise' baseFrequency='.04 .9' numOctaves='2' seed='8' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 "+a+" 0'/></filter><rect width='120' height='120' fill='"+c+"'/><rect width='120' height='120' filter='url(#a)'/><rect width='120' height='120' filter='url(#b)'/></svg>")}
+  function sprig(x,y,r,col){return "<g transform='translate("+x+" "+y+") rotate("+r+")' fill='"+col+"'><path d='M0 14 C1 6 0 -2 -1 -12' stroke='"+col+"' stroke-width='1.1' fill='none'/><ellipse cx='-4' cy='-8' rx='2.4' ry='5' transform='rotate(-35 -4 -8)'/><ellipse cx='4' cy='-3' rx='2.4' ry='5' transform='rotate(35 4 -3)'/><ellipse cx='-4' cy='3' rx='2.4' ry='5' transform='rotate(-35 -4 3)'/><ellipse cx='4' cy='8' rx='2.2' ry='4.5' transform='rotate(35 4 8)'/><ellipse cx='-1' cy='-14' rx='2' ry='4'/></g>"}
+  var P={
+    leaf:svg("<svg xmlns='http://www.w3.org/2000/svg' width='60' height='60'><rect width='60' height='60' fill='#c7cfb7'/>"+sprig(15,16,-12,'#93a184')+sprig(45,46,14,'#93a184')+"<circle cx='45' cy='14' r='1.2' fill='#a9b59a'/><circle cx='14' cy='45' r='1.2' fill='#a9b59a'/></svg>"),
+    flower:svg("<svg xmlns='http://www.w3.org/2000/svg' width='48' height='48'><rect width='48' height='48' fill='#f4e7e3'/><g fill='#d67b93'>"+[0,72,144,216,288].map(function(a){return "<ellipse cx='12' cy='7' rx='2.6' ry='4.2' transform='rotate("+a+" 12 12)'/>"}).join('')+"</g><circle cx='12' cy='12' r='2.2' fill='#e9b949'/><g fill='#7aa07f'>"+[0,72,144,216,288].map(function(a){return "<ellipse cx='36' cy='31' rx='2.6' ry='4.2' transform='rotate("+a+" 36 36)'/>"}).join('')+"</g><circle cx='36' cy='36' r='2.2' fill='#e9b949'/><circle cx='36' cy='12' r='1.5' fill='#d67b93'/><circle cx='12' cy='36' r='1.5' fill='#7aa07f'/></svg>"),
+    stripe:svg("<svg xmlns='http://www.w3.org/2000/svg' width='40' height='40'><rect width='40' height='40' fill='#efe6d6'/><rect x='0' width='9' height='40' fill='#3f5b6b'/><rect x='14' width='3' height='40' fill='#c0516f'/><rect x='22' width='9' height='40' fill='#3f5b6b'/></svg>"),
+    geo:svg("<svg xmlns='http://www.w3.org/2000/svg' width='40' height='40'><rect width='40' height='40' fill='#2f3a33'/><path d='M20 2 L38 20 L20 38 L2 20 Z' fill='none' stroke='#d9b45a' stroke-width='2'/><path d='M20 12 L28 20 L20 28 L12 20 Z' fill='#d9b45a'/></svg>")
+  };
+  document.documentElement.style.setProperty('--leaf',svg("<svg xmlns='http://www.w3.org/2000/svg' width='60' height='60'>"+sprig(15,16,-12,'#f3c9d2')+sprig(45,46,14,'#f3c9d2')+"</svg>"));
+
+  /* hero strips */
+  var st=document.getElementById('strips'),N=6,h='';
+  for(var i=0;i<N;i++)h+='<div class="strip" style="--i:'+i+'"><i></i><b></b></div>';
+  st.innerHTML=h;
+  st.querySelectorAll('.strip i').forEach(function(el){el.style.backgroundImage=P.leaf+','+weave('#c7cfb7',.06);el.style.backgroundSize='16.6667% auto, 8% auto'});
+  /* flow roll texture */
+  var rb=document.getElementById('rollbar');rb.style.backgroundImage=P.leaf;
+
+  /* play */
+  var WH=[{n:'白',c:'#f2f0ea'},{n:'生成り',c:'#ebe2cf'},{n:'少し濃いめ',c:'#d9ceb8'}];
+  var PT=[{n:'小花',k:'flower'},{n:'ストライプ',k:'stripe'},{n:'幾何学',k:'geo'}];
+  var LT={n:'グレージュ',c:'#cbbfae'};
+  var S={t:0,w:0,p:0,area:'all',l:0};
+  var card=document.getElementById('card'),paper=document.getElementById('rpaper'),ctrl=document.getElementById('ctrl'),tip=document.getElementById('tip'),verdict=document.getElementById('verdict'),cname=document.getElementById('cname'),lday=document.getElementById('lday'),lnight=document.getElementById('lnight'),tape=document.getElementById('tape');
+  function chips(list,sel,key,fn){return '<div class="chips">'+list.map(function(o,i){var bg=o.k?P[o.k]:weave(o.c,.12);return '<button type="button" aria-pressed="'+(i===sel)+'" data-'+key+'="'+i+'"><i style="background-image:'+bg.replace(/"/g,"&quot;")+'"></i>'+o.n+'</button>'}).join('')+'</div>'}
+  function render(){
+    var t=S.t;lday.style.opacity=0;lnight.style.opacity=0;paper.style.clipPath='inset(0 0 0 0)';paper.style.opacity=1;card.style.filter='';tape.style.opacity=0;
+    if(t===0){
+      var w=WH[S.w];cname.textContent=w.n;
+      card.style.backgroundColor=w.c;card.style.backgroundImage=weave(w.c,.07);card.style.backgroundSize='40% auto';
+      paper.style.backgroundImage=weave(w.c,.05);paper.style.backgroundSize='6% auto';paper.style.opacity=.5;
+      tape.style.opacity=1;tape.style.backgroundColor=w.c;tape.style.backgroundImage=weave(w.c,.07);tape.style.backgroundSize='60% auto';
+      ctrl.innerHTML='<p class="q">見本の色をえらぶ</p>'+chips(WH,S.w,'w');
+      tip.innerHTML='<b>思ったより白く見えすぎる。</b>壁全体に貼ると、小さなカタログより「明るく薄く」見えます。迷ったら、少し暗め・濃いめも候補に。';
+      verdict.textContent=S.w===2?'「少し濃いめ」でも、壁いっぱいだと見本の所より明るく見えます':'壁にはった見本と、壁いっぱいの「'+w.n+'」。広いほうが明るく薄く見えます';
+    }else if(t===1){
+      var p=PT[S.p];cname.textContent=p.n;
+      card.style.backgroundColor='';card.style.backgroundImage=P[p.k];card.style.backgroundSize='36% auto';
+      paper.style.backgroundImage=P[p.k];paper.style.backgroundSize='4.2% auto';
+      paper.style.clipPath=S.area==='all'?'inset(0 0 0 0)':'inset(0 0 0 64%)';
+      ctrl.innerHTML='<p class="q">柄をえらぶ</p>'+chips(PT,S.p,'p')+'<p class="q" style="margin-top:16px">貼る広さ</p><div class="seg"><button type="button" data-a="all" aria-pressed="'+(S.area==='all')+'">壁ぜんぶ</button><button type="button" data-a="one" aria-pressed="'+(S.area==='one')+'">せまい1面だけ</button></div>';
+      tip.innerHTML='<b>柄がうるさくなる。</b>見本で可愛くても、広い面積だと目がチカチカします。派手な柄は「トイレの1面だけ」など、せまい場所に。';
+      verdict.textContent=S.area==='all'?'見本では2つ3つの柄が、壁いっぱいだと何百もならびます':'せまい所にだけ貼ると、柄がアクセントになります';
+    }else{
+      cname.textContent=LT.n;
+      card.style.backgroundColor=LT.c;card.style.backgroundImage=weave(LT.c,.08);card.style.backgroundSize='40% auto';
+      paper.style.backgroundImage=weave(LT.c,.06);paper.style.backgroundSize='6% auto';paper.style.opacity=.85;
+      var v=S.l/100;lday.style.opacity=(1-v)*.9;lnight.style.opacity=v*.78;
+      ctrl.innerHTML='<p class="q">時間を動かす</p><input class="range" id="lr" type="range" min="0" max="100" value="'+S.l+'" aria-label="昼から夜へ"><div class="rl"><span>昼（窓の光）</span><span>夜（電気をつけた時）</span></div>';
+      tip.innerHTML='<b>光の当たり方で色が変わる。</b>昼と夜（電気をつけた時）で見え方が違います。見本は、実際に貼る部屋で見比べましょう。';
+      verdict.textContent=v<.35?'昼の窓の光。見本と近い色に見えます':(v<.7?'夕方。少しずつ色が変わっていきます':'夜、電気をつけると、同じ壁紙でも色が変わって見えます');
+      var lr=document.getElementById('lr');lr.addEventListener('input',function(){S.l=+lr.value;var v=S.l/100;lday.style.opacity=(1-v)*.9;lnight.style.opacity=v*.78;verdict.textContent=v<.35?'昼の窓の光。見本と近い色に見えます':(v<.7?'夕方。少しずつ色が変わっていきます':'夜、電気をつけると、同じ壁紙でも色が変わって見えます')});
+    }
+  }
+  ctrl.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;if(b.dataset.w!=null)S.w=+b.dataset.w;if(b.dataset.p!=null)S.p=+b.dataset.p;if(b.dataset.a)S.area=b.dataset.a;render()});
+  document.querySelectorAll('.tabs button').forEach(function(b){b.addEventListener('click',function(){S.t=+b.dataset.t;document.querySelectorAll('.tabs button').forEach(function(x){x.setAttribute('aria-selected',x===b)});render()})});
+  render();
+  window.__play=S;window.__render=render;
+
+  /* demo buttons */
+  var toast=document.getElementById('toast'),tm;
+  document.querySelectorAll('[data-demo]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();toast.textContent='制作見本なので、'+a.dataset.demo+'は動きません';toast.classList.add('on');clearTimeout(tm);tm=setTimeout(function(){toast.classList.remove('on')},2200)})});
+
+  /* header */
+  var hd=document.getElementById('hd');
+  /* reveal */
+  var rv=document.querySelectorAll('.rv');
+  if(RM||!('IntersectionObserver' in window)){rv.forEach(function(e){e.classList.add('vis')})}
+  else{var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('vis');io.unobserve(en.target)}})},{rootMargin:'0px 0px -6% 0px',threshold:0});rv.forEach(function(e){io.observe(e)})}
+  /* scroll effects (no pinning) */
+  var bigs=[].slice.call(document.querySelectorAll('.scene')),flow=document.getElementById('flow'),tick=false;
+  function onScroll(){
+    tick=false;var vh=innerHeight;
+    hd.classList.toggle('solid',scrollY>40);
+    if(RM)return;
+    bigs.forEach(function(s){var r=s.getBoundingClientRect();if(r.bottom<0||r.top>vh)return;var p=(vh-r.top)/(vh+r.height);s.querySelector('.big').style.setProperty('--py',((.5-p)*260).toFixed(1)+'px');var ph=s.querySelector('.ph');if(ph)ph.style.setProperty('--pz',Math.min(1,Math.max(0,p*1.6)).toFixed(3))});
+    var fr=flow.getBoundingClientRect();var fp=Math.min(1,Math.max(0,(vh*.85-fr.top)/(fr.height*.7)));rb.parentNode.style.setProperty('--fp',fp.toFixed(3));
+  }
+  if(RM)rb.parentNode.style.setProperty('--fp',1);
+  addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});
+  addEventListener('resize',onScroll);onScroll();
+})();
+</script>
+</body>
+</html>

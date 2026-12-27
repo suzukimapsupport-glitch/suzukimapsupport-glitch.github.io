@@ -1,0 +1,29 @@
+takiya内装 制作見本 写真の出どころ（12/27）
+
+■ 本物（takiya内装さんのインスタ @takiya_naiso の投稿の1枚目・_src/ にもとの画像）
+  insta-haru.webp    … DhRrnJTSzIn（2026/12/23）作業の動画の表紙。上下の黒い帯を切った（01 クロス貼り替え）
+  insta-kabe.webp    … DhSViTeSn7m（2026/12/23「壁紙選びで気をつけること」）動画の表紙。上下の黒い帯・上の文字の帯・右のぶれた人を切った（04 現地確認）
+  insta-heya.webp    … DhWj3SiS8hb（12月のリール）作業中の部屋。上下の黒い帯と左はしの道具を切った（インスタの現場から）
+  insta-shitaji.webp … DhaYr0UswWc（2026/12/26）下地ボードの廊下。そのまま（インスタの現場から）
+
+■ イメージ（Pexels・Pexels License＝無料・商用OK）ページに「写真はイメージです」
+  各写真のページで License「Free」と、AI生成の表示がないことを確認した。
+  hero-room.webp … 最初の画面（右の壁に壁紙が貼られていく動きをCSSで重ねている）
+     「An Empty Room」撮影：Gustavo Galeano Maz
+     https://www.pexels.com/photo/an-empty-room-9826455/
+  play-room.webp … 遊び「カタログの1枚と、壁いっぱいはちがう」の部屋（上下を切った）
+     「Wooden Flooring against White Wall」撮影：Designecologist
+     https://www.pexels.com/photo/wooden-flooring-against-white-wall-15226296/
+  hosyu.webp … 02 壁紙の補修
+     「Crop man working with putty at home」撮影：Ksenia Chernaya
+     https://www.pexels.com/photo/crop-man-working-with-putty-at-home-5691603/
+  yuka.webp … 03 床の貼り替え
+     「Crop man installing laminate flooring」撮影：Kelly
+     https://www.pexels.com/photo/crop-man-installing-laminate-flooring-4263067/
+  genchi.webp … 04 現地確認・壁紙えらび
+     「Crop man measuring wall at home」撮影：Ksenia Chernaya
+     https://www.pexels.com/photo/crop-man-measuring-wall-at-home-5691675/
+
+■ 壁紙の柄（葉・小花・ストライプ・幾何学）と織物の質感は、ページの中でSVGで作った絵（写真ではない）。
+■ Pixabay・Mixkit・AI生成の画像は使っていない。
+■ フォント：Google Fonts（Kaisei Opti・IBM Plex Sans JP／SIL Open Font License）
