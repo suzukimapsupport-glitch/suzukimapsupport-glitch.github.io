@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ホシノ塗建｜いわき市の外壁塗装・屋根塗装【制作見本】</title>
+<meta name="description" content="【制作見本】いわき市の塗装屋 ホシノ塗建。住宅の外壁・屋根から、塀・門柱、お店の床、鉄骨階段、洗浄まで。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+1:wght@500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#1546c4; --blue2:#0e2f8a; --navy:#0d1835; --yel:#ffd21f; --yel2:#f2b705; --paper:#f6f4ee; --dim:#66697a;
+  --cream:#fbf3df; --wood:#e9d9c2; --mist:#e6f0f2; --font:"M PLUS 1","Hiragino Sans","Yu Gothic",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font-family:var(--font);font-weight:500;color:var(--navy);background:var(--paper);line-height:1.9;letter-spacing:.03em;overflow-x:hidden;line-break:strict}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+h1,h2,h3{font-weight:900;line-height:1.28;letter-spacing:.02em;word-break:keep-all;overflow-wrap:anywhere;font-feature-settings:"palt"}
+p{overflow-wrap:anywhere}
+.wrap{width:min(1160px,100% - 44px);margin-inline:auto}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.06em;border:1.5px solid currentColor;padding:0 7px;line-height:1.7;vertical-align:middle}
+.note{font-size:12px;color:var(--dim);line-height:1.7}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:900;letter-spacing:.16em;color:var(--blue)}
+.eyebrow::before{content:"";width:22px;height:22px;background:var(--yel);border-radius:4px;box-shadow:5px 5px 0 var(--blue)}
+
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.vis{opacity:1;transform:none}
+.d1{transition-delay:.12s!important}.d2{transition-delay:.24s!important}.d3{transition-delay:.36s!important}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+
+/* ヘッダー */
+.hd{position:fixed;inset:0 0 auto 0;z-index:60;display:flex;align-items:center;justify-content:space-between;padding:12px 24px;transition:background .3s,box-shadow .3s;color:#fff}
+.hd.solid{background:#fff;color:var(--navy);box-shadow:0 2px 14px rgba(0,0,0,.08)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:19px;letter-spacing:.06em}
+.logo .tag{font-size:10px}
+.nav{display:flex;gap:22px;align-items:center;font-weight:800;font-size:13.5px}
+.nav .tel{background:var(--yel);color:var(--navy);padding:9px 16px;border-radius:6px;box-shadow:3px 3px 0 var(--blue2)}
+@media (max-width:980px){.nav a:not(.tel){display:none}}
+@media (max-width:560px){.nav .tel{display:none}.logo{font-size:16px}.hd{padding:10px 14px}}
+
+/* ヒーロー */
+.hero{position:relative;min-height:100svh;background:var(--blue);color:#fff;overflow:hidden;display:grid;grid-template-columns:.95fr 1.05fr;align-items:center;gap:30px;padding:110px 5vw 70px}
+.hero::before{content:"";position:absolute;right:-8vw;bottom:-14vw;width:46vw;height:46vw;border-radius:50%;background:var(--blue2);opacity:.7}
+.hero .txt{position:relative;z-index:2}
+.hero .kick{display:inline-block;background:var(--yel);color:var(--navy);font-weight:900;font-size:13px;padding:3px 12px;letter-spacing:.1em}
+.hero h1{font-size:clamp(54px,7.4vw,118px);line-height:1.08;margin-top:18px;letter-spacing:.04em}
+.hero h1 em{font-style:normal;color:var(--yel)}
+.hero .lead{margin-top:24px;font-size:clamp(14.5px,1.15vw,17px);font-weight:700;line-height:2;max-width:30em;color:#e9eeff}
+.hero .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:900;font-size:15px;padding:15px 22px;border-radius:8px}
+.btn.y{background:var(--yel);color:var(--navy);box-shadow:4px 4px 0 var(--navy)}
+.btn.w{border:2px solid #fff}
+.frame{position:relative;z-index:2;aspect-ratio:5/4;border-radius:10px;overflow:hidden;box-shadow:16px 16px 0 var(--yel)}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.frame .af{clip-path:polygon(0 0,0 0,0 100%,0 100%);animation:brush 2.8s cubic-bezier(.7,.05,.3,1) .7s forwards}
+.frame svg.stroke{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.frame svg.stroke path{stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 2.8s cubic-bezier(.7,.05,.3,1) .7s forwards}
+.frame .lbl{position:absolute;top:14px;padding:4px 12px;font-weight:900;font-size:13px;border-radius:4px}
+.frame .lb{left:14px;background:#fff;color:var(--navy)}
+.frame .la{right:14px;background:var(--yel);color:var(--navy);opacity:0;animation:fade .5s ease 3.2s forwards}
+@keyframes brush{to{clip-path:polygon(0 0,130% 0,100% 100%,0 100%)}}
+@keyframes draw{60%{opacity:1}to{stroke-dashoffset:0;opacity:0}}
+@keyframes fade{to{opacity:1}}
+.hero .cap{position:absolute;left:5vw;bottom:18px;z-index:2;font-size:11.5px;color:#c7d3ff;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+@media (max-width:880px){
+  .hero{grid-template-columns:1fr;padding:84px 20px 70px;gap:34px;align-content:start}
+  .frame{order:-1;box-shadow:10px 10px 0 var(--yel)}
+  .hero h1{font-size:clamp(50px,15vw,96px)}
+  .hero .cap{position:static;grid-column:1}
+}
+@media (prefers-reduced-motion:reduce){.frame .af{clip-path:none;animation:none}.frame svg.stroke{display:none}.frame .la{opacity:1;animation:none}}
+
+/* はじめに */
+.intro{padding:110px 0 100px;background:#fff}
+.intro .in{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
+.intro h2{font-size:clamp(30px,3.4vw,50px);margin-top:14px}
+.intro p{font-weight:700;margin-top:18px}
+.four{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.four div{border:2px solid var(--navy);border-radius:10px;padding:20px 18px;background:#fff;box-shadow:5px 5px 0 var(--yel)}
+.four b{display:block;font-size:18px;font-weight:900;line-height:1.4}
+.four span{display:block;font-size:13px;color:#4a4d5c;margin-top:6px;line-height:1.75}
+@media (max-width:900px){.intro .in{grid-template-columns:1fr;gap:30px}}
+@media (max-width:420px){.four div{padding:16px 13px}.four b{font-size:16px}}
+
+/* 場面 */
+.sc{position:relative;padding:120px 0;overflow:hidden}
+.sc .in{display:grid;grid-template-columns:1fr 1.1fr;gap:60px;align-items:center}
+.sc.rev .in{grid-template-columns:1.1fr 1fr}
+.sc.rev .txt{order:2}
+.no{display:inline-flex;align-items:baseline;gap:12px;font-weight:900;letter-spacing:.1em;font-size:14px}
+.no b{font-size:54px;line-height:1;color:var(--yel);-webkit-text-stroke:2px var(--navy);letter-spacing:0}
+.sc h2{font-size:clamp(30px,3.6vw,54px);margin:14px 0 18px}
+.sc p.t{font-weight:700;line-height:2.05;max-width:30em}
+.sc ul{list-style:none;margin-top:22px;display:grid;gap:9px}
+.sc li{display:flex;gap:11px;font-weight:800;line-height:1.7}
+.sc li::before{content:"";flex:none;width:10px;height:10px;margin-top:.55em;background:var(--blue);transform:rotate(45deg)}
+.src{margin-top:20px;font-size:12px;opacity:.75}
+figure{position:relative;border-radius:10px;overflow:hidden}
+figure img{width:100%;height:100%;object-fit:cover}
+figcaption{position:absolute;left:10px;bottom:10px;background:rgba(13,24,53,.82);color:#fff;font-size:11.5px;font-weight:800;padding:3px 10px;border-radius:4px}
+@media (max-width:900px){.sc{padding:90px 0}.sc .in,.sc.rev .in{grid-template-columns:1fr;gap:34px}.sc.rev .txt{order:0}.pics{max-width:620px;width:100%;margin-inline:auto}}
+
+.s-wall{background:var(--cream)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pair figure{aspect-ratio:4/5}
+.pair .wide{grid-column:1/3;aspect-ratio:16/9}
+.s-hei{background:var(--mist)}
+/* 前後つまみ */
+.ba{position:relative;aspect-ratio:5/4;border-radius:10px;overflow:hidden;user-select:none;touch-action:pan-y;box-shadow:10px 10px 0 var(--blue)}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba .aft{clip-path:inset(0 0 0 var(--x,50%))}
+.ba .bar{position:absolute;top:0;bottom:0;left:var(--x,50%);width:4px;margin-left:-2px;background:#fff}
+.ba .knob{position:absolute;top:50%;left:var(--x,50%);width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;background:var(--yel);border:3px solid #fff;display:grid;place-items:center;font-weight:900;font-size:13px;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.ba .t1,.ba .t2{position:absolute;top:12px;font-size:12px;font-weight:900;padding:3px 10px;border-radius:4px}
+.ba .t1{left:12px;background:#fff}
+.ba .t2{right:12px;background:var(--yel)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.s-floor{background:var(--wood)}
+.stack{position:relative;aspect-ratio:1/1;max-width:560px}
+.stack figure{position:absolute;width:72%;aspect-ratio:1/1;box-shadow:0 24px 50px -24px rgba(0,0,0,.5)}
+.stack figure:nth-child(1){left:0;top:0}
+.stack figure:nth-child(2){right:0;bottom:0;border:6px solid var(--wood)}
+.s-steel{background:var(--navy);color:#eef1fb}
+.s-steel .no{color:#9fb4ff}
+.s-steel .no b{-webkit-text-stroke:2px #fff}
+.s-steel li::before{background:var(--yel)}
+.s-steel .pair figure{aspect-ratio:1/1}
+.s-wash{background:#dff1f5}
+.drip{position:absolute;left:0;right:0;top:0;height:46px;pointer-events:none}
+
+/* 遊び：セルフチェック */
+.play{padding:120px 0;background:var(--yel);position:relative;overflow:hidden}
+.play h2{font-size:clamp(30px,3.6vw,52px);margin-top:12px}
+.play .lead{font-weight:700;margin-top:14px;max-width:38em}
+.chk{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-top:40px;align-items:start}
+.house{background:#fff;border:3px solid var(--navy);border-radius:14px;padding:16px;box-shadow:8px 8px 0 var(--navy)}
+.house svg{width:100%;height:auto;display:block}
+.house .mk{opacity:0;transition:opacity .45s}
+.house .mk.on{opacity:1}
+.years{margin-top:18px}
+.years label{display:flex;justify-content:space-between;font-weight:900;font-size:14px}
+.years input{width:100%;accent-color:var(--blue);margin-top:8px}
+.years .scale{position:relative;height:16px;margin-top:2px}
+.years .zone{position:absolute;top:0;height:8px;background:#ffb703;border-radius:4px}
+.years .zt{position:absolute;top:9px;font-size:10.5px;font-weight:800;color:#8a5a00;white-space:nowrap}
+.list{display:grid;gap:10px}
+.list button{display:flex;align-items:center;gap:12px;text-align:left;background:#fff;border:3px solid var(--navy);border-radius:10px;padding:13px 16px;font-weight:900;font-size:15px;line-height:1.5}
+.list button i{flex:none;width:24px;height:24px;border:3px solid var(--navy);border-radius:5px;display:grid;place-items:center;font-style:normal;font-size:14px}
+.list button.on{background:var(--navy);color:#fff}
+.list button.on i{background:var(--yel);color:var(--navy);border-color:var(--yel)}
+.res{margin-top:16px;background:var(--navy);color:#fff;border-radius:12px;padding:18px 20px;font-weight:700;line-height:1.9;min-height:6.5em}
+.res b{color:var(--yel);font-size:20px}
+.res .go{display:inline-block;margin-top:10px;background:var(--yel);color:var(--navy);font-weight:900;padding:8px 14px;border-radius:6px;font-size:14px}
+@media (max-width:900px){.chk{grid-template-columns:1fr}.chk>div:first-child{max-width:520px;width:100%;margin-inline:auto}}
+
+/* まちの塗装屋 */
+.town{padding:110px 0;background:#fff}
+.town .in{display:grid;grid-template-columns:1.1fr 1fr;gap:50px;align-items:center}
+.town h2{font-size:clamp(28px,3.2vw,46px);margin-top:12px}
+.town p{font-weight:700;margin-top:16px}
+.town .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.town .two figure{aspect-ratio:1/1}
+@media (max-width:900px){.town .in{grid-template-columns:1fr}}
+
+/* 施工事例 */
+.cases{padding:110px 0;background:var(--blue);color:#fff}
+.cases h2{font-size:clamp(30px,3.4vw,50px);margin-top:12px}
+.cases .eyebrow{color:#fff}
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:min(320px,78vw);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:34px 4px 18px}
+.rail figure{scroll-snap-align:start;background:#fff;color:var(--navy);border-radius:10px}
+.rail figure img{aspect-ratio:5/4}
+.rail .bb{display:grid;grid-template-columns:1fr 1fr}
+.rail .bb img{aspect-ratio:1/1}
+.rail p{padding:12px 14px 14px;font-weight:800;font-size:14px;line-height:1.6}
+.rail small{display:block;font-size:11.5px;color:var(--dim);font-weight:700}
+.swipe{font-size:12px;color:#c7d3ff}
+
+/* Google */
+.gsec{padding:100px 0;background:var(--paper)}
+.gbox{max-width:860px;margin:0 auto;background:#fff;border:3px solid var(--navy);border-radius:14px;padding:36px 32px;position:relative;box-shadow:10px 10px 0 var(--blue)}
+.gbox .badge{position:absolute;top:-15px;left:24px;background:var(--yel);font-weight:900;font-size:12.5px;padding:3px 12px;border:2px solid var(--navy)}
+.gbox h2{font-size:clamp(24px,2.6vw,34px)}
+.gbox p{margin-top:14px;font-weight:700;line-height:2}
+.gq{display:flex;align-items:center;gap:10px;margin-top:22px;border:1px solid #d6d6d6;border-radius:999px;padding:11px 18px;font-weight:700;box-shadow:0 2px 6px rgba(0,0,0,.08);max-width:420px}
+.top3{display:grid;gap:8px;margin-top:14px}
+.top3 div{background:#f3f4f7;border-radius:8px;padding:10px 14px;font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.gbox .me{margin-top:16px;background:#fff6cc;border-radius:8px;padding:12px 16px;font-size:14px}
+
+/* 流れ */
+.flow{padding:110px 0;background:var(--navy);color:#fff}
+.flow h2{font-size:clamp(30px,3.4vw,50px);margin-top:12px}
+.flow .eyebrow{color:#9fb4ff}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:44px}
+.steps li{background:#fff;color:var(--navy);border-radius:10px;padding:22px 16px 20px;position:relative}
+.steps li .n{display:inline-grid;place-items:center;width:34px;height:34px;background:var(--yel);font-weight:900;border-radius:6px}
+.steps li b{display:block;font-size:17px;font-weight:900;margin:10px 0 6px;line-height:1.4}
+.steps li span{display:block;font-size:13px;line-height:1.75;color:#4a4d5c}
+@media (max-width:1000px){.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.steps{grid-template-columns:1fr}}
+
+/* 地域 */
+.area{padding:110px 0;background:var(--cream)}
+.area .in{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.area h2{font-size:clamp(30px,3.4vw,50px);margin-top:12px}
+.area p{font-weight:700;margin-top:16px}
+.pins{display:grid;gap:10px}
+.pins div{display:flex;align-items:center;gap:14px;background:#fff;border:2px solid var(--navy);border-radius:10px;padding:14px 18px;font-weight:900}
+.pins div i{flex:none;width:30px;height:30px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--blue)}
+.pins div.y i{background:var(--yel2)}
+.pins small{display:block;font-size:12px;color:var(--dim);font-weight:700}
+@media (max-width:900px){.area .in{grid-template-columns:1fr}}
+
+/* 連絡 */
+.contact{padding:110px 0 120px;background:var(--blue);color:#fff;text-align:center}
+.contact h2{font-size:clamp(30px,3.8vw,56px)}
+.contact p{font-weight:700;margin-top:14px;color:#e2e8ff}
+.cb{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:860px;margin:40px auto 0}
+.cb a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:22px 10px;border-radius:10px;font-weight:900;font-size:16px;background:#fff;color:var(--navy);box-shadow:5px 5px 0 var(--navy)}
+.cb a.t{background:var(--yel)}
+.cb small{font-size:12px;font-weight:700;opacity:.8}
+@media (max-width:700px){.cb{grid-template-columns:1fr}}
+.info{max-width:860px;margin:44px auto 0;text-align:left;border-top:1px solid rgba(255,255,255,.3)}
+.info div{display:grid;grid-template-columns:8em 1fr;gap:12px;padding:13px 4px;border-bottom:1px solid rgba(255,255,255,.3);font-size:14px}
+.info dt{color:#c7d3ff;font-weight:700}
+.mihon{max-width:860px;margin:34px auto 0;font-size:12px;color:#c7d3ff;line-height:1.8;text-align:left}
+footer{background:var(--navy);color:#9aa3c2;text-align:center;font-size:12px;padding:24px 16px 90px}
+.fix{position:fixed;inset:auto 0 0 0;z-index:70;display:none;grid-template-columns:1fr 1fr 1fr}
+.fix a{display:flex;align-items:center;justify-content:center;padding:14px 4px;font-size:13px;font-weight:900;background:var(--navy);color:#fff}
+.fix a.t{background:var(--yel);color:var(--navy)}
+.fix a.l{background:#06c755}
+@media (max-width:760px){.fix{display:grid}}
+.toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);background:var(--navy);color:#fff;font-size:13.5px;font-weight:700;padding:12px 18px;border-radius:8px;opacity:0;pointer-events:none;transition:.35s;z-index:90;max-width:90vw;text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+
+<header class="hd" id="hd">
+  <a class="logo" href="#top">
+    <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="5" fill="#1546c4"/><circle cx="17" cy="15" r="10" fill="#fff"/><path d="M12 25c0 3 1.5 4 2.5 4s2-1 2-3.5M19 25c0 2 1 3 1.8 3s1.6-.8 1.6-2.6" stroke="#ffd21f" stroke-width="2.6" fill="none" stroke-linecap="round"/><text x="17" y="20" text-anchor="middle" font-size="13" font-weight="900" fill="#0d1835" font-family="sans-serif">ホ</text></svg>
+    ホシノ塗建 <span class="tag">制作見本</span>
+  </a>
+  <nav class="nav">
+    <a href="#works">できる工事</a>
+    <a href="#check">外壁チェック</a>
+    <a href="#cases">施工事例</a>
+    <a href="#flow">ご契約の流れ</a>
+    <a href="#area">地域</a>
+    <a class="tel" href="#contact" data-demo="電話">0246-25-8475</a>
+  </nav>
+</header>
+
+<section class="hero" id="top">
+  <div class="txt">
+    <span class="kick">いわき市の塗装屋</span>
+    <h1>美しく、<br><em>守る</em></h1>
+    <p class="lead">家の外壁・屋根から、塀や門柱、お店の床、鉄骨の階段、公園の遊具まで。親切・丁寧・フットワーク軽く、いわき市のまちを塗っています。</p>
+    <div class="btns">
+      <a class="btn y" href="#contact" data-demo="見積もりの申し込み">無料で見積もりを頼む</a>
+      <a class="btn w" href="#check">外壁をセルフチェック</a>
+    </div>
+  </div>
+  <div class="frame" aria-label="公園の遊具の塗装 工事前と工事後">
+    <img src="img/yugu-before.webp" alt="塗装前の公園の遊具">
+    <img class="af" src="img/yugu-after.webp" alt="塗装後の公園の遊具">
+    <svg class="stroke" viewBox="0 0 500 400" preserveAspectRatio="none" aria-hidden="true"><path d="M-40 60 C120 40 220 120 330 90 S520 60 560 120 M-40 210 C110 190 260 260 380 220 S520 200 560 260 M-40 350 C140 330 260 380 400 350 S520 340 560 380" stroke="#ffd21f" stroke-width="90" fill="none" stroke-linecap="round" opacity=".85"/></svg>
+    <span class="lbl lb">工事前</span><span class="lbl la">工事後</span>
+  </div>
+  <div class="cap"><span class="tag">制作見本</span>写真：ホシノ塗建さんのホームページ「施工事例」より（いわき市内公園 特殊遊具工事）</div>
+</section>
+
+<section class="intro" id="works">
+  <div class="wrap in">
+    <div class="rv">
+      <span class="eyebrow">ホシノ塗建のこと</span>
+      <h2>仕上がりだけでなく、<wbr>作業の中身も</h2>
+      <p>インスタでは、工事前と工事後だけでなく、作業の中身も公開しています。塗る前の掃除やケレン、補修まで見えるから、何をしてもらったのかがわかります。</p>
+      <p class="note">出どころ：インスタのプロフィール「BeforeAfterだけでなく作業の中身も公開」、投稿（2026年10月 床塗装）</p>
+    </div>
+    <div class="four">
+      <div class="rv"><b>住宅の塗装</b><span>外壁・屋根・吹付・防水</span></div>
+      <div class="rv d1"><b>リフォーム・内装</b><span>住宅から店舗の内装まで</span></div>
+      <div class="rv d2"><b>外構の塗装</b><span>門柱・塀</span></div>
+      <div class="rv d3"><b>工場・橋・遊具</b><span>鉄骨・橋梁・公共物の塗装</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sc s-wall" id="wall">
+  <div class="wrap in">
+    <div class="txt">
+      <span class="no rv"><b>01</b>外壁・屋根</span>
+      <h2 class="rv d1">和の家の<wbr>たたずまいを、<wbr>そのままに</h2>
+      <p class="t rv d2">いわき市泉ヶ丘のお宅では、外壁・屋根・樋・軒天・破風・シャッターまで、家全体を塗りかえました。塗料の色合いが、和風のたたずまいを引き立てています。</p>
+      <ul class="rv d3">
+        <li>建物の状態を調べてから、色と塗料を選ぶ</li>
+        <li>日本ペイント・水谷ペイント・エスケー化研など、いろいろな塗料をそろえています</li>
+      </ul>
+      <p class="src rv">写真：ホシノ塗建さんのホームページ「施工事例」より（いわき市泉ヶ丘・中央台 外壁塗装工事）</p>
+    </div>
+    <div class="pics rv d1">
+      <div class="pair">
+        <figure><img src="img/izumi-before.webp" alt="泉ヶ丘のお宅 工事前" loading="lazy" style="object-position:40% 50%"><figcaption>泉ヶ丘 工事前</figcaption></figure>
+        <figure><img src="img/izumi-after.webp" alt="泉ヶ丘のお宅 工事後" loading="lazy" style="object-position:55% 50%"><figcaption>工事後</figcaption></figure>
+        <figure class="wide"><img src="img/chuo-after.webp" alt="中央台のお宅 足場を組んで塗装中" loading="lazy" style="object-position:50% 45%"><figcaption>中央台 足場を組んで塗りかえ</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sc s-hei rev" id="hei">
+  <div class="wrap in">
+    <div class="txt">
+      <span class="no rv"><b>02</b>塀・門柱</span>
+      <h2 class="rv d1">塀がきれいだと、<wbr>家まで<wbr>引き立つ</h2>
+      <p class="t rv d2">はがれて黒ずんだブロック塀を、塗り直しました。塀が美しくなると、お住まいもさらに引き立ちます。門柱の塗装もできます。</p>
+      <p class="rv d3" style="font-weight:800;margin-top:18px">↓ 写真の上を、左右に動かしてみてください</p>
+      <p class="src rv">写真：ホシノ塗建さんのホームページ「施工事例」より（茨城県日立市 ブロック塀塗装工事）</p>
+    </div>
+    <div class="pics rv d1">
+      <div class="ba" style="--x:50%">
+        <img src="img/hei-before.webp" alt="ブロック塀 工事前" loading="lazy">
+        <img class="aft" src="img/hei-after.webp" alt="ブロック塀 工事後" loading="lazy">
+        <span class="t1">工事前</span><span class="t2">工事後</span>
+        <div class="bar"></div><div class="knob">◀▶</div>
+        <input type="range" min="0" max="100" value="50" aria-label="工事前と工事後をくらべる">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sc s-floor" id="floor">
+  <div class="wrap in">
+    <div class="txt">
+      <span class="no rv"><b>03</b>お店の床・内装</span>
+      <h2 class="rv d1">お掃除しやすい<wbr>つやぴか床に</h2>
+      <p class="t rv d2">「酒縁てる」さんの床塗装。お掃除、ケレンのあと、しっかり補修してから塗りました。カウンター席の下からお手洗いまで、つやぴかです。</p>
+      <ul class="rv d3">
+        <li>BOOK CAFE it's me さん（善教舎さん2階）の塗装工事も担当</li>
+        <li>クロスを使わない壁リノベ。黒板・マグネット・レトロなどの塗り方も</li>
+        <li>廃校や古民家の改装も</li>
+      </ul>
+      <p class="src rv">写真：ホシノ塗建さんのインスタより（2026年10月 床塗装／2026年9月 BOOK CAFE の塗装工事）。壁リノベ・改装はホームページ「会社案内」より</p>
+    </div>
+    <div class="pics rv d1">
+      <div class="stack">
+        <figure><img src="img/yuka.webp" alt="酒縁てるさんの床塗装" loading="lazy"><figcaption>酒縁てる 床塗装</figcaption></figure>
+        <figure><img src="img/bookcafe.webp" alt="BOOK CAFE it's me の塗装工事" loading="lazy"><figcaption>BOOK CAFE</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sc s-steel rev" id="steel">
+  <div class="wrap in">
+    <div class="txt">
+      <span class="no rv"><b>04</b>鉄部・階段・遊具</span>
+      <h2 class="rv d1">サビた階段も、<wbr>子どもの遊具も</h2>
+      <p class="t rv d2">BOOK CAFE it's me さんのオープンに合わせて、サビていた鉄骨の非常階段を塗装。いわき塗装工事組合のみなさんと、市内の小学校の遊具も塗りました。</p>
+      <ul class="rv d3">
+        <li>鉄骨階段・非常階段</li>
+        <li>工場まわりの塗装・橋の塗装</li>
+        <li>公園や学校の遊具</li>
+      </ul>
+      <p class="src rv">写真：ホシノ塗建さんのインスタより（2026年10月 非常階段塗装／2026年8月 遊具塗装）</p>
+    </div>
+    <div class="pics rv d1">
+      <div class="pair">
+        <figure><img src="img/kaidan.webp" alt="鉄骨の非常階段の塗装" loading="lazy"><figcaption>非常階段</figcaption></figure>
+        <figure><img src="img/yugu-nuri.webp" alt="小学校の遊具を塗るところ" loading="lazy"><figcaption>小学校の遊具</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sc s-wash" id="wash">
+  <svg class="drip" viewBox="0 0 1440 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0h1440v14c-40 0-40 26-80 26s-40-26-80-26-60 30-110 30-50-30-110-30-40 18-90 18-50-18-100-18-60 26-110 26S700 14 650 14s-50 22-100 22-50-22-110-22-40 30-90 30-60-30-110-30-50 20-100 20S90 14 40 14 0 30 0 30z" fill="#0d1835"/></svg>
+  <div class="wrap in">
+    <div class="txt">
+      <span class="no rv"><b>05</b>洗浄</span>
+      <h2 class="rv d1">雨の日を選んで、<wbr>汚れを落とす</h2>
+      <p class="t rv d2">サロンの入り口のタイル、土間コンクリート、ウッドデッキ、外壁。汚れた水が飛び散らないように雨の日を使い、傷めないように水圧や距離を調整して洗いました。教室の玄関や、子どもたちが遊ぶ駐車場も。</p>
+      <p class="src rv">写真：ホシノ塗建さんのインスタより（2026年10月 サロンの洗浄／2026年8月 玄関と駐車場の洗浄）</p>
+    </div>
+    <div class="pics rv d1">
+      <div class="pair">
+        <figure style="aspect-ratio:1/1"><img src="img/senjo-salon.webp" alt="サロン入り口の洗浄" loading="lazy"><figcaption>サロンの入り口</figcaption></figure>
+        <figure style="aspect-ratio:1/1"><img src="img/senjo-genkan.webp" alt="教室の玄関の洗浄" loading="lazy"><figcaption>教室の玄関</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="play" id="check">
+  <div class="wrap">
+    <span class="eyebrow rv" style="color:var(--navy)">一緒にチェック</span>
+    <h2 class="rv d1">うちの外壁、<wbr>いま大丈夫？</h2>
+    <p class="lead rv d2">ホシノ塗建さんがインスタにのせている「外壁チェックリスト」です。当てはまるものを押すと、家の絵に出てきます。前に塗ってから何年かも、動かしてみてください。</p>
+    <div class="chk">
+      <div class="rv">
+        <div class="house">
+          <svg viewBox="0 0 400 300" role="img" aria-label="家の絵">
+            <rect width="400" height="300" fill="#eaf3ff"/>
+            <rect x="0" y="262" width="400" height="38" fill="#c9d9a8"/>
+            <path d="M60 130 L200 50 L340 130 Z" fill="#3b4a6b"/>
+            <rect x="80" y="128" width="240" height="136" fill="#f1e6cf" id="wallR"/>
+            <rect x="110" y="160" width="54" height="44" fill="#bfe0ff" stroke="#6b5a40" stroke-width="4"/>
+            <rect x="236" y="160" width="54" height="44" fill="#bfe0ff" stroke="#6b5a40" stroke-width="4"/>
+            <rect x="178" y="200" width="44" height="64" fill="#8a6a48"/>
+            <g class="mk" data-k="0"><path d="M118 226c8-6 16 2 24-2s14 4 20 0" stroke="#fff" stroke-width="7" fill="none" opacity=".9"/><circle cx="150" cy="238" r="9" fill="#fff"/><text x="122" y="254" font-size="13" font-weight="900" fill="#0d1835">白い粉</text></g>
+            <g class="mk" data-k="1"><path d="M232 156v52M294 156v52" stroke="#7b6a52" stroke-width="3" stroke-dasharray="6 5"/><text x="300" y="150" font-size="13" font-weight="900" fill="#0d1835">すき間</text></g>
+            <g class="mk" data-k="2"><path d="M300 228l10 10-6 8 10 12" stroke="#4b3a2a" stroke-width="3" fill="none"/><path d="M96 142l12 12-4 10" stroke="#4b3a2a" stroke-width="3" fill="none"/></g>
+            <g class="mk" data-k="3"><ellipse cx="96" cy="250" rx="18" ry="10" fill="#5c8f3a" opacity=".85"/><ellipse cx="306" cy="252" rx="16" ry="9" fill="#5c8f3a" opacity=".85"/><circle cx="112" cy="240" r="5" fill="#3f6b28"/></g>
+            <g class="mk" data-k="4"><rect x="80" y="128" width="240" height="136" fill="#fff" opacity=".45"/></g>
+            <g class="mk" data-k="5"><path d="M246 128h40v18c-6 6-14-2-20 6s-14 0-20 4z" fill="#d7c3a0"/><path d="M84 190h22v16c-6 4-10-2-14 4s-8-2-8-2z" fill="#d7c3a0"/></g>
+          </svg>
+          <div class="years">
+            <label for="yr"><span>前に塗ってから</span><span id="yrv">8年</span></label>
+            <input type="range" id="yr" min="0" max="25" value="8">
+            <div class="scale"><div class="zone" style="left:28%;width:12%"></div><span class="zt" style="left:22%">目安 7〜10年</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="rv d1">
+        <div class="list" id="list">
+          <button><i></i>外壁を触ると、手に白い粉がつく</button>
+          <button><i></i>コーキングにひび割れ・すき間がある</button>
+          <button><i></i>外壁にひびが入っている</button>
+          <button><i></i>苔・藻・カビが出ている</button>
+          <button><i></i>塗装の色あせが見られる</button>
+          <button><i></i>塗装がはがれている</button>
+        </div>
+        <div class="res" id="res" aria-live="polite"></div>
+        <p class="note" style="margin-top:12px;color:#5a4a00">出どころ：インスタの投稿（2026年9月14日「一緒にチェックしてみませんか？」）、ホームページ「塗りかえQ&amp;A」（塗りかえの目安は約7〜10年程度）。本当の状態は、現地で見てからわかります。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="town" id="town">
+  <div class="wrap in">
+    <div class="rv">
+      <span class="eyebrow">まちの塗装屋</span>
+      <h2>余った塗料で、<wbr>雑貨とワークショップ</h2>
+      <p>余った塗料と廃材で、鉢カバーやガーデンピック、サインプレートを作っています。缶バッジやペイントのワークショップも。泉商店会の一員として、駅前の清掃やイベントにも参加しています。</p>
+      <p class="note">出どころ：インスタの投稿（2026年7月「月刊りぃ〜ど」掲載のお知らせ、2026年10月 フラワーセンター出店・駅前清掃）</p>
+    </div>
+    <div class="two rv d1">
+      <figure><img src="img/zakka.webp" alt="アップサイクル雑貨の掲載記事" loading="lazy"><figcaption>アップサイクル雑貨</figcaption></figure>
+      <figure><img src="img/check.webp" alt="外壁チェックリストの投稿" loading="lazy"><figcaption>外壁チェックリスト</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="cases" id="cases">
+  <div class="wrap">
+    <span class="eyebrow rv">施工事例</span>
+    <h2 class="rv d1">住宅から、<wbr>ホテルまで</h2>
+    <div class="rail rv d2">
+      <figure><div class="bb"><img src="img/hotel-before.webp" alt="" loading="lazy"><img src="img/hotel-after.webp" alt="" loading="lazy"></div><p>大きな建物の塗装<small>いわき市平 ホテル（左：工事前／右：工事後）</small></p></figure>
+      <figure><div class="bb"><img src="img/yugu-before.webp" alt="" loading="lazy"><img src="img/yugu-after.webp" alt="" loading="lazy"></div><p>特殊遊具工事<small>いわき市内の公園（左：工事前／右：工事後）</small></p></figure>
+      <figure><div class="bb"><img src="img/izumi-before.webp" alt="" loading="lazy"><img src="img/izumi-after.webp" alt="" loading="lazy"></div><p>外壁塗装工事<small>いわき市泉ヶ丘（左：工事前／右：工事後）</small></p></figure>
+      <figure><div class="bb"><img src="img/chuo-before.webp" alt="" loading="lazy"><img src="img/chuo-after.webp" alt="" loading="lazy"></div><p>外壁塗装工事<small>いわき市中央台</small></p></figure>
+      <figure><img src="img/yuka.webp" alt="" loading="lazy"><p>床塗装<small>酒縁てる さん</small></p></figure>
+      <figure><img src="img/kaidan.webp" alt="" loading="lazy"><p>非常階段の塗装<small>BOOK CAFE it's me さん</small></p></figure>
+    </div>
+    <p class="swipe">← 指で横にめくれます →　写真：ホシノ塗建さんのホームページ・インスタより</p>
+  </div>
+</section>
+
+<section class="gsec" id="google">
+  <div class="wrap">
+    <div class="gbox rv">
+      <span class="badge">【制作見本】この見本を作った理由</span>
+      <h2>Googleで調べたとき</h2>
+      <p>外壁を塗りかえたい人がGoogleで「いわき市 外壁塗装」と調べると、一番上に地図と3社だけが出ます。今、ホシノ塗建さんはその3社に入っていなくて、地図の一覧を開いて14番目でした（12月27日に確認）。</p>
+      <div class="gq"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7" stroke="#555" stroke-width="2.4" fill="none"/><path d="M15 15l6 6" stroke="#555" stroke-width="2.4"/></svg>いわき市 外壁塗装</div>
+      <div class="top3">
+        <div><b>1. プロタイムズいわき店</b><span>口コミ180件</span></div>
+        <div><b>2. 高田塗装株式会社</b><span>口コミ10件</span></div>
+        <div><b>3. 株式会社HAPPINESS</b><span>口コミ35件</span></div>
+      </div>
+      <p class="me">ホシノ塗建さん：地図の一覧で14番目・★5.0・口コミ5件（工事部は16番目・★5.0・口コミ7件）（12月27日に確認）</p>
+    </div>
+  </div>
+</section>
+
+<section class="flow" id="flow">
+  <div class="wrap">
+    <span class="eyebrow rv">ご契約の流れ</span>
+    <h2 class="rv d1">お問い合わせから<wbr>お引き渡しまで</h2>
+    <ol class="steps">
+      <li class="rv"><span class="n">1</span><b>お問い合わせ</b><span>お電話、またはメールフォームから</span></li>
+      <li class="rv d1"><span class="n">2</span><b>調査・診断</b><span>必要に応じてスタッフがうかがい、建物を調べます</span></li>
+      <li class="rv d2"><span class="n">3</span><b>お見積り</b><span>建物の状態から、色と塗料を選んで見積もりを出します</span></li>
+      <li class="rv d3"><span class="n">4</span><b>ご契約・ご説明</b><span>工期や材料を最後に確かめ、工事の計画を説明します</span></li>
+      <li class="rv"><span class="n">5</span><b>工事・お引き渡し</b><span>丁寧に塗って、仕上がりを確かめてもらってから</span></li>
+    </ol>
+    <p class="note rv" style="color:#9fb4ff;margin-top:16px">出どころ：ホシノ塗建さんのホームページ「ご契約のながれ」。お見積りは無料（インスタのプロフィールより）</p>
+  </div>
+</section>
+
+<section class="area" id="area">
+  <div class="wrap in">
+    <div>
+      <span class="eyebrow rv">地域</span>
+      <h2 class="rv d1">いわき市の<wbr>塗装屋さん</h2>
+      <p class="rv d2">事務所はいわき市平白銀町。工事部はいわき市泉町にあります。施工事例には、いわき市の泉ヶ丘・中央台・平のほか、茨城県日立市もあります。</p>
+    </div>
+    <div class="pins rv d1">
+      <div><i></i><span>いわき市平白銀町<small>事務所</small></span></div>
+      <div><i></i><span>いわき市泉町<small>工事部</small></span></div>
+      <div class="y"><i></i><span>泉ヶ丘・中央台・平<small>施工事例より</small></span></div>
+      <div class="y"><i></i><span>茨城県日立市<small>施工事例より（ブロック塀）</small></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2 class="rv">塗装のことなら、<wbr>お気軽に</h2>
+    <p class="rv d1">外の塗装だけでなく、内装の塗装や防水、洗浄でもご相談ください。</p>
+    <div class="cb rv d2">
+      <a class="t" href="#contact" data-demo="電話">電話する<small>0246-25-8475</small></a>
+      <a href="#contact" data-demo="メールフォーム">メールフォーム<small>お問い合わせ</small></a>
+      <a href="#contact" data-demo="インスタのDM">インスタでDM<small>@hoshinotoken</small></a>
+    </div>
+    <dl class="info rv">
+      <div><dt>会社名</dt><dd>有限会社 ホシノ塗建</dd></div>
+      <div><dt>事務所</dt><dd>福島県いわき市平白銀町</dd></div>
+      <div><dt>工事部</dt><dd>福島県いわき市泉町</dd></div>
+      <div><dt>電話</dt><dd>0246-25-8475</dd></div>
+      <div><dt>工事</dt><dd>住宅の外壁・屋根塗装、吹付、防水、内装・店舗、外構（門柱・塀）、リノベーション、工場・鉄骨・橋梁、遊具、洗浄</dd></div>
+      <div><dt>インスタ</dt><dd>@hoshinotoken</dd></div>
+    </dl>
+    <p class="mihon">【制作見本】このページは、口コミ・マップサポートが作ったホームページの見本です。電話・フォーム・DMのボタンは、押しても送られません。工事の内容と写真は、ホシノ塗建さんのホームページ・インスタの投稿とGoogleマップの情報をもとにしています。外壁チェックの家の絵はイメージです。</p>
+  </div>
+</section>
+
+<footer>© 有限会社 ホシノ塗建（制作見本）</footer>
+
+<nav class="fix" aria-label="相談">
+  <a class="t" href="#contact" data-demo="電話">電話する</a>
+  <a href="#contact" data-demo="メールフォーム">フォーム</a>
+  <a href="#check">外壁チェック</a>
+</nav>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els=[].slice.call(document.querySelectorAll('.rv'));
+  if('IntersectionObserver' in window && !reduce){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}})},{rootMargin:'0px 0px -6% 0px'});
+    els.forEach(function(el){io.observe(el)});
+  }else{els.forEach(function(el){el.classList.add('vis')})}
+  var hd=document.getElementById('hd');function onS(){hd.classList.toggle('solid',scrollY>60)}addEventListener('scroll',onS,{passive:true});onS();
+
+  // 前後つまみ
+  document.querySelectorAll('.ba').forEach(function(b){var r=b.querySelector('input');r.addEventListener('input',function(){b.style.setProperty('--x',r.value+'%')})});
+
+  // 外壁チェック
+  var btns=[].slice.call(document.querySelectorAll('#list button')),mks=document.querySelectorAll('.house .mk'),res=document.getElementById('res'),yr=document.getElementById('yr'),yrv=document.getElementById('yrv');
+  function upd(){var n=0;btns.forEach(function(b,i){var o=b.classList.contains('on');if(o)n++;mks[i].classList.toggle('on',o);b.querySelector('i').textContent=o?'✓':''});
+    var y=+yr.value;yrv.textContent=(y>=25?'25年以上':y+'年');
+    var yt=y>10?'前に塗ってから<b>'+y+'年</b>。塗りかえの目安（約7〜10年）をこえています。':(y>=7?'前に塗ってから'+y+'年。そろそろ塗りかえの目安（約7〜10年）です。':'前に塗ってから'+y+'年。');
+    var ct=n?'当てはまるのは <b>'+n+'つ</b>。塗装の効果が切れると、雨水や紫外線の影響を受けます。ほうっておくと、ひび割れや腐食が進むことも。':'当てはまるものを押してください。';
+    res.innerHTML=ct+'<br>'+yt+(n||y>=7?'<br><a class="go" href="#contact" data-demo="現地調査の申し込み">無料の現地調査をたのむ</a>':'');
+    var g=res.querySelector('.go');if(g)bindDemo(g);}
+  btns.forEach(function(b){b.addEventListener('click',function(){b.classList.toggle('on');b.setAttribute('aria-pressed',b.classList.contains('on'));upd()})});
+  yr.addEventListener('input',upd);
+
+  var toast=document.getElementById('toast'),tt;
+  function bindDemo(a){a.addEventListener('click',function(e){e.preventDefault();toast.textContent='制作見本なので、'+a.dataset.demo+'は動きません';toast.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('on')},2200)})}
+  document.querySelectorAll('[data-demo]').forEach(bindDemo);
+  upd();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+ホシノ塗建 HP見本（12/27）写真の出どころ
+
+無料素材・AI画像は使っていません。写真はすべてホシノ塗建さんの本物の写真です。
+ホームページ hoshinotoken.com の「施工事例」（example.html）の画像（12/27に取得）：
+- izumi-before/after.webp：いわき市泉ヶ丘 外壁塗装工事（normal/before1・after1）
+- chuo-before/after.webp：いわき市中央台 外壁塗装工事（normal/before2-1・after2-1）
+- hei-before/after.webp：茨城県日立市 ブロック塀塗装工事（normal/before3・after3）
+- hotel-before/after.webp：いわき市平Iホテル 回収塗装工事（large/before1・after1）
+- yugu-before/after.webp：いわき市内公園 特殊遊具工事（public/before2・after2）（ヒーロー）
+インスタ（@hoshinotoken）の投稿の1枚目（12/27に media/?size=l で取得）：
+- yuka.webp：DfB7t3iH2f4（2026/10/28）酒縁てるさん 床塗装
+- senjo-salon.webp：DfDbysbE-Y5（2026/10/28）サロンの洗浄
+- kaidan.webp：DeOJ2elH3Hs（2026/10）BOOK CAFE it's me さん 非常階段塗装
+- bookcafe.webp：DdTc6MnFB_U（2026/9）BOOK CAFE it's me さんの塗装工事
+- senjo-genkan.webp：DcQHQOnFMpD（2026/8）善教舎泉校さん 玄関と駐車場の洗浄
+- yugu-nuri.webp：DcQCc4OFOv9（2026/8）組合で小学校の遊具塗装
+- zakka.webp：DcRLNJplLFN（2026/7）月刊りぃ〜ど掲載（アップサイクル雑貨）
+- check.webp：DdRHDM3p76r（2026/9/14）外壁チェックリスト
+外壁チェックの家の絵は、ページの中にSVGで描いたイメージ。ロゴの絵も見本用に描いたもの。
