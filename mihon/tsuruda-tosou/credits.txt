@@ -1,0 +1,37 @@
+鶴田塗装有限会社 HP見本（12/27）写真の出どころ
+
+無料素材・AI画像は使っていません。写真はすべて、鶴田塗装有限会社のインスタ（@kokicchaan）の投稿の1枚目です。
+（「本文未確認」の写真は、ページでは写っている物だけを書きました）
+
+- pool-before.webp：CzsS9VdrkzA（2023/11/16）プール塗装 高圧洗浄前の落葉掃除と側溝の火山灰清掃（最初の画面「前」）
+- pool-after.webp：C1bU9ASr73Z（2023/12/29）プール塗装工事 年内最後の仕事・ライン引きまで達成（最初の画面「後」）
+- pool-arai.webp：C0bTOXorAYZ（プール・本文未確認）施工事例の工程
+- pool-paint.webp：C1RhnTiLjft または C1MBhyaLZOF（プール・本文未確認）施工事例の工程
+- pool-line.webp：C1RhnTiLjft または C1MBhyaLZOF（プール・本文未確認）施工事例の工程
+- pool-primer.webp：C0xzr6BvFLr（2023/12/13）非鉄金属用プライマー塗布中
+- okujo-mae-c.webp：ChjsIjxORhR（2022年8月・本文未確認）同じ屋上の工事中（茶色の古い屋上に下塗りを始めたところ）。左下の黒板（建物名入り）が入らないよう上の部分だけ切り出し。前後つまみの「工事中」
+- okujo-after-c.webp：ChtI8BqPuMP（2022/8/26）屋上ウレタン塗膜防水完成。黒板が入らないよう上の部分だけ切り出し。前後つまみの「完成」
+  ※Ch_3Bm9vwEg（2022/9/2 倉庫屋根の手摺撤去）は別の現場なので、前後つまみには使っていない（写真も使っていない）
+- okujo-step.webp：ChlTVmsPXQ0（屋上防水の途中・本文未確認）黒板が入らないよう上の方だけ小さく表示
+- bousui-roller.webp：DAZsxhTTzpe（2024/9/27）防水工事・クロスシート貼り
+- hei-paint.webp：CjVRvSfLeix（2022/10/5）外塀塗装からの防水2層目作業
+- chousyoku-ie.webp：DW-6HZBga-4（2026/4/11）カタログ標準色以外のメーカー調色で決めた家
+- roller-kabe.webp：C900oAnTfbo（2024/7/25）梅雨明けの猛暑の中の作業
+- nokiura.webp：Cggw80brBw5（2022/7/27）軒裏塗装
+- mansion.webp：DGeo5PTTq-n（2025/2/25）マンション塗り替え完了
+- building.webp：C9_Oxv5z0YT（2024/7/29）ビルの長かった現場（上の看板が写らないよう下の方を表示）
+- apart-new.webp：C2gNRWDvFhx（2024/1/25）新築アパートの塗装工事
+- apart-blue.webp：C2g7D36ruEB（本文未確認）アパートの外観
+- tesuri.webp：CvGt30KPGcV（2023/7/25）屋上手摺りのDP塗装 5工程
+- monooki.webp：CiTverRLnYw（物置の塗装・本文未確認）
+- ashiba.webp：CjsFk92uwSD（足場とネット・本文未確認）
+- loghouse.webp：DYwKL_sB1Rv（2026/5/25）ログハウス屋根外壁塗装（色えらびの遊びの答え）
+- toryo.webp：DXQHSVWgRE0（2026/4/17ごろ）塗料の缶（本文未確認）
+
+ほかの文の出どころ：プロフィール（鹿児島市内で建築塗装業・ビル/マンション/一般住宅/工場/店舗）、
+チラシ投稿 DgMP_yEBl8X（職人が直接対応）・DfiiMHVhDRl（自社施工）、Dd-2TAuhXDd（お見積もり無料）、
+リール Dg1KempyX7-（換気扇カバーを金メッキ調に・写真なし）。
+家の絵（色えらび）と桜島の線は、ページの中で描いた絵です（写真ではない）。
+
+使わなかった写真：fence.webp（ほかの会社の看板と電話番号が大きく写る）、okujo-before.webp（別の現場の倉庫屋根）・okujo-after の元の写真（切り出し版を使用）。
+→ img/ から外して作業フォルダに移しました。
