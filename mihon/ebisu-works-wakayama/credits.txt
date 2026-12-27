@@ -1,0 +1,16 @@
+恵比寿ワークス 制作見本（ebisu-works-wakayama）写真の出どころ
+
+写真はすべて恵比寿ワークスさんのインスタ（@ebisu_works_wakayama）の投稿の1枚目です。無料素材は使っていません。
+- img/hero-floor.webp …… 恵比寿ワークスさんのインスタ（DZ_k9PlFBt-）豊中市 オフィスの床
+- img/hero-putty.webp …… 上の写真の床の部分に、下地（パテ処理）の見た目を重ねた加工（最初の画面の動き用・演出）
+- img/play-room.webp …… 恵比寿ワークスさんのインスタ（DZ_l0szlFkp）
+- img/floor-*.webp / img/wall-*.webp …… 上の写真の床・壁の部分に重ねる色と柄（こちらで作った加工。床えらび用）
+- img/cloth-pharmacy.webp …… 恵比寿ワークスさんのインスタ（DV559A8FICi）大阪市北区 調剤薬局
+- img/floor-carpet.webp …… 恵比寿ワークスさんのインスタ（DhCEp8pCH4W）大阪市東住吉区 事務所
+- img/rcut.webp …… 恵比寿ワークスさんのインスタ（DXicNgOFANH）大阪市北浜 バーバーショップ（文字とロゴの部分は切りとった）
+- img/window-tower.webp …… 恵比寿ワークスさんのインスタ（DakH-g7lDrP）大阪市北区 タワーマンション
+- img/toilet-before.webp …… 恵比寿ワークスさんのインスタ（DVghvSNAR8h）和歌山市 トイレ 工事前
+- img/case-laundry.webp …… 恵比寿ワークスさんのインスタ（DfEw6U0FKvV）和歌山市 コインランドリー
+- img/case-putty.webp …… 恵比寿ワークスさんのインスタ（DYRJP00FGAv）豊中市 オフィス兼スタジオ
+- img/case-turf.webp …… 恵比寿ワークスさんのインスタ（DfWaCodlKGJ）和歌山市
+使っていない写真：DdVmsNDlGRe（蜂の巣）・DeVcFA3BsVj（運動会）
