@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>株式会社大和塗装｜秋田市の外壁・屋根塗装と特殊塗装【制作見本】</title>
+<meta name="description" content="【制作見本】秋田市寺内の塗装店、株式会社大和塗装。外壁・屋根の塗り替え、ドローン屋根点検、KFグラデーション工法、MORTEX・VALPAINTなどの特殊塗装。一級技能士（建築塗装・鋼橋塗装）。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@700;900&family=IBM+Plex+Sans+JP:wght@400;500;700&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#101114; --char:#1a1b1f; --plaster:#ece7de; --plaster2:#e2dcd1; --paper:#f7f4ef;
+  --blue:#145faa; --deep:#0c2033; --lime:#d8f02a; --rust:#b0623a; --mut:#8d8a84;
+  --min:"Zen Old Mincho",serif; --sans:"IBM Plex Sans JP",system-ui,sans-serif; --lat:"Unbounded",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.85;font-size:16px;overflow-x:hidden;line-break:strict}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,100% - 48px);margin:0 auto}
+.kw{word-break:keep-all;overflow-wrap:anywhere}
+.nw{white-space:nowrap}
+h1,h2,h3{font-family:var(--min);font-weight:900;line-height:1.3;letter-spacing:.02em;word-break:keep-all;overflow-wrap:anywhere}
+.kick{font-family:var(--lat);font-size:12px;letter-spacing:.18em;font-weight:500;display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.kick::after{content:"";width:44px;height:1px;background:currentColor;opacity:.6}
+.tag{display:inline-block;border:1.5px solid currentColor;font-size:11px;font-weight:700;padding:1px 7px;line-height:1.6;letter-spacing:.08em;font-family:var(--sans)}
+
+/* 出てくる動き（動きを減らす設定では最初から見える） */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+
+/* ヘッダー */
+.hd{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:14px clamp(16px,3vw,40px);color:#fff;transition:background .3s}
+.hd.solid{background:rgba(16,17,20,.92);backdrop-filter:blur(6px)}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--min);font-weight:900;font-size:19px;letter-spacing:.12em}
+.logo img{width:38px;height:38px}
+.logo .tag{font-size:10px;margin-left:6px;letter-spacing:.06em}
+.nav{display:flex;align-items:center;gap:26px;font-size:13.5px;font-weight:500}
+.nav a.tel{background:var(--blue);padding:10px 18px;font-family:var(--lat);font-size:13px;letter-spacing:.04em}
+.nav a.tel small{font-family:var(--sans);font-size:11px;margin-left:8px}
+@media (max-width:900px){.nav a:not(.tel){display:none}}
+@media (max-width:560px){.nav{display:none}.logo{font-size:17px}}
+
+/* ヒーロー */
+.hero{position:relative;min-height:100svh;background:var(--ink);color:#fff;overflow:hidden;display:grid;grid-template-columns:44% 56%}
+.hero .ph{position:relative;grid-column:2;overflow:hidden}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:62% 30%;filter:contrast(1.06) saturate(1.05);transform:scale(1.08);animation:heroZoom 9s ease-out forwards}
+@keyframes heroZoom{to{transform:scale(1)}}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--ink) 0%,rgba(16,17,20,.25) 26%,rgba(16,17,20,0) 50%),linear-gradient(0deg,rgba(16,17,20,.55),rgba(16,17,20,0) 40%)}
+/* こてで塗り広げるように、灰色の壁が消えて写真が出る */
+.hero .wall{position:absolute;inset:0;z-index:2;background:#8f8c87;
+  background-image:radial-gradient(rgba(255,255,255,.08) 1px,transparent 1.4px),radial-gradient(rgba(0,0,0,.08) 1px,transparent 1.4px);background-size:7px 7px,11px 11px;
+  clip-path:polygon(0 0,100% 0,100% 100%,0 100%);animation:wipe 2.1s cubic-bezier(.7,0,.25,1) .5s forwards}
+@keyframes wipe{to{clip-path:polygon(118% 0,100% 0,100% 100%,100% 100%)}}
+.hero .trowel{position:absolute;z-index:3;top:0;bottom:0;left:-12%;width:12%;pointer-events:none;
+  background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.35) 70%,rgba(255,255,255,0));transform:skewX(-8deg);animation:sweep 2.1s cubic-bezier(.7,0,.25,1) .5s forwards;opacity:.9}
+@keyframes sweep{to{left:110%;opacity:0}}
+.hero .txt{grid-column:1;grid-row:1;position:relative;z-index:4;display:flex;flex-direction:column;justify-content:center;padding:120px 0 96px clamp(24px,5vw,80px)}
+.hero .meta{font-size:13px;letter-spacing:.14em;color:#c9c6bf;margin-bottom:26px;display:flex;flex-wrap:wrap;gap:6px 14px}
+.hero .meta b{color:var(--lime);font-weight:700}
+.hero h1{font-size:clamp(46px,6.2vw,92px);line-height:1.18;margin-right:-30%}
+.hero h1 .em{color:var(--lime);display:inline-block}
+.hero .lead{margin-top:28px;font-size:clamp(15px,1.25vw,17px);color:#dcd9d2;max-width:30em;line-height:2}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;font-weight:700;font-size:15px;letter-spacing:.06em;border:1.5px solid transparent;cursor:pointer;font-family:var(--sans)}
+.btn.pri{background:var(--blue);color:#fff}
+.btn.lime{background:var(--lime);color:var(--ink)}
+.btn.ghost{border-color:rgba(255,255,255,.6);color:#fff}
+.btn.line{background:#06c755;color:#fff}
+.hero .word{position:absolute;z-index:4;right:clamp(16px,3vw,44px);bottom:70px;writing-mode:vertical-rl;font-family:var(--min);font-weight:900;font-size:clamp(40px,5vw,76px);letter-spacing:.12em;color:#fff;text-shadow:0 4px 30px rgba(0,0,0,.45);height:4.2em}
+.hero .word span{position:absolute;top:0;right:0;opacity:0;animation:wd 1.1s ease forwards}
+.hero .word span:nth-child(1){animation:wdx 1.3s ease 2.2s forwards}
+.hero .word span:nth-child(2){animation:wdx 1.3s ease 3.5s forwards}
+.hero .word span:nth-child(3){animation:wd 1.1s ease 4.8s forwards}
+.hero .word span i{font-style:normal;color:var(--lime)}
+@keyframes wdx{0%{opacity:0;transform:translateY(-14px)}30%,70%{opacity:1;transform:none}100%{opacity:0;transform:translateY(14px)}}
+@keyframes wd{0%{opacity:0;transform:translateY(-14px)}100%{opacity:1;transform:none}}
+.hero .note{position:absolute;z-index:4;left:clamp(24px,5vw,80px);bottom:24px;font-size:12px;color:#aaa69f;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.hero .wall,.hero .trowel{display:none}.hero .ph img{animation:none;transform:none}.hero .word span{animation:none!important;opacity:0}.hero .word span:nth-child(3){opacity:1}}
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;grid-template-rows:auto auto;min-height:auto}
+  .hero .ph{grid-column:1;grid-row:1;height:62svh;min-height:400px}
+  .hero .ph::after{background:linear-gradient(0deg,var(--ink) 0%,rgba(16,17,20,.2) 40%,rgba(16,17,20,0) 70%)}
+  .hero .txt{grid-row:2;padding:0 24px 92px;margin-top:-90px}
+  .hero h1{margin-right:0;font-size:clamp(42px,11.5vw,64px)}
+  .hero .word{bottom:auto;top:calc(62svh - 230px);font-size:44px}
+  .hero .note{left:24px;bottom:26px}
+}
+
+/* 2002年から */
+.since{background:var(--plaster);padding:clamp(90px,11vw,150px) 0}
+.since .g{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(36px,6vw,90px);align-items:end}
+.since .yr{font-family:var(--lat);font-weight:700;font-size:clamp(84px,13vw,190px);line-height:.9;color:transparent;-webkit-text-stroke:1.5px var(--ink);letter-spacing:-.02em}
+.since .yr small{display:block;font-family:var(--min);-webkit-text-stroke:0;color:var(--ink);font-size:clamp(18px,1.8vw,24px);letter-spacing:.1em;margin-top:18px;font-weight:900}
+.since h2{font-size:clamp(30px,3.6vw,50px);margin-bottom:24px}
+.since p{color:#3c3a36}
+.lic{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:#c9c2b5;border:1px solid #c9c2b5;margin-top:34px}
+.lic div{background:var(--plaster);padding:16px 18px;font-size:14px;line-height:1.6}
+.lic b{display:block;font-family:var(--min);font-size:18px;font-weight:900;margin-top:2px}
+@media (max-width:820px){.since .g{grid-template-columns:1fr}.lic{grid-template-columns:1fr 1fr}.lic b{font-size:16px}}
+
+/* できる工事の目次 */
+.idx{background:var(--ink);color:#fff;padding:clamp(80px,9vw,120px) 0 clamp(60px,7vw,90px)}
+.idx h2{font-size:clamp(30px,3.6vw,48px);margin-bottom:40px}
+.idx .row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.idx a{position:relative;display:block;aspect-ratio:3/4;overflow:hidden;background:#222}
+.idx a img{width:100%;height:100%;object-fit:cover;transition:transform .8s;opacity:.72}
+.idx a:hover img{transform:scale(1.05)}
+.idx a span{position:absolute;left:16px;right:16px;bottom:16px;font-family:var(--min);font-weight:900;font-size:clamp(18px,1.7vw,23px);line-height:1.35;word-break:keep-all}
+.idx a em{position:absolute;left:16px;top:14px;font-style:normal;font-family:var(--lat);font-size:12px;color:var(--lime);letter-spacing:.14em}
+.idx a::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.75),rgba(0,0,0,0) 55%)}
+.idx a span,.idx a em{z-index:2}
+@media (max-width:820px){.idx .row{grid-template-columns:1fr 1fr}}
+
+/* 工事ごとの場面 */
+.work{position:relative;padding:clamp(90px,11vw,150px) 0;overflow:hidden}
+.work .num{position:absolute;right:-1vw;top:clamp(30px,4vw,60px);font-family:var(--lat);font-weight:700;font-size:clamp(120px,20vw,300px);line-height:1;color:transparent;-webkit-text-stroke:1px currentColor;opacity:.16;pointer-events:none}
+.work .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(36px,6vw,90px);align-items:center;position:relative}
+.work.flip .g{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.work.flip .tx{order:2}
+.work h2{font-size:clamp(30px,3.7vw,52px);margin-bottom:24px}
+.work .tx>p{opacity:.88}
+.work figure{position:relative}
+.work figure img{width:100%;object-fit:cover}
+.work figcaption{font-size:12px;opacity:.7;margin-top:10px;line-height:1.6}
+.w1{background:var(--deep);color:#eef2f6}
+.w2{background:#1e2328;color:#eceae6}
+.w3{background:var(--plaster2);color:var(--ink)}
+.w4{background:#0b0b0c;color:#f1efe9}
+.signs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:30px}
+.signs div{border:1px solid rgba(255,255,255,.22);padding:14px 14px 14px 52px;position:relative;font-size:14.5px;line-height:1.55;font-weight:500}
+.signs i{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:26px;height:26px;border-radius:50%}
+.signs .s1 i{background:radial-gradient(circle,#fff 2px,transparent 2.5px) 0 0/7px 7px,#cfd6dd}
+.signs .s2 i{background:linear-gradient(115deg,transparent 46%,#0c2033 47%,#0c2033 53%,transparent 54%),#cfd6dd}
+.signs .s3 i{background:radial-gradient(circle at 35% 40%,#3d4a3a 4px,transparent 5px),radial-gradient(circle at 65% 65%,#3d4a3a 3px,transparent 4px),#cfd6dd}
+.signs .s4 i{background:linear-gradient(90deg,#cfd6dd 42%,#6d7680 42%,#6d7680 58%,#cfd6dd 58%)}
+.before{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;align-items:center;margin-top:30px;padding-top:26px;border-top:1px solid rgba(255,255,255,.18)}
+.before img{width:150px;height:104px;object-fit:cover}
+.before p{font-size:14px;line-height:1.75;opacity:.9}
+.before p b{display:block;font-family:var(--min);font-size:18px;margin-bottom:4px;opacity:1}
+.pts{list-style:none;margin-top:30px;border-top:1px solid rgba(255,255,255,.16)}
+.pts li{display:grid;grid-template-columns:54px 1fr;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.16);font-size:15px;line-height:1.6}
+.pts li b{font-family:var(--lat);font-size:12px;color:var(--lime);padding-top:3px;letter-spacing:.1em}
+.roof{position:relative}
+.roof .scan{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.roof .scan::before{content:"";position:absolute;left:0;right:0;height:30%;top:-30%;background:linear-gradient(180deg,rgba(216,240,42,0),rgba(216,240,42,.22),rgba(216,240,42,0));animation:scan 3.6s linear infinite}
+.roof .scan::after{content:"REC";position:absolute;right:12px;top:10px;font-family:var(--lat);font-size:11px;color:#fff;background:rgba(200,30,30,.85);padding:2px 8px;letter-spacing:.1em}
+.roof .corner{position:absolute;inset:12px;border:1.5px solid rgba(255,255,255,.0);pointer-events:none;
+  background:linear-gradient(#fff,#fff) 0 0/22px 2px no-repeat,linear-gradient(#fff,#fff) 0 0/2px 22px no-repeat,linear-gradient(#fff,#fff) 100% 0/22px 2px no-repeat,linear-gradient(#fff,#fff) 100% 0/2px 22px no-repeat,linear-gradient(#fff,#fff) 0 100%/22px 2px no-repeat,linear-gradient(#fff,#fff) 0 100%/2px 22px no-repeat,linear-gradient(#fff,#fff) 100% 100%/22px 2px no-repeat,linear-gradient(#fff,#fff) 100% 100%/2px 22px no-repeat}
+@keyframes scan{to{top:100%}}
+@media (prefers-reduced-motion:reduce){.roof .scan::before{animation:none}}
+.kfgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kfgrid img{aspect-ratio:3/2;object-fit:cover;width:100%}
+.kfnote{margin-top:26px;display:grid;grid-template-columns:auto 1fr;gap:6px 18px;font-size:14.5px;line-height:1.6;border-left:3px solid var(--rust);padding-left:18px}
+.kfnote b{font-family:var(--lat);font-size:13px;color:var(--rust);white-space:nowrap}
+.mat{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:56px}
+.mat div{background:#17171a;border:1px solid #2a2a2e}
+.mat img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.mat p{padding:14px 14px 16px;font-size:13px;line-height:1.6;color:#c9c6bf}
+.mat p b{display:block;font-family:var(--lat);font-weight:700;font-size:13.5px;color:#fff;letter-spacing:.04em;margin-bottom:2px}
+.mat p small{display:block;color:var(--lime);font-size:11.5px;margin-bottom:6px}
+.w4 .big{display:grid;grid-template-columns:1.35fr 1fr;gap:10px}
+.w4 .big img{height:100%;object-fit:cover}
+.w4 .big .r{display:grid;gap:10px}
+@media (max-width:1000px){.mat{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:820px){
+  .work .g,.work.flip .g{grid-template-columns:minmax(0,1fr)}
+  .work.flip .tx{order:0}
+  .signs{grid-template-columns:1fr}
+  .mat{grid-template-columns:1fr 1fr}
+  .before{grid-template-columns:110px 1fr}.before img{width:110px;height:80px}
+}
+
+/* 遊び：どこに使う？ 質感くらべ */
+.play{background:var(--plaster);padding:clamp(90px,11vw,150px) 0}
+.play .head{max-width:760px;margin-bottom:40px}
+.play h2{font-size:clamp(30px,3.7vw,50px);margin-bottom:16px}
+.play .head p{color:#45423d}
+.pg{display:grid;grid-template-columns:280px minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.places{display:flex;flex-direction:column;gap:8px}
+.places button{all:unset;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:15px 18px;background:#f7f4ee;border:1px solid #d3ccbf;font-weight:700;font-size:15px;transition:background .2s,color .2s}
+.places button::after{content:"→";font-family:var(--lat);font-size:13px;opacity:.5}
+.places button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.places button[aria-pressed="true"]::after{color:var(--lime);opacity:1}
+.places button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.cmp{position:relative;aspect-ratio:3/2;overflow:hidden;background:#999;user-select:none;-webkit-user-select:none}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cmp .flat{position:absolute;inset:0;background:#888;clip-path:inset(0 50% 0 0)}
+.cmp .flat::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(0,0,0,.08))}
+.cmp .bar{position:absolute;top:0;bottom:0;left:50%;width:2px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.15);pointer-events:none}
+.cmp .bar::after{content:"◀ ▶";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#fff;color:var(--ink);font-size:11px;padding:9px 10px;border-radius:30px;white-space:nowrap;letter-spacing:.1em;box-shadow:0 4px 18px rgba(0,0,0,.25)}
+.cmp .lb{position:absolute;bottom:12px;font-size:12px;font-weight:700;background:rgba(16,17,20,.78);color:#fff;padding:4px 10px;pointer-events:none}
+.cmp .lb.l{left:12px}.cmp .lb.r{right:12px;background:var(--lime);color:var(--ink)}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;touch-action:pan-y}
+.res{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:26px}
+.res h3{font-size:clamp(22px,2.2vw,30px);line-height:1.35}
+.res .org{font-size:12.5px;color:var(--rust);font-weight:700;margin-bottom:6px}
+.res p{font-size:15px;color:#33312d}
+.res ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.res li{font-size:12.5px;border:1px solid #bdb5a7;padding:3px 10px;background:#f7f4ee}
+.play .src{font-size:12px;color:#6d6a64;margin-top:18px}
+@media (max-width:860px){.pg{grid-template-columns:minmax(0,1fr)}.places{flex-direction:row;flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory}.places button{flex:0 0 auto;scroll-snap-align:start;font-size:14px;padding:12px 14px}.places button::after{display:none}.res{grid-template-columns:1fr}}
+
+/* 最近の仕事 */
+.cases{background:var(--paper);padding:clamp(90px,11vw,150px) 0}
+.cases .top{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.cases h2{font-size:clamp(30px,3.7vw,50px)}
+.cases .ig{font-weight:700;font-size:14px;border-bottom:2px solid var(--ink);padding-bottom:3px}
+.cg{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:auto auto;gap:18px}
+.card{background:#fff;border:1px solid #e3ddd2;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.card.big{grid-row:span 2}
+.card.big img{aspect-ratio:1/1}
+.card .b{padding:18px 20px 22px}
+.card time{font-family:var(--lat);font-size:11.5px;color:var(--blue);letter-spacing:.08em}
+.card h3{font-size:19px;margin:6px 0 8px;line-height:1.45}
+.card p{font-size:14px;color:#4a4741;line-height:1.75}
+.card .from{font-size:11.5px;color:#8a867f;margin-top:10px}
+@media (max-width:900px){.cg{grid-template-columns:1fr 1fr}.card.big{grid-column:span 2;grid-row:auto}.card.big img{aspect-ratio:16/10}}
+@media (max-width:560px){.cg{grid-template-columns:1fr}.card.big{grid-column:auto}}
+
+/* 相談の流れ */
+.flow{background:var(--blue);color:#fff;padding:clamp(90px,11vw,140px) 0}
+.flow h2{font-size:clamp(30px,3.7vw,50px);margin-bottom:46px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid rgba(255,255,255,.35)}
+.steps div{padding:26px 22px 10px 0;position:relative}
+.steps div+div{padding-left:22px;border-left:1px solid rgba(255,255,255,.35)}
+.steps b{font-family:var(--lat);font-size:34px;font-weight:700;color:var(--lime);display:block;line-height:1}
+.steps h3{font-size:21px;margin:16px 0 10px}
+.steps p{font-size:14.5px;opacity:.9;line-height:1.8}
+.hojo{margin-top:50px;background:rgba(0,0,0,.16);padding:22px 26px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.hojo b{font-family:var(--min);font-size:20px}
+.hojo p{font-size:14.5px;opacity:.92;flex:1;min-width:260px}
+@media (max-width:860px){.steps{grid-template-columns:1fr 1fr}.steps div:nth-child(3){padding-left:0;border-left:0}.steps div:nth-child(n+3){border-top:1px solid rgba(255,255,255,.35)}}
+@media (max-width:520px){.steps{grid-template-columns:1fr}.steps div,.steps div+div{padding-left:0;border-left:0}.steps div+div{border-top:1px solid rgba(255,255,255,.35)}}
+
+/* 対応地域 */
+.area{background:var(--char);color:#eceae5;padding:clamp(80px,10vw,130px) 0}
+.area .g{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:center}
+.area h2{font-size:clamp(28px,3.4vw,46px);margin-bottom:18px}
+.area p{opacity:.85}
+.area dl{display:grid;grid-template-columns:92px 1fr;gap:10px 16px;margin-top:26px;font-size:15px}
+.area dt{color:var(--lime);font-weight:700}
+.mapbox{position:relative;aspect-ratio:1/1;max-width:460px;justify-self:center;width:100%}
+.mapbox svg{width:100%;height:100%}
+.mapbox .pin{position:absolute;left:50%;top:50%;transform:translate(-50%,-100%);background:var(--lime);color:var(--ink);font-weight:700;font-size:13px;padding:6px 12px;white-space:nowrap}
+.mapbox .pin::after{content:"";position:absolute;left:50%;bottom:-8px;transform:translateX(-50%);border:8px solid transparent;border-top-color:var(--lime);border-bottom:0}
+@media (max-width:820px){.area .g{grid-template-columns:1fr}}
+
+/* 見本メモ */
+.memo{background:var(--plaster2);padding:clamp(70px,8vw,110px) 0}
+.memo .box{background:#fff;border:2px dashed #b9b0a1;padding:clamp(26px,4vw,48px);max-width:900px;margin:0 auto}
+.memo .lab{font-size:13px;font-weight:700;color:var(--rust);margin-bottom:8px}
+.memo h2{font-size:clamp(24px,2.6vw,34px);margin-bottom:16px}
+.memo p{font-size:15.5px}
+.top3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:22px 0}
+.top3 div{background:var(--paper);border:1px solid #e0d9cc;padding:12px 14px;font-size:14px;line-height:1.6}
+.top3 b{display:block;font-size:12px;color:var(--blue)}
+.memo .you{font-weight:700}
+@media (max-width:700px){.top3{grid-template-columns:1fr}}
+
+/* お問い合わせ */
+.contact{background:var(--ink);color:#fff;padding:clamp(90px,11vw,150px) 0}
+.contact .g{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,80px);align-items:start}
+.contact h2{font-size:clamp(32px,4vw,56px);margin-bottom:18px}
+.contact .sub{opacity:.85}
+.bigtel{display:block;margin-top:30px;font-family:var(--lat);font-weight:700;font-size:clamp(30px,4vw,48px);letter-spacing:.02em;color:var(--lime);line-height:1.2}
+.bigtel small{display:block;font-family:var(--sans);font-size:13px;color:#bdbab3;font-weight:500;letter-spacing:.06em;margin-bottom:6px}
+.hours{font-size:14px;color:#bdbab3;margin-top:10px}
+.contact .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:14px;background:#18191d;padding:clamp(22px,3vw,34px);border:1px solid #2b2c31}
+.form label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:700;color:#d5d2cb}
+.form .full{grid-column:1/-1}
+.form input,.form select,.form textarea{font:inherit;font-weight:400;font-size:15px;padding:12px 12px;background:#0f1013;border:1px solid #34353b;color:#fff;border-radius:0}
+.form textarea{min-height:110px;resize:vertical}
+.form button{grid-column:1/-1}
+.form .no{grid-column:1/-1;font-size:12px;color:#8f8c85}
+@media (max-width:820px){.contact .g{grid-template-columns:1fr}.form{grid-template-columns:1fr}}
+
+/* 会社概要 */
+.about{background:var(--paper);padding:clamp(80px,10vw,120px) 0}
+.about h2{font-size:clamp(28px,3.2vw,40px);margin-bottom:30px}
+.about dl{display:grid;grid-template-columns:170px 1fr;border-top:1px solid #d8d1c4;max-width:900px}
+.about dt,.about dd{padding:16px 0;border-bottom:1px solid #d8d1c4;font-size:15px;line-height:1.75}
+.about dt{font-weight:700;color:#55524c}
+@media (max-width:600px){.about dl{grid-template-columns:1fr}.about dt{border-bottom:0;padding-bottom:0}.about dd{padding-top:4px}}
+
+.ft{background:#0a0a0c;color:#b9b6ae;padding:56px 0 110px;font-size:13.5px}
+.ft .logo{color:#fff;margin-bottom:14px}
+.ft .mihon{margin-top:16px;font-size:12.5px;color:#8f8c85;max-width:52em}
+
+/* 下に固定のボタン（スマホ） */
+.fixbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;grid-template-columns:1fr 1fr 1fr}
+.fixbar a{display:flex;align-items:center;justify-content:center;gap:6px;padding:15px 0;font-weight:700;font-size:14px;color:#fff}
+.fixbar svg{width:18px;height:18px}
+.fixbar .t{background:var(--blue)}.fixbar .l{background:#06c755}.fixbar .f{background:var(--lime);color:var(--ink)}
+@media (max-width:820px){.fixbar{display:grid}}
+.toast{position:fixed;left:50%;bottom:84px;transform:translate(-50%,20px);background:#111;color:#fff;padding:12px 20px;font-size:14px;opacity:0;pointer-events:none;transition:.3s;z-index:70;border:1px solid var(--lime);white-space:nowrap}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+
+<header class="hd" id="hd">
+  <a class="logo" href="#top"><img src="img/logo_white.webp" alt="大和塗装のロゴ" width="38" height="38">大和塗装<span class="tag">制作見本</span></a>
+  <nav class="nav" aria-label="ページ内">
+    <a href="#works">できる工事</a>
+    <a href="#play">質感くらべ</a>
+    <a href="#cases">最近の仕事</a>
+    <a href="#flow">相談の流れ</a>
+    <a class="tel demo" href="#contact">018-845-7135<small>相談する</small></a>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="ph">
+    <img src="img/mortex-work.webp" alt="室内の壁にコテでモールテックスを塗る職人" width="1080" height="810">
+    <div class="wall" aria-hidden="true"></div>
+    <div class="trowel" aria-hidden="true"></div>
+  </div>
+  <div class="word" aria-hidden="true"><span>塗る</span><span>守る</span><span>魅<i>せ</i>る</span></div>
+  <div class="txt">
+    <p class="meta"><span>秋田市寺内の塗装店</span><span><b>創業2002年</b></span><span>一級技能士</span></p>
+    <h1><span class="nw">壁に、</span><br><span class="em">表情</span>を<wbr>塗る</h1>
+    <p class="lead">外壁・屋根の塗り替えから、モールテックスやVALPAINTの特殊塗装まで。一級技能士がいる、秋田市の塗装店です。塗装のこと、塗料のこと、住まいの気になること、まずはご相談ください。</p>
+    <div class="cta">
+      <a class="btn pri demo" href="#contact">電話で相談する</a>
+      <a class="btn ghost" href="#play">質感をくらべてみる</a>
+    </div>
+  </div>
+  <p class="note"><span class="tag">制作見本</span>写真は大和塗装さんのインスタ（2026年5月 モールテックス施工）より</p>
+</section>
+
+<section class="since">
+  <div class="wrap g">
+    <div class="rv">
+      <p class="yr">2002<small>個人で始めて、2018年に法人へ</small></p>
+    </div>
+    <div>
+      <p class="kick rv" style="color:var(--rust)">ABOUT</p>
+      <h2 class="rv d1">人生の節目の<wbr>壁と屋根を、<wbr>塗らせてもらう</h2>
+      <p class="rv d2">新築の家、リフォーム、新しいお店の開店。大和塗装は、そんな節目の大切な壁や屋根を塗ってきました。現場の外でも技術をみがき、新しい塗料や左官の技も取り入れています。</p>
+      <div class="lic rv d3">
+        <div>一級技能士<b>建築塗装</b></div>
+        <div>一級技能士<b>鋼橋塗装</b></div>
+        <div>資格<b>職業訓練指導員</b></div>
+        <div>建設業<b>秋田県知事許可</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="idx" id="works">
+  <div class="wrap">
+    <p class="kick rv" style="color:var(--lime)">WORKS</p>
+    <h2 class="rv d1">できる工事</h2>
+    <div class="row">
+      <a class="rv" href="#w1"><img src="img/paint-wall.webp" alt="" loading="lazy"><em>01</em><span>外壁の<wbr>塗り替え</span></a>
+      <a class="rv d1" href="#w2"><img src="img/roof.webp" alt="" loading="lazy"><em>02</em><span>屋根塗装と<wbr>ドローン点検</span></a>
+      <a class="rv d2" href="#w3"><img src="img/kf2.webp" alt="" loading="lazy"><em>03</em><span>柄を残す<wbr>塗り替え</span></a>
+      <a class="rv d3" href="#w4"><img src="img/mx-wall.webp" alt="" loading="lazy"><em>04</em><span>特殊塗装</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="work w1" id="w1">
+  <span class="num" aria-hidden="true">01</span>
+  <div class="wrap g">
+    <div class="tx">
+      <p class="kick rv" style="color:var(--lime)">01　外壁塗装</p>
+      <h2 class="rv d1">古い家ほど、<wbr>塗り替えで<wbr>見違える</h2>
+      <p class="rv d2">塗料には長持ちする年数があり、それをこえると、ひび割れやカビ・サビ、目地の傷みが出てきます。ふだん目の届かない所もプロの目で見て、その家に合った塗装を提案します。</p>
+      <div class="signs rv d2">
+        <div class="s1 kw"><i></i>壁をこすると、<wbr>白い粉がつく</div>
+        <div class="s2 kw"><i></i>ヒビや、<wbr>割れ目がある</div>
+        <div class="s3 kw"><i></i>日かげの所に、<wbr>カビが出ている</div>
+        <div class="s4 kw"><i></i>つなぎ目の<wbr>シーリングが<wbr>傷んでいる</div>
+      </div>
+      <div class="before rv d3">
+        <img src="img/nurikae-before.webp" alt="塗り替え前の、築年数がたった家" loading="lazy">
+        <p><b>「もう古いから」の前に</b>外壁の色が変わるだけで、家全体の印象がガラッと変わります。（インスタ 2026年8月の投稿・塗り替え前）</p>
+      </div>
+    </div>
+    <figure class="rv d1">
+      <img src="img/paint-wall.webp" alt="足場の上で外壁を塗る職人" loading="lazy" width="640" height="358">
+      <figcaption>インスタのリール「今日もいっぱい塗ってます。」より</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="work w2 flip" id="w2">
+  <span class="num" aria-hidden="true">02</span>
+  <div class="wrap g">
+    <div class="tx">
+      <p class="kick rv" style="color:var(--lime)">02　屋根塗装</p>
+      <h2 class="rv d1">屋根の上は、<wbr>ドローンで<wbr>一緒に見る</h2>
+      <p class="rv d2">自分では見られない屋根。大和塗装では、ドローンで屋根を点検できます。カメラの画面を一緒に見ながら、今の屋根の状態をたしかめてから、塗装の話を進めます。</p>
+      <ul class="pts rv d3">
+        <li><b>01</b>足場を組まずに点検できる</li>
+        <li><b>02</b>高画質のカメラで、屋根全体を細かく見る</li>
+        <li><b>03</b>短い時間で終わり、安全性も高い</li>
+      </ul>
+    </div>
+    <figure class="roof rv d1">
+      <img src="img/roof.webp" alt="青い金属屋根" loading="lazy" width="695" height="314">
+      <span class="scan" aria-hidden="true"></span><span class="corner" aria-hidden="true"></span>
+      <figcaption>写真は大和塗装さんのホームページより</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="work w3" id="w3">
+  <span class="num" aria-hidden="true">03</span>
+  <div class="wrap g">
+    <div class="tx">
+      <p class="kick rv" style="color:var(--rust)">03　KFグラデーション工法</p>
+      <h2 class="rv d1">石積みや<wbr>タイルの柄を、<wbr>塗りつぶさない</h2>
+      <p class="rv d2">サイディングの外壁は、ふつうに塗り直すと一色の塗りつぶしになり、せっかくの柄が消えてしまいます。大和塗装は、KFグラデーションローラーという特別なローラーで、石積み調・タイル調の柄を残したまま塗り替えます。</p>
+      <div class="kfnote rv d3">
+        <b>10年ほど</b><span>サイディングの傷みが目立ちはじめる</span>
+        <b>15年ほど</b><span>元の柄を生かす透明の塗装がむずかしくなる</span>
+      </div>
+    </div>
+    <div class="rv d1">
+      <div class="kfgrid">
+        <img src="img/kf1.webp" alt="石積み調の外壁" loading="lazy" width="598" height="399">
+        <img src="img/kf3.webp" alt="タイル調の外壁" loading="lazy" width="598" height="399">
+        <img src="img/kf4.webp" alt="石積み調の外壁" loading="lazy" width="598" height="399">
+        <img src="img/house.webp" alt="サイディングの家" loading="lazy" width="598" height="399">
+      </div>
+      <p style="font-size:12px;opacity:.7;margin-top:10px">写真は大和塗装さんのホームページより</p>
+    </div>
+  </div>
+</section>
+
+<section class="work w4" id="w4">
+  <span class="num" aria-hidden="true">04</span>
+  <div class="wrap">
+    <div class="g">
+      <div class="tx">
+        <p class="kick rv" style="color:var(--lime)">04　特殊塗装</p>
+        <h2 class="rv d1">塗装とは<wbr>思えない壁を、<wbr>秋田で</h2>
+        <p class="rv d2">大和塗装がとくに得意なのが、見た目にこだわる特殊塗装です。海外の塗料や新しい塗料、左官の技を取り入れて、その家・そのお店だけの壁をつくります。注文に合わせたオーダーメイドにも対応します。</p>
+      </div>
+      <div class="big rv d1">
+        <img src="img/mx-wall.webp" alt="モールテックスで仕上げた暗い色の壁" loading="lazy" width="598" height="399">
+        <div class="r">
+          <img src="img/mx-floor-work.webp" alt="床にモールテックスを塗る作業" loading="lazy" width="598" height="399">
+          <img src="img/vp-work.webp" alt="VALPAINTを壁に塗る作業" loading="lazy" width="598" height="400">
+        </div>
+      </div>
+    </div>
+    <div class="mat">
+      <div class="rv"><img src="img/mx-sink.webp" alt="" loading="lazy"><p><b>MORTEX</b><small>モールテックス</small>水を通さない、薄くて強い仕上げの層。浴室・床・キッチン・家具にも。</p></div>
+      <div class="rv d1"><img src="img/vp-blue.webp" alt="" loading="lazy"><p><b>VALPAINT</b><small>イタリア</small>錆び・モルタル・石材・泡立つ海のような質感を、塗装でつくる。</p></div>
+      <div class="rv d2"><img src="img/sd-table2.webp" alt="" loading="lazy"><p><b>Senideco</b><small>南フランス</small>西洋のしっくい「フランス壁」。石や土、植物からつくる自然素材。</p></div>
+      <div class="rv d3"><img src="img/san-gold.webp" alt="" loading="lazy"><p><b>SAN DECO</b><small>トルコ</small>金属のようなメタリックな質感や、飾りの多い表情に。</p></div>
+      <div class="rv"><img src="img/ol-blue.webp" alt="" loading="lazy"><p><b>OLTREMATERIA</b><small>イタリア</small>左官の塗り材。じょうぶで、やわらかさもあり長持ち。</p></div>
+    </div>
+    <p style="font-size:12px;opacity:.6;margin-top:14px">写真は大和塗装さんのホームページより</p>
+  </div>
+</section>
+
+<section class="play" id="play">
+  <div class="wrap">
+    <div class="head">
+      <p class="kick rv" style="color:var(--rust)">TRY</p>
+      <h2 class="rv d1">どこに使う？<wbr>質感くらべ</h2>
+      <p class="rv d2">使いたい場所をえらぶと、合う塗り方が出ます。写真の上を左右に動かすと、ふつうの「一色の塗りつぶし」と、その仕上げの質感をくらべられます。</p>
+    </div>
+    <div class="pg rv d2">
+      <div class="places" role="group" aria-label="使いたい場所">
+        <button type="button" data-k="bath" aria-pressed="true">浴室・洗面台</button>
+        <button type="button" data-k="kitchen" aria-pressed="false">キッチン・家具</button>
+        <button type="button" data-k="floor" aria-pressed="false">床</button>
+        <button type="button" data-k="shop" aria-pressed="false">お店・オフィスの壁</button>
+        <button type="button" data-k="natural" aria-pressed="false">自然素材の壁にしたい</button>
+        <button type="button" data-k="metal" aria-pressed="false">金属のような壁</button>
+        <button type="button" data-k="siding" aria-pressed="false">柄のある家の外壁</button>
+      </div>
+      <div>
+        <div class="cmp" id="cmp">
+          <img id="cmpImg" src="img/mx-sink.webp" alt="モールテックスで仕上げた洗面台">
+          <div class="flat" id="cmpFlat"></div>
+          <span class="bar" id="cmpBar"></span>
+          <span class="lb l">一色の塗りつぶし</span><span class="lb r" id="cmpName">MORTEX</span>
+          <input type="range" min="0" max="100" value="50" id="cmpRange" aria-label="くらべる位置">
+        </div>
+        <div class="res" aria-live="polite">
+          <div>
+            <p class="org" id="rOrg">左官の塗り材</p>
+            <h3 id="rName">MORTEX（モールテックス）</h3>
+          </div>
+          <div>
+            <p id="rWhy"></p>
+            <ul id="rUse"></ul>
+          </div>
+        </div>
+        <p class="src">写真は大和塗装さんのホームページの写真です。左の色は、くらべるための一色の見本です。使い道は大和塗装さんのホームページに書いてあるものだけをのせています。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cases" id="cases">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <p class="kick rv" style="color:var(--blue)">INSTAGRAM</p>
+        <h2 class="rv d1">最近の仕事</h2>
+      </div>
+      <a class="ig rv" href="https://www.instagram.com/yamatotosou_akita/" target="_blank" rel="noopener">インスタ @yamatotosou_akita を見る →</a>
+    </div>
+    <div class="cg">
+      <article class="card big rv">
+        <img src="img/d51.webp" alt="公園に置かれたD51形蒸気機関車と、塗魂ペインターズののぼり" loading="lazy" width="1080" height="1080">
+        <div class="b">
+          <time>2026.09</time>
+          <h3>公園のD51を、<wbr>ボランティアで塗装</h3>
+          <p>東北塗魂ペインターズの仲間と、秋田市の土崎街区公園にあるD51 370蒸気機関車を塗りました（9月4日〜6日）。</p>
+          <p class="from">インスタの投稿より</p>
+        </div>
+      </article>
+      <article class="card rv d1">
+        <img src="img/mortex-hand.webp" alt="壁にコテを当てる手元" loading="lazy">
+        <div class="b">
+          <time>2026.05</time>
+          <h3>モールテックスの施工スタート</h3>
+          <p>青森の左官屋さんにも手伝いに来てもらい、モールテックスの施工を始めました。</p>
+          <p class="from">インスタの投稿より</p>
+        </div>
+      </article>
+      <article class="card rv d2">
+        <img src="img/sd-counter.webp" alt="塗り材で仕上げた長いカウンター" loading="lazy" width="598" height="400">
+        <div class="b">
+          <time>SENIDECO</time>
+          <h3>フランス壁で仕上げたカウンター</h3>
+          <p>壁だけでなく、カウンターやテーブルの上も塗り材で仕上げられます。</p>
+          <p class="from">ホームページの写真より</p>
+        </div>
+      </article>
+      <article class="card rv d1">
+        <img src="img/san-white.webp" alt="しっくいのような白い塗り壁" loading="lazy" width="598" height="399">
+        <div class="b">
+          <time>SAN DECO</time>
+          <h3>飾りの多い、白い塗り壁</h3>
+          <p>トルコの装飾用の塗料。塗料と塗り方で、いろいろな表情になります。</p>
+          <p class="from">ホームページの写真より</p>
+        </div>
+      </article>
+      <article class="card rv d2">
+        <img src="img/mx-floor.webp" alt="モールテックスで仕上げた床" loading="lazy" width="598" height="399">
+        <div class="b">
+          <time>MORTEX</time>
+          <h3>色を自由に決められる床</h3>
+          <p>色の組み合わせはかぎりなく、どんな形にも塗れます。</p>
+          <p class="from">ホームページの写真より</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="flow" id="flow">
+  <div class="wrap">
+    <p class="kick rv" style="color:var(--lime)">FLOW</p>
+    <h2 class="rv d1">相談の流れ</h2>
+    <div class="steps">
+      <div class="rv"><b>01</b><h3>電話・フォーム</h3><p>塗装のこと、塗料のこと、住まいの気になること。まずは電話かフォームでどうぞ。</p></div>
+      <div class="rv d1"><b>02</b><h3>見に行く</h3><p>ふだん目の届かない所もプロの目で見ます。屋根はドローンで点検もできます。</p></div>
+      <div class="rv d2"><b>03</b><h3>提案</h3><p>住まいのまわりの様子も考えて、合う塗料と塗り方を提案します。</p></div>
+      <div class="rv d3"><b>04</b><h3>塗装</h3><p>一級技能士のいる大和塗装が、ていねいに仕上げます。</p></div>
+    </div>
+    <div class="hojo rv">
+      <b>補助金も相談できます</b>
+      <p>工事の中身や家族の条件によって、秋田県や秋田市の補助制度が使える場合があります。使えるかどうかも含めて、相談してください。</p>
+    </div>
+  </div>
+</section>
+
+<section class="area" id="area">
+  <div class="wrap g">
+    <div>
+      <p class="kick rv" style="color:var(--lime)">AREA</p>
+      <h2 class="rv d1">秋田市から、<wbr>県内の現場へ</h2>
+      <p class="rv d2">秋田市寺内に会社があり、秋田市から県内各地の現場に行っています。</p>
+      <dl class="rv d3">
+        <dt>場所</dt><dd>秋田県秋田市寺内堂ノ沢</dd>
+        <dt>営業時間</dt><dd>8:00〜18:00<span class="nw">（日曜定休）</span></dd>
+        <dt>電話</dt><dd>018-845-7135</dd>
+      </dl>
+    </div>
+    <div class="mapbox rv d1" aria-hidden="true">
+      <svg viewBox="0 0 400 400"><defs><pattern id="gr" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#2c2d33" stroke-width="1"/></pattern></defs>
+        <rect width="400" height="400" fill="url(#gr)"/>
+        <path d="M0 120 C60 140 70 220 40 400 L0 400Z" fill="#14324d" opacity=".9"/>
+        <circle cx="200" cy="200" r="150" fill="none" stroke="#d8f02a" stroke-opacity=".25" stroke-dasharray="4 6"/>
+        <circle cx="200" cy="200" r="90" fill="none" stroke="#d8f02a" stroke-opacity=".45" stroke-dasharray="4 6"/>
+        <circle cx="200" cy="200" r="7" fill="#d8f02a"/>
+        <text x="58" y="250" fill="#6f8fb0" font-size="13" font-family="IBM Plex Sans JP">日本海</text>
+        <text x="236" y="334" fill="#8d8a84" font-size="13" font-family="IBM Plex Sans JP">県内各地の現場へ</text>
+      </svg>
+      <span class="pin">大和塗装（秋田市寺内）</span>
+    </div>
+  </div>
+</section>
+
+<section class="memo" aria-label="制作見本のメモ">
+  <div class="wrap">
+    <div class="box rv">
+      <p class="lab">【制作見本】この見本を作った理由</p>
+      <h2>Googleで調べたとき</h2>
+      <p>外壁を塗り替えたい人がGoogleで『秋田市 外壁塗装』と調べると、一番上に地図と3社だけが出ます。今、大和塗装さんはその3社に入っていなくて、地図の一覧を開いて14番目でした<span class="nw">（12月27日に確認）</span>。</p>
+      <div class="top3">
+        <div><b>地図の1番目</b>有限会社 美工舎塗装工業<span class="nw">（口コミ67件）</span></div>
+        <div><b>地図の2番目</b>ガイソー秋田店<span class="nw">（口コミ51件）</span></div>
+        <div><b>地図の3番目</b>ヤネ カベセンター秋田<span class="nw">（口コミ93件）</span></div>
+      </div>
+      <p class="you">大和塗装さんのGoogleマップ：<span class="nw">口コミ5件</span><span class="nw">（12月27日に確認）</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap g">
+    <div>
+      <p class="kick rv" style="color:var(--lime)">CONTACT</p>
+      <h2 class="rv d1">塗装のこと、<wbr>まず聞いてみる</h2>
+      <p class="sub rv d2">外壁や屋根の塗り替えも、特殊塗装の相談も。お電話かフォームでどうぞ。</p>
+      <a class="bigtel demo rv d2" href="#contact"><small>株式会社大和塗装</small>018-845-7135</a>
+      <p class="hours rv d3">8:00〜18:00（日曜定休）</p>
+      <div class="btns rv d3">
+        <a class="btn line demo" href="#contact">LINEで写真を送る</a>
+        <a class="btn ghost" href="#form">フォームで送る</a>
+      </div>
+    </div>
+    <form class="form rv d1" id="form" onsubmit="return false">
+      <label>お名前<input type="text" placeholder="例：秋田 花子"></label>
+      <label>電話番号<input type="tel" placeholder="000-0000-0000"></label>
+      <label class="full">相談したいこと<select><option>外壁の塗り替え</option><option>屋根の塗装・ドローン点検</option><option>柄を残す塗り替え（KFグラデーション）</option><option>特殊塗装（MORTEX・VALPAINTなど）</option><option>補助金のこと</option><option>そのほか</option></select></label>
+      <label class="full">ひとこと<textarea placeholder="例：洗面台をモールテックスにできるか知りたいです"></textarea></label>
+      <button type="button" class="btn lime demo">この内容で送る</button>
+      <p class="no">見本なので、押しても送られません。</p>
+    </form>
+  </div>
+</section>
+
+<section class="about">
+  <div class="wrap">
+    <h2 class="rv">会社概要</h2>
+    <dl class="rv d1">
+      <dt>会社名</dt><dd>株式会社大和塗装</dd>
+      <dt>創業・設立</dt><dd>創業 2002年4月／設立 2018年4月</dd>
+      <dt>所在地</dt><dd>秋田県秋田市寺内堂ノ沢</dd>
+      <dt>電話</dt><dd>018-845-7135</dd>
+      <dt>営業時間</dt><dd>8:00〜18:00（日曜定休）</dd>
+      <dt>事業内容</dt><dd>建築塗装（外壁・屋根塗装、特殊塗装）</dd>
+      <dt>許可・資格</dt><dd>秋田県知事許可（般-30）第81783号<br>一級技能士・建築塗装／一級技能士・鋼橋塗装<br>職業訓練指導員</dd>
+      <dt>所属団体</dt><dd>秋田県塗装組合連合会／秋田中央塗装業組合／秋田県技能士会</dd>
+      <dt>インスタ</dt><dd>@yamatotosou_akita</dd>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="logo"><img src="img/logo_white.webp" alt="" width="38" height="38">大和塗装</div>
+    <p>秋田県秋田市寺内堂ノ沢｜外壁・屋根塗装、特殊塗装</p>
+    <p class="mihon">【制作見本】このページは、口コミ・マップサポートが作ったホームページの見本です。電話・LINE・フォームのボタンは、押しても送られません。写真と文章は、大和塗装さんのホームページとインスタの投稿をもとにしています。</p>
+  </div>
+</footer>
+
+<nav class="fixbar" aria-label="お問い合わせ">
+  <a class="t demo" href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>電話</a>
+  <a class="l demo" href="#contact"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.6s6-3.5 8.2-6C21.4 14.3 22 12.7 22 11c0-4.4-4.5-8-10-8z"/></svg>LINE</a>
+  <a class="f" href="#form"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v14H4zM4 7l8 6 8-6"/></svg>相談フォーム</a>
+</nav>
+<div class="toast" id="toast">これは見本なので、送られません</div>
+
+<script>
+(function(){
+  /* 出てくる動き */
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(el){io.observe(el);});
+  }else{els.forEach(function(el){el.classList.add('in');});}
+
+  /* ヘッダーの背景 */
+  var hd=document.getElementById('hd');
+  function onScroll(){hd.classList.toggle('solid',scrollY>60);}
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  /* 見本のボタン */
+  var toast=document.getElementById('toast'),tm;
+  document.querySelectorAll('.demo').forEach(function(a){a.addEventListener('click',function(e){
+    e.preventDefault();toast.classList.add('on');clearTimeout(tm);tm=setTimeout(function(){toast.classList.remove('on');},1800);
+  });});
+
+  /* 質感くらべ（使い道はHPに書いてあるものだけ） */
+  var D={
+    bath:{img:'mx-sink',flat:'#828588',name:'MORTEX',full:'MORTEX（モールテックス）',org:'左官の塗り材',alt:'モールテックスで仕上げた洗面台',
+      why:'水を通さない、薄くて強い仕上げの層をつくります。家の中でも外でも使え、浴室や洗面台にも塗れます。',use:['浴室','床','キッチン','家具','什器']},
+    kitchen:{img:'mx-wall',flat:'#787067',name:'MORTEX',full:'MORTEX（モールテックス）',org:'左官の塗り材',alt:'モールテックスで仕上げた壁と木のカウンター',
+      why:'コンクリートや鉱物のような表情を、キッチンや家具、お店の什器にあたえます。色はかぎりなく作れて、どんな形にも塗れます。',use:['キッチン','家具','什器','浴室','床']},
+    floor:{img:'mx-floor',flat:'#bcb46c',name:'MORTEX',full:'MORTEX（モールテックス）',org:'左官の塗り材',alt:'モールテックスで仕上げた床',
+      why:'薄くて強い仕上げの層なので、床にも使えます。色の組み合わせも自由です。',use:['床','浴室','キッチン','家具']},
+    shop:{img:'vp-blue',flat:'#5e7395',name:'VALPAINT',full:'VALPAINT（バルペイント）',org:'イタリアの水性塗料',alt:'VALPAINTで仕上げた青い壁',
+      why:'錆び、モルタル、スタッコ、石材、泡立つ海のような質感まで。塗装とは思えないほどの表情を壁につくります。',use:['住宅','店舗','オフィス','病院','ホテル']},
+    natural:{img:'sd-table2',flat:'#574b44',name:'Senideco',full:'Senideco（フランス壁）',org:'南フランスの塗り壁材',alt:'フランス壁の塗り材で仕上げたテーブル',
+      why:'西洋のしっくい「フランス壁」。昔からとれる石や土、植物を原料にした、人にも環境にもやさしい自然素材です。',use:['明るい色','自然な風合い','自然素材']},
+    metal:{img:'san-gold',flat:'#bdbcb1',name:'SAN DECO',full:'SAN DECO（サンデコ）',org:'トルコの装飾用塗料',alt:'金色の模様が入った装飾塗装',
+      why:'金属のようなメタリックな質感や、飾りの多い独特な表情に。塗料と塗り方で、いろいろなデザインができます。',use:['メタリック','装飾','デザイン壁']},
+    siding:{img:'kf3',flat:'#ada3a1',name:'KFグラデーション',full:'KFグラデーション工法',org:'外壁の塗り替え',alt:'タイル調のサイディング外壁',
+      why:'ふつうに塗り直すと、左のような一色の塗りつぶしになりがち。特別なローラーで、石積み調・タイル調の柄を残して塗り替えます。',use:['石積み調','タイル調','サイディング']}
+  };
+  var img=document.getElementById('cmpImg'),flat=document.getElementById('cmpFlat'),bar=document.getElementById('cmpBar'),rg=document.getElementById('cmpRange');
+  function setPos(v){flat.style.clipPath='inset(0 '+(100-v)+'% 0 0)';bar.style.left=v+'%';}
+  rg.addEventListener('input',function(){setPos(+rg.value);});
+  function pick(k){
+    var d=D[k];img.src='img/'+d.img+'.webp';img.alt=d.alt;flat.style.background=d.flat;
+    document.getElementById('cmpName').textContent=d.name;
+    document.getElementById('rName').textContent=d.full;
+    document.getElementById('rOrg').textContent=d.org;
+    document.getElementById('rWhy').textContent=d.why;
+    var ul=document.getElementById('rUse');ul.innerHTML='';
+    d.use.forEach(function(u){var li=document.createElement('li');li.textContent=u;ul.appendChild(li);});
+    document.querySelectorAll('.places button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.k===k?'true':'false');});
+    rg.value=50;setPos(50);
+  }
+  document.querySelectorAll('.places button').forEach(function(b){b.addEventListener('click',function(){pick(b.dataset.k);});});
+  pick('bath');
+  /* 最初に一度だけ、つまみが動いて見せる */
+  var shown=false,cmp=document.getElementById('cmp');
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io2=new IntersectionObserver(function(es){if(es[0].isIntersecting&&!shown){shown=true;var t0=performance.now();
+      (function step(t){var p=Math.min(1,(t-t0)/1800);var v=50+Math.sin(p*Math.PI*2)*30;setPos(v);if(p<1)requestAnimationFrame(step);else setPos(50);})(t0);io2.disconnect();}},{threshold:.6});
+    io2.observe(cmp);
+  }
+})();
+</script>
+</body>
+</html>
