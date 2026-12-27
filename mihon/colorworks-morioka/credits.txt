@@ -1,0 +1,10 @@
+写真の出どころ（カラーワークス @colorworks1617 のインスタグラム投稿・12/27に1枚目だけ取得）
+hero.webp        … https://www.instagram.com/p/DfDlnFGkwG0/ （2026/10/28）
+roof-roller.webp … https://www.instagram.com/p/DfA4jd5jpmF/ （2026/10/27）
+roof-finish.webp … https://www.instagram.com/p/DfN3WIegin5/ （2026/11/01）
+roof-old.webp    … https://www.instagram.com/p/De-XjdHjspN/ （2026/10/26）
+eaves.webp       … https://www.instagram.com/p/DfIvYTsj7Cl/ （2026/10/30・顔はもとの投稿でぼかし済み）
+autumn.webp      … https://www.instagram.com/p/DQqK7Z1kyat/ （2025/11/04）
+lift.webp        … リールの表紙 https://www.instagram.com/reel/DfGC_6HjnFa/ （文字の部分を切り落とした）
+door.webp        … リールの表紙 https://www.instagram.com/p/DSJWwYOEwK6/ （文字の部分を切り落とした）
+無料素材・AI画像は使っていない。扉の絵（鉄部の場面）はCSSで描いたもの。

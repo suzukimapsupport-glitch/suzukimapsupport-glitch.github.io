@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<script>/*fixvh*/(function(){var d=document.documentElement,w=-1;function m(){var p=document.createElement('div');p.style.cssText='position:absolute;top:0;left:0;width:1px;visibility:hidden;pointer-events:none;height:100lvh';d.appendChild(p);var h=p.offsetHeight;d.removeChild(p);if(!h||h<innerHeight)h=innerHeight;return h}function s(){if(innerWidth!==w){w=innerWidth;d.style.setProperty('--vh',m()/100+'px')}}s();addEventListener('resize',s);addEventListener('orientationchange',function(){w=-1;setTimeout(s,200)})})();</script>
+<style>/*fixvh*/html{overflow-anchor:none}</style>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>【制作見本】カラーワークス｜盛岡市の屋根・外壁塗装</title>
+<meta name="description" content="【制作見本】盛岡市の屋根・外壁塗装 カラーワークス。一級塗装技能士・完全自社施工。盛岡市・滝沢市・矢巾町・紫波町に対応。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Zen+Old+Mincho:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ai:#14202c;      /* 夜の藍 */
+  --ai2:#1d2e3e;
+  --snow:#eef0ec;    /* 雪の白 */
+  --kinari:#e9e3d7;
+  --sabi:#7a3d22;    /* 錆色 */
+  --sumi:#111214;
+  --mint:#7fcbb0;    /* 屋根の下塗りの緑から */
+  --copper:#d8743f;
+  --ink:#1a1d20;
+  --line:rgba(238,240,236,.22);
+  --mincho:"Zen Old Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
+  --gothic:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--gothic);color:var(--snow);background:var(--ai);line-height:1.8;font-weight:500;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,.mincho{font-family:var(--mincho);font-weight:900;line-height:1.3;word-break:keep-all;word-break:auto-phrase;overflow-wrap:anywhere}
+p{word-break:auto-phrase}
+.wrap{width:min(1200px,90vw);margin:0 auto}
+
+/* header */
+.hd{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:14px 4vw;transition:background .3s}
+.hd.on{background:rgba(17,25,34,.92);backdrop-filter:blur(8px)}
+.logo{display:flex;align-items:center;gap:12px;font-family:var(--mincho);font-weight:900;font-size:20px;letter-spacing:.12em}
+.logo i{display:grid;place-items:center;width:34px;height:34px;background:conic-gradient(from 200deg,var(--mint),var(--copper),var(--mint));color:var(--ai);font-style:normal;font-size:15px}
+.tag{font-family:var(--gothic);font-size:11px;font-weight:700;letter-spacing:.08em;border:1px solid currentColor;padding:2px 7px;white-space:nowrap}
+.nav{display:flex;align-items:center;gap:28px;font-size:14px;font-weight:700}
+.nav a:not(.call){opacity:.85}
+.nav a:not(.call):hover{opacity:1;color:var(--mint)}
+.call{background:var(--mint);color:var(--ai);padding:12px 18px;font-weight:900;letter-spacing:.04em}
+.call small{font-size:11px;margin-left:8px}
+
+/* hero */
+.hero{position:relative;min-height:calc(var(--vh,1vh)*100);display:grid;grid-template-columns:1fr 1fr;align-items:center;overflow:hidden;background:radial-gradient(120% 80% at 80% 0%,#25384b 0%,var(--ai) 60%)}
+.hero-ph{position:absolute;right:0;top:0;bottom:0;width:58%;overflow:hidden}
+.hero-ph .l{position:absolute;inset:0;background:url(hero.webp) center 40%/cover}
+.hero-ph .g{filter:grayscale(1) brightness(.55) contrast(1.05)}
+.hero-ph .c{clip-path:inset(0 100% 0 0);animation:paint 2.8s cubic-bezier(.7,0,.2,1) .5s forwards}
+.hero-ph .roller{position:absolute;top:0;bottom:0;left:0;width:3px;background:linear-gradient(var(--mint),#fff,var(--mint));box-shadow:0 0 24px 6px rgba(127,203,176,.55);animation:roll 2.8s cubic-bezier(.7,0,.2,1) .5s forwards;opacity:0}
+.hero-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--ai) 0%,rgba(20,32,44,.55) 22%,rgba(20,32,44,0) 50%),linear-gradient(0deg,rgba(20,32,44,.75),rgba(20,32,44,0) 35%)}
+@keyframes paint{to{clip-path:inset(0 0 0 0)}}
+@keyframes roll{0%{left:0;opacity:1}92%{opacity:1}100%{left:100%;opacity:0}}
+.hero-tx{position:relative;z-index:2;padding:120px 0 90px 6vw;grid-column:1/2}
+.hero-k{display:flex;gap:14px;align-items:center;font-size:13px;font-weight:700;letter-spacing:.14em;color:var(--mint);margin-bottom:22px}
+.hero-k::before{content:"";width:36px;height:1px;background:currentColor}
+.hero h1{font-size:clamp(46px,6.6vw,104px);letter-spacing:.02em}
+.hero h1 em{font-style:normal;color:var(--mint);position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.12em;background:var(--copper);transform:scaleX(0);transform-origin:left;animation:under 1s ease 3s forwards}
+@keyframes under{to{transform:scaleX(1)}}
+.hero .lead{margin-top:28px;font-size:clamp(15px,1.25vw,18px);max-width:34em;color:#d7ddd9}
+.hero-btn{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:17px 26px;font-weight:900;letter-spacing:.05em;border:1px solid var(--snow);font-size:15px}
+.btn.f{background:var(--mint);border-color:var(--mint);color:var(--ai)}
+.btn svg{width:18px;height:18px}
+.years{position:absolute;right:4vw;bottom:64px;z-index:3;text-align:right;font-family:var(--mincho);text-shadow:0 2px 18px rgba(0,0,0,.6)}
+.years b{display:block;font-size:clamp(70px,9vw,140px);line-height:1;color:var(--snow);text-shadow:0 4px 30px rgba(0,0,0,.45)}
+.years span{display:block;font-size:14px;letter-spacing:.3em;font-family:var(--gothic);font-weight:700}
+.hero-note{position:absolute;left:6vw;bottom:22px;z-index:3;font-size:12px;color:#b9c2bf;display:flex;gap:10px;align-items:center}
+.hero-cap{position:absolute;right:4vw;bottom:22px;z-index:3;font-size:12px;color:#c9d0cd}
+
+/* facts */
+.facts{background:var(--snow);color:var(--ink);padding:110px 0 100px}
+.facts h2{font-size:clamp(30px,3.6vw,52px)}
+.facts .sub{margin-top:14px;color:#4d5558;max-width:40em}
+.fgrid{display:grid;grid-template-columns:repeat(4,1fr);margin-top:56px;border-top:2px solid var(--ink)}
+.fgrid div{padding:28px 22px 6px 0;border-right:1px solid #c9ccc6}
+.fgrid div:last-child{border-right:0}
+.fgrid div+div{padding-left:22px}
+.fgrid b{display:block;font-family:var(--mincho);font-size:clamp(30px,3vw,46px);line-height:1.15;color:var(--sabi)}
+.fgrid b small{font-size:.45em;margin-left:4px;color:var(--ink)}
+.fgrid span{display:block;margin-top:10px;font-size:14px;color:#3e4548;font-weight:700}
+.facts .src{margin-top:26px;font-size:12px;color:#6b7275}
+
+/* works */
+.works{position:relative}
+.scene{position:relative;overflow:hidden;padding:120px 0}
+.scene .in{display:grid;grid-template-columns:1.05fr 1fr;gap:6vw;align-items:center;width:min(1200px,90vw);margin:0 auto;position:relative;z-index:2}
+.scene.rev .in{grid-template-columns:1fr 1.05fr}
+.scene.rev .ph{order:2}
+.scene .ph{position:relative}
+.scene .ph img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.scene .ph .mini{position:absolute;width:42%;right:-6%;bottom:-8%;aspect-ratio:1;object-fit:cover;border:6px solid currentColor}
+.scene .num{font-size:13px;font-weight:900;letter-spacing:.2em;display:flex;align-items:center;gap:14px}
+.scene .num::after{content:"";width:60px;height:1px;background:currentColor}
+.scene h3{font-size:clamp(34px,4vw,60px);margin:18px 0 22px}
+.scene p{max-width:30em}
+.scene ul{list-style:none;margin-top:26px;border-top:1px solid currentColor}
+.scene li{padding:12px 0;border-bottom:1px solid;border-color:inherit;font-weight:700;font-size:15px;display:flex;gap:12px}
+.scene li::before{content:"";flex:none;width:8px;height:8px;margin-top:.7em;background:var(--mint)}
+.scene .cap{margin-top:12px;font-size:12px;opacity:.75}
+.verb{position:absolute;z-index:1;font-family:var(--mincho);font-weight:900;font-size:clamp(150px,24vw,380px);line-height:1;white-space:nowrap;opacity:.09;pointer-events:none;top:50%;left:0;will-change:transform}
+.s1{background:var(--ai2)}
+.s2{background:var(--kinari);color:var(--ink)}
+.s2 li{border-color:#b9b3a6}
+.s3{background:var(--sumi)}
+.s4{background:var(--sabi)}
+.s4 li::before{background:var(--snow)}
+.sdoor-wrap{max-width:440px;justify-self:center;width:100%}
+.sdoor{position:relative;aspect-ratio:4/5;overflow:hidden;background:radial-gradient(14% 9% at 22% 70%,rgba(140,72,34,.85),transparent 70%),radial-gradient(10% 7% at 76% 30%,rgba(140,72,34,.7),transparent 70%),radial-gradient(18% 6% at 60% 88%,rgba(120,64,30,.8),transparent 70%),linear-gradient(100deg,#7f8689,#b8bdbf 42%,#8a9194 60%,#6f777a);box-shadow:0 0 0 14px #2a2d30,0 30px 60px rgba(0,0,0,.5)}
+.sdoor .coat{position:absolute;inset:0;background:linear-gradient(100deg,#171b1f,#3b444a 44%,#1d2226 62%,#101316);clip-path:inset(0 0 100% 0);transition:clip-path 2.6s cubic-bezier(.6,0,.3,1) .3s}
+.sdoor .pn{position:absolute;left:12%;right:12%;border:3px solid rgba(255,255,255,.16);box-shadow:inset 0 0 0 3px rgba(0,0,0,.18)}
+.sdoor .pn.a{top:8%;height:38%}.sdoor .pn.b{top:52%;height:40%}
+.sdoor .knob{position:absolute;right:7%;top:50%;width:7%;height:3%;background:#d9dcdd;border-radius:3px}
+.sdoor .brush{position:absolute;left:-4%;right:-4%;height:10px;top:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.75),transparent);box-shadow:0 0 20px 4px rgba(127,203,176,.5);transition:top 2.6s cubic-bezier(.6,0,.3,1) .3s,opacity .3s 2.9s}
+.sdoor .lbl{position:absolute;left:14px;font-size:12px;font-weight:900;padding:3px 8px;background:rgba(0,0,0,.55);color:#fff}
+.sdoor .l1{bottom:14px}.sdoor .l2{top:14px;opacity:0;transition:opacity .4s 2.9s}
+.sdoor-wrap.vis .coat{clip-path:inset(0 0 0 0)}
+.sdoor-wrap.vis .brush{top:100%;opacity:0}
+.sdoor-wrap.vis .l2{opacity:1}
+.sdoor-wrap.vis .l1{opacity:0;transition:opacity .4s 2.9s}
+.door-frame{background:#000;padding:0}
+.door-frame img{aspect-ratio:4/5;object-fit:cover;filter:contrast(1.05) brightness(.9)}
+
+/* play */
+.play{background:linear-gradient(180deg,#0f1922,#16283a);padding:120px 0 110px;position:relative;overflow:hidden}
+.play .head{max-width:760px}
+.play .k{color:var(--mint);font-weight:900;letter-spacing:.2em;font-size:13px}
+.play h2{font-size:clamp(32px,4vw,60px);margin:14px 0 18px}
+.play .head p{color:#c9d2cf}
+.rig{display:grid;grid-template-columns:120px 1fr 360px;gap:36px;margin-top:56px;align-items:stretch}
+.ladder{position:relative;height:460px;touch-action:none;cursor:grab;user-select:none}
+.ladder .rail{position:absolute;top:0;bottom:0;width:6px;background:#9aa6a3}
+.ladder .rail.l{left:28px}.ladder .rail.r{right:28px}
+.ladder .rung{position:absolute;left:28px;right:28px;height:5px;background:#9aa6a3}
+.ladder .me{position:absolute;left:50%;width:58px;height:58px;margin-left:-29px;border-radius:50%;background:var(--mint);color:var(--ai);display:grid;place-items:center;font-weight:900;font-size:12px;line-height:1.2;text-align:center;box-shadow:0 0 0 8px rgba(127,203,176,.18),0 10px 30px rgba(0,0,0,.4);transition:box-shadow .2s}
+.ladder:focus-visible{outline:2px dashed var(--mint);outline-offset:6px}
+.ladder .lab{position:absolute;left:0;right:0;text-align:center;font-size:12px;font-weight:900;color:#c9d2cf}
+.ladder .lab.t{top:-26px}.ladder .lab.b{bottom:-26px}
+.view{position:relative;overflow:hidden;background:#0b1117;min-height:460px}
+.view img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform-origin:62% 30%;will-change:transform,filter}
+.view .fog{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,17,23,.1),rgba(11,17,23,.85));pointer-events:none}
+.view .say{word-break:keep-all;position:absolute;left:22px;right:22px;bottom:20px;font-family:var(--mincho);font-weight:900;font-size:clamp(20px,2vw,28px);line-height:1.45}
+.view .pin{position:absolute;left:58%;top:22%;width:64px;height:64px;margin:-32px;border:3px solid var(--copper);border-radius:50%;opacity:0;transform:scale(1.6);transition:.4s}
+.view .pin::after{content:"";position:absolute;inset:-12px;border:1px solid var(--copper);border-radius:50%;animation:ping 1.6s infinite}
+@keyframes ping{from{transform:scale(.8);opacity:1}to{transform:scale(1.5);opacity:0}}
+.view.top .pin{opacity:1;transform:scale(1)}
+.view .meter{position:absolute;top:16px;left:18px;font-size:12px;font-weight:900;background:rgba(11,17,23,.7);padding:6px 10px;letter-spacing:.08em}
+.memo{background:var(--snow);color:var(--ink);padding:28px 26px;display:flex;flex-direction:column}
+.memo h4{font-family:var(--mincho);font-size:22px;line-height:1.4;word-break:keep-all}
+.memo .st{margin-top:6px;font-size:13px;color:#5b6366}
+.memo ol{list-style:none;margin-top:18px;counter-reset:s}
+.memo li{counter-increment:s;padding:14px 0 14px 44px;border-top:1px solid #cfd2cc;position:relative;font-weight:700;font-size:15px;opacity:.28;transition:opacity .4s}
+.memo li::before{content:counter(s);position:absolute;left:0;top:12px;width:30px;height:30px;display:grid;place-items:center;background:var(--ai);color:var(--snow);font-size:14px}
+.memo li small{display:block;font-weight:500;font-size:13px;color:#4f575a;margin-top:2px}
+.memo.on li{opacity:1}
+.memo.on li:nth-child(2){transition-delay:.25s}
+.memo.on li:nth-child(3){transition-delay:.5s}
+.memo .src{margin-top:auto;padding-top:14px;font-size:12px;color:#6b7275}
+.memo .hint{font-size:13px;font-weight:900;color:var(--sabi);margin-top:12px}
+
+/* record */
+.rec{background:var(--snow);color:var(--ink);padding:110px 0 90px}
+.rec h2{font-size:clamp(30px,3.6vw,52px)}
+.rec .sub{margin-top:12px;color:#4d5558}
+.strip{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:40px 5vw 18px;margin-top:10px;-webkit-overflow-scrolling:touch}
+.strip figure{flex:none;width:min(340px,74vw);scroll-snap-align:start}
+.strip img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.strip figcaption{margin-top:12px;font-size:14px;font-weight:700}
+.strip figcaption time{display:block;font-family:var(--mincho);font-size:22px;color:var(--sabi)}
+.strip-hint{width:min(1200px,90vw);margin:0 auto;font-size:13px;color:#6b7275;display:flex;gap:10px;align-items:center}
+.strip-hint::after{content:"";width:60px;height:1px;background:currentColor}
+
+/* flow */
+.flow{background:var(--ai);padding:120px 0}
+.flow h2{font-size:clamp(30px,3.6vw,52px)}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);margin-top:60px;position:relative}
+.steps::before{content:"";position:absolute;left:0;right:0;top:26px;height:2px;background:var(--line)}
+.steps .bar{position:absolute;left:0;top:26px;height:2px;background:var(--mint);width:0;transition:width 1.6s ease}
+.flow.vis .steps .bar{width:100%}
+.step{position:relative;padding-right:18px}
+.step b{display:grid;place-items:center;width:54px;height:54px;background:var(--ai);border:2px solid var(--mint);font-family:var(--mincho);font-size:22px;position:relative;z-index:1}
+.step.hot b{background:var(--copper);border-color:var(--copper)}
+.step h3{font-size:20px;margin:22px 0 10px}
+.step p{font-size:14px;color:#c3ccc9}
+
+/* area */
+.area{position:relative;padding:120px 0;background:#0e161e;overflow:hidden}
+.area-bg{position:absolute;inset:0;background:url(autumn.webp) center/cover;opacity:.22;filter:saturate(.9)}
+.area .in{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center}
+.area h2{font-size:clamp(32px,4vw,60px)}
+.area p{margin-top:18px;color:#d0d7d4;max-width:28em}
+.river{position:relative;padding:10px 0 10px 70px}
+.river::before{content:"";position:absolute;left:28px;top:0;bottom:0;width:4px;background:linear-gradient(var(--mint),#5aa0c9);border-radius:4px}
+.river .town{position:relative;padding:22px 0;border-bottom:1px solid var(--line)}
+.river .town::before{content:"";position:absolute;left:-50px;top:34px;width:20px;height:20px;border-radius:50%;background:#0e161e;border:4px solid var(--mint)}
+.river .town.main::before{background:var(--copper);border-color:var(--copper);width:26px;height:26px;left:-53px;top:31px}
+.river .town b{font-family:var(--mincho);font-size:clamp(26px,2.6vw,38px)}
+.river .town span{margin-left:14px;font-size:13px;color:#aab5b2;font-weight:700}
+.river .n{position:absolute;left:14px;top:-26px;font-size:12px;font-weight:900;color:var(--mint)}
+.area .cap{margin-top:16px;font-size:12px;color:#9aa5a2}
+
+/* contact */
+.contact{background:var(--mint);color:var(--ai);padding:110px 0}
+.contact h2{font-size:clamp(34px,4.6vw,68px)}
+.contact .in{display:grid;grid-template-columns:1.1fr 1fr;gap:6vw;align-items:end}
+.contact p{margin-top:18px;font-weight:700;max-width:30em}
+.cbox{display:grid;gap:12px}
+.cbox a{display:flex;justify-content:space-between;align-items:center;padding:22px 24px;background:var(--ai);color:var(--snow);font-weight:900;font-size:17px}
+.cbox a span{font-size:12px;font-weight:700;opacity:.75}
+.cbox a.tel{font-family:var(--mincho);font-size:clamp(24px,2.6vw,34px)}
+.cbox a.line{background:#06c755;color:#fff}
+.cbox .note{font-size:12px;font-weight:700}
+
+/* reason */
+.why{background:var(--sumi);padding:90px 0}
+.why .in{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:start}
+.why .g{font-family:var(--mincho);font-size:clamp(64px,7vw,110px);line-height:1;color:var(--copper)}
+.why .g small{font-size:.28em;color:var(--snow);margin-left:6px}
+.why h2{font-size:clamp(24px,2.6vw,36px)}
+.why p{margin-top:14px;color:#c8cfcc;max-width:46em}
+.why .cap{margin-top:12px;font-size:12px;color:#8e9895}
+
+footer{background:#0a0f14;padding:60px 0 120px;font-size:13px;color:#a9b3b0}
+footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px}
+footer b{color:var(--snow);font-family:var(--mincho);font-size:20px;letter-spacing:.1em}
+footer .sample{margin-top:22px;border-top:1px solid #26323b;padding-top:18px;font-size:12px;line-height:1.9}
+
+.fix{display:none}
+.vis-up{opacity:0;transform:translateY(40px);transition:opacity .9s ease,transform .9s ease}
+.vis-up.vis{opacity:1;transform:none}
+
+@media (max-width:1024px){
+  .rig{grid-template-columns:100px 1fr}
+  .memo{grid-column:1/-1}
+  .steps{grid-template-columns:repeat(3,1fr);row-gap:40px}
+  .steps::before,.steps .bar{display:none}
+  .nav a:not(.call){display:none}
+  .hero-cap{bottom:auto;top:84px}
+}
+@media (max-width:760px){
+  .hd{padding:12px 5vw}
+  .logo{font-size:17px;gap:9px}
+  .logo i{width:30px;height:30px}
+  .call{display:none}
+  .hero{grid-template-columns:1fr;min-height:auto;align-items:end}
+  .hero-ph{position:relative;width:100%;height:calc(var(--vh,1vh)*62);grid-row:1}
+  .hero-ph::after{background:linear-gradient(0deg,var(--ai) 0%,rgba(20,32,44,0) 45%)}
+  .hero-tx{grid-row:2;padding:0 6vw 70px;margin-top:-90px}
+  .years{top:calc(var(--vh,1vh)*62 - 200px);bottom:auto;right:5vw}
+  .years b{font-size:64px}
+  .hero-note{position:static;grid-row:3;padding:0 6vw 26px}
+  .hero-cap{top:auto;bottom:auto;position:static;grid-row:4;padding:0 6vw 24px;font-size:11px}
+  .btn{padding:15px 20px;font-size:14px}
+  .fgrid{grid-template-columns:1fr 1fr}
+  .fgrid div{border-right:0;padding:22px 10px 18px 0!important;border-bottom:1px solid #c9ccc6}
+  .fgrid div:nth-child(odd){border-right:1px solid #c9ccc6}
+  .fgrid div:nth-child(even){padding-left:16px!important}
+  .scene{padding:80px 0}
+  .facts,.rec,.flow,.area,.play,.contact{padding-top:80px;padding-bottom:80px}
+  .why{padding:64px 0}
+  .scene .in,.scene.rev .in{grid-template-columns:1fr;gap:40px}
+  .scene.rev .ph{order:0}
+  .scene .ph .mini{right:-2%;width:38%}
+  .rig{grid-template-columns:76px 1fr;gap:16px}
+  .ladder,.view{height:400px;min-height:400px}
+  .ladder .rail.l{left:14px}.ladder .rail.r{right:14px}
+  .ladder .rung{left:14px;right:14px}
+  .ladder .me{width:52px;height:52px;margin-left:-26px;font-size:11px}
+  .steps{grid-template-columns:1fr;row-gap:0}
+  .step{display:grid;grid-template-columns:54px 1fr;column-gap:18px;padding:0 0 26px}
+  .step h3{margin:10px 0 4px}
+  .step p{grid-column:2}
+  .area .in,.contact .in{grid-template-columns:1fr}
+  .why .in{grid-template-columns:1fr;gap:10px}
+  .fix{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;font-weight:900;font-size:14px;text-align:center}
+  .fix a{padding:16px 0}
+  .fix a:nth-child(1){background:var(--copper);color:#fff}
+  .fix a:nth-child(2){background:#06c755;color:#fff}
+  .fix a:nth-child(3){background:var(--snow);color:var(--ai)}
+}
+@media (prefers-reduced-motion:reduce){
+  .sdoor .coat{clip-path:none;transition:none}.sdoor .brush{display:none}.sdoor .l1{display:none}.sdoor .l2{opacity:1;transition:none}
+  .hero-ph .c{animation:none;clip-path:none}.hero-ph .roller{display:none}
+  .hero h1 em::after{animation:none;transform:none}
+  .vis-up{opacity:1;transform:none;transition:none}
+  .memo li{opacity:1}
+}
+</style>
+</head>
+<body>
+
+<header class="hd" id="hd">
+  <a class="logo" href="#top"><i>C</i>カラーワークス <span class="tag">制作見本</span></a>
+  <nav class="nav">
+    <a href="#works">できる塗装</a>
+    <a href="#ashiba">足場の上で</a>
+    <a href="#flow">相談の流れ</a>
+    <a href="#area">対応地域</a>
+    <a class="call" href="#contact" onclick="return demo(event)">090-7795-4243<small>相談・見積もり</small></a>
+  </nav>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-ph" aria-hidden="true">
+    <div class="l g"></div><div class="l c"></div><div class="roller"></div>
+  </div>
+  <div class="years"><span>開業から</span><b id="yr">0</b><span>年</span></div>
+  <div class="hero-tx">
+    <div class="hero-k">盛岡市　屋根・外壁塗装</div>
+    <h1><em>下地</em>から、<wbr>長持ちを</h1>
+    <p class="lead">一級塗装技能士の、塗装の専門店。<wbr>足場も、下地も、仕上げの色も、<wbr>完全自社施工で塗ります。<wbr>盛岡市・滝沢市・矢巾町・紫波町へ。</p>
+    <div class="hero-btn">
+      <a class="btn f" href="#contact" onclick="return demo(event)">見積もりを相談する
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      <a class="btn" href="#ashiba">足場にのぼって見る</a>
+    </div>
+  </div>
+  <div class="hero-note"><span class="tag">制作見本</span>カラーワークスさんのための見本です。写真はインスタグラムの投稿より</div>
+  <div class="hero-cap">岩手山の見える屋根の上で（2026年10月28日の投稿）</div>
+</section>
+
+<section class="facts">
+  <div class="wrap">
+    <h2 class="vis-up">頼む前に、<wbr>知っておきたい4つ</h2>
+    <p class="sub vis-up">外壁や屋根の塗装は、塗る人で仕上がりも長持ちも変わります。カラーワークスは、こんな塗装屋です。</p>
+    <div class="fgrid vis-up">
+      <div><b>一級</b><span>塗装技能士</span></div>
+      <div><b>18<small>年</small></b><span>開業してからの年数</span></div>
+      <div><b>自社</b><span>完全自社施工</span></div>
+      <div><b>石綿</b><span>建築物石綿含有建材調査者</span></div>
+    </div>
+    <p class="src">※インスタグラムのプロフィールとハイライトに書かれていることです</p>
+  </div>
+</section>
+
+<section class="works" id="works">
+  <div class="scene s1">
+    <div class="verb" data-drift="1">屋根</div>
+    <div class="in">
+      <div class="ph vis-up">
+        <img src="roof-roller.webp" alt="金属の屋根をローラーで塗っているところ" loading="lazy" width="1080" height="1350">
+        <img class="mini" src="roof-finish.webp" alt="塗っている途中の屋根" loading="lazy" width="1080" height="1350" style="color:var(--ai2)">
+      </div>
+      <div class="tx vis-up">
+        <div class="num">01　屋根塗装</div>
+        <h3>色あせた屋根に、<wbr>もう一度色を</h3>
+        <p>雪と日差しを毎年受ける、金属の屋根。色あせやさびが気になったら、下地を整えてから塗り直します。</p>
+        <ul><li>金属屋根（トタンなど）の塗り替え</li><li>さびが出た所の下地づくり</li><li>色の相談から</li></ul>
+        <p class="cap">写真：2026年10月27日・11月1日の投稿より</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="scene s2 rev">
+    <div class="verb" data-drift="-1">外壁</div>
+    <div class="in">
+      <div class="ph vis-up">
+        <img src="eaves.webp" alt="はしごをかけて軒まわりを作業しているところ" loading="lazy" width="1080" height="1350">
+      </div>
+      <div class="tx vis-up">
+        <div class="num">02　外壁・軒まわり</div>
+        <h3>高い所まで、<wbr>自分たちの手で</h3>
+        <p>外壁や軒まわりも、足場とはしごで上がって塗ります。人に任せず、最初から最後まで自社の職人で。</p>
+        <ul><li>外壁の塗り替え</li><li>軒・破風など高い所の塗装</li><li>完全自社施工</li></ul>
+        <p class="cap">写真：2026年10月30日の投稿より</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="scene s3">
+    <div class="verb" data-drift="1">鉄部</div>
+    <div class="in">
+      <div class="ph vis-up sdoor-wrap">
+        <div class="sdoor" aria-label="スチールの扉が上から塗られていく動き" role="img">
+          <div class="coat"></div><i class="pn a"></i><i class="pn b"></i><i class="knob"></i><i class="brush"></i>
+          <span class="lbl l1">塗る前</span><span class="lbl l2">塗ったあと</span>
+        </div>
+        <img class="mini" src="door.webp" alt="スチールの扉をはけで塗っているリールの1場面" loading="lazy" width="1080" height="520" style="color:var(--sumi);aspect-ratio:1">
+      </div>
+      <div class="tx vis-up">
+        <div class="num">03　鉄の扉・鉄部</div>
+        <h3>家の顔の扉も、<wbr>塗り直せる</h3>
+        <p>玄関などのスチールの扉も塗装できます。「普通にスチールドアを塗るだけの動画」も、インスタのリールで見られます。</p>
+        <ul><li>スチールの扉の塗り替え</li><li>さびを落としてから塗る</li></ul>
+        <p class="cap">写真：インスタグラムのリールより</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="scene s4 rev">
+    <div class="verb" data-drift="-1">下地</div>
+    <div class="in">
+      <div class="ph vis-up">
+        <img src="roof-old.webp" alt="塗る前の色あせた金属屋根" loading="lazy" width="1080" height="1080" style="aspect-ratio:1">
+      </div>
+      <div class="tx vis-up">
+        <div class="num">04　下地処理</div>
+        <h3>塗る前の手間が、<wbr>何年先を決める</h3>
+        <p>「下地処理を大切に、長持ちする塗装を。」カラーワークスがインスタのプロフィールに書いている言葉です。見えなくなる所ほど、ていねいに。</p>
+        <ul><li>汚れ・古い塗膜・さびの下地づくり</li><li>傷みが見つかったら、まず相談</li></ul>
+        <p class="cap">写真：2026年10月26日の投稿より</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="play" id="ashiba">
+  <div class="wrap">
+    <div class="head vis-up">
+      <div class="k">足場にのぼって見る</div>
+      <h2>下からは、<wbr>見えない傷みがある</h2>
+      <p>はしごの丸を、上までのぼらせてください。地上から見上げた屋根と、足場の上から見た屋根。同じ屋根でも、見えるものがちがいます。</p>
+    </div>
+    <div class="rig">
+      <div class="ladder" id="ladder" tabindex="0" role="slider" aria-label="はしごの高さ" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <span class="lab t">足場の上</span>
+        <div class="rail l"></div><div class="rail r"></div>
+        <div id="rungs"></div>
+        <div class="me" id="me">のぼる</div>
+        <span class="lab b">地上</span>
+      </div>
+      <div class="view" id="view">
+        <img src="lift.webp" alt="屋根の端を手で持ち上げているところ" id="vimg" width="1080" height="608">
+        <div class="fog" id="fog"></div>
+        <div class="pin"></div>
+        <div class="meter" id="meter">地上から見上げると</div>
+        <div class="say" id="say">きれいに見える屋根でも…</div>
+      </div>
+      <div class="memo" id="memo">
+        <h4>見つかったときの、<wbr>カラーワークスの<wbr>進め方</h4>
+        <p class="st">足場を組んでから、屋根の端が手で持ち上がるくらい浮いているのが分かった現場がありました。</p>
+        <ol>
+          <li>勝手に進めない<small>見つけても、そのまま工事を足さない</small></li>
+          <li>理由を説明する<small>なぜ直した方がいいのかを話す</small></li>
+          <li>相談してから進める<small>費用がかかることも、先に伝える</small></li>
+        </ol>
+        <p class="hint" id="hint">↑ はしごを上までのぼると、進め方が出てきます</p>
+        <p class="src">※2026年のリール「工事を始めてから、初めて分かったことがありました。」の内容より</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="rec">
+  <div class="wrap">
+    <h2 class="vis-up">屋根の上の記録</h2>
+    <p class="sub vis-up">インスタグラムに投稿している現場の写真です（見本ではそのまま使っています）。</p>
+  </div>
+  <div class="strip">
+    <figure><img src="roof-old.webp" alt="色あせた金属屋根" loading="lazy" width="1080" height="1080"><figcaption><time>10.26</time>塗る前の、色あせた屋根</figcaption></figure>
+    <figure><img src="roof-roller.webp" alt="ローラーで塗っているところ" loading="lazy" width="1080" height="1350"><figcaption><time>10.27</time>ローラーで、一面ずつ</figcaption></figure>
+    <figure><img src="hero.webp" alt="岩手山の見える屋根での作業" loading="lazy" width="1080" height="1350"><figcaption><time>10.28</time>岩手山の見える屋根で</figcaption></figure>
+    <figure><img src="eaves.webp" alt="軒まわりの作業" loading="lazy" width="1080" height="1350"><figcaption><time>10.30</time>はしごで、軒まわりへ</figcaption></figure>
+    <figure><img src="roof-finish.webp" alt="塗っている途中の屋根" loading="lazy" width="1080" height="1350"><figcaption><time>11.01</time>色がのっていく屋根</figcaption></figure>
+  </div>
+  <p class="strip-hint">指で横にめくれます</p>
+</section>
+
+<section class="flow" id="flow">
+  <div class="wrap">
+    <h2 class="vis-up">相談から、<wbr>塗り終わるまで</h2>
+    <div class="steps">
+      <div class="bar"></div>
+      <div class="step"><b>1</b><h3>相談</h3><p>電話・LINE・インスタのDMで。気になる所の写真があれば一緒に。</p></div>
+      <div class="step"><b>2</b><h3>見に行く</h3><p>屋根や外壁の状態を、実際に見て確かめます。</p></div>
+      <div class="step"><b>3</b><h3>見積もり</h3><p>どこを、どう塗るかを説明して、見積もりをお出しします。</p></div>
+      <div class="step hot"><b>4</b><h3>足場の上で確認</h3><p>近くで見て初めて分かる傷みは、勝手に進めず、理由を話して相談します。</p></div>
+      <div class="step"><b>5</b><h3>塗装・完成</h3><p>下地を整えてから塗ります。完全自社施工で最後まで。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="area" id="area">
+  <div class="area-bg"></div>
+  <div class="wrap in">
+    <div class="vis-up">
+      <h2>北上川ぞいの、<wbr>4つの町へ</h2>
+      <p>盛岡市を中心に、北の滝沢市から、南の矢巾町・紫波町まで。ほかの地域も、まずはご相談ください。</p>
+      <p class="cap">※対応地域はインスタグラムのプロフィールより。背景は投稿の紅葉の写真です</p>
+    </div>
+    <div class="river vis-up">
+      <span class="n">北</span>
+      <div class="town"><b>滝沢市</b><span>岩手山のふもと</span></div>
+      <div class="town main"><b>盛岡市</b><span>カラーワークスの拠点</span></div>
+      <div class="town"><b>矢巾町</b></div>
+      <div class="town"><b>紫波町</b></div>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap in">
+    <div class="g">11<small>番目</small></div>
+    <div>
+      <h2>この見本を作った理由</h2>
+      <p>外壁を塗り替えたい人がGoogleで「盛岡市 外壁塗装」と調べると、一番上に地図と3社だけが出ます。今、カラーワークスさんはその3社に入っていなくて、地図の一覧を開いて11番目でした。Googleマップのウェブサイトの欄もインスタのままなので、ここから開くページを作りました。</p>
+      <p class="cap">2026年12月27日に確認／この枠は見本だけのもので、本番のホームページには入れません</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap in">
+    <div>
+      <h2>屋根のこと、<wbr>まず聞いてみる</h2>
+      <p>色あせ、さび、雪のあとの屋根の端。気になる所があれば、写真だけでも送ってください。</p>
+    </div>
+    <div class="cbox">
+      <a class="tel" href="#contact" onclick="return demo(event)">090-7795-4243<span>電話で相談</span></a>
+      <a class="line" href="#contact" onclick="return demo(event)">LINEで写真を送る<span>見本</span></a>
+      <a href="#contact" onclick="return demo(event)">見積もりフォーム<span>見本</span></a>
+      <a href="#contact" onclick="return demo(event)">インスタのDMで相談<span>@colorworks1617</span></a>
+      <p class="note">※制作見本のため、ボタンを押しても電話・送信はされません</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="in">
+      <div><b>カラーワークス</b><br>屋根・外壁塗装／岩手県盛岡市山岸<br>Instagram @colorworks1617</div>
+      <div>対応地域：盛岡市・滝沢市・矢巾町・紫波町<br>一級塗装技能士・完全自社施工</div>
+    </div>
+    <p class="sample">【制作見本】このページは、口コミ・マップサポートがカラーワークスさんのために作った見本です。公開されているホームページではありません。写真はカラーワークスさんのインスタグラムの投稿から、見本のためにお借りしています。ボタンは押しても動きません。</p>
+  </div>
+</footer>
+
+<nav class="fix">
+  <a href="#contact" onclick="return demo(event)">電話する</a>
+  <a href="#contact" onclick="return demo(event)">LINE</a>
+  <a href="#contact" onclick="return demo(event)">見積もり</a>
+</nav>
+
+<script>
+function demo(e){e.preventDefault();var c=document.getElementById('contact');if(c)c.scrollIntoView({behavior:'smooth'});var t=document.getElementById('toast');if(!t){t=document.createElement('div');t.id='toast';t.style.cssText='position:fixed;left:50%;top:84px;transform:translateX(-50%);z-index:99;background:#111;color:#eef0ec;padding:12px 18px;font-size:13px;font-weight:700';document.body.appendChild(t)}t.textContent='制作見本のため、電話・送信はされません';t.style.opacity=1;clearTimeout(t._h);t._h=setTimeout(function(){t.style.opacity=0},2200);return false}
+
+/* header */
+var hd=document.getElementById('hd');
+var rl=document.querySelector('.hero-ph .roller');if(rl){rl.addEventListener('animationend',function(){rl.style.display='none'});setTimeout(function(){rl.style.display='none'},4200)}
+/* reveal */
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('vis');io.unobserve(x.target)}})},{threshold:.15});
+document.querySelectorAll('.vis-up,.flow').forEach(function(el){io.observe(el)});
+
+/* years count */
+(function(){var el=document.getElementById('yr'),n=0;var t=setInterval(function(){n++;el.textContent=n;if(n>=18)clearInterval(t)},70)})();
+
+/* drifting verbs */
+var verbs=[].slice.call(document.querySelectorAll('.verb'));
+function onScroll(){
+  hd.classList.toggle('on',scrollY>40);
+  var vh=innerHeight;
+  verbs.forEach(function(v){var r=v.parentElement.getBoundingClientRect();if(r.bottom<0||r.top>vh)return;var p=(vh-r.top)/(vh+r.height);var d=+v.dataset.drift;v.style.transform='translate('+(d>0?(-10+p*-25):(-60+p*25))+'%,-50%)'});
+}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* ladder play */
+(function(){
+  var lad=document.getElementById('ladder'),me=document.getElementById('me'),rungs=document.getElementById('rungs');
+  var img=document.getElementById('vimg'),fog=document.getElementById('fog'),say=document.getElementById('say'),meter=document.getElementById('meter'),view=document.getElementById('view'),memo=document.getElementById('memo'),hint=document.getElementById('hint');
+  for(var i=1;i<9;i++){var r=document.createElement('div');r.className='rung';r.style.top=(i*11)+'%';rungs.appendChild(r)}
+  var v=0,drag=false;
+  function set(p){
+    v=Math.max(0,Math.min(1,p));
+    var h=lad.clientHeight-58;me.style.top=((1-v)*h)+'px';
+    lad.setAttribute('aria-valuenow',Math.round(v*100));
+    img.style.transform='scale('+(1.0+v*0.35)+') translateY('+((1-v)*14)+'%)';
+    img.style.filter='blur('+((1-v)*7).toFixed(1)+'px) brightness('+(.55+v*.45)+')';
+    fog.style.opacity=(1-v*.55);
+    if(v<.35){say.innerHTML='きれいに見える<wbr>屋根でも…';meter.textContent='地上から見上げると';me.textContent='のぼる'}
+    else if(v<.9){say.innerHTML='近づくと、<wbr>端のすき間が<wbr>見えてくる';meter.textContent='はしごの途中';me.textContent='もう少し'}
+    else{say.innerHTML='手で持ち上がるくらい、<wbr>屋根の端が<wbr>浮いていた';meter.textContent='足場の上から';me.textContent='到着'}
+    var top=v>=.9;view.classList.toggle('top',top);
+    if(top){memo.classList.add('on');hint.textContent='足場の上で見つかった傷みは、こう進めます'}
+  }
+  function pos(e){var r=lad.getBoundingClientRect();var y=(e.touches?e.touches[0].clientY:e.clientY)-r.top-29;set(1-y/(r.height-58))}
+  lad.addEventListener('pointerdown',function(e){drag=true;lad.setPointerCapture(e.pointerId);pos(e)});
+  lad.addEventListener('pointermove',function(e){if(drag)pos(e)});
+  lad.addEventListener('pointerup',function(){drag=false});
+  lad.addEventListener('pointercancel',function(){drag=false});
+  lad.addEventListener('keydown',function(e){if(e.key==='ArrowUp'||e.key==='ArrowRight'){set(v+.1);e.preventDefault()}if(e.key==='ArrowDown'||e.key==='ArrowLeft'){set(v-.1);e.preventDefault()}});
+  addEventListener('resize',function(){set(v)});
+  set(0);
+})();
+</script>
+</body>
+</html>
