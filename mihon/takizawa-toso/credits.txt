@@ -1,0 +1,15 @@
+瀧澤塗装 HP見本（12/27）写真の出どころ
+
+無料素材・AI画像は使っていません。写真はすべて、瀧澤塗装さんのインスタ（@takizawa_toso）の投稿の1枚目です（12/27に media/?size=l で取得）。
+- tenjo.webp：Dgub-I7kkDa（2026/12/9）内部天井解体・張り替え・コンクリート風塗装 の工事前の木の天井
+- wood.webp：tenjo.webp の上の方を切り出した木目（遊びの「木目」）
+- souko.webp：DZ3v81nAaDy（2026/6/21）倉庫の外壁と鉄骨の塗装
+- door.webp：リール C88KADgus4D 玄関ドア木部塗装（縦長の黒い帯を切った）
+- amadoi.webp：リール C8rQOYnSLAF 雨樋塗装（縦長の黒い帯を切った）
+- ie.webp：DJl-ew5hxf8（2025/5/13）本文は未確認→「インスタの投稿より」とだけ表示
+- nokiten-shin.webp：DFT37HQh7cu（2025/1/26）本文は未確認
+- shokunin.webp：C-1WR0WyM3x（2024/8/18）本文は未確認（相談の流れの背景にうすく）
+- nokiten.webp：C-WZrFQyNLE（2024/8/6）本文は未確認
+
+concrete.webp / concrete-plain.webp：Pythonで作ったコンクリートの模様（写真ではない）。
+ヒーローの「コンクリート風」は、工事前の天井の写真にこの模様を重ねた見本用のイメージ（ページにも「イメージ」と表示）。
