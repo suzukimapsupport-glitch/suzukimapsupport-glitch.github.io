@@ -1,0 +1,10 @@
+よつば塗装店 見本（yotsuba-tosou-tokushima）写真の出どころ 12/28
+すべて よつば塗装店のホームページ（https://www.flat-sd.com/）に載っている本物の施工写真を、見本用に縮小・webpにしたもの。
+無料素材・AI画像は使っていない。
+- hero-house / case-h-before / case-h-after / sign-seal / coat-mid：施工事例「徳島県板野郡 H様邸」ページ
+- case-t-before / case-t-after / case-t-entry / wash-wall / wash-roof / veranda：施工事例「徳島県石井町 T様邸」ページと施工事例一覧
+- cut-wash / coat-under / coat-top / coat-detail / seal-2 / cover-1 / kele-2 / sign-powder / sign-moss：「外壁塗装」ページ
+- cut-seal / cut-cover / cover-2 / seal-1 / seal-primer / kele-1 / sign-peel / scaffold：トップページ・施工事例一覧
+- siding / solar：「サイディング・太陽光」ページ
+- veranda-done / cut-paint：トップページ
+- contact-house：「外壁塗装」ページ
