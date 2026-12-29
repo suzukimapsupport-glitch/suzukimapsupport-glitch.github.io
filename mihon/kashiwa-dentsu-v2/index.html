@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>株式会社柏電通｜山梨県富士吉田市の通信工事【制作見本】</title>
+<meta name="description" content="株式会社柏電通（山梨県富士吉田市大明見）の制作見本。携帯電話の電波を届ける設備の工事や点検、光回線の配線、オフィスの電話やネット環境、防犯カメラの設置。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero-off.webp">
+<style>
+:root{
+  --bg:#05070b; --ink:#f4efe4; --dim:rgba(244,239,228,.72); --mute:rgba(244,239,228,.5);
+  --gold:#e8b65a; --gold2:#ffd68a; --line:rgba(244,239,228,.14);
+  --hd:64px; --vh:100vh;
+}
+@supports (height:100svh){:root{--vh:100svh}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:"Zen Kaku Gothic New","Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;font-weight:500;line-height:1.85;letter-spacing:.04em;overflow-x:hidden;word-break:auto-phrase;line-break:strict}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wb{display:inline-block}
+.nb{white-space:nowrap}
+@media (min-width:641px){br.sp{display:none}}
+@media (max-width:640px){.nb{white-space:normal}}
+
+/* ---------- header ---------- */
+.hd{position:fixed;inset:0 0 auto 0;height:var(--hd);z-index:50;display:flex;align-items:center;gap:20px;padding:0 28px;background:linear-gradient(rgba(5,7,11,.82),rgba(5,7,11,.55));backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.logo{display:flex;align-items:baseline;gap:8px;text-decoration:none;white-space:nowrap}
+.logo small{font-size:11px;color:var(--dim);letter-spacing:.12em}
+.logo b{font-size:22px;font-weight:900;letter-spacing:.14em}
+.sample{font-size:11px;font-weight:700;letter-spacing:.1em;background:var(--gold);color:#120d04;padding:3px 8px;white-space:nowrap}
+.story{display:flex;align-items:center;gap:0;margin-left:auto;position:relative}
+.story a{position:relative;font-size:13px;font-weight:700;text-decoration:none;color:var(--mute);padding:6px 14px;transition:color .3s}
+.story a+a::before{content:"";position:absolute;left:-6px;top:50%;width:12px;height:1px;background:var(--line)}
+.story a.on{color:var(--gold2)}
+.story a.done{color:var(--ink)}
+.hd .tel{display:flex;align-items:center;gap:10px;background:var(--gold);color:#120d04;text-decoration:none;font-weight:900;padding:9px 16px;white-space:nowrap;letter-spacing:.06em}
+.hd .tel small{font-size:11px;font-weight:700}
+.hd .tel span{font-size:18px}
+.bar{position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--gold);transform-origin:0 50%;transform:scaleX(var(--sp,0))}
+
+/* ---------- common ---------- */
+.kick{font-size:14px;font-weight:700;letter-spacing:.18em;color:var(--gold2)}
+.big{font-weight:900;line-height:1.08;letter-spacing:.02em;font-size:clamp(54px,13.5vw,176px);word-break:keep-all;text-shadow:0 6px 40px rgba(0,0,0,.45)}
+.body{font-size:16px;color:var(--dim);max-width:30em}
+.img-note{position:absolute;z-index:4;font-size:11px;color:rgba(244,239,228,.62);letter-spacing:.1em;background:rgba(0,0,0,.35);padding:2px 8px}
+.btn{display:inline-flex;align-items:center;gap:12px;text-decoration:none;font-weight:900;letter-spacing:.06em}
+.btn-tel{background:var(--gold);color:#120d04;padding:16px 26px}
+.btn-tel small{display:block;font-size:11px;font-weight:700;line-height:1.3}
+.btn-tel b{display:block;font-size:24px;line-height:1.2}
+.btn-line{padding:16px 4px;border-bottom:2px solid var(--gold);color:var(--ink)}
+.btn svg{flex:none}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.vis{opacity:1;transform:none}
+
+/* ---------- hero ---------- */
+.hero{position:relative;height:var(--vh);min-height:600px;overflow:hidden;--p:0}
+.hero-bg{position:absolute;inset:0;transform:scale(calc(1.04 + var(--p)*.14));transform-origin:42% 60%}
+.hero-bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:42% 50%}
+.hero-bg .lights{mix-blend-mode:screen;clip-path:inset(0 100% 0 0);animation:lightsOn 3.2s .7s cubic-bezier(.45,0,.25,1) forwards}
+@keyframes lightsOn{to{clip-path:inset(0 0 0 0)}}
+.hero-bg .flick{animation:lightsOn 3.2s .7s cubic-bezier(.45,0,.25,1) forwards,flick 4s 4.5s ease-in-out infinite}
+@keyframes flick{0%,100%{opacity:1}50%{opacity:.82}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,7,11,.6) 0,rgba(5,7,11,.1) 30%,rgba(5,7,11,0) 50%,rgba(5,7,11,.6) 74%,var(--bg) 100%),linear-gradient(90deg,rgba(5,7,11,.55) 0,rgba(5,7,11,0) 50%);pointer-events:none}
+.hero-in{position:absolute;z-index:3;left:clamp(22px,6vw,96px);right:22px;bottom:clamp(56px,9vh,100px);transform:translateY(calc(var(--p)*-90px));opacity:calc(1 - var(--p)*1.4)}
+.hero-top{position:absolute;z-index:3;left:clamp(22px,6vw,96px);right:22px;top:calc(var(--hd) + clamp(28px,7vh,80px));transform:translateY(calc(var(--p)*-140px))}
+.hero h1{margin-top:10px;font-weight:900;line-height:1.08;letter-spacing:.03em;font-size:clamp(52px,8.6vw,138px);text-shadow:0 4px 30px rgba(0,0,0,.5)}
+.hero h1 .l2{color:var(--gold2)}
+.hero .body{margin-bottom:26px;max-width:27em}
+.hero .cta{display:flex;flex-wrap:wrap;align-items:center;gap:18px 30px}
+.hero .img-note{right:22px;bottom:22px}
+.hero .wake{opacity:0;transform:translateY(20px);animation:wake 1.1s cubic-bezier(.2,.7,.2,1) forwards}
+.hero .w1{animation-delay:.3s}.hero .w2{animation-delay:.6s}.hero .w3{animation-delay:1.6s}.hero .w4{animation-delay:1.9s}
+@keyframes wake{to{opacity:1;transform:none}}
+.cue{position:absolute;z-index:3;left:50%;bottom:20px;width:1px;height:54px;background:linear-gradient(var(--gold),transparent);transform:translateX(-50%);animation:cue 2s ease-in-out infinite}
+@keyframes cue{0%{transform:translateX(-50%) scaleY(0);transform-origin:top}50%{transform:translateX(-50%) scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:translateX(-50%) scaleY(0);transform-origin:bottom}}
+
+/* ---------- scenes ---------- */
+.scene{position:relative;--p:0}
+.pin{height:calc(var(--vh)*1.4)}
+.stage{position:sticky;top:0;height:var(--vh);overflow:hidden}
+.free{min-height:calc(var(--vh)*1.15);overflow:hidden}
+.frame{position:absolute;left:50%;top:50%;aspect-ratio:3/2;width:max(100%,calc(var(--vh)*1.5));transform:translate(var(--fx,-50%),var(--fy,-50%))}
+.frame>img{position:absolute;inset:0;width:100%;height:100%}
+.copy{position:absolute;z-index:5;left:clamp(22px,6vw,96px);right:22px}
+.copy .big{margin:10px 0 20px}
+.copy .body{margin-bottom:18px}
+
+/* 電波 */
+.s-wave .zoom{position:absolute;inset:0;transform-origin:50.2% 13%;transform:scale(calc(1 + var(--p)*.55));filter:brightness(calc(.55 + var(--p)*.5))}
+.ring{position:absolute;left:50.2%;top:13.5%;width:44%;aspect-ratio:1;border-radius:50%;border:2px solid var(--gold2);transform:translate(-50%,-50%) scale(0);opacity:0;box-shadow:0 0 24px rgba(255,214,138,.35),inset 0 0 24px rgba(255,214,138,.2);animation:ring 3.6s cubic-bezier(.2,.6,.3,1) infinite}
+.ring:nth-child(3){animation-delay:.9s}.ring:nth-child(4){animation-delay:1.8s}.ring:nth-child(5){animation-delay:2.7s}
+@keyframes ring{0%{transform:translate(-50%,-50%) scale(.04);opacity:0}12%{opacity:.95}100%{transform:translate(-50%,-50%) scale(1.25);opacity:0}}
+.s-wave .core{position:absolute;left:50.2%;top:13.5%;width:3%;aspect-ratio:1;border-radius:50%;background:radial-gradient(#fff, var(--gold2) 35%,rgba(255,214,138,0) 70%);transform:translate(-50%,-50%);filter:blur(1px);animation:core 1.8s ease-in-out infinite}
+@keyframes core{50%{opacity:.55}}
+.s-wave .stage::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,7,11,.85) 0,rgba(5,7,11,.35) 45%,rgba(5,7,11,0) 70%),linear-gradient(0deg,var(--bg) 0,rgba(5,7,11,0) 30%);pointer-events:none;z-index:2}
+.s-wave .copy{bottom:clamp(40px,10vh,110px);opacity:clamp(0,(var(--p) - .05)*4,1);transform:translateY(calc((1 - clamp(0,(var(--p) - .05)*4,1))*40px))}
+.duo{display:flex;gap:34px;margin-top:6px}
+.duo div{font-size:14px;color:var(--dim);line-height:1.6}
+.duo b{display:block;font-size:30px;font-weight:900;color:var(--ink);letter-spacing:.1em}
+.s-wave .img-note{right:22px;bottom:22px}
+
+/* 光 */
+.s-fiber{background:#020408}
+.s-fiber .fx{position:absolute;inset:0;transform:scale(calc(1.16 - var(--p)*.16));filter:brightness(calc(.28 + var(--p)*.54));transform-origin:50% 30%}
+.s-fiber .fx img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.s-fiber::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--bg) 0,rgba(5,7,11,0) 22%,rgba(5,7,11,0) 55%,rgba(5,7,11,.9) 88%,var(--bg) 100%);z-index:2;pointer-events:none}
+.s-fiber .copy{z-index:5;bottom:clamp(60px,12vh,140px);text-align:right;left:22px;right:clamp(22px,6vw,96px)}
+.s-fiber .copy .body{margin-left:auto}
+.s-fiber .img-note{left:22px;bottom:22px}
+.beam{position:absolute;z-index:3;left:0;top:calc(30% + var(--p)*0px);height:2px;width:100%;background:linear-gradient(90deg,transparent,rgba(255,236,200,0) 20%,rgba(255,236,200,.7) 48%,#fff8ea 50%,rgba(255,236,200,.7) 52%,transparent 80%);transform:translateX(calc(-100% + var(--p)*200%));filter:drop-shadow(0 0 4px rgba(255,220,160,.6));opacity:clamp(0,(var(--p) - .25)*3,.8)}
+
+/* 事務所 */
+.s-office .stage{background:#030405}
+.s-office .frame{--fy:-34%}
+.s-office .big{font-size:clamp(54px,9vw,140px)}
+.s-office .frame::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,4,5,0) 68%,#030405 99%);z-index:3}
+.s-office .stage::after,.s-wave .stage::before{content:"";position:absolute;left:0;right:0;bottom:0;height:22%;background:linear-gradient(rgba(5,7,11,0),var(--bg));z-index:3;pointer-events:none}
+.s-office .frame>img{filter:brightness(calc(.32 + var(--p)*.6)) contrast(1.05)}
+
+.led{position:absolute;top:52.66%;width:2.4%;aspect-ratio:1.4;transform:translate(-50%,-50%);border-radius:40%;background:radial-gradient(ellipse at center,#fff 0,#ffe29a 22%,rgba(255,190,70,.7) 45%,rgba(255,170,40,0) 72%);opacity:.0;transition:opacity .35s ease, transform .35s ease;z-index:2;mix-blend-mode:screen}
+.led.on{opacity:1;transform:translate(-50%,-50%) scale(1.6);animation:blink 1.2s steps(2) infinite}
+.led:nth-child(3n).on{animation-duration:.9s}.led:nth-child(4n).on{animation-duration:1.6s}
+@keyframes blink{50%{opacity:.7}}
+.s-office .copy{top:calc(var(--hd) + clamp(24px,7vh,80px));opacity:clamp(0,(var(--p) + .05)*4,1)}
+.s-office .done{display:inline-flex;align-items:center;gap:10px;font-weight:900;font-size:15px;color:#bff3c8;opacity:0;transform:translateY(10px);transition:all .5s}
+.s-office .done::before{content:"";width:10px;height:10px;border-radius:50%;background:#7dff9b;box-shadow:0 0 14px #7dff9b}
+.s-office.all .done{opacity:1;transform:none}
+.s-office .img-note{right:22px;bottom:22px}
+
+/* 見守る */
+.s-cam{background:#19385c}
+.s-cam .frame{--fx:-50%}
+.s-cam .slide{position:absolute;inset:0;transform:translateX(calc((1 - var(--p))*9%)) rotate(calc((1 - var(--p))*3deg));transform-origin:77% 30%}
+.s-cam .slide>img{position:absolute;inset:0;width:100%;height:100%}
+.cone{position:absolute;inset:0;width:100%;height:100%;opacity:clamp(0,(var(--p) - .3)*3,1);mix-blend-mode:screen}
+.cone polygon{transform-origin:46.5% 66%;transform:scaleX(calc(.3 + var(--p)*.7))}
+.s-cam::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,12,26,.8) 0,rgba(6,12,26,.25) 40%,rgba(6,12,26,0) 58%),linear-gradient(180deg,var(--bg) 0,rgba(5,7,11,.7) 10%,rgba(5,7,11,0) 32%,rgba(5,7,11,0) 78%,var(--bg) 100%);z-index:2;pointer-events:none}
+.s-cam .copy{top:50%;transform:translateY(-50%)}
+.s-cam .img-note{right:22px;bottom:22px}
+
+/* ---------- 遊び ---------- */
+.play{position:relative;padding:clamp(80px,12vh,140px) clamp(22px,6vw,96px) clamp(70px,10vh,120px);background:radial-gradient(ellipse at 30% 0,#101a2e 0,var(--bg) 60%)}
+.play-hd{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 40px;margin-bottom:34px}
+.play h2{font-weight:900;font-size:clamp(40px,7vw,96px);line-height:1.1;word-break:keep-all}
+.play-hd .body{max-width:26em}
+.play-grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:34px;align-items:start}
+.scope{position:relative;background:#000;overflow:hidden}
+.scope svg{display:block;width:100%;height:auto}
+.scope .spot{cursor:pointer}
+.scope .spot circle.hit{fill:transparent}
+.scope .spot .dot{fill:rgba(5,7,11,.7);stroke:var(--gold2);stroke-width:5;stroke-dasharray:12 9;transition:all .3s}
+.scope .spot.on .dot{fill:var(--gold);stroke:#fff;stroke-dasharray:none}
+.scope .spot .pulse{fill:none;stroke:var(--gold2);stroke-width:4;opacity:0}
+.scope .spot.on .pulse{animation:pulse 1.8s ease-out infinite}
+@keyframes pulse{0%{r:20;opacity:.9}100%{r:70;opacity:0}}
+.scope .cn{opacity:0;transition:opacity .6s ease}
+.scope .cn.on{opacity:1}
+.scope .tg text{font-size:40px;font-weight:900;fill:#fff;paint-order:stroke;stroke:rgba(0,0,0,.65);stroke-width:8px;letter-spacing:2px}
+.scope .tg circle{fill:none;stroke:rgba(255,255,255,.55);stroke-width:4;stroke-dasharray:6 8;transition:all .4s}
+.scope .tg.seen circle{stroke:#7dff9b;stroke-dasharray:none;stroke-width:6}
+.scope .tg.seen text{fill:#bff3c8}
+.scope .img-note{left:10px;bottom:10px}
+.picks{display:grid;gap:8px}
+.pick{display:flex;align-items:center;gap:14px;width:100%;text-align:left;padding:14px 16px;background:#111722;transition:background .25s,color .25s}
+.pick i{flex:none;width:34px;height:34px;display:grid;place-items:center;background:#1c2433}
+.pick b{display:block;font-size:16px;font-weight:900;line-height:1.35}
+.pick small{display:block;font-size:12px;color:var(--mute);line-height:1.4}
+.pick:hover{background:#18202e}
+.pick.on{background:var(--gold);color:#120d04}
+.pick.on i{background:#120d04;color:var(--gold)}
+.pick.on small{color:rgba(18,13,4,.7)}
+.say{margin:18px 0 12px;padding:16px 18px;background:#0e131c;font-weight:700;font-size:15px;line-height:1.7;min-height:4.4em;position:relative}
+.say::before{content:"";position:absolute;left:24px;top:-10px;border:10px solid transparent;border-top:0;border-bottom-color:#0e131c}
+.seen-list{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mute);margin-bottom:16px}
+.seen-list span{display:inline-flex;align-items:center;gap:7px}
+.seen-list span::before{content:"";width:9px;height:9px;border-radius:50%;background:#39414f}
+.seen-list span.ok{color:var(--ink)}
+.seen-list span.ok::before{background:#7dff9b;box-shadow:0 0 10px #7dff9b}
+.play-act{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}
+.play-act button{font-weight:900;font-size:14px;padding:10px 0;border-bottom:2px solid var(--gold);letter-spacing:.06em}
+.play-act button.sub{border-color:var(--line);color:var(--dim)}
+.play-note{margin-top:18px;font-size:12px;color:var(--mute);line-height:1.7}
+
+/* ---------- flow ---------- */
+.flow{padding:clamp(90px,14vh,160px) clamp(22px,6vw,96px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px 80px}
+.flow h2,.about h2,.contact h2{font-weight:900;font-size:clamp(38px,6vw,80px);line-height:1.12;word-break:keep-all;margin:10px 0 22px}
+.flow ol{list-style:none;counter-reset:s;position:relative}
+.flow ol::before{content:"";position:absolute;left:27px;top:20px;bottom:30px;width:2px;background:linear-gradient(var(--gold),rgba(232,182,90,.08))}
+.flow li{counter-increment:s;position:relative;padding:0 0 38px 86px}
+.flow li::before{content:counter(s);position:absolute;left:0;top:-4px;width:56px;height:56px;display:grid;place-items:center;background:var(--bg);border:2px solid var(--gold);border-radius:50%;font-weight:900;font-size:22px;color:var(--gold2)}
+.flow li b{display:block;font-size:21px;font-weight:900;margin-bottom:4px}
+.flow li span{color:var(--dim);font-size:15px}
+.flow .fine{font-size:12px;color:var(--mute);padding-left:86px}
+
+/* ---------- about ---------- */
+.about{position:relative;padding:clamp(90px,14vh,150px) clamp(22px,6vw,96px);display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:40px 70px;align-items:center;background:#0a0d13}
+.about .pic{position:relative;aspect-ratio:4/3;overflow:hidden}
+.about .pic img{width:100%;height:100%;object-fit:cover;object-position:40% 60%}
+.about .pic .img-note{left:10px;bottom:10px}
+.about dl{display:grid;grid-template-columns:8.5em 1fr;font-size:15px}
+.about dt,.about dd{padding:15px 0;border-bottom:1px solid var(--line)}
+.about dt{color:var(--mute);font-weight:700}
+.about dd .tbd{color:var(--mute)}
+
+/* ---------- contact ---------- */
+.contact{padding:clamp(90px,14vh,160px) clamp(22px,6vw,96px) 120px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:50px 80px;background:linear-gradient(180deg,#0a0d13,var(--bg) 30%)}
+.bignum{display:block;text-decoration:none;font-weight:900;font-size:clamp(44px,6.4vw,92px);line-height:1;letter-spacing:.02em;color:var(--gold2);margin:22px 0 10px;white-space:nowrap}
+.contact .fine{font-size:12px;color:var(--mute)}
+.form{display:grid;gap:18px}
+.form label{display:grid;gap:8px;font-size:14px;font-weight:700}
+.form label em{font-style:normal;font-size:11px;color:#120d04;background:var(--gold);padding:1px 6px;margin-left:8px}
+.form input,.form select,.form textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:#111722;border:0;border-bottom:2px solid #2a3344;padding:14px 14px;outline:none;border-radius:0;-webkit-appearance:none;appearance:none}
+.form input:focus,.form select:focus,.form textarea:focus{border-bottom-color:var(--gold)}
+.form textarea{min-height:130px;resize:vertical}
+.form .send{justify-self:start;background:var(--gold);color:#120d04;font-weight:900;font-size:17px;padding:16px 40px;letter-spacing:.1em}
+.form .msg{font-size:14px;font-weight:700;color:#bff3c8;min-height:1.6em}
+
+/* ---------- footer / dock / toast ---------- */
+.ft{padding:50px clamp(22px,6vw,96px) 120px;border-top:1px solid var(--line);font-size:13px;color:var(--mute);display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between}
+.ft b{color:var(--ink);font-size:17px;font-weight:900;letter-spacing:.1em}
+.dock{display:none}
+.toast{position:fixed;z-index:80;left:50%;bottom:90px;transform:translate(-50%,20px);background:#f4efe4;color:#111;font-weight:700;font-size:14px;padding:12px 18px;opacity:0;pointer-events:none;transition:all .35s;white-space:nowrap}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1100px){
+  .story{display:none}
+  .hd .tel{margin-left:auto}
+  .play-grid{grid-template-columns:1fr}
+  .picks{grid-template-columns:1fr 1fr}
+}
+@media (max-width:900px) and (min-width:641px){.hero h1{font-size:12.5vw}.hero h1 .l2{display:block}}
+@media (max-width:820px){
+  .flow,.about,.contact{grid-template-columns:1fr}
+  .about .pic{order:2}
+}
+@media (max-width:640px){
+  :root{--hd:56px}
+  .hd{padding:0 16px;gap:10px}
+  .logo b{font-size:19px}
+  .logo small{display:none}
+  .hd .tel{padding:8px 12px}
+  .hd .tel small{display:none}
+  .hd .tel span{font-size:15px}
+  .body{font-size:15px}
+  .hero-bg img{object-position:40% 50%}
+  .hero-in{bottom:84px}
+  .hero-top{top:calc(var(--hd) + 44px)}
+  .hero h1{font-size:15vw}
+  .hero .cta .btn-line{display:none}
+  .btn-tel{padding:14px 20px}
+  .btn-tel b{font-size:21px}
+  .hero .img-note{right:16px;bottom:auto;top:calc(var(--hd) + 12px)}
+  .cue{display:none}
+  .s-wave .frame{--fy:-38%}
+  .s-wave .copy{bottom:96px}
+  .duo b{font-size:24px}
+  .s-wave .img-note,.s-office .img-note,.s-cam .img-note{right:16px;left:auto;top:calc(var(--hd) + 12px);bottom:auto}
+  .s-fiber .img-note{top:12px;bottom:auto}
+  .s-fiber .fx img{object-position:72% 50%}
+  .s-office .frame{width:max(100%,calc(var(--vh)*1.05));--fy:-30%}
+  .led{width:2.8%}
+  .s-cam .frame{left:0;top:5%;width:200%;transform:translate(-29%,0)}
+  .s-cam .slide{transform:translateX(calc((1 - var(--p))*5%))}
+  .s-cam::after{background:linear-gradient(180deg,var(--bg) 0,rgba(5,7,11,0) 14%,rgba(6,12,26,0) 42%,rgba(6,12,26,.9) 66%,var(--bg) 100%)}
+  .s-cam .copy{top:auto;bottom:80px;transform:none}
+  .s-fiber .copy{text-align:left;left:22px;right:22px}
+  .s-fiber .copy .body{margin-left:0}
+  .picks{grid-template-columns:1fr 1fr;gap:6px}
+  .scope{margin:0 -22px}
+  .scope .tg text{font-size:66px}
+  .scope .tg circle{stroke-width:7}
+  .pick{padding:12px;gap:10px}
+  .pick i{display:none}
+  .pick b{font-size:15px}
+  .flow ol::before{left:21px}
+  .flow li{padding-left:64px}
+  .flow li::before{width:44px;height:44px;font-size:18px}
+  .flow .fine{padding-left:64px}
+  .about dl{grid-template-columns:6.5em 1fr;font-size:14px}
+  .dock{display:grid;grid-template-columns:1.25fr 1fr;position:fixed;z-index:60;left:0;right:0;bottom:0;padding:8px 8px calc(8px + env(safe-area-inset-bottom));gap:8px;background:rgba(5,7,11,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+  .dock a{display:flex;align-items:center;justify-content:center;gap:8px;height:48px;text-decoration:none;font-weight:900;font-size:15px}
+  .dock .d1{background:var(--gold);color:#120d04}
+  .dock .d2{background:#1c2433}
+  .ft{padding-bottom:110px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  .hero .wake{opacity:1;transform:none}
+  .reveal{opacity:1;transform:none}
+  .s-wave .copy,.s-office .copy{opacity:1;transform:none}
+  .hero-bg .lights{clip-path:none}
+  .led{opacity:1}
+}
+</style>
+</head>
+<body>
+
+<header class="hd" id="top">
+  <a class="logo" href="#top"><small>株式会社</small><b>柏電通</b></a>
+  <span class="sample">制作見本</span>
+  <nav class="story" aria-label="ページの流れ">
+    <a href="#denpa" data-s="denpa">電波の設備</a>
+    <a href="#hikari" data-s="hikari">光回線</a>
+    <a href="#office" data-s="office">事務所の電話・ネット</a>
+    <a href="#camera" data-s="camera">防犯カメラ</a>
+  </nav>
+  <a class="tel js-tel" href="#contact"><small>お電話でのご相談</small><span>0555-30-0111</span></a>
+  <i class="bar" aria-hidden="true"></i>
+</header>
+
+<main>
+<!-- ヒーロー：夕方の富士吉田。町の灯りが左から順についていく -->
+<section class="hero" data-p>
+  <div class="hero-bg" aria-hidden="true">
+    <img src="img/hero-off.webp" alt="" width="2000" height="1157">
+    <img class="lights flick" src="img/hero-lights.webp" alt="" width="2000" height="1157">
+  </div>
+  <div class="hero-top">
+    <p class="kick wake w1">山梨県富士吉田市の通信工事</p>
+    <h1 class="wake w2"><span class="nb">富士吉田を</span><br class="sp"><span class="l2 nb">つなぐ</span></h1>
+  </div>
+  <div class="hero-in">
+    <p class="body wake w3">携帯電話の電波を届ける設備の工事や点検、光回線の配線、オフィスの電話やネット環境、防犯カメラの設置をしています。</p>
+    <div class="cta wake w4">
+      <a class="btn btn-tel js-tel" href="#contact"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 3h4l2 5-3 2a12 12 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A18 18 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span><small>お電話でのご相談</small><b>0555-30-0111</b></span></a>
+      <a class="btn btn-line" href="#contact">相談フォームから送る<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+  <p class="img-note">写真はイメージです</p>
+  <i class="cue" aria-hidden="true"></i>
+</section>
+
+<!-- 1 電波を届ける：鉄塔に寄っていく・電波の輪が広がる -->
+<section class="scene pin s-wave" id="denpa" data-p data-pin>
+  <div class="stage">
+    <div class="frame">
+      <div class="zoom">
+        <img src="img/tower.webp" alt="星空の下の通信の鉄塔" width="2000" height="1333" loading="lazy">
+        <i class="core" aria-hidden="true"></i>
+        <i class="ring" aria-hidden="true"></i><i class="ring" aria-hidden="true"></i><i class="ring" aria-hidden="true"></i><i class="ring" aria-hidden="true"></i>
+      </div>
+    </div>
+    <div class="copy">
+      <p class="kick">携帯電話の電波の設備</p>
+      <h2 class="big">電波を<br>届ける</h2>
+      <p class="body">携帯電話がつながるように、電波を届けるための設備の工事と、点検をしています。</p>
+      <div class="duo">
+        <div><b>工事</b>電波を届ける設備の工事</div>
+        <div><b>点検</b>設備の点検</div>
+      </div>
+    </div>
+    <p class="img-note">写真はイメージです</p>
+  </div>
+</section>
+
+<!-- 2 町に光を引く：暗い町（富士吉田の電柱と電線）がだんだん明るくなり、線に光が走る -->
+<section class="scene free s-fiber" id="hikari" data-p>
+  <div class="fx" aria-hidden="true"><img src="img/denchu.webp" alt="" width="2000" height="1517" loading="lazy"></div>
+  <i class="beam" aria-hidden="true"></i>
+  <div class="copy reveal">
+    <p class="kick">光回線の配線</p>
+    <h2 class="big">町に<br>光を引く</h2>
+    <p class="body">光回線の配線をしています。新しく光回線を使えるようにしたいときや、建物の中の線の通し方で困ったときに、ご相談ください。</p>
+  </div>
+  <p class="img-note">写真はイメージです</p>
+</section>
+
+<!-- 3 事務所をつなぐ：スクロールでランプが1つずつ点く -->
+<section class="scene pin s-office" id="office" data-p data-pin>
+  <div class="stage">
+    <div class="frame">
+      <img src="img/switch.webp" alt="ネットワーク機器の差しこみ口" width="2000" height="1331" loading="lazy">
+      <div class="leds" aria-hidden="true"></div>
+    </div>
+    <div class="copy">
+      <p class="kick">オフィスの電話・ネット</p>
+      <h2 class="big"><span class="nb">事務所を</span><br class="sp"><span class="nb">つなぐ</span></h2>
+      <p class="body">オフィスの電話やネット環境の工事をしています。事務所を移るとき、席がふえたとき、机の下の線がごちゃごちゃのときも、そのまま話してください。</p>
+      <p class="done">ぜんぶ、つながりました</p>
+    </div>
+    <p class="img-note">写真はイメージです</p>
+  </div>
+</section>
+
+<!-- 4 見守る：カメラが入ってきて、レンズから光がのびる -->
+<section class="scene free s-cam" id="camera" data-p>
+  <div class="frame">
+    <div class="slide">
+      <svg class="cone" viewBox="0 0 1500 1000" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="cg" x1="1" y1="0" x2="0" y2=".25"><stop offset="0" stop-color="#ffe7b0" stop-opacity=".75"/><stop offset=".55" stop-color="#ffd68a" stop-opacity=".18"/><stop offset="1" stop-color="#ffd68a" stop-opacity="0"/></linearGradient>
+          <filter id="cb"><feGaussianBlur stdDeviation="14"/></filter>
+        </defs>
+        <polygon points="698,660 0,560 0,1000 120,1000" fill="url(#cg)" filter="url(#cb)"/>
+      </svg>
+      <img src="img/camera.webp" alt="夜の柱にとりつけた防犯カメラとライト" width="2000" height="1333" loading="lazy">
+    </div>
+  </div>
+  <div class="copy reveal">
+    <p class="kick">防犯カメラの設置</p>
+    <h2 class="big">見守る</h2>
+    <p class="body">防犯カメラの設置をしています。どこを見ていたいかをうかがって、つける場所を一緒に決めます。</p>
+  </div>
+  <p class="img-note">写真はイメージです</p>
+</section>
+
+<!-- 遊び：カメラの置き場所を選ぶと、夜の写真で見える所が光る -->
+<section class="play" id="play">
+  <div class="play-hd">
+    <div>
+      <p class="kick">ためしてみる</p>
+      <h2>カメラ、<br class="sp">どこにつける？</h2>
+    </div>
+    <p class="body">つける場所を選ぶと、夜の写真の中で、カメラに映る所が明るくなります。入口も道も駐車場も見えるのは、どの組み合わせでしょう。</p>
+  </div>
+  <div class="play-grid">
+    <div class="scope">
+      <svg viewBox="300 120 2100 1480" role="img" aria-label="夜の建物の写真。選んだカメラに映る所が明るくなる">
+        <defs>
+          <filter id="night" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values=".11 .03 .01 0 0  .03 .12 .03 0 0  .03 .05 .22 0 .01  0 0 0 1 0"/></filter>
+          <filter id="lit" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1.38 .06 0 0 .03  .04 1.28 0 0 .02  0 0 1.1 0 0  0 0 0 1 0"/></filter>
+          <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="34"/></filter>
+          <mask id="seen" maskUnits="userSpaceOnUse" x="0" y="0" width="2400" height="1600">
+            <rect width="2400" height="1600" fill="#000"/>
+            <g filter="url(#soft)" fill="#fff">
+              <polygon class="cn" data-c="a" points="745,775 380,1600 1350,1600"/>
+              <polygon class="cn" data-c="b" points="1375,760 1050,1600 1800,1600"/>
+              <polygon class="cn" data-c="c" points="1150,470 480,1600 1900,1600"/>
+              <polygon class="cn" data-c="d" points="1960,560 2400,700 2400,1600 1850,1600"/>
+              <polygon class="cn" data-c="e" points="1300,140 800,0 1800,0"/>
+            </g>
+          </mask>
+        </defs>
+        <image href="img/house.webp" width="2400" height="1600" filter="url(#night)"/>
+        <image href="img/house.webp" width="2400" height="1600" filter="url(#lit)" mask="url(#seen)"/>
+        <g class="tg" data-t="t1"><circle cx="750" cy="1010" r="80"/><text x="750" y="1150" text-anchor="middle">左の入口</text></g>
+        <g class="tg" data-t="t2"><circle cx="1380" cy="1010" r="80"/><text x="1380" y="1150" text-anchor="middle">右の玄関</text></g>
+        <g class="tg" data-t="t3"><circle cx="1150" cy="1440" r="80"/><text x="1150" y="1570" text-anchor="middle">前の道</text></g>
+        <g class="tg" data-t="t4"><circle cx="2210" cy="1160" r="80"/><text x="2210" y="1300" text-anchor="middle">駐車場</text></g>
+        <g class="spot" data-c="a" tabindex="-1"><circle class="pulse" cx="745" cy="775" r="20"/><circle class="hit" cx="745" cy="775" r="70"/><circle class="dot" cx="745" cy="775" r="26"/></g>
+        <g class="spot" data-c="b" tabindex="-1"><circle class="pulse" cx="1375" cy="760" r="20"/><circle class="hit" cx="1375" cy="760" r="70"/><circle class="dot" cx="1375" cy="760" r="26"/></g>
+        <g class="spot" data-c="c" tabindex="-1"><circle class="pulse" cx="1150" cy="470" r="20"/><circle class="hit" cx="1150" cy="470" r="70"/><circle class="dot" cx="1150" cy="470" r="26"/></g>
+        <g class="spot" data-c="d" tabindex="-1"><circle class="pulse" cx="1960" cy="560" r="20"/><circle class="hit" cx="1960" cy="560" r="70"/><circle class="dot" cx="1960" cy="560" r="26"/></g>
+        <g class="spot" data-c="e" tabindex="-1"><circle class="pulse" cx="1300" cy="180" r="20"/><circle class="hit" cx="1300" cy="180" r="70"/><circle class="dot" cx="1300" cy="180" r="26"/></g>
+      </svg>
+      <p class="img-note">写真はイメージです</p>
+    </div>
+    <div>
+      <div class="picks">
+        <button class="pick" data-c="a" aria-pressed="false"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="13" height="8" rx="1"/><path d="M16 10l5-3v8l-5-3"/></svg></i><span><b>左の入口の上</b><small>のき下から、入口と道を</small></span></button>
+        <button class="pick" data-c="b" aria-pressed="false"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="13" height="8" rx="1"/><path d="M16 10l5-3v8l-5-3"/></svg></i><span><b>右の玄関の上</b><small>玄関の前を、まっすぐ</small></span></button>
+        <button class="pick" data-c="c" aria-pressed="false"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="13" height="8" rx="1"/><path d="M16 10l5-3v8l-5-3"/></svg></i><span><b>2階のまん中</b><small>高い所から、広く</small></span></button>
+        <button class="pick" data-c="d" aria-pressed="false"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="13" height="8" rx="1"/><path d="M16 10l5-3v8l-5-3"/></svg></i><span><b>右の角</b><small>横の駐車場を</small></span></button>
+        <button class="pick" data-c="e" aria-pressed="false"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="13" height="8" rx="1"/><path d="M16 10l5-3v8l-5-3"/></svg></i><span><b>屋根のてっぺん</b><small>いちばん高い所</small></span></button>
+      </div>
+      <p class="say" aria-live="polite">まだ真っ暗です。つける場所を選んでください。</p>
+      <div class="seen-list"><span data-t="t1">左の入口</span><span data-t="t2">右の玄関</span><span data-t="t3">前の道</span><span data-t="t4">駐車場</span></div>
+      <div class="play-act">
+        <button class="js-auto">おまかせで置く</button>
+        <button class="sub js-clear">ぜんぶ外す</button>
+      </div>
+      <p class="play-note">写真と見える範囲はイメージです。本当につける場所や向きは、建物を見て一緒に決めます。</p>
+    </div>
+  </div>
+</section>
+
+<section class="flow">
+  <div class="reveal">
+    <p class="kick">ご相談の流れ</p>
+    <h2>相談から<br>工事まで</h2>
+    <p class="body">何から話せばいいかわからなくても大丈夫です。いま困っていることを、そのまま聞かせてください。</p>
+  </div>
+  <div>
+    <ol>
+      <li class="reveal"><b>電話かフォームで相談</b><span>場所と、やりたいことを教えてください。</span></li>
+      <li class="reveal"><b>現地を見る</b><span>建物の形や線の通り道、カメラをつける場所を一緒に見ます。</span></li>
+      <li class="reveal"><b>工事の内容を決める</b><span>何をするか、いつするかを決めます。</span></li>
+      <li class="reveal"><b>工事</b><span>決めた内容で工事をします。</span></li>
+      <li class="reveal"><b>一緒に確かめる</b><span>電話・ネット・カメラがちゃんと使えるかを、その場で確かめます。</span></li>
+    </ol>
+    <p class="fine">流れは見本です。実際の進め方に合わせて書きかえます。</p>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="reveal">
+    <p class="kick">会社概要</p>
+    <h2>富士吉田の<br>通信工事会社</h2>
+    <dl>
+      <dt>会社名</dt><dd>株式会社柏電通</dd>
+      <dt>所在地</dt><dd>山梨県富士吉田市大明見<br><span class="tbd">（番地はここに入ります）</span></dd>
+      <dt>電話</dt><dd>0555-30-0111</dd>
+      <dt>事業内容</dt><dd>携帯電話の電波を届ける設備の工事・点検<br>光回線の配線<br>オフィスの電話・ネット環境の工事<br>防犯カメラの設置</dd>
+      <dt>代表者</dt><dd class="tbd">（ここに入ります）</dd>
+      <dt>設立</dt><dd class="tbd">（ここに入ります）</dd>
+      <dt>対応地域</dt><dd class="tbd">（ここに入ります）</dd>
+    </dl>
+  </div>
+  <div class="pic reveal">
+    <img src="img/hero.webp" alt="夕方の富士山と富士吉田の町なみ" width="2000" height="1157" loading="lazy">
+    <p class="img-note">写真はイメージです</p>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="reveal">
+    <p class="kick">ご相談</p>
+    <h2>まずは<br>お電話で</h2>
+    <p class="body">工事のこと、線のこと、カメラのこと。どれに当てはまるかわからないときも、そのままお電話ください。</p>
+    <a class="bignum js-tel" href="#contact">0555-30-0111</a>
+    <p class="fine">制作見本のため、押しても電話はかかりません。</p>
+  </div>
+  <form class="form reveal" novalidate>
+    <label><span>お名前<em>必須</em></span><input type="text" name="name" autocomplete="off" placeholder="例：富士 太郎"></label>
+    <label><span>お電話番号かメール<em>必須</em></span><input type="text" name="contact" autocomplete="off" placeholder="折り返しの連絡先"></label>
+    <label><span>ご相談の内容</span>
+      <select name="kind">
+        <option>携帯電話の電波の設備</option>
+        <option>光回線の配線</option>
+        <option>オフィスの電話・ネット</option>
+        <option>防犯カメラの設置</option>
+        <option selected>まだわからない</option>
+      </select>
+    </label>
+    <label><span>くわしく</span><textarea name="msg" placeholder="場所や、困っていることなど"></textarea></label>
+    <button class="send" type="submit">送る</button>
+    <p class="msg" aria-live="polite"></p>
+  </form>
+</section>
+</main>
+
+<footer class="ft">
+  <div><b>株式会社柏電通</b><br>山梨県富士吉田市大明見　0555-30-0111</div>
+  <div>【制作見本】このページはご提案用の見本です。実際の会社のページではありません。<br>写真はすべてイメージです（Pexels の写真）。本番では柏電通さんの工事の写真に差しかえます。</div>
+</footer>
+
+<nav class="dock" aria-label="お問い合わせ">
+  <a class="d1 js-tel" href="#contact"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 3h4l2 5-3 2a12 12 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A18 18 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>電話する</a>
+  <a class="d2" href="#contact">相談フォーム</a>
+</nav>
+<div class="toast" role="status">制作見本のため、電話はかかりません</div>
+
+<script>
+(function(){
+  var RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var root = document.documentElement;
+  var clamp = function(v){return v<0?0:v>1?1:v};
+
+  /* ランプの位置（写真の中の割合） */
+  var LX=[98,264,441,506,683,750,922,986,1164,1226,1403,1466,1643,1706,1880,1946,2127,2288];
+  var leds=document.querySelector('.leds');
+  LX.forEach(function(x){var i=document.createElement('i');i.className='led';i.style.left=(x/2400*100)+'%';leds.appendChild(i)});
+  var ledEls=[].slice.call(leds.children);
+  /* まん中から外へ順に点く */
+  var order=ledEls.map(function(e,i){return {e:e,d:Math.abs(LX[i]-1200)}}).sort(function(a,b){return a.d-b.d}).map(function(o){return o.e});
+  var office=document.getElementById('office');
+
+  var els=[].slice.call(document.querySelectorAll('[data-p]'));
+  var story=[].slice.call(document.querySelectorAll('.story a'));
+  var hd=document.querySelector('.hd');
+  var ticking=false;
+  function frame(){
+    ticking=false;
+    var vh=innerHeight;
+    els.forEach(function(el){
+      var r=el.getBoundingClientRect(), p;
+      if(r.bottom< -vh*.2 || r.top>vh*1.2) { if(r.bottom<0) p=1; else p=0; }
+      else if(el.hasAttribute('data-pin')) p=clamp((vh-r.top)/(vh+(r.height-vh)));
+      else if(el.classList.contains('hero')) p=clamp(-r.top/vh);
+      else p=clamp((vh-r.top)/(vh+r.height*0.35));
+      if(RM) p = el.classList.contains('hero') ? 0 : 1;
+      el.style.setProperty('--p',p.toFixed(4));
+      if(el===office){
+        var n=Math.round(clamp((p-.3)/.62)*order.length);
+        if(RM) n=order.length;
+        order.forEach(function(e,i){e.classList.toggle('on',i<n)});
+        office.classList.toggle('all',n>=order.length);
+      }
+    });
+    /* 上の「流れ」 */
+    var mid=vh*.5, cur=-1;
+    story.forEach(function(a,i){var s=document.getElementById(a.dataset.s).getBoundingClientRect(); if(s.top<mid) cur=i;});
+    var camEnd=document.getElementById('play').getBoundingClientRect().top;
+    if(camEnd<mid) cur=story.length;
+    story.forEach(function(a,i){a.classList.toggle('on',i===cur);a.classList.toggle('done',i<cur)});
+    var a0=document.getElementById('denpa').getBoundingClientRect().top+scrollY;
+    var a1=document.getElementById('play').getBoundingClientRect().top+scrollY;
+    hd.style.setProperty('--sp',clamp((scrollY+vh*.5-a0)/(a1-a0)).toFixed(4));
+  }
+  function req(){if(!ticking){ticking=true;requestAnimationFrame(frame)}}
+  addEventListener('scroll',req,{passive:true});
+  addEventListener('resize',req);
+  frame();
+
+  /* 出てくる動き */
+  var rv=[].slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window && !RM){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}})},{rootMargin:'0px 0px -12% 0px'});
+    rv.forEach(function(e){io.observe(e)});
+  } else rv.forEach(function(e){e.classList.add('vis')});
+
+  /* 電話：見本なので発信しない */
+  var toast=document.querySelector('.toast'), tt;
+  [].slice.call(document.querySelectorAll('.js-tel')).forEach(function(a){
+    a.addEventListener('click',function(ev){ev.preventDefault();toast.classList.add('show');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('show')},2200)});
+  });
+
+  /* フォーム：見本なので送らない */
+  var form=document.querySelector('.form'), msg=form.querySelector('.msg');
+  form.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    if(!form.name.value.trim()||!form.contact.value.trim()){msg.style.color='#ffb4a0';msg.textContent='お名前と、お電話番号かメールを入れてください。';return}
+    msg.style.color='';msg.textContent='制作見本のため、送信はされません。本番では、ここから柏電通さんに届きます。';
+  });
+
+  /* 遊び：カメラの置き場所 */
+  var COVER={a:['t1','t3'],b:['t2','t3'],c:['t1','t2','t3'],d:['t4'],e:[]};
+  var NAME={t1:'左の入口',t2:'右の玄関',t3:'前の道',t4:'駐車場'};
+  var on={};
+  var say=document.querySelector('.say');
+  function render(){
+    var seen={};
+    Object.keys(on).forEach(function(c){if(on[c])COVER[c].forEach(function(t){seen[t]=1})});
+    document.querySelectorAll('.cn').forEach(function(p){p.classList.toggle('on',!!on[p.dataset.c])});
+    document.querySelectorAll('.spot').forEach(function(s){s.classList.toggle('on',!!on[s.dataset.c])});
+    document.querySelectorAll('.pick').forEach(function(b){b.classList.toggle('on',!!on[b.dataset.c]);b.setAttribute('aria-pressed',on[b.dataset.c]?'true':'false')});
+    document.querySelectorAll('.tg').forEach(function(g){g.classList.toggle('seen',!!seen[g.dataset.t])});
+    document.querySelectorAll('.seen-list span').forEach(function(s){s.classList.toggle('ok',!!seen[s.dataset.t])});
+    var picked=Object.keys(on).filter(function(c){return on[c]});
+    var dark=['t1','t2','t3','t4'].filter(function(t){return !seen[t]});
+    var t;
+    if(!picked.length) t='まだ真っ暗です。つける場所を選んでください。';
+    else if(picked.length===1&&on.e) t='屋根のてっぺんからは、月と鳥がよく見えます。入口は、ひとつも見えません。';
+    else if(!dark.length) t=(on.e?'入口も玄関も道も駐車場も、ちゃんと見えています。屋根のカメラは、まだ空を見ています。':'入口も、玄関も、前の道も、駐車場も。ぜんぶ見えるようになりました。');
+    else t='まだ暗いのは、'+dark.map(function(d){return NAME[d]}).join('と')+'です。'+(on.e?'屋根のカメラは、空を見ています。':'');
+    say.textContent=t;
+  }
+  function toggle(c){on[c]=!on[c];render()}
+  document.querySelectorAll('.pick').forEach(function(b){b.addEventListener('click',function(){toggle(b.dataset.c)})});
+  document.querySelectorAll('.spot').forEach(function(s){s.addEventListener('click',function(){toggle(s.dataset.c)})});
+  document.querySelector('.js-auto').addEventListener('click',function(){on={c:true,d:true};render()});
+  document.querySelector('.js-clear').addEventListener('click',function(){on={};render()});
+  if(innerWidth<640){document.querySelectorAll('.spot .dot').forEach(function(c){c.setAttribute('r',44)});document.querySelectorAll('.spot .hit').forEach(function(c){c.setAttribute('r',120)});document.querySelectorAll('.tg circle').forEach(function(c){c.setAttribute('r',100)})}
+  render();
+})();
+</script>
+</body>
+</html>
