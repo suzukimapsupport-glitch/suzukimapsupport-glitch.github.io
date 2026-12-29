@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<script>/*fixvh*/(function(){var d=document.documentElement,w=-1;function m(){var p=document.createElement('div');p.style.cssText='position:absolute;top:0;left:0;width:1px;visibility:hidden;pointer-events:none;height:100lvh';d.appendChild(p);var h=p.offsetHeight;d.removeChild(p);if(!h||h<innerHeight)h=innerHeight;return h}function s(){if(innerWidth!==w){w=innerWidth;d.style.setProperty('--vh',m()/100+'px')}}s();addEventListener('resize',s);addEventListener('orientationchange',function(){w=-1;setTimeout(s,200)})})();</script>
+<style>/*fixvh*/html{overflow-anchor:none}</style>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>株式会社柏電通｜山梨県富士吉田市の通信工事（制作見本）</title>
+<meta name="description" content="株式会社柏電通さま向けの制作見本です。携帯電話の電波を届ける設備の工事・点検、光回線の配線、オフィスの電話・ネット環境、防犯カメラの設置。写真はイメージです。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/fuji-street.webp">
+<style>
+:root{
+  --paper:#f5f3ee; --paper2:#ebe7de; --white:#fff;
+  --ink:#1b2430; --sub:#4a5462; --faint:#5b6370; --line:#d9d4c8;
+  --navy:#16324f; --navy2:#0e2136; --navy-t:#c9d4df;
+  --mist:#e4eaef; --stone:#efe8dc;
+  --red:#b8321f; --red2:#9c2817;
+  --goth:"Zen Kaku Gothic New","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:84px;scrollbar-color:#9aa4b0 var(--paper)}
+body{background:var(--paper);color:var(--ink);font-family:var(--goth);font-weight:500;font-size:16px;line-height:1.9;letter-spacing:.04em;overflow-x:hidden;word-break:auto-phrase;line-break:strict;-webkit-font-smoothing:antialiased}
+::selection{background:var(--navy);color:#fff}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:3px solid #e0a23a;outline-offset:3px}
+h1,h2,h3,h4{font-feature-settings:"palt";word-break:keep-all;overflow-wrap:anywhere;font-weight:900;letter-spacing:.04em}
+.ph{display:inline-block}
+.wrap{width:min(1180px,100% - 48px);margin-inline:auto}
+.num{font-variant-numeric:tabular-nums;letter-spacing:.04em}
+.mihon{display:inline-block;border:1px solid currentColor;padding:0 7px;font-size:11.5px;font-weight:700;letter-spacing:.08em;line-height:1.75;white-space:nowrap}
+.note{font-size:13px;color:var(--faint);line-height:1.8}
+.ico{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.sec-h{margin-bottom:clamp(32px,4vw,52px)}
+.sec-h h2{font-size:clamp(28px,3.1vw,42px);line-height:1.4}
+.sec-h p{margin-top:16px;color:var(--sub);max-width:36em}
+.more{display:inline-flex;align-items:center;gap:8px;font-weight:700;border-bottom:1.5px solid currentColor;padding-bottom:3px;transition:gap .3s var(--ease)}
+.more:hover{gap:14px}
+.more .ico{width:18px;height:18px}
+
+/* 出てくる動き（写真だけ。JSがないときは最初から見える） */
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.js .rv.vis{opacity:1;transform:none}
+
+/* ───── ヘッダー ───── */
+.hd{position:fixed;inset:0 0 auto;z-index:60;height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:0 clamp(16px,3vw,40px);background:rgba(245,243,238,.94);backdrop-filter:saturate(1.4) blur(8px);-webkit-backdrop-filter:saturate(1.4) blur(8px);transition:box-shadow .3s,border-color .3s;border-bottom:1px solid transparent}
+.hd.on{border-bottom-color:var(--line);box-shadow:0 6px 18px rgba(27,36,48,.06)}
+.logo{display:flex;align-items:center;gap:12px;flex:none}
+.logo .mk{display:grid;place-items:center;width:40px;height:40px;background:var(--navy);color:#fff;font-weight:900;font-size:21px;letter-spacing:0}
+.logo .nm small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.24em;color:var(--sub);line-height:1.3}
+.logo .nm b{display:block;font-size:22px;font-weight:900;letter-spacing:.16em;line-height:1.2}
+.logo .mihon{margin-left:4px;color:var(--red)}
+.nav{display:flex;align-items:center;gap:clamp(16px,2vw,30px);font-size:14.5px;font-weight:700}
+.nav a.t{position:relative;padding:6px 0}
+.nav a.t::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--navy);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav a.t:hover::after,.nav a.t.cur::after{transform:scaleX(1)}
+.call{display:flex;align-items:center;gap:10px;background:var(--red);color:#fff;height:52px;padding:0 20px;transition:background .25s}
+.call:hover{background:var(--red2)}
+.call .ico{width:20px;height:20px}
+.call span{display:flex;flex-direction:column;line-height:1.25}
+.call small{font-size:11px;font-weight:700;letter-spacing:.12em;opacity:.92}
+.call b{font-size:19px;font-weight:900;letter-spacing:.06em}
+@media(max-width:1100px){.nav a.t{display:none}}
+@media(max-width:760px){
+  .hd{height:64px}
+  .logo .mk{width:34px;height:34px;font-size:18px}
+  .logo .nm b{font-size:19px}.logo .nm small{font-size:10.5px}
+  .call{height:44px;padding:0 14px}
+  .call small{display:none}.call b{font-size:15px}
+}
+@media(max-width:420px){.call b{display:none}.call::after{content:"電話";font-weight:900;font-size:14.5px;letter-spacing:.1em}.logo .mihon{font-size:11px;padding:0 5px}}
+
+/* ───── ヒーロー ───── */
+.hero{padding-top:76px;background:var(--paper)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);min-height:max(640px,calc(var(--vh,1vh)*100 - 76px))}
+.hero .txt{display:flex;flex-direction:column;justify-content:center;padding:clamp(40px,5vw,72px) clamp(28px,4.4vw,72px) clamp(40px,5vw,64px) max(24px,calc((100vw - 1180px)/2))}
+.hero h1{font-size:clamp(36px,4.5vw,66px);line-height:1.34;letter-spacing:.05em}
+.hero h1 .s{display:block;font-size:.5em;letter-spacing:.12em;color:var(--navy);margin-bottom:.5em}
+.hero .lead{margin-top:24px;color:var(--sub);max-width:31em;font-size:clamp(15px,1.15vw,16.5px)}
+.svc{list-style:none;display:grid;grid-template-columns:1fr 1fr;margin-top:30px;border-top:1px solid var(--line);max-width:560px}
+.svc li{border-bottom:1px solid var(--line)}
+.svc li:nth-child(odd){border-right:1px solid var(--line)}
+.svc a{display:flex;align-items:center;gap:12px;padding:15px 14px 15px 2px;font-weight:700;font-size:15px;line-height:1.5;transition:color .25s,background .25s}
+.svc li:nth-child(even) a{padding-left:16px}
+.svc a:hover{color:var(--navy);background:rgba(22,50,79,.04)}
+.svc .ico{color:var(--navy);width:26px;height:26px}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;margin-top:32px}
+.bigtel{display:inline-flex;align-items:center;gap:14px;background:var(--red);color:#fff;padding:14px 28px 14px 22px;transition:background .25s,transform .25s var(--ease);box-shadow:0 10px 24px -12px rgba(184,50,31,.7)}
+.bigtel:hover{background:var(--red2);transform:translateY(-2px)}
+.bigtel .ico{width:28px;height:28px}
+.bigtel span{display:flex;flex-direction:column;line-height:1.3}
+.bigtel small{font-size:12.5px;font-weight:700;letter-spacing:.12em}
+.bigtel b{font-size:clamp(24px,2.3vw,30px);font-weight:900;letter-spacing:.06em}
+.hero .addr{display:flex;align-items:center;gap:8px;margin-top:26px;font-size:14px;color:var(--sub)}
+.hero .addr .ico{width:18px;height:18px}
+.hero .pic{position:relative;overflow:hidden;background:#c9d3dc}
+.hero .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.js .hero .pic{clip-path:inset(0 0 100% 0);animation:reveal 1.5s .15s var(--ease) forwards}
+.js .hero .pic img{transform:scale(1.1);animation:settle 2.4s .15s var(--ease) forwards}
+@keyframes reveal{to{clip-path:inset(0 0 0 0)}}
+@keyframes settle{to{transform:scale(1)}}
+.cap{position:absolute;left:14px;bottom:12px;font-size:12px;font-weight:700;color:#fff;background:rgba(14,33,54,.62);padding:3px 10px;letter-spacing:.06em;line-height:1.6}
+@media(max-width:900px){
+  .hero{padding-top:64px}
+  .hero .in{grid-template-columns:1fr;min-height:0}
+  .hero .pic{order:-1;height:min(46vh,420px);min-height:280px}
+  .hero .pic img{object-position:50% 52%}
+  .hero .txt{padding:30px 24px 44px}
+}
+@media(max-width:760px){.hero{padding-top:64px}}
+@media(max-width:480px){
+  .svc{grid-template-columns:1fr}
+  .svc li:nth-child(odd){border-right:0}
+  .svc li:nth-child(even) a{padding-left:2px}
+  .svc a{padding:13px 2px}
+  .bigtel{width:100%;justify-content:center}
+  .cta .more{margin-inline:auto}
+}
+
+/* ───── 事業内容 ───── */
+.work-h{padding:clamp(64px,8vw,108px) 0 clamp(36px,4vw,52px);background:var(--paper);border-top:1px solid var(--line)}
+.work-h .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end}
+.work-h h2{font-size:clamp(28px,3.1vw,42px);line-height:1.4}
+.work-h p{color:var(--sub);max-width:30em}
+@media(max-width:860px){.work-h .wrap{grid-template-columns:1fr;gap:16px}}
+
+.scene{position:relative;overflow:hidden}
+.scene h3{font-size:clamp(25px,2.6vw,36px);line-height:1.5}
+.scene .tag{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:700;letter-spacing:.1em;margin-bottom:16px}
+.scene .tag .ico{width:24px;height:24px}
+.scene .body{margin-top:20px;max-width:30em}
+.facts{margin-top:28px;max-width:30em;border-top:1px solid currentColor}
+.facts div{display:grid;grid-template-columns:7.5em 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.facts dt{font-size:13.5px;font-weight:700;letter-spacing:.08em;opacity:.85;padding-top:1px}
+.facts dd{font-weight:700;line-height:1.75}
+.photo{position:relative;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover}
+
+/* 電波：紺・写真を左いっぱいに */
+.s1{background:var(--navy2);color:#fff}
+.s1 .grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);min-height:min(680px,calc(var(--vh,1vh)*80))}
+.s1 .photo{min-height:480px}
+.s1 .photo img{object-position:50% 72%}
+.s1 .txt{align-self:center;padding:clamp(56px,7vw,110px) max(24px,calc((100vw - 1180px)/2)) clamp(56px,7vw,110px) clamp(32px,6vw,96px)}
+.s1 .tag{color:#9fc0de}
+.s1 .body{color:var(--navy-t)}
+.s1 .facts{border-top-color:rgba(255,255,255,.5)}
+.s1 .facts div{border-bottom-color:rgba(255,255,255,.16)}
+
+/* 光回線：紙の色・写真を右に縦長 */
+.s2{background:var(--paper);padding:clamp(64px,8vw,112px) 0}
+.s2 .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.86fr);gap:clamp(40px,7vw,110px);align-items:center}
+.s2 .tag{color:var(--navy)}
+.s2 .body{color:var(--sub)}
+.s2 .photo{aspect-ratio:4/5}
+.when{margin-top:30px;max-width:30em}
+.when h4{font-size:15px;letter-spacing:.08em;margin-bottom:6px}
+.when ul{list-style:none}
+.when li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);font-weight:700;line-height:1.7}
+.when li .ico{width:20px;height:20px;margin-top:3px;color:var(--navy)}
+
+/* オフィス：うすい青・横長の写真＋相談の例 */
+.s3{background:var(--mist);padding:clamp(64px,8vw,112px) 0}
+.s3 .photo{aspect-ratio:21/9}
+.s3 .photo img{object-position:50% 55%}
+.s3 .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,90px);margin-top:clamp(36px,4.4vw,56px)}
+.s3 .tag{color:var(--navy)}
+.s3 .body{color:var(--sub)}
+.asks h4{font-size:15px;letter-spacing:.08em;margin-bottom:14px}
+.asks ul{list-style:none;display:grid;gap:12px}
+.asks li{position:relative;background:var(--white);padding:16px 20px 16px 52px;font-weight:700;line-height:1.7;border:1px solid #d3dbe3}
+.asks li::before{content:"";position:absolute;left:20px;top:21px;width:18px;height:14px;background:var(--navy);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 14'%3E%3Cpath d='M1 1h16v9H7l-4 3v-3H1z' fill='none' stroke='black' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 14'%3E%3Cpath d='M1 1h16v9H7l-4 3v-3H1z' fill='none' stroke='black' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+.asks .note{margin-top:10px}
+
+/* 防犯カメラ：石の色・写真を左 */
+.s4{background:var(--stone);padding:clamp(64px,8vw,112px) 0}
+.s4 .grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:clamp(40px,7vw,110px);align-items:center}
+.s4 .photo{aspect-ratio:4/5}
+.s4 .tag{color:var(--red)}
+.s4 .body{color:var(--sub)}
+.s4 .facts div{border-bottom-color:#d8cdbb}
+.s4 .more{margin-top:30px;color:var(--red)}
+
+@media(max-width:860px){
+  .s1 .grid,.s2 .grid,.s3 .row,.s4 .grid{grid-template-columns:1fr}
+  .s1 .grid{min-height:0}
+  .s1 .photo{min-height:0;aspect-ratio:4/3}
+  .s1 .txt{padding:44px 24px 64px}
+  .s2 .photo,.s4 .photo{aspect-ratio:4/3}
+  .s2 .photo{order:-1}
+  .s3 .photo{aspect-ratio:3/2}
+}
+@media(max-width:480px){.facts div{grid-template-columns:6em 1fr;gap:10px}}
+
+/* ───── 遊び：カメラ、どこにつける？ ───── */
+.play{background:var(--paper);padding:clamp(64px,8vw,112px) 0;border-top:1px solid var(--line)}
+.play .head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:30px}
+.play .head h2{font-size:clamp(28px,3.1vw,42px);line-height:1.4}
+.play .head p{color:var(--sub);max-width:30em}
+.tabs{display:inline-flex;border:1.5px solid var(--navy);margin-bottom:18px;background:var(--white)}
+.tabs button{min-width:110px;padding:11px 24px;font-weight:700;font-size:15px;letter-spacing:.1em;color:var(--navy);transition:background .25s,color .25s}
+.tabs button+button{border-left:1.5px solid var(--navy)}
+.tabs button[aria-selected="true"]{background:var(--navy);color:#fff}
+.board{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:0;border:1px solid var(--line);background:var(--white);box-shadow:0 24px 50px -34px rgba(27,36,48,.35)}
+.plan{position:relative;border-right:1px solid var(--line);background:#fbfaf7}
+.plan svg{display:block;width:100%;height:auto;touch-action:manipulation}
+.plan .ground{fill:#fbfaf7}
+.plan .wall{fill:#fff;stroke:var(--navy);stroke-width:4}
+.plan .room{fill:none;stroke:#8394a6;stroke-width:1.6;stroke-dasharray:5 5}
+.plan .park{fill:#f1eee7;stroke:#b5ad9c;stroke-width:1.6;stroke-dasharray:3 6}
+.plan .lbl{fill:#5d6a79;font-size:16px;font-weight:700;letter-spacing:.12em;font-family:var(--goth)}
+.plan .cone{fill:rgba(184,50,31,.12);stroke:rgba(184,50,31,.55);stroke-width:1.4;opacity:0;transition:opacity .4s}
+.plan .cone.on{opacity:1}
+.plan .spot circle{fill:#fff;stroke:var(--navy);stroke-width:2.4;transition:fill .3s}
+.plan .spot text{fill:var(--navy);font-size:16px;font-weight:900;font-family:var(--goth);paint-order:stroke;stroke:#fbfaf7;stroke-width:5px}
+.plan .spot.seen circle{fill:var(--navy)}
+.plan .mount{cursor:pointer;outline:none}
+.plan .mount .hit{fill:transparent}
+.plan .mount .ring{fill:#fff;stroke:var(--red);stroke-width:2;stroke-dasharray:4 3;transition:fill .25s}
+.plan .mount .cam{opacity:0;transition:opacity .25s}
+.plan .mount.on .ring{fill:var(--red);stroke-dasharray:none}
+.plan .mount.on .cam{opacity:1}
+.plan .mount:hover .ring,.plan .mount:focus-visible .ring{fill:#f7dcd6}
+.plan .mount.on:hover .ring{fill:var(--red2)}
+.plan .hint{display:flex;flex-wrap:wrap;gap:6px 20px;border-top:1px solid var(--line);font-size:13px;color:var(--sub);padding:10px 16px}
+.plan .hint i{display:inline-block;width:12px;height:12px;border-radius:50%;vertical-align:-1px;margin-right:6px}
+.plan .hint .k1{border:2px dashed var(--red)}
+.plan .hint .k2{border:2px solid var(--navy)}
+.side{display:flex;flex-direction:column;gap:18px;padding:26px 26px 24px}
+.side .sh{font-size:13.5px;letter-spacing:.12em;color:var(--sub);font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:8px;min-height:36px;margin-top:8px}
+.chips span{font-size:14px;font-weight:700;padding:4px 12px;line-height:1.7}
+.chips.ok span{background:var(--navy);color:#fff}
+.chips.ng span{border:1.5px solid #b9c2cc;color:var(--sub)}
+.chips em{font-style:normal;font-size:13.5px;color:var(--faint)}
+.msg{font-weight:900;font-size:clamp(19px,1.7vw,22px);line-height:1.55;min-height:3.1em}
+.msg small{display:block;font-weight:500;font-size:14px;color:var(--sub);margin-top:8px;line-height:1.8;letter-spacing:.03em}
+.side .ctrl{display:flex;gap:10px;margin-top:auto;flex-wrap:wrap}
+.side .ctrl button{flex:1;min-width:120px;min-height:48px;font-weight:700;letter-spacing:.06em;border:1.5px solid var(--navy);color:var(--navy);transition:background .25s,color .25s}
+.side .ctrl button:hover{background:var(--navy);color:#fff}
+.side .done{display:none;align-items:center;justify-content:center;gap:10px;min-height:52px;background:var(--red);color:#fff;font-weight:900;letter-spacing:.06em}
+.side .done.on{display:flex}
+.side .done .ico{width:20px;height:20px}
+.play .note{margin-top:16px}
+@media(max-width:900px){.board,.play .head{grid-template-columns:1fr}.play .head{gap:14px}.plan{border-right:0;border-bottom:1px solid var(--line)}}
+@media(max-width:520px){.plan .spot text{font-size:23px}.plan .lbl{font-size:21px}.tabs{display:flex;width:100%}.tabs button{flex:1;min-width:0;padding:12px 0}.side{padding:22px 18px}}
+
+/* ───── 施工事例（見本の枠） ───── */
+.works{background:var(--paper2);padding:clamp(64px,8vw,112px) 0}
+.works .grid{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:22px}
+.case.wide{grid-column:span 2;flex-direction:row}
+.case.wide .photo{aspect-ratio:auto;width:50%;flex:none}
+.case.wide .cb{align-self:center;padding:20px 24px}
+.case{background:var(--white);display:flex;flex-direction:column;transition:transform .35s var(--ease),box-shadow .35s}
+.case:hover{transform:translateY(-3px);box-shadow:0 18px 36px -24px rgba(27,36,48,.4)}
+.case .photo{aspect-ratio:3/2}
+.case.big{grid-row:span 2}
+.case.big .photo{aspect-ratio:auto;flex:1;min-height:320px}
+.case .cb{padding:16px 18px 18px}
+.case .kind{font-size:12.5px;font-weight:700;letter-spacing:.1em;color:var(--navy)}
+.case h3{font-size:16.5px;line-height:1.6;margin-top:4px;font-weight:700}
+.case .meta{font-size:13px;color:var(--faint);margin-top:6px}
+.works .note{margin-top:18px}
+@media(max-width:960px){.works .grid{grid-template-columns:1fr 1fr}.case.big{grid-column:span 2;grid-row:auto}.case.big .photo{aspect-ratio:16/9;min-height:0}}
+@media(max-width:560px){.works .grid{grid-template-columns:1fr}.case.big,.case.wide{grid-column:auto}.case.wide{flex-direction:column}.case.wide .photo{width:auto;aspect-ratio:3/2}.case.wide .cb{align-self:stretch;padding:16px 18px 18px}}
+
+/* ───── 相談の流れ ───── */
+.flow{background:var(--navy);color:#fff;padding:clamp(64px,8vw,108px) 0}
+.flow .sec-h p{color:var(--navy-t)}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);position:relative;counter-reset:s}
+.steps::before{content:"";position:absolute;left:22px;right:calc(20% - 22px);top:22px;height:2px;background:rgba(255,255,255,.22)}
+.steps .bar{position:absolute;left:22px;top:22px;height:2px;width:0;background:#fff;transition:width 1.6s var(--ease)}
+.steps.vis .bar{width:calc(80% - 44px)}
+.steps li{position:relative;padding-right:22px}
+.steps .n{position:relative;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--navy);border:2px solid #fff;font-weight:900;font-size:17px;margin-bottom:18px}
+.steps h3{font-size:18px;line-height:1.55;font-weight:900}
+.steps p{color:var(--navy-t);font-size:14.5px;margin-top:8px;line-height:1.85}
+.flow .note{color:#a9b8c7;margin-top:34px}
+@media(max-width:900px){
+  .steps{grid-template-columns:1fr;gap:0;padding-left:0}
+  .steps::before{left:22px;right:auto;top:22px;bottom:22px;width:2px;height:auto}
+  .steps .bar{display:none}
+  .steps li{display:grid;grid-template-columns:46px 1fr;column-gap:20px;padding:0 0 30px}
+  .steps li:last-child{padding-bottom:0}
+  .steps .n{grid-row:span 2;margin:0}
+  .steps h3{padding-top:8px}
+}
+
+/* ───── 対応エリア（写真の帯） ───── */
+.area{position:relative;min-height:min(560px,calc(var(--vh,1vh)*70));display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.area img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.area::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(14,33,54,.86) 0%,rgba(14,33,54,.42) 46%,rgba(14,33,54,0) 75%)}
+.area .wrap{position:relative;z-index:1;padding:0 0 clamp(40px,6vw,72px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px 40px}
+.area h2{font-size:clamp(28px,3.4vw,46px);line-height:1.4}
+.area p{margin-top:12px;max-width:32em;color:#e8eef4}
+.area .cap{left:auto;right:14px;bottom:12px;z-index:2}
+
+/* ───── お知らせ・採用 ───── */
+.news{background:var(--white);padding:clamp(64px,8vw,108px) 0}
+.news .grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(40px,6vw,90px)}
+.news h2{font-size:clamp(24px,2.4vw,32px);margin-bottom:20px}
+.news ul{list-style:none;border-top:1px solid var(--ink)}
+.news li{display:grid;grid-template-columns:8.5em 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.news time{font-weight:700;color:var(--sub)}
+.news li span{font-weight:500}
+.news li b{display:inline-block;font-size:12px;font-weight:700;color:var(--navy);border:1px solid var(--navy);padding:0 7px;margin-right:10px;line-height:1.7;vertical-align:1px}
+.recruit{background:var(--paper);padding:clamp(26px,3vw,36px);border:1px solid var(--line);align-self:start}
+.recruit p{color:var(--sub);margin-top:4px}
+.recruit .more{margin-top:20px;color:var(--navy)}
+@media(max-width:860px){.news .grid{grid-template-columns:1fr}}
+@media(max-width:480px){.news li{grid-template-columns:1fr;gap:2px}}
+
+/* ───── 会社概要・アクセス ───── */
+.company{background:var(--paper);padding:clamp(64px,8vw,108px) 0}
+.company .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,5vw,72px);align-items:start}
+.gaiyo{width:100%;border-collapse:collapse;border-top:2px solid var(--ink)}
+.gaiyo th,.gaiyo td{text-align:left;vertical-align:top;padding:18px 4px;border-bottom:1px solid var(--line);line-height:1.8}
+.gaiyo th{width:8.5em;font-weight:700;color:var(--sub);font-size:15px;white-space:nowrap}
+.gaiyo td{font-weight:700}
+.gaiyo td ul{list-style:none}
+.gaiyo .blank{color:#636a75;font-weight:500}
+.gaiyo a.gtel{color:var(--red);border-bottom:1px solid currentColor}
+.map{background:#dfe4e8;border:1px solid var(--line)}
+.map .frame{position:relative;aspect-ratio:4/3;background:#e7e9e6}
+.map .frame span{position:absolute;inset:0;display:grid;place-items:center;color:var(--faint);font-size:14px}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:saturate(.75)}
+.map .mb{background:var(--white);padding:18px 20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;align-items:center}
+.map .mb b{display:flex;align-items:center;gap:8px}
+.map .mb .ico{width:18px;height:18px;color:var(--red)}
+.map .mb small{font-size:13px;color:var(--faint)}
+@media(max-width:900px){.company .grid{grid-template-columns:1fr}}
+@media(max-width:480px){.gaiyo th{width:6.5em;font-size:14px}.gaiyo th,.gaiyo td{padding:15px 2px}}
+
+/* ───── よくある質問 ───── */
+.faq{background:var(--white);padding:clamp(64px,8vw,108px) 0;border-top:1px solid var(--line)}
+.faq .grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(40px,6vw,90px)}
+.faq .side-t p{color:var(--sub);margin-top:16px}
+.faq .side-t .more{margin-top:22px;color:var(--red)}
+.faq details{border-top:1px solid var(--line)}
+.faq details:last-of-type{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:34px 1fr 20px;gap:10px;align-items:start;padding:22px 0;font-weight:700;font-size:16.5px;line-height:1.7}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .q{font-weight:900;font-size:20px;line-height:1.3;color:var(--navy)}
+.faq summary .pm{position:relative;width:16px;height:16px;margin-top:6px}
+.faq summary .pm::before,.faq summary .pm::after{content:"";position:absolute;left:0;top:7px;width:16px;height:2px;background:var(--ink);transition:transform .3s}
+.faq summary .pm::after{transform:rotate(90deg)}
+.faq details[open] .pm::after{transform:rotate(0)}
+.faq .a{display:grid;grid-template-columns:34px 1fr;gap:10px;padding:0 20px 24px 0;color:var(--sub)}
+.faq .a b{font-weight:900;font-size:20px;line-height:1.3;color:var(--red)}
+.faq .note{margin-top:16px}
+@media(max-width:860px){.faq .grid{grid-template-columns:1fr}}
+
+/* ───── 相談 ───── */
+.contact{background:var(--navy2);color:#fff;padding:clamp(64px,8vw,112px) 0}
+.contact .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(40px,6vw,90px);align-items:start}
+.contact h2{font-size:clamp(28px,3.1vw,42px);line-height:1.4}
+.contact .lead{color:var(--navy-t);margin-top:18px;max-width:28em}
+.tel{display:block;margin-top:36px;padding:26px 0;border-top:1px solid rgba(255,255,255,.25);border-bottom:1px solid rgba(255,255,255,.25)}
+.tel small{display:block;font-size:14px;letter-spacing:.12em;color:var(--navy-t);font-weight:700}
+.tel b{display:flex;align-items:center;gap:14px;font-size:clamp(36px,4.6vw,60px);font-weight:900;letter-spacing:.04em;line-height:1.3;white-space:nowrap}
+.tel b .ico{width:.7em;height:.7em;stroke-width:1.8}
+.tel span{display:inline-flex;align-items:center;gap:8px;margin-top:14px;background:var(--red);color:#fff;font-weight:700;padding:11px 22px;transition:background .25s}
+.tel:hover span{background:var(--red2)}
+.form{background:var(--white);color:var(--ink);padding:clamp(24px,3vw,40px)}
+.form h3{font-size:20px;margin-bottom:6px}
+.form .fl{display:block;font-size:14px;font-weight:700;letter-spacing:.06em;margin-top:18px}
+.form .fl em{font-style:normal;color:#fff;background:var(--red);font-size:11px;padding:1px 6px;margin-left:8px;vertical-align:1px;letter-spacing:.08em}
+.form input[type=text],.form input[type=tel],.form textarea{display:block;width:100%;margin-top:7px;background:var(--paper);border:1px solid #c9c3b6;color:var(--ink);font:inherit;font-size:16px;padding:12px 14px;border-radius:0;transition:border-color .2s,background .2s}
+.form input:focus,.form textarea:focus{outline:none;border-color:var(--navy);background:#fff;box-shadow:0 0 0 3px rgba(22,50,79,.15)}
+.form ::placeholder{color:#646b76}
+.form textarea{min-height:110px;resize:vertical}
+.form .err{display:none;color:var(--red);font-size:13.5px;font-weight:700;margin-top:6px}
+.form .bad .err{display:block}
+.form .bad input{border-color:var(--red);background:#fdf3f1}
+.kf{border:0;margin-top:18px}.kf legend{margin:0 0 2px;padding:0}
+.kinds{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px;border:0}
+.kinds label{display:flex;align-items:center;gap:10px;border:1px solid #c9c3b6;padding:11px 12px;font-size:14.5px;font-weight:700;cursor:pointer;line-height:1.5;transition:border-color .2s,background .2s}
+.kinds label:hover{border-color:var(--navy)}
+.kinds input{accent-color:var(--navy);width:18px;height:18px;flex:none}
+.kinds label:has(input:checked){border-color:var(--navy);background:#eef2f6}
+.form .send{width:100%;margin-top:24px;min-height:58px;background:var(--navy);color:#fff;font-weight:900;font-size:16px;letter-spacing:.12em;transition:background .25s}
+.form .send:hover{background:var(--navy2)}
+.form .note{margin-top:12px}
+@media(max-width:900px){.contact .grid{grid-template-columns:1fr}}
+@media(max-width:420px){.kinds{grid-template-columns:1fr}}
+
+/* ───── フッター ───── */
+.ft{background:#0a1828;color:#c3ccd6;padding:64px 0 40px;font-size:14.5px}
+.ft .grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+.ft .logo{margin-bottom:20px}
+.ft .logo .mk{background:#fff;color:var(--navy2)}
+.ft .logo .nm small{color:#aab6c3}
+.ft .logo .nm b{color:#fff}
+.ft dl div{display:grid;grid-template-columns:4.5em 1fr;gap:10px;padding:4px 0}
+.ft dt{color:#8d9aa8}
+.ft h4{font-size:13.5px;letter-spacing:.12em;color:#8d9aa8;font-weight:700;margin-bottom:8px}
+.ft ul{list-style:none}
+.ft li{padding:4px 0}
+.ft li a:hover{color:#fff}
+.ft .mi{margin-top:44px;padding-top:24px;border-top:1px solid rgba(255,255,255,.14);font-size:13px;color:#9aa7b5;line-height:1.9}
+.ft .mi .mihon{color:#fff;margin-right:8px}
+.ft .cp{margin-top:14px;font-size:12.5px;color:#7f8c9a}
+@media(max-width:860px){.ft .grid{grid-template-columns:1fr 1fr}.ft .grid>div:first-child{grid-column:span 2}}
+@media(max-width:760px){.ft{padding-bottom:110px}}
+@media(max-width:480px){.ft .grid{grid-template-columns:1fr}.ft .grid>div:first-child{grid-column:auto}}
+
+/* スマホの下の固定ボタン */
+.fix{position:fixed;left:0;right:0;bottom:0;z-index:70;display:none;grid-template-columns:1.4fr 1fr;box-shadow:0 -8px 24px rgba(14,33,54,.18);transform:translateY(110%);transition:transform .4s var(--ease)}
+.fix.on{transform:none}
+.fix a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:60px;font-weight:900;font-size:15.5px;letter-spacing:.06em}
+.fix .c1{background:var(--red);color:#fff}
+.fix .c2{background:var(--white);color:var(--navy)}
+.fix .ico{width:20px;height:20px}
+@media(max-width:760px){.fix{display:grid}}
+
+/* 見本なので動かない、のお知らせ */
+.toast{position:fixed;left:50%;bottom:86px;z-index:90;transform:translate(-50%,16px);opacity:0;pointer-events:none;background:var(--ink);color:#fff;font-weight:700;font-size:14px;padding:12px 20px;box-shadow:0 12px 30px rgba(0,0,0,.25);transition:opacity .3s,transform .3s var(--ease);width:max-content;max-width:calc(100% - 32px);text-align:center;line-height:1.6}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .js .rv{opacity:1;transform:none}
+  .js .hero .pic{clip-path:none}.js .hero .pic img{transform:none}
+}
+</style>
+</head>
+<body>
+<script>document.body.classList.add('js')</script>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-tel" viewBox="0 0 24 24"><path d="M5 3.5h3.6l1.9 4.8-2.4 1.5a11 11 0 0 0 6.1 6.1l1.5-2.4 4.8 1.9V19a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 3 5.6 2 2 0 0 1 5 3.5Z"/></symbol>
+  <symbol id="i-tower" viewBox="0 0 24 24"><path d="M12 7v14M8.5 21 12 7l3.5 14M9.6 16.5h4.8M10.6 12h2.8"/><path d="M8.2 4.6a5 5 0 0 0 0 5M15.8 4.6a5 5 0 0 1 0 5M5.6 2.6a8.5 8.5 0 0 0 0 9M18.4 2.6a8.5 8.5 0 0 1 0 9"/><circle cx="12" cy="7" r="1.2"/></symbol>
+  <symbol id="i-fiber" viewBox="0 0 24 24"><path d="M3 11.5 9 7l6 4.5V20H3z"/><path d="M7 20v-4.5h4V20"/><path d="M15 13.5c2.5 0 3-2.5 3.5-5S20 4 21.5 4"/><circle cx="21.5" cy="4" r=".9"/></symbol>
+  <symbol id="i-office" viewBox="0 0 24 24"><rect x="3" y="4" width="13" height="9" rx="1"/><path d="M7 17h5M9.5 13v4"/><path d="M18 9.5h3V20h-3zM19.5 17v.01"/><path d="M3 20h12"/></symbol>
+  <symbol id="i-cam" viewBox="0 0 24 24"><path d="M3 6.5 16 4l1.2 6.2-13 2.6z"/><path d="m17.2 7.6 3.3-1.4.8 4-3.6.4"/><path d="M8 12.2 9 16H5v4"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M14 6l6 6-6 6"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v15M6 13l6 6 6-6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m4.5 12.5 4.5 4.5 10.5-10.5"/></symbol>
+</svg>
+
+<header class="hd" id="hd">
+  <a href="#top" class="logo" aria-label="株式会社柏電通 トップへ">
+    <span class="mk" aria-hidden="true">柏</span>
+    <span class="nm"><small>株式会社</small><b>柏電通</b></span>
+    <span class="mihon">制作見本</span>
+  </a>
+  <nav class="nav" aria-label="ページ内の案内">
+    <a class="t" href="#work">事業内容</a>
+    <a class="t" href="#works">施工事例</a>
+    <a class="t" href="#company">会社概要・アクセス</a>
+    <a class="t" href="#faq">よくある質問</a>
+    <a class="call js-tel" href="tel:0555300111"><svg class="ico"><use href="#i-tel"/></svg><span><small>お電話でのご相談</small><b class="num">0555-30-0111</b></span></a>
+  </nav>
+</header>
+
+<main id="top">
+<!-- ───── ヒーロー ───── -->
+<section class="hero">
+  <div class="in">
+    <div class="txt">
+      <h1><span class="s">山梨県富士吉田市の通信工事</span><span class="ph">通信の工事は、</span><br><span class="ph">地元の柏電通へ</span></h1>
+      <p class="lead">携帯電話の電波を届ける設備の工事や点検、光回線の配線、オフィスの電話やネット環境、防犯カメラの設置をしています。</p>
+      <ul class="svc">
+        <li><a href="#denpa"><svg class="ico"><use href="#i-tower"/></svg>携帯電話の電波の設備</a></li>
+        <li><a href="#hikari"><svg class="ico"><use href="#i-fiber"/></svg>光回線の配線</a></li>
+        <li><a href="#office"><svg class="ico"><use href="#i-office"/></svg>オフィスの電話・ネット</a></li>
+        <li><a href="#camera"><svg class="ico"><use href="#i-cam"/></svg>防犯カメラの設置</a></li>
+      </ul>
+      <div class="cta">
+        <a class="bigtel js-tel" href="tel:0555300111"><svg class="ico"><use href="#i-tel"/></svg><span><small>お電話でのご相談</small><b class="num">0555-30-0111</b></span></a>
+        <a class="more" href="#contact">相談フォームから送る<svg class="ico"><use href="#i-arrow"/></svg></a>
+      </div>
+      <p class="addr"><svg class="ico"><use href="#i-pin"/></svg>山梨県富士吉田市大明見</p>
+    </div>
+    <div class="pic">
+      <img src="img/fuji-street.webp" alt="富士吉田の町なみと電線、奥に富士山（写真はイメージです）" width="1300" height="1440" fetchpriority="high">
+      <span class="cap">写真はイメージです</span>
+    </div>
+  </div>
+</section>
+
+<!-- ───── 事業内容 ───── -->
+<section class="work-h" id="work">
+  <div class="wrap">
+    <h2>事業内容</h2>
+    <p>工事は、大きく分けて4つです。どれに当てはまるかわからないときも、そのままお電話で聞いてください。</p>
+  </div>
+</section>
+
+<section class="scene s1" id="denpa">
+  <div class="grid">
+    <div class="photo rv"><img src="img/tower.webp" alt="携帯電話の電波の鉄塔で作業する人（写真はイメージです）" loading="lazy" width="1000" height="1500"><span class="cap">写真はイメージです</span></div>
+    <div class="txt">
+      <p class="tag"><svg class="ico"><use href="#i-tower"/></svg>携帯電話の電波の設備</p>
+      <h3><span class="ph">電波を届ける設備の</span><wbr><span class="ph">工事と点検</span></h3>
+      <p class="body">携帯電話がつながるように、電波を届けるための設備の工事と、点検をしています。</p>
+      <dl class="facts">
+        <div><dt>工事</dt><dd>電波を届ける設備の工事</dd></div>
+        <div><dt>点検</dt><dd>設備の点検</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="scene s2" id="hikari">
+  <div class="wrap grid">
+    <div class="txt">
+      <p class="tag"><svg class="ico"><use href="#i-fiber"/></svg>光回線の配線</p>
+      <h3><span class="ph">光回線の</span><span class="ph">配線工事</span></h3>
+      <p class="body">光回線の配線をしています。建物の形を見て、線の通り道を決めてから工事をします。</p>
+      <div class="when">
+        <h4>こんなときに</h4>
+        <ul>
+          <li><svg class="ico"><use href="#i-check"/></svg>光回線を新しく使えるようにしたい</li>
+          <li><svg class="ico"><use href="#i-check"/></svg>建物の中の線の通し方を相談したい</li>
+        </ul>
+      </div>
+    </div>
+    <div class="photo rv"><img src="img/street.webp" alt="住宅街の電柱と、家に向かう線（写真はイメージです）" loading="lazy" width="900" height="1350"><span class="cap">写真はイメージです</span></div>
+  </div>
+</section>
+
+<section class="scene s3" id="office">
+  <div class="wrap">
+    <div class="photo rv"><img src="img/desk.webp" alt="机の下に集まった電話やネットの線（写真はイメージです）" loading="lazy" width="1300" height="1223"><span class="cap">写真はイメージです</span></div>
+    <div class="row">
+      <div>
+        <p class="tag"><svg class="ico"><use href="#i-office"/></svg>オフィスの電話・ネット</p>
+        <h3><span class="ph">事務所の電話と</span><wbr><span class="ph">ネットの工事</span></h3>
+        <p class="body">オフィスの電話やネット環境の工事をしています。線のことでこまっていたら、そのまま話してください。</p>
+      </div>
+      <div class="asks">
+        <h4>たとえば、こんなご相談</h4>
+        <ul>
+          <li>事務所を移るので、電話とネットを使えるようにしたい</li>
+          <li>席がふえたので、線を足したい</li>
+          <li>机の下の線がごちゃごちゃで、どれが何かわからない</li>
+        </ul>
+        <p class="note">ご相談の例です。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="scene s4" id="camera">
+  <div class="wrap grid">
+    <div class="photo rv"><img src="img/eaves.webp" alt="建物ののき下につけた防犯カメラ（写真はイメージです）" loading="lazy" width="1000" height="1250"><span class="cap">写真はイメージです</span></div>
+    <div class="txt">
+      <p class="tag"><svg class="ico"><use href="#i-cam"/></svg>防犯カメラの設置</p>
+      <h3><span class="ph">防犯カメラの</span><span class="ph">設置</span></h3>
+      <p class="body">防犯カメラの設置をしています。どこを見ていたいかをうかがって、つける場所を一緒に決めます。</p>
+      <dl class="facts">
+        <div><dt>場所の例</dt><dd>家の玄関、お店の入口、事務所の出入り口</dd></div>
+        <div><dt>決めること</dt><dd>つける場所・向き・台数</dd></div>
+      </dl>
+      <a class="more" href="#play">つける場所を、下の図でためせます<svg class="ico"><use href="#i-down"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ───── 遊び：カメラ、どこにつける？ ───── -->
+<section class="play" id="play">
+  <div class="wrap">
+    <div class="head">
+      <h2><span class="ph">カメラ、</span><span class="ph">どこにつける？</span></h2>
+      <p>家・お店・事務所から選んで、図の赤い点線の丸を押してください。カメラが見える向きが図に出ます。見ていたい所がぜんぶ見えるか、ためしてみてください。</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="建物をえらぶ">
+      <button type="button" role="tab" aria-selected="true" data-p="home">家</button>
+      <button type="button" role="tab" aria-selected="false" data-p="shop">お店</button>
+      <button type="button" role="tab" aria-selected="false" data-p="office">事務所</button>
+    </div>
+    <div class="board">
+      <div class="plan">
+        <svg id="plan" viewBox="0 0 600 400" role="img" aria-label="建物を上から見た図"></svg>
+        <p class="hint"><span><i class="k1"></i>カメラをつけられる所</span><span><i class="k2"></i>見ていたい所</span></p>
+      </div>
+      <div class="side">
+        <div><h3 class="sh">見えている所</h3><div class="chips ok" id="ok"></div></div>
+        <div><h3 class="sh">まだ見えていない所</h3><div class="chips ng" id="ng"></div></div>
+        <p class="msg" id="msg" aria-live="polite"></p>
+        <a class="done js-tel" id="done" href="tel:0555300111"><svg class="ico"><use href="#i-tel"/></svg>この形で相談する</a>
+        <div class="ctrl">
+          <button type="button" id="auto">おまかせで置く</button>
+          <button type="button" id="clear">ぜんぶ外す</button>
+        </div>
+      </div>
+    </div>
+    <p class="note">図と見える向きはイメージです。本当につける場所や向きは、建物を見て一緒に決めます。</p>
+  </div>
+</section>
+
+<!-- ───── 施工事例（見本の枠） ───── -->
+<section class="works" id="works">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2>施工事例</h2>
+      <p>これまでの工事を、写真と短い説明で紹介する場所です。いまは見本のため、写真はイメージ、文は入れる場所だけを示しています。</p>
+    </div>
+    <div class="grid">
+      <article class="case big"><div class="photo"><img src="img/case-roof.webp" alt="屋上の通信設備で作業する人（写真はイメージです）" loading="lazy" width="900" height="600"><span class="cap">写真はイメージです</span></div><div class="cb"><p class="kind">携帯電話の電波の設備</p><h3>（ここに工事の名前が入ります）</h3><p class="meta">場所・時期：ここに入ります</p></div></article>
+      <article class="case"><div class="photo"><img src="img/case-pole.webp" alt="電柱の上で作業する人（写真はイメージです）" loading="lazy" width="900" height="600"></div><div class="cb"><p class="kind">光回線の配線</p><h3>（ここに工事の名前が入ります）</h3><p class="meta">場所・時期：ここに入ります</p></div></article>
+      <article class="case"><div class="photo"><img src="img/case-switch.webp" alt="ネットの機器につながる線（写真はイメージです）" loading="lazy" width="900" height="598"></div><div class="cb"><p class="kind">オフィスの電話・ネット</p><h3>（ここに工事の名前が入ります）</h3><p class="meta">場所・時期：ここに入ります</p></div></article>
+      <article class="case wide"><div class="photo"><img src="img/camera.webp" alt="建物の角につけた防犯カメラ（写真はイメージです）" loading="lazy" width="1500" height="1125"></div><div class="cb"><p class="kind">防犯カメラの設置</p><h3>（ここに工事の名前が入ります）</h3><p class="meta">場所・時期：ここに入ります</p></div></article>
+    </div>
+    <p class="note">本番では、柏電通さんの実際の工事写真に差しかえます。</p>
+  </div>
+</section>
+
+<!-- ───── 相談の流れ ───── -->
+<section class="flow" id="flow">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2><span class="ph">ご相談から</span><span class="ph">工事までの流れ</span></h2>
+      <p>何から話せばいいかわからなくても大丈夫です。いまこまっていることを、そのまま聞かせてください。</p>
+    </div>
+    <ol class="steps" id="steps">
+      <span class="bar" aria-hidden="true"></span>
+      <li><span class="n num">1</span><h3>電話かフォームで相談</h3><p>場所と、やりたいことを教えてください。写真があると話が早く進みます。</p></li>
+      <li><span class="n num">2</span><h3>現地を見る</h3><p>建物の形や線の通り道、カメラをつける場所を一緒に見ます。</p></li>
+      <li><span class="n num">3</span><h3>工事の内容を決める</h3><p>何をするか、いつするかを決めます。</p></li>
+      <li><span class="n num">4</span><h3>工事</h3><p>決めた内容で工事をします。</p></li>
+      <li><span class="n num">5</span><h3>一緒に確かめる</h3><p>電話・ネット・カメラがちゃんと使えるかを、その場で確かめます。</p></li>
+    </ol>
+    <p class="note">流れは見本です。実際の進め方に合わせて書きかえます。</p>
+  </div>
+</section>
+
+<!-- ───── 対応エリア ───── -->
+<section class="area" id="area">
+  <img src="img/fujitown.webp" alt="富士山と、ふもとの町（写真はイメージです）" loading="lazy" width="2000" height="1152">
+  <div class="wrap">
+    <div>
+      <h2><span class="ph">富士吉田市の</span><span class="ph">通信工事会社</span></h2>
+      <p>山梨県富士吉田市大明見にある会社です。対応できる地域は、ここに入ります。</p>
+    </div>
+  </div>
+  <span class="cap">写真はイメージです</span>
+</section>
+
+<!-- ───── お知らせ・採用 ───── -->
+<section class="news" id="news">
+  <div class="wrap grid">
+    <div>
+      <h2>お知らせ</h2>
+      <ul>
+        <li><time>20XX年X月X日</time><span><b>見本</b>ここにお知らせが入ります（例：ホームページを公開しました）</span></li>
+        <li><time>20XX年X月X日</time><span><b>見本</b>ここにお知らせが入ります（例：年末年始のお休み）</span></li>
+        <li><time>20XX年X月X日</time><span><b>見本</b>ここにお知らせが入ります（例：施工事例を追加しました）</span></li>
+      </ul>
+    </div>
+    <div class="recruit">
+      <h2 style="margin-bottom:6px">採用情報</h2>
+      <p>人を募集するときは、ここに仕事の内容や条件をのせます。（見本）</p>
+      <a class="more" href="#contact">問い合わせ先を見る<svg class="ico"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ───── 会社概要・アクセス ───── -->
+<section class="company" id="company">
+  <div class="wrap">
+    <div class="sec-h"><h2>会社概要・アクセス</h2></div>
+    <div class="grid">
+      <table class="gaiyo">
+        <tr><th>会社名</th><td>株式会社柏電通</td></tr>
+        <tr><th>所在地</th><td>山梨県富士吉田市大明見<br><span class="blank">（番地はここに入ります）</span></td></tr>
+        <tr><th>電話</th><td><a class="gtel js-tel num" href="tel:0555300111">0555-30-0111</a></td></tr>
+        <tr><th>事業内容</th><td><ul><li>携帯電話の電波を届ける設備の工事・点検</li><li>光回線の配線</li><li>オフィスの電話・ネット環境の工事</li><li>防犯カメラの設置</li></ul></td></tr>
+        <tr><th>代表者</th><td class="blank">（ここに入ります）</td></tr>
+        <tr><th>設立</th><td class="blank">（ここに入ります）</td></tr>
+        <tr><th>許可・資格</th><td class="blank">（ここに入ります）</td></tr>
+      </table>
+      <div class="map">
+        <div class="frame"><span>地図を読みこんでいます</span><iframe title="富士吉田市大明見の地図" src="https://maps.google.com/maps?ll=35.480,138.826&z=14&hl=ja&t=m&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+        <div class="mb"><b><svg class="ico"><use href="#i-pin"/></svg>山梨県富士吉田市大明見</b><small>地図は大明見のあたりを表示しています</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───── よくある質問 ───── -->
+<section class="faq" id="faq">
+  <div class="wrap grid">
+    <div class="side-t">
+      <h2 style="font-size:clamp(28px,3.1vw,42px);line-height:1.4">よくある質問</h2>
+      <p>ここにない質問も、お電話でお気軽にどうぞ。</p>
+      <a class="more js-tel" href="tel:0555300111">0555-30-0111<svg class="ico"><use href="#i-tel"/></svg></a>
+    </div>
+    <div>
+      <details open><summary><span class="q">Q</span><span>相談するとき、何を伝えればいいですか？</span><span class="pm"></span></summary><div class="a"><b>A</b><p>場所、建物の種類（家・お店・事務所など）、やりたいことの3つです。写真があれば、それも見せてください。</p></div></details>
+      <details><summary><span class="q">Q</span><span>防犯カメラは、何台つければいいですか？</span><span class="pm"></span></summary><div class="a"><b>A</b><p>見ていたい場所と建物の形で変わります。現地で一緒に見て決めます。</p></div></details>
+      <details><summary><span class="q">Q</span><span>事務所の引っ越しに合わせて、電話とネットを使えるようにしたい</span><span class="pm"></span></summary><div class="a"><b>A</b><p>引っ越しの日が決まったら、早めに教えてください。その日に合わせて、工事の段取りを決めます。</p></div></details>
+      <details><summary><span class="q">Q</span><span>費用はどれくらいかかりますか？</span><span class="pm"></span></summary><div class="a"><b>A</b><p>建物や工事の内容で変わるため、現地を見てからお伝えします。</p></div></details>
+      <p class="note">答えは見本です。実際の内容に合わせて書きかえます。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ───── 相談 ───── -->
+<section class="contact" id="contact">
+  <div class="wrap grid">
+    <div>
+      <h2>お電話でのご相談</h2>
+      <p class="lead">電波の設備、光回線、オフィスの電話とネット、防犯カメラ。どれのことか決まっていなくても大丈夫です。</p>
+      <a class="tel js-tel" href="tel:0555300111"><small>株式会社柏電通</small><b class="num"><svg class="ico"><use href="#i-tel"/></svg>0555-30-0111</b><span>押すと電話がかかります</span></a>
+    </div>
+    <form class="form" id="form" novalidate>
+      <h3>相談フォーム</h3>
+      <p class="note" style="margin:0">お電話が苦手な方は、こちらからどうぞ。</p>
+      <div class="f" data-req><label class="fl" for="f-name">お名前<em>必須</em></label><input id="f-name" type="text" autocomplete="name"><p class="err">お名前を書いてください</p></div>
+      <div class="f"><label class="fl" for="f-co">会社名・お店の名前</label><input id="f-co" type="text" autocomplete="organization"></div>
+      <div class="f" data-req><label class="fl" for="f-tel">電話番号<em>必須</em></label><input id="f-tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="例：0555-00-0000"><p class="err">電話番号を書いてください</p></div>
+      <fieldset class="f kf"><legend class="fl">ご相談の内容</legend>
+        <div class="kinds">
+          <label><input type="radio" name="k">電波の設備</label>
+          <label><input type="radio" name="k">光回線の配線</label>
+          <label><input type="radio" name="k">オフィスの電話・ネット</label>
+          <label><input type="radio" name="k">防犯カメラ</label>
+          <label><input type="radio" name="k">まだわからない</label>
+        </div>
+      </fieldset>
+      <div class="f"><label class="fl" for="f-msg">くわしく</label><textarea id="f-msg" placeholder="場所や、やりたいことを書いてください"></textarea></div>
+      <button class="send" type="submit">この内容で送る</button>
+      <p class="note">制作見本のため、送っても届きません。</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <div class="logo"><span class="mk" aria-hidden="true">柏</span><span class="nm"><small>株式会社</small><b>柏電通</b></span></div>
+        <dl>
+          <div><dt>所在地</dt><dd>山梨県富士吉田市大明見</dd></div>
+          <div><dt>電話</dt><dd class="num">0555-30-0111</dd></div>
+        </dl>
+      </div>
+      <div>
+        <h4>事業内容</h4>
+        <ul><li><a href="#denpa">携帯電話の電波の設備</a></li><li><a href="#hikari">光回線の配線</a></li><li><a href="#office">オフィスの電話・ネット</a></li><li><a href="#camera">防犯カメラの設置</a></li></ul>
+      </div>
+      <div>
+        <h4>ご案内</h4>
+        <ul><li><a href="#works">施工事例</a></li><li><a href="#company">会社概要・アクセス</a></li><li><a href="#news">お知らせ・採用情報</a></li><li><a href="#faq">よくある質問</a></li><li><a href="#contact">お問い合わせ</a></li></ul>
+      </div>
+    </div>
+    <p class="mi"><span class="mihon">制作見本</span>このページは、株式会社柏電通さま向けに作った制作見本です。実際の会社のホームページではありません。写真はすべてイメージ（無料素材）で、作るときは実際の工事の写真に差しかえます。電話ボタン・フォームは見本のため動きません。</p>
+    <p class="cp">© 株式会社柏電通</p>
+  </div>
+</footer>
+
+<div class="fix" id="fix">
+  <a class="c1 js-tel" href="tel:0555300111"><svg class="ico"><use href="#i-tel"/></svg>電話で相談</a>
+  <a class="c2" href="#contact">フォーム</a>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var toastT,toast=document.getElementById('toast');
+  function say(t){toast.innerHTML=t;toast.classList.add('on');clearTimeout(toastT);toastT=setTimeout(function(){toast.classList.remove('on')},2800)}
+  document.querySelectorAll('.js-tel').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();say('制作見本のため発信しません<br>（本番では <span style="white-space:nowrap">0555-30-0111</span> に電話がかかります）')})});
+
+  /* フォーム：空の必須を知らせる */
+  var form=document.getElementById('form');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();var first=null;
+    form.querySelectorAll('[data-req]').forEach(function(f){var i=f.querySelector('input');var bad=!i.value.trim();f.classList.toggle('bad',bad);i.setAttribute('aria-invalid',bad);if(bad&&!first)first=i});
+    if(first){first.focus();return}
+    say('制作見本のため、送信はされません');
+  });
+  form.querySelectorAll('[data-req] input').forEach(function(i){i.addEventListener('input',function(){if(i.value.trim()){i.parentNode.classList.remove('bad');i.removeAttribute('aria-invalid')}})});
+
+  /* ヘッダー・下の固定ボタン・ナビの今の場所 */
+  var hd=document.getElementById('hd'),fix=document.getElementById('fix');
+  var navs=[].slice.call(document.querySelectorAll('.nav a.t')),secs=navs.map(function(a){return document.querySelector(a.getAttribute('href'))});
+  var tick=false;
+  function onScroll(){
+    var y=scrollY,vh=innerHeight;
+    hd.classList.toggle('on',y>10);
+    fix.classList.toggle('on',y>vh*.5);
+    var cur=-1;secs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top<vh*.35)cur=i});
+    navs.forEach(function(a,i){a.classList.toggle('cur',i===cur)});
+    tick=false;
+  }
+  addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});
+  addEventListener('resize',onScroll);onScroll();
+
+  /* 写真が出てくる・流れの線 */
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}})},{rootMargin:'0px 0px -10% 0px'});
+  document.querySelectorAll('.rv,#steps').forEach(function(el){io.observe(el)});
+
+  /* ───── 遊び：カメラ、どこにつける？ ───── */
+  var NS='http://www.w3.org/2000/svg';
+  var P={
+    home:{R:300,out:true,draw:[['rect',{x:20,y:20,width:560,height:360,class:'ground'}],['rect',{x:150,y:100,width:300,height:190,class:'wall'}],['rect',{x:420,y:318,width:150,height:56,class:'park'}],['text',{x:300,y:200,'text-anchor':'middle',class:'lbl'},'家'],['text',{x:495,y:312,'text-anchor':'middle',class:'lbl'},'車']],
+      spots:{'玄関':[300,322],'駐車場':[470,350],'勝手口':[112,200],'庭':[300,52],'窓':[484,195]},
+      mounts:{a:[150,290,50],b:[450,290,80],c:[150,100,135],d:[450,100,60],g:[300,100,-90],e:[300,290,90]},best:['a','c','d','g']},
+    shop:{R:260,draw:[['rect',{x:20,y:20,width:560,height:360,class:'ground'}],['rect',{x:60,y:40,width:480,height:210,class:'wall'}],['rect',{x:160,y:118,width:90,height:56,class:'room'}],['rect',{x:400,y:80,width:110,height:50,class:'room'}],['rect',{x:60,y:282,width:480,height:92,class:'park'}],['text',{x:300,y:190,'text-anchor':'middle',class:'lbl'},'お店'],['text',{x:470,y:366,'text-anchor':'middle',class:'lbl'},'駐車場']],
+      spots:{'入口':[300,250],'レジ':[455,105],'商品だな':[205,146],'裏口':[60,95],'駐車場':[300,330]},
+      mounts:{a:[70,50,40],b:[530,50,150],c:[70,240,-60],d:[360,262,90],f:[530,240,-160]},best:['c','f','d']},
+    office:{R:260,draw:[['rect',{x:20,y:20,width:560,height:360,class:'ground'}],['rect',{x:60,y:40,width:480,height:310,class:'wall'}],['rect',{x:60,y:40,width:160,height:110,class:'room'}],['rect',{x:380,y:40,width:160,height:110,class:'room'}],['text',{x:300,y:120,'text-anchor':'middle',class:'lbl'},'事務所']],
+      spots:{'入口':[300,350],'受付':[300,290],'書類だな':[470,95],'機器の部屋':[140,95],'通路':[300,190]},
+      mounts:{a:[70,50,45],b:[530,50,135],c:[230,330,-60],d:[70,340,-10],e:[530,340,-170]},best:['a','b','c','d']}
+  };
+  var HALF=46,cur='home',on={};
+  var svg=document.getElementById('plan'),okE=document.getElementById('ok'),ngE=document.getElementById('ng'),msg=document.getElementById('msg'),done=document.getElementById('done');
+  function el(t,a,txt){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);if(txt)e.textContent=txt;return e}
+  function cone(x,y,d,R){var a1=(d-HALF)*Math.PI/180,a2=(d+HALF)*Math.PI/180;return 'M'+x+' '+y+'L'+(x+R*Math.cos(a1)).toFixed(1)+' '+(y+R*Math.sin(a1)).toFixed(1)+'A'+R+' '+R+' 0 0 1 '+(x+R*Math.cos(a2)).toFixed(1)+' '+(y+R*Math.sin(a2)).toFixed(1)+'Z'}
+  function sees(m,s,R){var dx=s[0]-m[0],dy=s[1]-m[1];if(Math.hypot(dx,dy)>R)return false;var a=Math.atan2(dy,dx)*180/Math.PI,df=Math.abs(((a-m[2]+540)%360)-180);return df<=HALF}
+  function build(){
+    var p=P[cur];svg.innerHTML='';on={};
+    var defs=el('defs');defs.innerHTML='<clipPath id="site"><rect x="20" y="20" width="560" height="360"/></clipPath>';
+    svg.appendChild(defs);
+    p.draw.forEach(function(d){svg.appendChild(el(d[0],d[1],d[2]))});
+    var cg=el('g',{'clip-path':'url(#site)'});
+    if(p.out){svg.insertBefore(cg,svg.children[2])}else{svg.appendChild(cg)}
+    var sg=el('g');svg.appendChild(sg);
+    var mg=el('g');svg.appendChild(mg);
+    Object.keys(p.mounts).forEach(function(k){var m=p.mounts[k];
+      cg.appendChild(el('path',{d:cone(m[0],m[1],m[2],p.R),class:'cone','data-k':k}));
+      var g=el('g',{class:'mount','data-k':k,tabindex:0,role:'button','aria-pressed':'false','aria-label':'ここにカメラをつける'});
+      g.appendChild(el('circle',{class:'hit',cx:m[0],cy:m[1],r:26}));
+      g.appendChild(el('circle',{class:'ring',cx:m[0],cy:m[1],r:13}));
+      var cam=el('g',{class:'cam',transform:'translate('+m[0]+' '+m[1]+') rotate('+m[2]+')'});
+      cam.appendChild(el('rect',{x:-6,y:-4.5,width:10,height:9,rx:1.5,fill:'#fff'}));
+      cam.appendChild(el('path',{d:'M4 -3 L8 -5 L8 5 L4 3 Z',fill:'#fff'}));
+      g.appendChild(cam);
+      g.addEventListener('click',function(){toggle(k)});
+      g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle(k)}});
+      mg.appendChild(g)});
+    Object.keys(p.spots).forEach(function(n){var s=p.spots[n];var g=el('g',{class:'spot','data-n':n});
+      g.appendChild(el('circle',{cx:s[0],cy:s[1],r:7}));
+      var lx=s[0],ly=s[1]-15,anc='middle';
+      if(s[1]<60||s[1]>280){ly=s[1]+26} if(s[0]<90){lx=s[0]+12;anc='start';ly=s[1]+5} if(s[0]>470&&s[1]<300){lx=s[0]+12;anc='start';ly=s[1]+6}
+      g.appendChild(el('text',{x:lx,y:ly,'text-anchor':anc},n));sg.appendChild(g)});
+    update();
+  }
+  function toggle(k){on[k]=!on[k];update()}
+  function update(){
+    var p=P[cur],seen={};
+    svg.querySelectorAll('.cone').forEach(function(c){c.classList.toggle('on',!!on[c.dataset.k])});
+    svg.querySelectorAll('.mount').forEach(function(g){g.classList.toggle('on',!!on[g.dataset.k]);g.setAttribute('aria-pressed',!!on[g.dataset.k])});
+    Object.keys(on).forEach(function(k){if(!on[k])return;var m=p.mounts[k];Object.keys(p.spots).forEach(function(n){if(sees(m,p.spots[n],p.R))seen[n]=1})});
+    var ok=[],ng=[];Object.keys(p.spots).forEach(function(n){(seen[n]?ok:ng).push(n)});
+    svg.querySelectorAll('.spot').forEach(function(g){g.classList.toggle('seen',!!seen[g.dataset.n])});
+    okE.innerHTML=ok.length?ok.map(function(n){return '<span>'+n+'</span>'}).join(''):'<em>まだありません</em>';
+    ngE.innerHTML=ng.length?ng.map(function(n){return '<span>'+n+'</span>'}).join(''):'<em>ありません</em>';
+    var any=Object.keys(on).some(function(k){return on[k]});
+    done.classList.toggle('on',any&&!ng.length);
+    if(!any) msg.innerHTML='赤い点線の丸を押して、<br>カメラをつけてみてください<small>紺色の丸が、見ていたい場所です。</small>';
+    else if(!ng.length) msg.innerHTML='見ていたい所が、ぜんぶ見えました<small>この形でいいか、現地で建物を見ながら一緒に確かめます。</small>';
+    else msg.innerHTML='あと「'+ng[0]+'」が見えていません<small>別の丸も押してみてください。向きや高さは、現地で一緒に決めます。</small>';
+  }
+  var tabs=document.querySelectorAll('.tabs button');
+  tabs.forEach(function(b){b.addEventListener('click',function(){tabs.forEach(function(x){x.setAttribute('aria-selected',x===b)});cur=b.dataset.p;build()})});
+  document.getElementById('auto').addEventListener('click',function(){on={};var b=P[cur].best,i=0;(function nx(){if(i<b.length){on[b[i++]]=true;update();setTimeout(nx,reduce?0:260)}})()});
+  document.getElementById('clear').addEventListener('click',function(){on={};update()});
+  build();
+})();
+</script>
+</body>
+</html>
